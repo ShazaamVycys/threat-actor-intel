@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-10/11 (discovered "within the past month" during a platform upgrade; dates not reported)
 disclosed: 2026-11-27
-updated: 2026-11-27   # Reuters exclusive 11-27 via BleepingComputer 11-27 read 2026-11-27, Military.com 11-27 read 2026-11-28; Reuters original not read
+updated: 2026-11-28   # Reuters exclusive 11-27 via BleepingComputer 11-27 read 2026-11-27, Military.com 11-27 read 2026-11-28, Euronews 11-28 read 2026-11-29; Reuters, NBC News and FNN originals not read
 victims: >
   US Air Force Cloud One, an Air Force-managed enterprise cloud hosting DoD applications for military operations,
   personnel management, logistics and maintenance. Potentially exposed: "sensitive military operational and logistics
@@ -27,6 +27,10 @@ summary: >
   logistics, the Cloud-Based Command and Control system that processes North American air defense radar feeds, and the Theater
   Integrated Combat Munitions System; back-office migrations were paused, application updates blocked and some users'
   administrator rights revoked (one source).
+  Euronews (28 Nov): NBC News and Federal News Network also reported the hack on 27 Nov (NBC: it "could have exposed sensitive
+  military information"). A Defense Department official said "The Department of War's systems are safe, secure, and managed 24-7 by
+  the best experts and teams in the world"; the Pentagon "did not specifically answer whether the Air Force's Cloud One platform had
+  been hacked". No attribution.
 cves: []
 techniques: []
 sources:
@@ -34,8 +38,9 @@ sources:
   - {url: "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/", reporter: BleepingComputer (relaying Reuters), date: 2026-11-27}
   - {url: "https://www.military.com/us-air-force-computing-platform-breached-by-hackers-report", reporter: Military.com (citing Reuters), date: 2026-11-27}
   - {url: "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/", reporter: Military Times (Reuters syndication; not read), date: 2026-11-27}
+  - {url: "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported", reporter: Euronews (Pentagon statement; relays Reuters, NBC News, Federal News Network), date: 2026-11-28}
 ioc_feeds: []
 iocs: []
 notes: >
   Anonymous-source press reporting only; no official confirmation, vulnerability/CVE, timeline, attribution or IOCs published as of
-  2026-11-27. Related federal incidents: [[cia-osint-system-2026]], [[fbi-ncic-2026]], [[fincen-2026]], [[artex-2026]].
+  2026-11-28; the Pentagon issued a non-specific statement that its systems are secure without denying the breach. Related federal incidents: [[cia-osint-system-2026]], [[fbi-ncic-2026]], [[fincen-2026]], [[artex-2026]].
