@@ -4,10 +4,11 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-11-27   # Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-11-28   # College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
-  downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers
+  downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
+  The College Board (US; reported 28 Nov, see college-board-2026)
 sectors: [Financial services, Cryptocurrency, Government, Telecommunications, Defense, Aerospace, Semiconductors, Technology, Software, Pharmaceuticals]
 countries: [South Korea, Southeast Asia, Global]
 attribution: MIXED
@@ -51,6 +52,8 @@ summary: >
   given for them) and lists Storm-0940 and Storm-3358 alongside; Help Net also notes a UK NCSC blog on ARTEX (24 Nov) and that
   China's ThreatBook claimed ownership of ARTEX in November and sells an ARTEX Pro edition (Microsoft does not link ThreatBook
   to the attacks).
+  On 28 Nov the College Board said hackers accessed its account-creation and financial-aid systems and exposed names and emails
+  of a small subset of users; Reuters reports its investigation suggested ARTEX was used (no actor named; see [[college-board-2026]]).
   Wiz (23 Nov): since late September ARTEX, its forks and rebrands and similar agentic tools (Cairn, CyberStrikeAI, HexStrike,
   Hermes, custom harnesses) are used by multiple unrelated operators, which "should not be read as a single campaign or attributed
   to one threat actor"; Wiz tracks about a dozen campaigns, including "ARTEX-Harvester" (more than a dozen organizations, late Oct to
@@ -59,6 +62,7 @@ summary: >
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://www.livenowfox.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service", reporter: FOX (Reuters) - College Board, date: 2026-11-28}
   - {url: "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/", reporter: Microsoft Threat Intelligence, date: 2026-11-25}
   - {url: "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool", reporter: The Record (Microsoft), date: 2026-11-25}
   - {url: "https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/", reporter: Infosecurity Magazine (Microsoft), date: 2026-11-26}

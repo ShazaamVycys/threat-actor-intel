@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-29T00:45Z
+# Incident radar — 2026-11-29T06:45Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -16,6 +16,7 @@
 - `cia-osint-system-2026` Breach of an unclassified CIA/ODNI open-source intelligence analysis system
 - `cisco-expressway-cve-2026-76466` Cisco Expressway CVE-2026-76466 exploited to breach internal networks
 - `cleverbridge-2026` Cleverbridge payment platform breach exposing card numbers and CVVs of software vendors' customers
+- `college-board-2026` College Board account-creation and financial-aid systems breach (ARTEX reportedly used)
 - `equinor-2026` Equinor IT systems cyberattack
 - `european-commission-2026` European Commission AI-assisted cyberattack disrupting internal services
 - `fbi-ncic-2026` FBI National Crime Information Center (NCIC) breach
@@ -41,6 +42,7 @@
 - `todoist-2026` Todoist breach stealing data of about 6% of customers via stolen credentials
 - `tsmc-employee-data-2026` TSMC current and former employee data leaked via a cloud service provider
 - `turnitin-2026` Turnitin cyberattack on customer-facing systems
+- `uk-dwp-2026` UK Department for Work and Pensions cyberattack taking pension and benefits services offline
 - `usaf-cloud-one-2026` Breach of the US Air Force Cloud One enterprise cloud platform
 - `usda-2026` US Department of Agriculture security incident forcing multi-day system outages
 - `weavelotus-redops-2026` WeaveLotus "RedOps" espionage campaign breaching Thai and Philippine military, legislative and government networks

@@ -1,0 +1,31 @@
+id: uk-dwp-2026
+name: UK Department for Work and Pensions cyberattack taking pension and benefits services offline
+category: breach
+status: ongoing
+activity: 2026-11-26 (detected Thursday night, per dpa)
+disclosed: 2026-11-27
+updated: 2026-11-29   # City AM 11-27 and dpa via Yahoo 11-29 read 2026-11-29; gov.uk DWP notice linked by City AM not read directly
+victims: UK Department for Work and Pensions (DWP); state pension, Universal Credit and PIP online portals taken offline; no evidence of personal data compromised (officials)
+sectors: [Government]
+countries: [United Kingdom]
+watch: true
+keywords: [DWP, Department for Work and Pensions, Universal Credit]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  DWP said it had "taken some DWP online services offline as a precaution after we identified a cyber incident affecting our
+  systems" and is working with the National Cyber Security Centre and the Government Cyber Coordination Centre (City AM, 27 Nov).
+  dpa (29 Nov): the incident was detected on Thursday night (26 Nov); state pension, Universal Credit and personal independence
+  payment portals remained offline more than 48 hours later. On Saturday DWP confirmed "a deliberate attack" and "an attempt to gain
+  unauthorised access to our systems". Officials said there was no evidence of personal details being compromised and payments
+  continue as normal; a government source said investigations into who was behind it are ongoing, and Downing Street said there was
+  no evidence other departments were targeted. The ICO is in contact with DWP.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services", reporter: DWP (gov.uk), date: 2026-11-27}
+  - {url: "https://www.cityam.com/dwp-takes-services-offline-after-cyber-incident/", reporter: City AM, date: 2026-11-27}
+  - {url: "https://www.yahoo.com/news/world/articles/uks-pensions-benefits-services-remain-010334407.html", reporter: dpa (via Yahoo News), date: 2026-11-29}
+ioc_feeds: []
+iocs: []
+notes: No IOCs, attack vector or attribution published. The gov.uk notice was not read directly (DWP quotes taken from City AM and dpa).

@@ -1,0 +1,31 @@
+id: college-board-2026
+name: College Board account-creation and financial-aid systems breach (ARTEX reportedly used)
+category: breach
+status: ongoing
+activity: 2026-11 (dates not disclosed)
+disclosed: 2026-11-28
+updated: 2026-11-28   # Fox 10 / LiveNOW (Reuters) 11-28 and Investing.com via Yahoo 11-29 read 2026-11-29; Reuters original (US News) not read; no College Board statement read directly
+victims: The College Board (US, SAT administrator); "a small subset" of its millions of user accounts; names and email addresses exposed, some password resets attempted; new account creation suspended
+sectors: [Education]
+countries: [United States]
+watch: true
+keywords: [College Board, CSS Profile, ARTEX]
+attribution: UNATTRIBUTED
+actors: []   # Reuters: investigation suggested the open-source AI tool ARTEX was used; no actor named
+summary: >
+  The College Board confirmed a cyberattack on its account-creation and financial-aid application systems, in a statement sent to
+  Reuters late on Friday 27 Nov. Hackers "accessed systems used to create new accounts and submit financial aid applications" and in
+  certain cases were able to attempt password resets; the breach exposed basic account information such as names and email addresses
+  for "a small subset" of its millions of accounts (spokesperson Massie Ritsch). New account creation was suspended; it found "no
+  evidence of improper access to our repository of test scores and content". CSS Profile impact is still being assessed (Investing.com).
+  The investigation suggested the hackers used ARTEX, which the FBI warned the previous week had been used since August in attacks on
+  companies and government agencies. See [[artex-2026]].
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.livenowfox.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service", reporter: FOX (Reuters), date: 2026-11-28}
+  - {url: "https://www.usnews.com/news/world/articles/2026-11-28/cyberattack-on-sat-administrator-college-board-exposed-user-data-organization-says", reporter: US News (Reuters), date: 2026-11-28}
+  - {url: "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479", reporter: Investing.com, date: 2026-11-29}
+ioc_feeds: []
+iocs: []
+notes: No IOCs published. Number of affected users not disclosed. The Reuters/US News page could not be read; Reuters content taken from the Fox/LiveNOW rewrite.
