@@ -1,0 +1,30 @@
+id: korea-post-2026
+name: Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
+category: data-theft
+status: ongoing
+activity: 2026-11 (registered mail in delivery 17-24 Nov; detected 25 Nov)
+disclosed: 2026-11-27
+updated: 2026-11-29
+victims: Korea Post (state-run postal service under South Korea's Ministry of Science and ICT); at least 113,855 registered-mail recipients (individuals and corporations) from one analysed day; full scale under investigation
+sectors: [Government, Postal]
+countries: [South Korea]
+watch: true
+keywords: [Korea Post, Internet Post Office]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Korea Post (Ministry of Science and ICT) said an external attacker using overseas IP addresses abused the Internet Post
+  Office mobile "recipient delivery-location change" service, which sends delivery notices to registered-mail recipients,
+  and queried data on items in delivery between 17 and 24 Nov 2026. Detected about 10:30 KST on 25 Nov and announced 27 Nov.
+  Names, addresses and phone numbers of 113,855 people (including corporations) were exposed in one day's analysed data;
+  the total is still being checked. Korea Post suspended the service and non-member login, blocked overseas IPs from its
+  mobile web, reported to the PIPC and asked police to investigate. The technique and any vulnerability were not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.dailysecu.com/news/articleView.html?idxno=209796", reporter: Dailysecu (Korea Post statement), date: 2026-11-28}
+  - {url: "https://www.koit.co.kr/news/articleView.html?idxno=210142", reporter: Korea IT News / koit (Korea Post statement), date: 2026-11-29}
+  - {url: "https://www.ibtimes.sg/hack-exposes-113855-south-korea-postal-service-customers-data-foreign-access-now-blocked-96802", reporter: IBTimes Singapore, date: 2026-11-29}
+ioc_feeds: []
+iocs: []
+notes: No IOCs published. No attacker named.

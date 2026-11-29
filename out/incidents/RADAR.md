@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-29T06:45Z
+# Incident radar — 2026-11-29T12:21Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -27,6 +27,7 @@
 - `gl-inet-goodcloud-2026` GL.iNet GoodCloud remote-management compromise pushing malware to customer routers and KVMs
 - `hexpm-2026` Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)
 - `infoblox-2026` Infoblox company data accessed through a compromised third-party data migration vendor
+- `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
 - `microsoft-entra-connect-health-2026` Microsoft Entra Connect Health flaw abused to access tenant contact and configuration metadata
 - `mycolorado-2026` myColorado state app cyberattack with data of about 150,000 people likely stolen
