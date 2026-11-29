@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-29T12:21Z
+# Incident radar — 2026-11-29T18:50Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -34,6 +34,7 @@
 - `n-able-mail-assure-2026` N-able Mail Assure / SpamExperts Hosted Cloud server breach (CVE-2026-134624 disclosed)
 - `operation-snowball-broadworks-2026` Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)
 - `optimizely-2026` Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites
+- `plaid-karte-2026` PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
 - `qubole-aws-2026` Qubole cross-account AWS access abused to breach customer cloud environments
 - `rackspace-spot-2026` Rackspace Spot breach using leaked credentials exposing customer Kubernetes secrets
 - `radware-cloud-waf-2026` Radware Cloud WAF management API breach exposing customer log-export cloud credentials

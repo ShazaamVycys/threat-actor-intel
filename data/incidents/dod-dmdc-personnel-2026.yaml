@@ -1,0 +1,27 @@
+id: dod-dmdc-personnel-2026
+name: Pentagon Defense Manpower Data Center breach exposing personnel records of over 3 million people
+category: data-theft
+status: contained
+activity: 2025-10 to 2026-07 (access window per notification letters)
+disclosed: 2026-09
+updated: 2026-10-01   # BleepingComputer 10-01 read 2026-11-29; Federal News Network 09-2026 and notification letters not read directly
+victims: US Department of Defense Defense Manpower Data Center (DMDC); nearly 2.8 million living and 294,000 deceased individuals
+sectors: [Government, Defense]
+countries: [United States]
+watch: false
+keywords: [DMDC, Defense Manpower Data Center]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (citing Federal News Network and DMDC notification letters): "a small number of unauthorized users" exploited
+  a vulnerability in DMDC's file-sharing systems and had access between October 2025 and July 2026, taking data on more than 3
+  million people (nearly 2.8 million living, 294,000 deceased): Social Security numbers, names, dates of birth, contact details,
+  sex, race and military personnel information. DMDC offered 12 months of credit monitoring. No attribution.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/hackers-breach-pentagon-human-resources-management-system-steal-data-of-nearly-3-million-people/", reporter: BleepingComputer, date: 2026-10-01}
+  - {url: "https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/", reporter: Federal News Network (not read directly), date: 2026-09}
+ioc_feeds: []
+iocs: []
+notes: Missed by earlier sweeps; added 2026-11-29 for completeness. No IOCs published; vulnerable product not named.

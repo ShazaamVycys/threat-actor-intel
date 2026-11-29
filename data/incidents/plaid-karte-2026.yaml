@@ -1,0 +1,34 @@
+id: plaid-karte-2026
+name: PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
+category: supply-chain
+status: ongoing
+activity: 2026-11-13 JST (early hours; 2026-11-12 UTC); detected 08:59 JST 13 Nov
+disclosed: 2026-11-13
+updated: 2026-11-29   # Cyber Security News 11-29 and Rescana 11-17 read 2026-11-29; PLAID notices (plaid.co.jp/news/20261113, 20261116, 20261120), TSE disclosure and New Balance Japan notice 11-26 not read directly (fetch blocked)
+victims: PLAID, Inc. (Tokyo, TSE 4165) KARTE platform; 79,249 KARTE account email addresses, integration credentials and some client-imported customer data; PLAID's 11-20 update reportedly identifies 570 companies whose data was shared with KARTE; New Balance Japan up to 3.74 million online-store customer records plus ~120,000 hashed email addresses
+sectors: [Technology, Marketing, Retail]
+countries: [Japan]
+watch: true
+keywords: [PLAID, KARTE, New Balance Japan]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  PLAID (via Rescana, citing PLAID's 13 and 16 Nov notices): in the early hours of 13 Nov 2026 JST a third party exploited a
+  vulnerability in PLAID's servers, stole credentials used to connect to systems and databases, read data from databases, and
+  used stolen credentials to take over PLAID accounts and reach the KARTE admin console. PLAID shut down all KARTE projects on
+  13 Nov, completed containment that day and network isolation on 15 Nov; as of 17 Nov all KARTE components were still down.
+  Confirmed leaked: 79,249 KARTE account email addresses, integration credentials (secret keys, access tokens) for external
+  services, and some customer data client companies imported into KARTE. Cyber Security News (29 Nov) reports PLAID's 20 Nov
+  update identified 570 companies whose data was shared with KARTE, and New Balance Japan's 26 Nov notice of up to 3.74 million
+  online-store customer records (customer number, gender, date of birth, last product purchased; not names, phones, cards or
+  passwords) plus about 120,000 hashed email addresses. Other Japanese retailers have issued KARTE-related notices (not verified here).
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.rescana.com/post/plaid-karte-unauthorized-access-shutdown-rotate-keys-prepare-now", reporter: Rescana (citing PLAID notices), date: 2026-11-17}
+  - {url: "https://cybersecuritynews.com/new-balance-japan-data-breach/", reporter: Cyber Security News (citing PLAID 11-20 and New Balance Japan 11-26 notices), date: 2026-11-29}
+  - {url: "https://plaid.co.jp/news/20261116/", reporter: PLAID (primary; not read directly), date: 2026-11-16}
+  - {url: "https://company.newbalance.jp/press/2026/p-74134", reporter: New Balance Japan (primary; not read directly), date: 2026-11-26}
+ioc_feeds: []
+iocs: []
+notes: PLAID has published no IOCs (per Rescana). No attacker named. Primary PLAID and New Balance Japan pages could not be fetched this run; figures rest on secondary reporting citing them.
