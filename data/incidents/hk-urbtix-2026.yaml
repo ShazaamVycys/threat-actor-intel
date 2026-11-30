@@ -1,0 +1,33 @@
+id: hk-urbtix-2026
+name: Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data
+category: breach
+status: ongoing
+activity: 2026-11 (contractor reported the intrusion to LCSD on 24 Nov)
+disclosed: 2026-11-25
+updated: 2026-11-30
+victims: URBTIX (Urban Ticketing System for Hong Kong government performance venues, Leisure and Cultural Services Department; platform developed and owned by an outsourced contractor, not named); about 1.3 million user accounts
+sectors: [Government, Entertainment]
+countries: [Hong Kong]
+watch: true
+keywords: [URBTIX, Urbtix, Leisure and Cultural Services Department, LCSD]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Hong Kong's Leisure and Cultural Services Department announced on 25 Nov 2026 that hackers illegally breached the URBTIX
+  online ticketing system after its outsourced contractor, which developed and owns the platform, reported an intrusion on
+  24 Nov. About 1.3 million accounts may be affected; exposed data includes usernames or full names, telephone numbers and
+  email addresses. The department said the database does not store identity-card details and credit-card data is masked.
+  The contractor contained the intrusion; the Security Bureau, Digital Policy Office and the Privacy Commissioner (PCPD)
+  were notified. Entry method not disclosed. Part of a wave of Hong Kong breaches in Nov 2026 (SCMP editorial also cites
+  LCSD's SmartPLAY app, the Hong Kong Arts Festival Society and Aeon); Caixin puts URBTIX, Gleneagles Hospital and
+  OneDegree together at more than 1.8 million people. A 30 Nov ChinaTechNews piece says Hong Kong police described AI-
+  automated attacks in a 27 Nov briefing; that claim was not confirmed from a primary or established source.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.dimsumdaily.hk/hackers-breach-urbtix-ticketing-system-exposing-personal-data-of-1-3-million-users/", reporter: Dimsum Daily (LCSD announcement), date: 2026-11-25}
+  - {url: "https://www.caixinglobal.com/2026-11-26/hong-kong-data-breaches-may-affect-more-than-18-million-102509062.html", reporter: Caixin Global, date: 2026-11-26}
+  - {url: "https://www.scmp.com/opinion/comment/article/3375996/hong-kong-must-work-harder-lock-out-cyberattackers", reporter: South China Morning Post (editorial; date approximate), date: 2026-11-28}
+ioc_feeds: []
+iocs: []
+notes: No IOCs published. No attacker named. LCSD's own press release (info.gov.hk) was not located; contractor not named. Police AI-automation claim unverified.

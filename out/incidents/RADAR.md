@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-29T18:50Z
+# Incident radar — 2026-11-30T00:54Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -26,6 +26,7 @@
 - `france-supermarket-refrigeration-2026` Destructive attacks on French supermarket refrigeration controllers
 - `gl-inet-goodcloud-2026` GL.iNet GoodCloud remote-management compromise pushing malware to customer routers and KVMs
 - `hexpm-2026` Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)
+- `hk-urbtix-2026` Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data
 - `infoblox-2026` Infoblox company data accessed through a compromised third-party data migration vendor
 - `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
