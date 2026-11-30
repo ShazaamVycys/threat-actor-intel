@@ -1,0 +1,37 @@
+id: drupal-fail2install-2026
+name: Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover
+category: exploitation
+status: ongoing
+activity: 2026-11-19 to 2026-11
+disclosed: 2026-11-18
+updated: 2026-11-27
+victims: Drupal sites with an exploitable install.php; StepSecurity counted about 55,800 internet-facing Drupal sites (26 Nov 2026), about 31,500 on vulnerable branches and about 15,000 on end-of-life Drupal 8/9; no victim count published
+sectors: [Multiple]
+countries: []
+watch: true
+keywords: [Drupal, Fail2Install, install.php, CVE-2026-132165, CVE-2026-136716, SA-CORE-2026-017, SA-CORE-2026-019]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Drupal Security Team (SA-CORE-2026-017, fixes released 18 Nov 2026 in 10.6.22, 11.3.22 and 11.4.13): an unauthenticated
+  flaw in the core installer (install.php) lets an attacker try to reinstall Drupal on a running site, leading to site
+  takeover or remote code execution. Drupal said it was "exploited on live sites as early as 2026-11-19 19:00 UTC", a day
+  after the fixes; Searchlight Cyber published a write-up on 24 Nov showing exploitation on stock configurations, and CISA
+  added CVE-2026-132165 to KEV (Help Net Security). A further flaw, CVE-2026-136716, covers vulnerable installation states
+  left after the first fix; Drupal said it "is being exploited in the wild" (fixed in 11.4.14, 11.3.23, 10.6.23; no fix for
+  end-of-life branches) and CISA added it to KEV on 27 Nov 2026 (The Hacker News). Drupal advises checking logs for
+  changes to or by the user 1 account, confirming the user 1 email and resetting its password, and blocking
+  /core/install.php until patched.
+cves: [CVE-2026-132165, CVE-2026-136716]
+techniques: [T1190]
+sources:
+  - {url: "https://www.drupal.org/sa-core-2026-017", reporter: Drupal Security Team (primary; cited, not read), date: 2026-11-18}
+  - {url: "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/", reporter: Help Net Security, date: 2026-11-25}
+  - {url: "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html", reporter: The Hacker News, date: 2026-11-26}
+  - {url: "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal", reporter: Searchlight Cyber (technical write-up; cited, not read), date: 2026-11-24}
+ioc_feeds: []
+iocs: []
+notes: >
+  No attacker attribution and no IOC table in the reporting read (Help Net Security, The Hacker News). The two articles
+  differ on KEV details: Help Net says CISA added the flaw on Tuesday (24 Nov) with a 27 Nov deadline; THN says
+  CVE-2026-136716 was added on 27 Nov with a 30 Nov deadline. Add IOCs if a vendor publishes exploitation indicators.

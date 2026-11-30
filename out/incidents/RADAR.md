@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-30T06:51Z
+# Incident radar — 2026-11-30T12:24Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -17,6 +17,7 @@
 - `cisco-expressway-cve-2026-76466` Cisco Expressway CVE-2026-76466 exploited to breach internal networks
 - `cleverbridge-2026` Cleverbridge payment platform breach exposing card numbers and CVVs of software vendors' customers
 - `college-board-2026` College Board account-creation and financial-aid systems breach (ARTEX reportedly used)
+- `drupal-fail2install-2026` Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover
 - `equinor-2026` Equinor IT systems cyberattack
 - `european-commission-2026` European Commission AI-assisted cyberattack disrupting internal services
 - `fbi-ncic-2026` FBI National Crime Information Center (NCIC) breach

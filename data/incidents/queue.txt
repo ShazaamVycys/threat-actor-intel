@@ -2,3 +2,6 @@
 # The daily refresh researches each line, writes data/incidents/<id>.yaml, and removes the line from this file.
 # Example:
 #   Example Corp breach | https://vendor.example/report | include the IOC table
+CHU de Bordeaux hospital data theft (~30 GB incl. ~2 GB from patient records, detected 23 Nov 2026) | https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/ | queued by daily refresh 2026-11-30: hospital statement could not be opened; only secondary reporting read
+PolinRider GitHub supply-chain expansion (reported 7,600+ repos, North Korea-linked) | https://safedep.io/blog/polinrider-python-loader-ethereum-calldata | queued by daily refresh 2026-11-30: THN/primary reports could not be opened; verify scale and attribution
+Jagex (RuneScape) login-system breach, security notice 28 Nov 2026 | | queued by daily refresh 2026-11-30: find Jagex's notice or reliable reporting
