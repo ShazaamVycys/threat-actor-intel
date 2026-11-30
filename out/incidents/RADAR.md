@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-30T00:54Z
+# Incident radar — 2026-11-30T06:51Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -31,6 +31,7 @@
 - `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
 - `microsoft-entra-connect-health-2026` Microsoft Entra Connect Health flaw abused to access tenant contact and configuration metadata
+- `mitel-micollab-zero-days-2026` Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)
 - `mycolorado-2026` myColorado state app cyberattack with data of about 150,000 people likely stolen
 - `n-able-mail-assure-2026` N-able Mail Assure / SpamExperts Hosted Cloud server breach (CVE-2026-134624 disclosed)
 - `operation-snowball-broadworks-2026` Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)
@@ -41,6 +42,7 @@
 - `radware-cloud-waf-2026` Radware Cloud WAF management API breach exposing customer log-export cloud credentials
 - `riken-fugaku-2026` RIKEN Fugaku supercomputer intrusion forcing shutdown and exposing user credentials
 - `sap-github-2026` SAP software-development compromise via stolen employee GitHub tokens ("Project Granite")
+- `softwareok-qdir-desktopok-2026` Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT
 - `tanker-cyberattacks-2026` Cyberattacks on up to 50 energy tankers investigated by the US (Iran suspected)
 - `todoist-2026` Todoist breach stealing data of about 6% of customers via stolen credentials
 - `tsmc-employee-data-2026` TSMC current and former employee data leaked via a cloud service provider

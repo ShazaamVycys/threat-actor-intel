@@ -1,0 +1,34 @@
+id: mitel-micollab-zero-days-2026
+name: Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)
+category: exploitation
+status: ongoing
+activity: 2026-11 (victim server talking to attacker infrastructure since 9 Nov; web shell placed 15 Nov)
+disclosed: 2026-11-25
+updated: 2026-11-26
+victims: At least two organisations running Mitel MiCollab (unnamed); one had a privileged MiCollab server compromised and its identity infrastructure reached
+sectors: [Unknown]
+countries: []
+watch: true
+keywords: [MiCollab, Mitel, MISA-2026-0012, CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Accenture (via SecurityWeek): attackers exploited Mitel MiCollab flaws as zero-days, placing a web shell on 15 Nov 2026,
+  before Mitel's advisory; commands ran 12 minutes after the first request and root was reached within about half an hour,
+  with backup and database servers reached about 20 hours in. A second victim's server had been talking to the same
+  infrastructure since 9 Nov. Some activity may have been AI-assisted (attacker infrastructure talked to two commercial AI
+  API services). Possibly an extortion campaign. Mitel announced patches for the five CVEs on 16 Nov (MISA-2026-0012, updated
+  24 Nov). CISA added all five to KEV on 25 Nov (due dates 28 Nov for four, 9 Dec for CVE-2026-133311).
+cves: [CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324]
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/", reporter: SecurityWeek (Accenture research), date: 2026-11-26}
+  - {url: "https://accenture.github.io/cyber-intelligence/micollab-exploitation/", reporter: Accenture (primary; not read this run), date: 2026-11-26}
+  - {url: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog", reporter: CISA KEV, date: 2026-11-25}
+  - {url: "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012", reporter: Mitel MISA-2026-0012 (not read this run), date: 2026-11-24}
+ioc_feeds: []
+iocs: []
+notes: >
+  "The researchers have not linked the attacks to a known cybercrime group" (SecurityWeek, quoting Accenture). The Accenture
+  report and Mitel advisory could not be opened in this run, so any IOC table, ATT&CK IDs and affected/fixed versions were not
+  captured; capture IOCs from the Accenture report when it can be read.

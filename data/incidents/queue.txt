@@ -2,4 +2,3 @@
 # The daily refresh researches each line, writes data/incidents/<id>.yaml, and removes the line from this file.
 # Example:
 #   Example Corp breach | https://vendor.example/report | include the IOC table
-Q-Dir and DesktopOK (SoftwareOK) installers/updates trojanized with a Python RAT | https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/ | primary ASEC report https://asec.ahnlab.com/en/96827 (daily refresh 11-29 and incident watch 11-29 18:45 could not open BleepingComputer or ASEC; verify and add the IOCs from ASEC)

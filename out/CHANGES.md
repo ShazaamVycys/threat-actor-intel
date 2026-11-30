@@ -1,4 +1,4 @@
-# What changed — build 2026-11-30 00:54 UTC
+# What changed — build 2026-11-30 06:51 UTC
 
 | Item | Added | Removed | Total |
 |---|---|---|---|
@@ -10,5 +10,9 @@
 | Recent-activity entries | 0 | 0 | 222 |
 | Malware hashes | 0 | 0 | 1677 |
 | Actor IOCs (vendor reports) | 0 | 0 | 10653 |
-| Incidents | 0 | 0 | 46 |
+| Incidents | 2 | 0 | 48 |
 | Incident IOCs | 0 | 0 | 2725 |
+
+## New incidents
+- **Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)** (`mitel-micollab-zero-days-2026`)
+- **Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT** (`softwareok-qdir-desktopok-2026`)

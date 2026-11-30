@@ -1,0 +1,33 @@
+id: softwareok-qdir-desktopok-2026
+name: Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT
+category: supply-chain
+status: ongoing
+activity: 2026-11
+disclosed: 2026-11-27
+updated: 2026-11-27
+victims: Users who downloaded Q-Dir 12.83.0.0-12.85.0.0 or DesktopOK 12.82.0.0/12.85.0.0 from SoftwareOK's official site or via the update process; no victim count published
+sectors: [Software]
+countries: []
+watch: true
+keywords: [Q-Dir, DesktopOK, SoftwareOK, dsv2_py39_agent, py_client_dsv2]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AhnLab ASEC (via The Hacker News): trojanized Q-Dir (12.85.0.0, 12.84.0.0, 12.83.0.0) and DesktopOK (12.85.0.0, 12.82.0.0)
+  installers distributed from SoftwareOK's official site and update process ran the legitimate program while downloading
+  7zr.exe and a 7z archive (dsv2_py39_agent.7z) containing a Python RAT. Persistence is a scheduled task impersonating
+  Microsoft Edge that runs py_client_dsv2.py. The RAT supports shell and Python execution, file transfer, screenshots and
+  system information, and reports installed security products to its C2. How the installers were replaced is unknown.
+  The source code contains Chinese-language comments.
+cves: []
+techniques: []
+sources:
+  - {url: "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html", reporter: The Hacker News (AhnLab ASEC research), date: 2026-11-27}
+  - {url: "https://asec.ahnlab.com/en/96827", reporter: AhnLab ASEC (primary; not read), date: 2026-11-27}
+  - {url: "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/", reporter: BleepingComputer, date: 2026-11-27}
+ioc_feeds: []
+iocs: []
+notes: >
+  "The activity has not been attributed to any known threat actor" (The Hacker News). The ASEC report (primary, with IOCs)
+  could not be opened in three runs; THN gives indicators only inline in prose, so no IOCs were keyed in. Capture the
+  hashes, download URL and C2 from ASEC when it can be read.
