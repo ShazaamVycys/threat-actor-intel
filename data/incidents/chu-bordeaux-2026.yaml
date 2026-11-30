@@ -1,0 +1,34 @@
+id: chu-bordeaux-2026
+name: CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)
+category: data-theft
+status: ongoing
+activity: 2026-11 (detected 2026-11-23)
+disclosed: 2026-11-29
+updated: 2026-11-30   # Le Monde Informatique 11-30 read 2026-11-30; CHU communiqué of 11-29 not read directly (fetch blocked)
+victims: >
+  CHU de Bordeaux (Bordeaux university hospital, France); ~30 GB exfiltrated (~28 GB administrative, contractual and legal
+  documents; ~2 GB from the patient record system); number of patients affected not yet stated
+sectors: [Healthcare]
+countries: [France]
+watch: true
+keywords: [CHU de Bordeaux, Bordeaux University Hospital]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Le Monde Informatique (30 Nov, citing the CHU's 29 Nov communiqué): an intrusion detected on 23 Nov led to about 30 GB of data
+  being accessed and exfiltrated - about 28 GB from a server of administrative, contractual and legal documents and about 2 GB
+  from the computerised patient record (DPI). The attack was claimed by cybercriminals (no group named in the article) before
+  the hospital's confirmation; the CHU has not confirmed all of the claim's assertions. A crisis unit was activated, some
+  connections with external partners were suspended, ANSSI and CNIL were informed, a CNIL notification was made and a complaint
+  filed. Care continues; the CHU will contact affected people individually once the scope is known. No encryption or ransom
+  reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/", reporter: CHU de Bordeaux, date: 2026-11-29}
+  - {url: "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles", reporter: Le Monde Informatique, date: 2026-11-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  The hospital's communiqué could not be fetched; facts come from Le Monde Informatique citing it. The claiming group is not
+  named in the source read (other outlets mention a ransomware/leak-site claim; not verified). No IOCs published.

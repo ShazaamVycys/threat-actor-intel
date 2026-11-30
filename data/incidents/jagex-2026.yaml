@@ -1,0 +1,34 @@
+id: jagex-2026
+name: Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data
+category: breach
+status: contained
+activity: 2026-11-28
+disclosed: 2026-11-28
+updated: 2026-11-30   # Help Net Security 11-30 and CyberInsider 11-29 read 2026-11-30; Jagex news posts not read directly
+victims: >
+  Jagex (UK game developer; RuneScape and Old School RuneScape players); number of affected accounts not disclosed
+sectors: [Gaming, Technology]
+countries: [United Kingdom]
+watch: true
+keywords: [Jagex, RuneScape, Old School RuneScape, OSRS]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Jagex (notice of 28 Nov, via Help Net Security and CyberInsider): unauthorized access to some of its systems was detected on
+  28 Nov; login servers for RuneScape and Old School RuneScape were taken offline as a precaution and all authentication tokens
+  were reset. Per CyberInsider, Jagex said the intrusion may have exposed players' email addresses, password hashes and
+  authenticator token information; Jagex says its initial investigation indicates no game information, payment details or
+  other sensitive data was exposed. Logins were restored with email verification codes (with delays). Players are urged to
+  change passwords and re-enable authenticators. Jagex has not said how the attacker got in or how many accounts are affected;
+  more information was promised "later this week".
+cves: []
+techniques: []
+sources:
+  - {url: "https://secure.runescape.com/m=news/november-28-downtime", reporter: Jagex, date: 2026-11-28}
+  - {url: "https://cyberinsider.com/runescape-jagex-security-breach-password-reset/", reporter: CyberInsider, date: 2026-11-29}
+  - {url: "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/", reporter: Help Net Security, date: 2026-11-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  Jagex's own news posts (RuneScape and OSRS "November 28 downtime") were not read directly; facts come from Help Net Security
+  and CyberInsider citing them. No actor, claim of responsibility or IOCs reported. Hashing algorithm not disclosed.

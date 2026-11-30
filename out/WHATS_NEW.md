@@ -1,17 +1,17 @@
 # What's new — last 7 days (2026-11-24 to 2026-11-30)
 
-Built 2026-11-30 16:33 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-11-30 18:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 13 / 0 |
-| Incidents — new / updated | 33 / 5 |
+| Incidents — new / updated | 35 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 81 |
 | CISA KEV additions | 16 |
 | New vendor IOC reports (radar) | 4 |
-| Leads waiting in the incident queue | 3 |
+| Leads waiting in the incident queue | 1 |
 
 ## Recent activity by state-sponsored actors
 - `2026-11-30` **MuddyWater** (Iran) · _late Aug/Sep 2025 to 2026-11 (reported 2026-11-24)_ — Check Point Research (new cluster Volant Manticore, assessed "with high confidence" as Iran nexus and "with medium confidence" at least historically linked to MOIS; assessed with medium confidence to consist of former MuddyWater operators running as a separate spin-off, recorded here under MuddyWater as the closest … [blog.checkpoint.com](https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east) · [thehackernews.com](https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html)
@@ -30,7 +30,9 @@ Built 2026-11-30 16:33 UTC. Newest first. "New" = first added to this dataset in
 
 ## Major incidents
 **New**
+- `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
 - `2026-11-30` **Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data** (`hk-urbtix-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-30 — [dimsumdaily.hk](https://www.dimsumdaily.hk/hackers-breach-urbtix-ticketing-system-exposing-personal-data-of-1-3-million-users/)
+- `2026-11-30` **Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data** (`jagex-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [secure.runescape.com](https://secure.runescape.com/m=news/november-28-downtime)
 - `2026-11-30` **Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover** (`drupal-fail2install-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-11-18, updated 2026-11-27 — [drupal.org](https://www.drupal.org/sa-core-2026-017)
 - `2026-11-30` **Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT** (`softwareok-qdir-desktopok-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-11-27 — [thehackernews.com](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
 - `2026-11-30` **Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)** (`mitel-micollab-zero-days-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-26 — [securityweek.com](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
@@ -109,6 +111,4 @@ _No new malware hashes._
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
-- **CHU de Bordeaux hospital data theft (~30 GB incl. ~2 GB from patient records, detected 23 Nov 2026)** — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/) — queued by daily refresh 2026-11-30: hospital statement could not be opened; only secondary reporting read
-- **PolinRider GitHub supply-chain expansion (reported 7,600+ repos, North Korea-linked)** — [safedep.io](https://safedep.io/blog/polinrider-python-loader-ethereum-calldata) — queued by daily refresh 2026-11-30: THN/primary reports could not be opened; verify scale and attribution
-- **Jagex (RuneScape) login-system breach, security notice 28 Nov 2026** — queued by daily refresh 2026-11-30: find Jagex's notice or reliable reporting
+- **PolinRider GitHub supply-chain expansion (reported 7,600+ repos, North Korea-linked)** — [safedep.io](https://safedep.io/blog/polinrider-python-loader-ethereum-calldata) — queued by daily refresh 2026-11-30: THN/primary reports could not be opened; verify scale and attribution; incident watch 2026-11-30 18:50Z: Socket hub page and Sep 17 Packagist post read (108 …

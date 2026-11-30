@@ -1196,6 +1196,12 @@
 "hash": "8263a6dcaceeccd3",
 "updated": "2026-11-24"
 },
+"chu-bordeaux-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"hash": "46b540baba20598d",
+"updated": "2026-11-30"
+},
 "cia-osint-system-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
@@ -1297,6 +1303,12 @@
 "first": "2026-11-24",
 "hash": "be5cd99eac1beece",
 "updated": "2026-11-17"
+},
+"jagex-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"hash": "a5e956374e513a50",
+"updated": "2026-11-30"
 },
 "korea-post-2026": {
 "changed": "2026-11-29",

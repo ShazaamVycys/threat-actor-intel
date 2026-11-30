@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-30T16:29Z
+# Incident radar — 2026-11-30T18:50Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -13,6 +13,7 @@
 - `binance-theft-2026` Binance $6.3 billion cryptocurrency theft
 - `chainalysis-2026` Chainalysis platform breach exposing all users' credentials and tokens
 - `checkpoint-sms-gt13-2026` GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)
+- `chu-bordeaux-2026` CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)
 - `cia-osint-system-2026` Breach of an unclassified CIA/ODNI open-source intelligence analysis system
 - `cisco-expressway-cve-2026-76466` Cisco Expressway CVE-2026-76466 exploited to breach internal networks
 - `cleverbridge-2026` Cleverbridge payment platform breach exposing card numbers and CVVs of software vendors' customers
@@ -29,6 +30,7 @@
 - `hexpm-2026` Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)
 - `hk-urbtix-2026` Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data
 - `infoblox-2026` Infoblox company data accessed through a compromised third-party data migration vendor
+- `jagex-2026` Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data
 - `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
 - `microsoft-entra-connect-health-2026` Microsoft Entra Connect Health flaw abused to access tenant contact and configuration metadata
