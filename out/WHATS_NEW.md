@@ -1,10 +1,10 @@
 # What's new — last 7 days (2026-11-24 to 2026-11-30)
 
-Built 2026-11-30 16:29 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-11-30 16:33 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) | 13 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 13 / 0 |
 | Incidents — new / updated | 33 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |

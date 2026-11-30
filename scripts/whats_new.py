@@ -33,21 +33,33 @@ mark=lambda: 'baseline' if fresh else TODAY
 
 # ---------- recent-activity entries (data/work/web.jsonl)
 sponsor={r['actor']:r.get('Suspected-State-Sponsor','') for r in read(os.path.join(ST,'state_actors_summary.csv'))}
-acts=[]
+# An entry is identified by actor + first source URL (+ occurrence number); its content hash detects later edits.
+# Older state files keyed entries by content hash only; those values are migrated on first use.
+h16=lambda o: hashlib.sha1(json.dumps(o,ensure_ascii=False).encode()).hexdigest()[:16]
+acts,act_upd=[],[]; occ=collections.Counter(); live=set()
 for line in open(os.path.join(D,'work','web.jsonl'),encoding='utf-8'):
     line=line.strip()
     if not line: continue
     r=json.loads(line)
-    k=hashlib.sha1(json.dumps([r.get('actor'),r.get('date'),r.get('summary')],ensure_ascii=False).encode()).hexdigest()[:16]
-    act_seen.setdefault(k,mark())
-    if inwin(act_seen[k]): acts.append((act_seen[k],r))
+    ident=f"{r.get('actor')}|{(r.get('sources') or [''])[0]}"; occ[ident]+=1; ident+=f"|{occ[ident]}"; live.add(ident)
+    ch=h16([r.get('actor'),r.get('date'),r.get('summary'),r.get('sources')])
+    s=act_seen.get(ident)
+    if not isinstance(s,dict):
+        old=act_seen.pop(h16([r.get('actor'),r.get('date'),r.get('summary')]),None)
+        s=act_seen[ident]={'first':old or mark(),'hash':ch,'changed':old or mark()}
+    elif s.get('hash')!=ch: s.update(hash=ch,changed=TODAY)
+    if inwin(s['first']): acts.append((s['first'],r))
+    elif inwin(s.get('changed')): act_upd.append((s['changed'],r))
+for k in [k for k,v in act_seen.items() if not isinstance(v,dict) or k not in live]: del act_seen[k]   # drop removed/legacy keys
 
 # ---------- incidents (out/incidents/incidents.csv)
 new_inc,upd_inc=[],[]
 for r in read(os.path.join(OUT,'incidents','incidents.csv')):
     i=r['Incident ID']; s=inc_seen.get(i)
-    if s is None: s=inc_seen[i]={'first':mark(),'updated':r['Last Updated'],'changed':mark()}
-    elif s.get('updated')!=r['Last Updated']: s.update(updated=r['Last Updated'],changed=TODAY)
+    ch=h16([r.get(c) for c in sorted(r)])   # any change to the incident row (facts, sources, IOC count, watch flag, …)
+    if s is None: s=inc_seen[i]={'first':mark(),'updated':r['Last Updated'],'hash':ch,'changed':mark()}
+    elif 'hash' not in s: s['hash']=ch   # state from before content hashing: start tracking without re-dating
+    elif s['hash']!=ch: s.update(updated=r['Last Updated'],hash=ch,changed=TODAY)
     if inwin(s['first']): new_inc.append((s['first'],r))
     elif inwin(s.get('changed')): upd_inc.append((s['changed'],r))
 
@@ -82,7 +94,7 @@ L=[f"# What's new — last {DAYS} days ({SINCE} to {TODAY})","",
    f"Built {NOW:%Y-%m-%d %H:%M} UTC. Newest first. \"New\" = first added to this dataset in the window (the date shown), "
    "not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.",""]
 L+=["| Item | New in window |","|---|---|",
-    f"| Recent-activity entries (state-sponsored actors) | {len(acts)} |",
+    f"| Recent-activity entries (state-sponsored actors) — new / updated | {len(acts)} / {len(act_upd)} |",
     f"| Incidents — new / updated | {len(new_inc)} / {len(upd_inc)} |",
     f"| Actor IOCs (vendor reports) | {len(ioc_new)} |",
     f"| Malware hashes (named custom malware) | {len(hash_new)} |",
@@ -91,13 +103,16 @@ L+=["| Item | New in window |","|---|---|",
     f"| New vendor IOC reports (radar) | {len(vend)} |",
     f"| Leads waiting in the incident queue | {len(queue)} |",""]
 
-L.append("## Recent activity by state-sponsored actors")
-if not acts: L.append("_Nothing new._")
-for d,r in sorted(acts,key=lambda x:(x[0],x[1].get('actor','')),reverse=True):
+def act_line(d,r):
     sp=sponsor.get(r['actor'],''); ra=r.get('reported_as') or ''
     who=f"**{cell(r['actor'])}**"+(f" ({cell(sp)})" if sp else '')+(f" — reported as {cell(ra)}" if ra and ra!=r['actor'] else '')
     src=' · '.join(link(u) for u in r.get('sources',[])[:2])
-    L.append(f"- `{d}` {who} · _{cell(r.get('date'))}_ — {short(r.get('summary'))} {src}")
+    return f"- `{d}` {who} · _{cell(r.get('date'))}_ — {short(r.get('summary'))} {src}"
+L.append("## Recent activity by state-sponsored actors")
+if not acts: L.append("_Nothing new._")
+L+=[act_line(d,r) for d,r in sorted(acts,key=lambda x:(x[0],x[1].get('actor','')),reverse=True)]
+if act_upd:
+    L+=["","**Updated entries**"]+[act_line(d,r) for d,r in sorted(act_upd,key=lambda x:(x[0],x[1].get('actor','')),reverse=True)]
 L.append("")
 
 def inc_line(d,r):
@@ -163,6 +178,6 @@ L.append("")
 
 open(os.path.join(OUT,'WHATS_NEW.md'),'w',encoding='utf-8').write('\n'.join(L))
 json.dump(state,open(SP,'w'),indent=0,sort_keys=True)
-print(f"whats new ({DAYS} days): {len(acts)} activity, {len(new_inc)} new / {len(upd_inc)} updated incidents, {len(ioc_new)} actor IOCs, "
+print(f"whats new ({DAYS} days): {len(acts)} new / {len(act_upd)} updated activity, {len(new_inc)} new / {len(upd_inc)} updated incidents, {len(ioc_new)} actor IOCs, "
       f"{len(hash_new)} hashes, {len(iioc_new)} incident IOCs, {len(kev)} KEV, {len(vend)} vendor reports, {len(queue)} queued"
       +(" (first run: baseline recorded)" if fresh else ''))

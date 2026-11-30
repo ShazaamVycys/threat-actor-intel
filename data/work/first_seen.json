@@ -1,478 +1,1439 @@
 {
 "activity": {
-"00e44a697d687348": "baseline",
-"029871618cc5e51e": "baseline",
-"0332f91f5ae8603b": "baseline",
-"040fc6c8ae92e84b": "baseline",
-"072a5c360bb764bb": "baseline",
-"072d0e8e66fe88b3": "baseline",
-"081e7006b76bc0c7": "baseline",
-"0979f9a219a91674": "baseline",
-"09fabc1491245161": "baseline",
-"0a1b374fdbb42f34": "baseline",
-"0a9dd52f7e08a111": "2026-11-22",
-"0c331295ac8d91da": "baseline",
-"0df09d0b5013a45a": "baseline",
-"1145ec7318b26434": "baseline",
-"1189a14ef9b99085": "2026-11-19",
-"1296f7918606f7df": "baseline",
-"14c3a166d2b42e6f": "baseline",
-"153625547ca34d4d": "baseline",
-"159a02590f38817a": "baseline",
-"16006c1f88974bbb": "2026-11-20",
-"1664d13ffc12c74c": "baseline",
-"18ff78b09193abf4": "baseline",
-"1d168accd105f71e": "2026-11-19",
-"1d6f81a631716ab2": "baseline",
-"1e1c611a64f2f8f6": "baseline",
-"206731376232f733": "baseline",
-"22a0335e5da8ea1e": "baseline",
-"2442b60699cc99da": "2026-11-20",
-"2479539807128321": "2026-11-28",
-"2480716160f851c8": "baseline",
-"24ad9e3592305631": "baseline",
-"25bb4273caece69b": "baseline",
-"25ee2781040a8e0b": "baseline",
-"2627ef44a6653c9d": "baseline",
-"2746f288a2a5cbd4": "baseline",
-"27bd234ca004fde2": "baseline",
-"294a8c6782f51583": "baseline",
-"2997ce0d659b9057": "baseline",
-"2a07a0e69f512325": "baseline",
-"2a942fa64578b5e2": "baseline",
-"2c045c92174aa5e5": "baseline",
-"2c5240aabc9fa99a": "baseline",
-"2cc9897fafef3ee2": "baseline",
-"2d0754bc8b2b2be3": "baseline",
-"2da3456bd82e373d": "baseline",
-"2f42cb1972511537": "baseline",
-"304e6db6931d0a1e": "baseline",
-"30a7551ba4dc99bf": "baseline",
-"313c607a0bc6806c": "baseline",
-"31c459ebcb4fc516": "baseline",
-"31f3669163a6babf": "baseline",
-"31f6b346b68229bd": "baseline",
-"3210ec9177933432": "2026-11-30",
-"3281d0577a72df2e": "2026-11-22",
-"32ce9ff1d9b2b5fd": "baseline",
-"332405dfd4639865": "baseline",
-"362e1a5006865d08": "baseline",
-"36b71a6e41357e54": "baseline",
-"3957c1b185f0ad8d": "baseline",
-"39c10a6adbad2a33": "baseline",
-"3a202f5834b0cae9": "baseline",
-"3c927de0f686af8b": "baseline",
-"3f1897edad197877": "baseline",
-"40351c31d2a13d9b": "baseline",
-"42481b688535e64e": "baseline",
-"42694391f06f2e6e": "2026-11-19",
-"42bdd64964b32560": "baseline",
-"4502028d49868743": "baseline",
-"481cb7d9026a5328": "baseline",
-"49ead3fadf1dfefd": "baseline",
-"4aefc1d16eb567bd": "baseline",
-"4c507eae436f61c1": "baseline",
-"4c717246cc1d139e": "baseline",
-"4ec5848c2dde389a": "baseline",
-"4efce7b0ceb02e0d": "baseline",
-"4f463c106087fa44": "baseline",
-"51f761313f8aaabc": "baseline",
-"52dc62e859cac007": "baseline",
-"5425a2f3dc66d50a": "baseline",
-"54807a9ae381c66f": "2026-11-21",
-"561a161af773b50e": "baseline",
-"56b72010a4e6a70e": "baseline",
-"5a94ebe6cddc2b5a": "baseline",
-"5ab28d05577ced46": "baseline",
-"5bbbfb0b8433f222": "baseline",
-"5c074495785429cc": "baseline",
-"5e42532fbafa6861": "2026-11-23",
-"60bf58039ca43e45": "2026-11-28",
-"61ad157720a09a02": "baseline",
-"6204d2fc6dcf9901": "2026-11-29",
-"631ee901044d51a9": "baseline",
-"637370e7b313bf4c": "baseline",
-"647767753f18712a": "2026-11-22",
-"649d2f18fac48f34": "baseline",
-"64aef01c9bbe5dbd": "baseline",
-"651daf03f06e1fdf": "baseline",
-"66f738efc597bd58": "baseline",
-"68a0b7135780039e": "baseline",
-"68e61bc66aa2bf82": "baseline",
-"6d2ea5647cb49c60": "baseline",
-"71286ce9d943bcc9": "2026-11-22",
-"714e49f57b42e59c": "2026-11-28",
-"7168032cb4308230": "baseline",
-"71937c977a2c0d96": "baseline",
-"721cc60f5600c828": "baseline",
-"738f7d9d6d63add4": "baseline",
-"746ea1bcb315d4ce": "baseline",
-"77df970ce0e2bb05": "baseline",
-"7bad2ea8860cdea0": "baseline",
-"7ea4a6ed33b475d8": "baseline",
-"81de0b7586f45e9f": "baseline",
-"8565544ca65731c6": "baseline",
-"85b770c9ce917530": "baseline",
-"87ada08a66487397": "2026-11-27",
-"87b0a35a39a7f4dc": "baseline",
-"881c0b2c9104188a": "baseline",
-"89f224f7cda28826": "baseline",
-"8b6ed4584e92fe50": "baseline",
-"8bfa2a326e7dde68": "baseline",
-"8c50d336dc54c4bf": "baseline",
-"8c66043b31a6f94b": "2026-11-19",
-"8ef00c09b7520ee4": "baseline",
-"901a7bb304171626": "baseline",
-"92a16468f60bc14e": "baseline",
-"9339d599b1747323": "2026-11-26",
-"94b755d0f8dd6840": "baseline",
-"963b779994072d2c": "2026-11-21",
-"968247a47c225c03": "baseline",
-"97b713c2a3f2838b": "baseline",
-"99dd5323ab279ab5": "baseline",
-"9ca419d89825e947": "baseline",
-"9df633b11b9987c5": "baseline",
-"9e69352ba9845e82": "baseline",
-"9f1c76cf316f87ba": "baseline",
-"a0ecd44b05d03820": "2026-11-27",
-"a15307b230635bdc": "baseline",
-"a3795f5807b35fcf": "baseline",
-"a3ea675d66121ffe": "baseline",
-"a3ee6697bbb50965": "baseline",
-"a49efa1d81308972": "baseline",
-"a5c314ea29dde3bf": "baseline",
-"a60b7183a6b54365": "2026-11-25",
-"a69ece2a9bdec912": "baseline",
-"a6ea8066291fd876": "2026-11-27",
-"a748c3f3001ed8d1": "baseline",
-"a8328f527bebc630": "baseline",
-"a8556b5d9e042e22": "baseline",
-"a8b731e2031e6bdb": "baseline",
-"a8c264fb4e7b326c": "baseline",
-"aaf59d4700d56af3": "baseline",
-"abe626ef15ef1e20": "2026-11-20",
-"ac55391c1833250a": "2026-11-19",
-"ae28a6efc95cc315": "baseline",
-"af229c89861ae36f": "baseline",
-"afbae371f4e87d7d": "baseline",
-"b18f9734b922237a": "baseline",
-"b2dfe535a2ac71ac": "baseline",
-"b38e347897323b78": "baseline",
-"b401f07745a7afc0": "baseline",
-"b5fa68b771edf5d4": "baseline",
-"b665b08fe8332b9c": "2026-11-24",
-"b747a034908e7754": "baseline",
-"b8d8ed3a92bdd79b": "baseline",
-"bad3ec016fc03c8e": "baseline",
-"bb54076d015743a2": "baseline",
-"bea75863401292e6": "baseline",
-"bfbbd5f994e63b9b": "baseline",
-"bfe5e134062c3d34": "2026-11-24",
-"c05eb80d2d5890cf": "baseline",
-"c07a600fd6f09feb": "2026-11-19",
-"c0d9f4983d27a0cb": "baseline",
-"c123a26111da8805": "baseline",
-"c144306a839702d8": "2026-11-29",
-"c297fffb5ff4efe7": "baseline",
-"c3ca911c84984b1b": "baseline",
-"c487b1be032df26c": "baseline",
-"c54c24859573c380": "baseline",
-"c5835685521a027a": "baseline",
-"c78be2c00a0f7901": "baseline",
-"c887762f03e83b98": "baseline",
-"cb15a0048bea7519": "baseline",
-"cba3cc1f9be66c4f": "baseline",
-"ce2cfc8bdc319efa": "baseline",
-"cefd82128a68b1b2": "baseline",
-"cfb47fcff8648b75": "baseline",
-"d15a17ba0a67cdcb": "baseline",
-"d1cc9fd7e0540d9c": "baseline",
-"d2f6af155e3cfb36": "baseline",
-"d3591a2a2c34f70c": "baseline",
-"d4a1316ec98eda7c": "baseline",
-"d4fa46b4429a0425": "baseline",
-"d69db15417a305f0": "baseline",
-"d8381b4f5a39f585": "baseline",
-"db32caa65787ab8c": "baseline",
-"db3c6962f182105b": "baseline",
-"dbad62c89c6ad8d6": "baseline",
-"dbbc6f2d26b73989": "baseline",
-"dbcf8ddbe8dac1b4": "baseline",
-"dbf4c07433fb3c00": "baseline",
-"dbf4f8c28b0aad35": "baseline",
-"dce642b3ebdb4991": "baseline",
-"de70f7b263133ef6": "baseline",
-"e21cdd1939d087b0": "baseline",
-"e38189ffce53e028": "baseline",
-"e4f66cc4cde140a6": "baseline",
-"e530b3bdd1c1f773": "baseline",
-"e54bad84b75f566e": "baseline",
-"e5cfb600f907d498": "baseline",
-"e5db21d53866a125": "baseline",
-"e62967d7ee5e5e90": "baseline",
-"e65a309e44f4fda4": "baseline",
-"e6a86d556da85f45": "baseline",
-"e6ab84d5ecc439e8": "baseline",
-"e767b3a3b4dddf1e": "baseline",
-"e87e37eebd3d0bf7": "baseline",
-"e8cc76acd5abebf8": "baseline",
-"e8fba2726cb9715c": "baseline",
-"ed18f4963cf50688": "2026-11-19",
-"eda803ea5cf51591": "baseline",
-"ee458e27088c3600": "baseline",
-"eebf6315f51dd258": "baseline",
-"efb0c862521b7f3c": "baseline",
-"f0dd227ee01cbbee": "baseline",
-"f23781be73aaa083": "baseline",
-"f46d64b820ed3f85": "baseline",
-"f63eb7ad16e8b1d4": "baseline",
-"f8b729e524f0d55c": "baseline",
-"fdd1f173a80ef27f": "baseline"
+"APT10|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "675de4b61cd50334"
+},
+"APT24|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "be7031b37037e1c3"
+},
+"APT24|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d00f057014d46d74"
+},
+"APT28|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a7dc1da34b22077f"
+},
+"APT28|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a6d8835e851231a7"
+},
+"APT28|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "38ac435329ee0872"
+},
+"APT28|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "456b0236a74a6096"
+},
+"APT28|https://nsfocusglobal.com/nsfocus-monthly-apt-insights-april-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "1c0deee0be7178fa"
+},
+"APT28|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "fc28c3e81e6fb296"
+},
+"APT28|https://www.security.com/threat-intelligence/swallowtail-russia-nato-targets|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "24f86c36a09a5c8d"
+},
+"APT28|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c5c63c3c8ec42a4c"
+},
+"APT28|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "67c9bdbd8e20296a"
+},
+"APT29|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c052a1d425b4336c"
+},
+"APT29|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "946f20c5a21f4be9"
+},
+"APT29|https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "9521aeab5c541082"
+},
+"APT31|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e19ffffe288afeea"
+},
+"APT32|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e90df0fd757eb7f5"
+},
+"APT35|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4d9e93d536d6c9ec"
+},
+"APT37|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "801848a4d844f7cb"
+},
+"APT37|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "54277a8bfd2973fe"
+},
+"APT37|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "74fe21e999a578fb"
+},
+"APT40|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "18c47b9fac62c6fb"
+},
+"APT41|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "20cde55982b2a93d"
+},
+"APT42|https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "4d7f7cc985f91265"
+},
+"APT42|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7377641c30c8b776"
+},
+"APT42|https://www.recordedfuture.com/research/iran-ai-asymmetric-playbook|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f58cb35f6300ba41"
+},
+"APT43|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0f53e53843a6ddd3"
+},
+"APT45|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "1d93fded95b5102e"
+},
+"APT5|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "41007bd8339872b3"
+},
+"Amethyst Rain|https://blog.checkpoint.com/security/volatilecedar/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c2330c130ce34e55"
+},
+"BIG PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e967e183aa88700e"
+},
+"BladedFeline|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e97a7aa7fd99e70d"
+},
+"Bluenoroff|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "05d80513ed93b30e"
+},
+"Bluenoroff|https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme|1": {
+"changed": "2026-11-20",
+"first": "2026-11-20",
+"hash": "4493cd40dd3e6799"
+},
+"Bluenoroff|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ac3ae02d9ee1a1c7"
+},
+"Bohrium|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "dc2d60dc1e2c6a92"
+},
+"Boulder Bear||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "03bf112483267dd5"
+},
+"Callisto|https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise|1": {
+"changed": "2026-11-21",
+"first": "2026-11-21",
+"hash": "28df8fa659f6ea89"
+},
+"Callisto|https://microsoft.com/en-us/security/blog/2026/09/29/star-blizzard-refines-phishing-and-malware-delivery-with-the-redflick-technique/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "3504aaf808760e23"
+},
+"Charming Kitten|https://learn.microsoft.com/unified-secops-platform/microsoft-threat-actor-naming|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "bfadbc1840e4fc07"
+},
+"Cold River (ETDA)|https://microsoft.com/en-us/security/blog/2026/09/29/star-blizzard-refines-phishing-and-malware-delivery-with-the-redflick-technique/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "473006601991ceda"
+},
+"Corsair Jackal||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0d2465b2bb454d57"
+},
+"Cotton Sandstorm|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7bc5324db7cc86ab"
+},
+"Cyber Av3ngers|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5aef5bd89d5a1977"
+},
+"Cyber Av3ngers|https://www.recordedfuture.com/research/iran-ai-asymmetric-playbook|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e466722b82791dee"
+},
+"Cyber Av3ngers|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "43cd0f6cfaf1aff9"
+},
+"DIZZY PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "219c155682b02a0b"
+},
+"DarkBlinders|https://dreamgroup.com/blog/darkblinders-inside-an-active-espionage-campaign|1": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"hash": "2b0df06b77d0ad6a"
+},
+"ELECTRIC PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ae23477bf34d9dad"
+},
+"ELOQUENT PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a0ffd0aa5812cca4"
+},
+"ENERGETIC BEAR|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "393f91dba83b74d7"
+},
+"Earth Alux|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "3f97438622e7e233"
+},
+"Earth Alux|https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/|1": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"hash": "cda99247694dcdae"
+},
+"Earth Baxia|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "175575cb6207f565"
+},
+"Earth Baxia|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "cb2d8924a1f7e70e"
+},
+"Earth Baxia|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "8781dec6106fb1cf"
+},
+"Earth Krahang|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "45d314d32b2a554b"
+},
+"Earth Kurma|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e34e88c1b868c12f"
+},
+"Earth Lamia|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6c6c77c9766b8273"
+},
+"Evasive Panda|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "605b4a5a1478a95c"
+},
+"FOXY PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4110525d8eaee13a"
+},
+"Flax Typhoon|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "392dd7daa899b7a1"
+},
+"Flax Typhoon|https://www.ic3.gov/CSA/2026/261008.pdf|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "34edba43e373df18"
+},
+"Flax Typhoon|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e751196417dada82"
+},
+"Flax Typhoon|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "21471016058a0b94"
+},
+"FrostyNeighbor|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e3890ac5de56aee5"
+},
+"FrostyNeighbor|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "34071c227e0228c5"
+},
+"GALLIUM|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "37dcaad6536379c7"
+},
+"GIBBERISH PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ecb9cc6e02b8c516"
+},
+"Gamaredon Group|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "005f94bc6b81e7ed"
+},
+"Gamaredon Group|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ee06de5eff1ac982"
+},
+"Gamaredon Group|https://nsfocusglobal.com/?p=40731|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7d7de4ccf3430324"
+},
+"Gamaredon Group|https://www.trellix.com/advanced-research-center/threat-reports/november-2026/|1": {
+"changed": "2026-11-28",
+"first": "2026-11-28",
+"hash": "1ea2bf6f977fe3e7"
+},
+"Gamaredon Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6b1b50591c71a3df"
+},
+"Gamaredon Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "43ffec029d8584af"
+},
+"GhostEmperor|https://cybelangel.com/blog/cyber-espionage-apts/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "cc52e5496133e540"
+},
+"GhostEmperor|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "12c6e47cff768f94"
+},
+"GhostEmperor|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a98266974a4c6579"
+},
+"GhostEmperor|https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/|1": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"hash": "91399262afce6376"
+},
+"GhostEmperor|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0312b7078e8c8a8c"
+},
+"GhostEmperor|https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/|1": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"hash": "bcbb8e011d5f4537"
+},
+"GhostEmperor|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5f34376b4c3d3049"
+},
+"GhostEmperor|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "30c0887be73cf869"
+},
+"GhostEmperor|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0d44452b2802e9fd"
+},
+"Ghostwriter|https://thehackernews.com/2026/05/ghostwriter-targets-ukraine-government.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "32f73c2094c2dacf"
+},
+"Gorbag|https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/|1": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"hash": "1ab772c3948d5560"
+},
+"Groundbait|https://welivesecurity.com/2016/05/18/groundbait|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "68908fcf360c770b"
+},
+"HAFNIUM|https://thehackernews.com/2025/03/china-linked-silk-typhoon-expands-cyber.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "073590d10bbb5339"
+},
+"HAFNIUM|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "05dad5d7de844278"
+},
+"HAZY TIGER|https://blog.eclecticiq.com/pakistan-telecommunication-company-ptcl-targeted-by-bitter-apt-during-heightened-regional-conflict|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "cbc90eb657d893e4"
+},
+"HAZY TIGER|https://www.fortinet.com/blog/threat-research/bitter-expands-its-arsenal-with-paprat|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "6a9415e8bd5326b7"
+},
+"HenBox|https://unit42.paloaltonetworks.com/unit42-henbox-chickens-come-home-roost/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "9e078e04eceb3adc"
+},
+"HomeLand Justice|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d267f2f6ab5d28ff"
+},
+"Houndstooth Typhoon|https://techcrunch.com/2025/03/05/justice-department-charges-chinese-hackers-for-hire-linked-to-treasury-breach|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0b7f85c265a8c3b8"
+},
+"IMPERSONATING PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "005074f7f5937f99"
+},
+"Inception Framework|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "43e42de5115bbae0"
+},
+"Inception Framework|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c709461ab7db3eb9"
+},
+"Infy|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4a24f4223e14e2ab"
+},
+"Kimsuky|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ca6c0aca17db6d80"
+},
+"Kimsuky|https://nsfocusglobal.com/nsfocus-monthly-apt-insights-april-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "885b8fd9c2ae9b01"
+},
+"Kimsuky|https://www.enki.co.kr/en/media-center/blog/analysis-of-kimsuky-s-attack-on-a-south-korean-groupware-vendor-using-a-new-gomir-family-variant|1": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"hash": "92114b789f4f8887"
+},
+"Kimsuky|https://www.koreajoongangdaily.com/korea/north-korealinked-hackers-suspected-of-targeting-national-assembly-seminar-attendee/12974662|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "87cba90bc8223e12"
+},
+"Kimsuky|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "cbec50c4a3ad612d"
+},
+"Kimsuky|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "981f9bd56900f3ff"
+},
+"Kumsong121|https://cyberscoop.com/apt37-geumseong121-north-korea-hackers-estsecurity/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0d49744e5cdb84f2"
+},
+"Lazarus Group|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f83e6c9def535b62"
+},
+"Lazarus Group|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "34f1e88a34607761"
+},
+"Lazarus Group|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "bf36daa3a8e726e0"
+},
+"Lazarus Group|https://nsfocusglobal.com/?p=40731|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "bf8eab2aa8b217e4"
+},
+"Lazarus Group|https://securelist.com/lazarus-operation-flashhole/121541/|1": {
+"changed": "2026-11-23",
+"first": "2026-11-23",
+"hash": "a97bb86f9c159d00"
+},
+"Lazarus Group|https://www.cyfirma.com/research/cyfirma-threat-advisory-suspected-dprk-campaign-staging-php2shell-targeting-against-global-php-infrastructure|1": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"hash": "65ce390820a2518c"
+},
+"Lazarus Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d8a4e1a3a748b328"
+},
+"Lazarus Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a4fb3e83319d8b3d"
+},
+"Lazarus Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c8b22d9d4a25d8b5"
+},
+"Lazarus Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|2": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7361f9388e6962b6"
+},
+"MUSTANG PANDA|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "811b200eed814466"
+},
+"MUSTANG PANDA|https://dreamgroup.com/blog/mustang-panda-asean-summit-lures-philippines|1": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"hash": "0681c2a2669cbde1"
+},
+"MUSTANG PANDA|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "62a725a547a99ce2"
+},
+"MUSTANG PANDA|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "39afe1e7ae1f8aa8"
+},
+"MirrorFace|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d10f67fb5fea3d82"
+},
+"Moonstone Sleet|https://securityaffairs.com/175178/apt/north-korea-linked-apt-moonstone-used-qilin-ransomware.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "904c5aa2bb4e1d3e"
+},
+"MuddyWater|https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east|1": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"hash": "9143474020490d1f"
+},
+"MuddyWater|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "dcf32808ba35e134"
+},
+"MuddyWater|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "22b1698b5b467faf"
+},
+"MuddyWater|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "717f0566057fd06c"
+},
+"MuddyWater|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "95d4930512105c91"
+},
+"MuddyWater|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6409abf2ffe8d718"
+},
+"MuddyWater|https://www.rapid7.com/blog/post/tr-muddying-tracks-state-sponsored-shadow-behind-chaos-ransomware/|1": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"hash": "987e884b21d37ccb"
+},
+"MuddyWater|https://www.recordedfuture.com/research/iran-ai-asymmetric-playbook|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "870098b8494d9f60"
+},
+"MuddyWater|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a2f7e2927fa87698"
+},
+"MuddyWater|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "2c719706accee61a"
+},
+"MuddyWater|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "003cf6826311e673"
+},
+"OilRig|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "41614dd529569abc"
+},
+"OilRig|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7812926ec1338c48"
+},
+"Opal Sleet|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "28387ca72a2bd666"
+},
+"Opal Sleet|https://nsfocusglobal.com/?p=40731|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ad62cca157946394"
+},
+"Opal Sleet|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c682ff7bac405a03"
+},
+"Opal Sleet|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d2b019ff16419317"
+},
+"Operation C-Major|https://nsfocusglobal.com/nsfocus-monthly-apt-insights-april-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7e13da158336b050"
+},
+"Operation C-Major|https://thehackernews.com/2026/01/transparent-tribe-launches-new-rat.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c6d41d203fd05a8c"
+},
+"Operation C-Major|https://thehackernews.com/2026/08/new-patchcord-backdoor-targets-afghan.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5cc34765e8d15914"
+},
+"Operation C-Major|https://www.trellix.com/advanced-research-center/threat-reports/november-2026/|1": {
+"changed": "2026-11-28",
+"first": "2026-11-28",
+"hash": "367bfa1ee2f62db7"
+},
+"PALE PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "cad2abbfb05a8186"
+},
+"POISONUS PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "b13cfe7fe1bf3854"
+},
+"PREDATOR PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6daa2a89d026cee1"
+},
+"Pearl Sleet|https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/|1": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"hash": "d02894c882e412cf"
+},
+"PlushDaemon|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ce27cf6d97798630"
+},
+"PlushDaemon|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "12d8ea8f9dd70e62"
+},
+"Poisonous Panda||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "03909b628349e5c5"
+},
+"RADIO PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0f7fc91d88db9eda"
+},
+"Red Nue|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "17df80dfd5bac0b9"
+},
+"RomCom|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "826855b29d0c93d4"
+},
+"RomCom|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7478a90c53ce995e"
+},
+"SABRE PANDA|https://www.crowdstrike.com/adversaries/sabre-panda/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0384877cf217e903"
+},
+"SLIME29||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6567f79c584a5aa3"
+},
+"SPICY PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "15bfdf2d03797f0d"
+},
+"Sandworm|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "072ccdb2c45482d2"
+},
+"Sandworm|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "60f85e9e2526df6b"
+},
+"Sandworm|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "60fb95a25d08165d"
+},
+"Sandworm|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d30451fa5f5dfc99"
+},
+"Sandworm|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f1a00847bf09e832"
+},
+"Sandworm|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "b608f1e693ba47f8"
+},
+"Shamoon Group|https://www.cfr.org/cyber-operations/?p=11157|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "8ab707a4fab4f15b"
+},
+"SideCopy|https://nsfocusglobal.com/?p=40731|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0c7077d7f3c41f9d"
+},
+"SideWinder|https://nsfocusglobal.com/?p=40731|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "bba12df63142d26b"
+},
+"SideWinder|https://thehackernews.com/2025/03/sidewinder-apt-targets-maritime-nuclear.html|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "67fcb85637815b36"
+},
+"Silent Chollima|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7fddeea1e182ceb0"
+},
+"Silent Chollima|https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/|1": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"hash": "d3c9b47657cb3e24"
+},
+"Silent Chollima|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "1fa40dbd2c25ed85"
+},
+"SlippyNunchucks|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "490e64d203017279"
+},
+"SlippyNunchucks|https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/|1": {
+"changed": "2026-11-19",
+"first": "2026-11-19",
+"hash": "8b2ac043eba40dff"
+},
+"Stealth Falcon|https://research.checkpoint.com/2025/stealth-falcon-zero-day/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "fa6b9a2fdfccb583"
+},
+"Stealth Mango and Tangelo|https://blog.lookout.com/stealth-mango|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "07f33dfbee62ecef"
+},
+"Storm-1167|https://www.microsoft.com/en-us/security/blog/2023/06/08/detecting-and-mitigating-a-multi-stage-aitm-phishing-and-bec-campaign/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f56701a71a9372b0"
+},
+"Storm-1849|https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/|1": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"hash": "49fa6d7d76e73e4e"
+},
+"Sunglow Blizzard|https://malpedia.caad.fkie.fraunhofer.de/actor/sunglow_blizzard|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "2c6ba3840f1a343b"
+},
+"TA402|https://www.proofpoint.com/us/blog/threat-insight/iran-conflict-drives-heightened-espionage-activity-against-middle-east-targets|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "71b8f0730f9b4432"
+},
+"TA406||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "aaea9b652c07ec66"
+},
+"TA453|https://learn.microsoft.com/unified-secops-platform/microsoft-threat-actor-naming|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "257429fd668c3f4c"
+},
+"TA453|https://www.proofpoint.com/us/blog/threat-insight/iran-conflict-drives-heightened-espionage-activity-against-middle-east-targets|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "9cbb04058e3c7e7a"
+},
+"TEST PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ffe73127426331d1"
+},
+"TOXIC PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e5abd339a2d57f3d"
+},
+"TianWu||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "0b09a1d1032a4d9f"
+},
+"Tortoiseshell|https://trellix.com/blogs/research/the-iranian-cyber-capability-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "ea34bc342d94c6c0"
+},
+"Tortoiseshell|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7107d730f012e37a"
+},
+"TraderTraitor|https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack|1": {
+"changed": "2026-11-20",
+"first": "2026-11-20",
+"hash": "5dafa94a6987a117"
+},
+"Turla|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "fe28879a694966ec"
+},
+"Turla|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "38980057e99deb72"
+},
+"Turla|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "b996371f42a6aaae"
+},
+"Turla|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "8166273d6925923c"
+},
+"Turla|https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/|1": {
+"changed": "2026-11-20",
+"first": "2026-11-20",
+"hash": "adde51cfd2906a55"
+},
+"UAC-0020|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "e0b81cedaabde578"
+},
+"UAC-0245|https://socprime.com/blog/latest-threats/detect-uac-0245-attacks/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f515b171c40383ac"
+},
+"UNC1088||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "b1d85230b4991b1e"
+},
+"UNC1549|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4dadd320aff90a3d"
+},
+"UNC1549|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "14b00b2d533b6f5a"
+},
+"UNC1549|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "c7887791065aa2b6"
+},
+"UNC1549|https://www.recordedfuture.com/research/iran-ai-asymmetric-playbook|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "fbb98d0ef43b7aee"
+},
+"UNC2970|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4bf7555a5fa18110"
+},
+"UNC3886|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "31d1579f95b806f7"
+},
+"UNC4736|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "bed935408d881ab5"
+},
+"UNC4841|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "87d21d984c694d98"
+},
+"UNION PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5b980890688deaac"
+},
+"UTA0178|https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere|1": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"hash": "7da28008693a29ad"
+},
+"UTA0178|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "4e3e94f71a68844c"
+},
+"UTA0178|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "98e87569bf2af2df"
+},
+"UTA0178|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f3f6b484823ef0dd"
+},
+"UTA0178|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "768ef67982e0f25c"
+},
+"Unit 8200|https://en.wikipedia.org/wiki/Duqu_2.0|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f7ec488c61767e06"
+},
+"Velvet Ant|https://sygnia.co/blog/china-threat-group-velvet-ant-cisco-zero-day|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "6f0905f70e66d514"
+},
+"Viking Jackal||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "48fad516cc638ffa"
+},
+"Void Blizzard|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5d0d2f057414e229"
+},
+"Void Blizzard|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "d88fbb4f8e7f8e55"
+},
+"Void Blizzard|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "78f0ac2821dd2626"
+},
+"Void Manticore|https://ics-cert.kaspersky.com/wp-content/uploads/2026/05/Kaspersky-ICS-CERT-APT-and-financial-attacks-on-industrial-organizations-in-Q1-2026-En.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "f508c70b26011b8d"
+},
+"Volt Typhoon|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "71a39a6d0a46bf54"
+},
+"Volt Typhoon|https://helpnetsecurity.com/2026/10/29/volt-typhoon-silent-train-relay-network|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "84a6e9d108dfb72d"
+},
+"WARP PANDA|https://ics-cert.kaspersky.com/publications/apt-and-financial-attacks-on-industrial-organizations-in-q4-2025/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "95d9cf83dc8563be"
+},
+"WARP PANDA|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "5372c1b95acaa088"
+},
+"WET PANDA||1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "a0981d2c4db5a299"
+},
+"WageMole|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "7bf2d29668198ba1"
+},
+"WageMole|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "be7af40c2624ce2f"
+},
+"WageMole|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "40eb58530a744538"
+},
+"WageMole|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "084831256e3fbd45"
+},
+"Webworm|https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge/|1": {
+"changed": "2026-11-28",
+"first": "2026-11-28",
+"hash": "6fd8cb78dbc1d852"
+},
+"Winnti Group|https://cybersecuritynews.com/winnti-hackers-attacking-japanese-organizations/|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "caac03e2acc6af56"
+},
+"Winter Vivern|https://www.proofpoint.com/us/blog/threat-insight/iran-conflict-drives-heightened-espionage-activity-against-middle-east-targets|1": {
+"changed": "baseline",
+"first": "baseline",
+"hash": "06b8fdf2a6d558ed"
+},
+"YoroTrooper|https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server|1": {
+"changed": "2026-11-21",
+"first": "2026-11-21",
+"hash": "d889ef4dc0ce9c10"
+}
 },
 "incidents": {
 "1password-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "7b9e8dcd785fa2e0",
 "updated": "2026-11-25"
 },
 "ai-inference-providers-prompt-theft-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
+"hash": "16b6fb986f4912f7",
 "updated": "2026-11-22"
 },
 "artex-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-20",
+"hash": "66a4e958db8ef0b5",
 "updated": "2026-11-28"
 },
 "austria-foreign-ministry-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
+"hash": "45cc7fb8e2abb49f",
 "updated": "2026-11-21"
 },
 "beget-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
+"hash": "985433f6d61cf66a",
 "updated": "2026-11-09"
 },
 "bell-canada-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
+"hash": "a1b7e6df8d25e5a3",
 "updated": "2026-11-23"
 },
 "binance-theft-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-20",
+"hash": "7069084fd137062f",
 "updated": "2026-11-27"
 },
 "chainalysis-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "67298bd177e858e9",
 "updated": "2026-11-19"
 },
 "checkpoint-sms-gt13-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
+"hash": "8263a6dcaceeccd3",
 "updated": "2026-11-24"
 },
 "cia-osint-system-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
+"hash": "09349735c19d701e",
 "updated": "2026-11-25"
 },
 "cisco-expressway-cve-2026-76466": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "5a1ffc60b5428aa1",
 "updated": "2026-11-23"
 },
 "cleverbridge-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-22",
+"hash": "89c7134e3b09d2dc",
 "updated": "2026-11-23"
 },
 "college-board-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
+"hash": "b886c9eaa4bc37d7",
 "updated": "2026-11-28"
 },
 "dod-dmdc-personnel-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
+"hash": "142b325a5668ba71",
 "updated": "2026-10-01"
 },
 "drupal-fail2install-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
+"hash": "42bff1a1a11318c0",
 "updated": "2026-11-27"
 },
 "equinor-2026": {
 "changed": "2026-11-21",
 "first": "2026-11-20",
+"hash": "864a27534ec1663e",
 "updated": "2026-11-21"
 },
 "european-commission-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-20",
+"hash": "343c1cd182a97b8d",
 "updated": "2026-11-23"
 },
 "fbi-ncic-2026": {
 "changed": "2026-11-21",
 "first": "2026-11-21",
+"hash": "b086cc0b7baf9ea4",
 "updated": "2026-11-21"
 },
 "fifa-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "44f42906fcd4f7fe",
 "updated": "2026-11-26"
 },
 "fincen-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
+"hash": "50cb439cf2b35949",
 "updated": "2026-11-25"
 },
 "flight-centre-2026": {
 "changed": "2026-11-27",
 "first": "2026-11-27",
+"hash": "dfd45ae6cfba04de",
 "updated": "2026-11-26"
 },
 "france-supermarket-refrigeration-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-21",
+"hash": "e2fe4c22ad2f71bd",
 "updated": "2026-11-25"
 },
 "gl-inet-goodcloud-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "ef68dbd7a45c615c",
 "updated": "2026-11-23"
 },
 "hexpm-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
+"hash": "9690cdf0d5a5ef5d",
 "updated": "2026-11-25"
 },
 "hk-urbtix-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
+"hash": "8b6cb5d7506acd07",
 "updated": "2026-11-30"
 },
 "infoblox-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "be5cd99eac1beece",
 "updated": "2026-11-17"
 },
 "korea-post-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
+"hash": "3de12bc005663351",
 "updated": "2026-11-29"
 },
 "microsoft-agent-framework-pypi-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
+"hash": "2f20b38f17b9a815",
 "updated": "2026-11-20"
 },
 "microsoft-entra-connect-health-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
+"hash": "0025aef50d5b6c9d",
 "updated": "2026-11-22"
 },
 "mitel-micollab-zero-days-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
+"hash": "9972d8cea9816686",
 "updated": "2026-11-26"
 },
 "mycolorado-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "57a62f4d4b04829c",
 "updated": "2026-11-24"
 },
 "n-able-mail-assure-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "bad62f3338b2b7ec",
 "updated": "2026-11-23"
 },
 "operation-snowball-broadworks-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "ca075784df46b965",
 "updated": "2026-11-11"
 },
 "optimizely-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-22",
+"hash": "08dd4b6f4e741b84",
 "updated": "2026-11-24"
 },
 "plaid-karte-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
+"hash": "e771f2a23dafa7b2",
 "updated": "2026-11-29"
 },
 "qubole-aws-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-20",
+"hash": "76fe06f687f2b999",
 "updated": "2026-11-20"
 },
 "rackspace-spot-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "ef3a195df42a0097",
 "updated": "2026-11-21"
 },
 "radware-cloud-waf-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "da9a470537cbb2f8",
 "updated": "2026-11-24"
 },
 "riken-fugaku-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
+"hash": "b8351ee4885bf51d",
 "updated": "2026-11-18"
 },
 "sap-github-2026": {
 "changed": "2026-11-27",
 "first": "2026-11-27",
+"hash": "82d16365227d43ee",
 "updated": "2026-11-27"
 },
 "softwareok-qdir-desktopok-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
+"hash": "a7685d461b50141d",
 "updated": "2026-11-27"
 },
 "tanker-cyberattacks-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
+"hash": "4a2a7732dbe3606b",
 "updated": "2026-11-24"
 },
 "todoist-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "ead6e6be12797572",
 "updated": "2026-11-25"
 },
 "tsmc-employee-data-2026": {
 "changed": "2026-11-27",
 "first": "2026-11-27",
+"hash": "97e796383a736680",
 "updated": "2026-11-15"
 },
 "turnitin-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
+"hash": "c6c20aac896f255f",
 "updated": "2026-11-24"
 },
 "uk-dwp-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
+"hash": "26426bf9f3b95b2b",
 "updated": "2026-11-29"
 },
 "usaf-cloud-one-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-27",
+"hash": "00aa7a99cd4d8e05",
 "updated": "2026-11-28"
 },
 "usda-2026": {
 "changed": "2026-11-21",
 "first": "2026-11-21",
+"hash": "677e4593916cbe15",
 "updated": "2026-11-20"
 },
 "weavelotus-redops-2026": {
 "changed": "2026-11-27",
 "first": "2026-11-27",
+"hash": "1dffcf3cecb4e539",
 "updated": "2026-11-26"
 }
 }
