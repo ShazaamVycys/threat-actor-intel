@@ -10,6 +10,10 @@ Outputs land in `out/`:
 - `out/state_sponsored/` – the state-sponsored set (+ `out/state_sponsored_threat_actors.zip`)
 - `out/all_actors/`      – every actor, including `threat_actor_intel.xlsx`
 - `out/incidents/`       – major breaches and compromises with IOCs, any attribution (`major_incidents.xlsx`, + `out/major_incidents.zip`)
+- `out/WHATS_NEW.md`     – **start here**: everything added in the last 7 days, newest first (recent activity, new and
+  updated incidents, actor IOCs, malware hashes, incident IOCs, CISA KEV additions, new vendor IOC reports, queued leads).
+  "New" means first added to this dataset, dated by the build that added it (`data/work/first_seen.json`). Set
+  `WHATS_NEW_DAYS=14 ./run_all.sh` for a longer window. `out/CHANGES.md` stays the diff of the latest build only.
 - `out/LAST_BUILD`       – UTC timestamp of the last successful run
 
 ## Sources (re-downloaded every run)

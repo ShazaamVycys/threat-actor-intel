@@ -1,0 +1,479 @@
+{
+"activity": {
+"00e44a697d687348": "baseline",
+"029871618cc5e51e": "baseline",
+"0332f91f5ae8603b": "baseline",
+"040fc6c8ae92e84b": "baseline",
+"072a5c360bb764bb": "baseline",
+"072d0e8e66fe88b3": "baseline",
+"081e7006b76bc0c7": "baseline",
+"0979f9a219a91674": "baseline",
+"09fabc1491245161": "baseline",
+"0a1b374fdbb42f34": "baseline",
+"0a9dd52f7e08a111": "2026-11-22",
+"0c331295ac8d91da": "baseline",
+"0df09d0b5013a45a": "baseline",
+"1145ec7318b26434": "baseline",
+"1189a14ef9b99085": "2026-11-19",
+"1296f7918606f7df": "baseline",
+"14c3a166d2b42e6f": "baseline",
+"153625547ca34d4d": "baseline",
+"159a02590f38817a": "baseline",
+"16006c1f88974bbb": "2026-11-20",
+"1664d13ffc12c74c": "baseline",
+"18ff78b09193abf4": "baseline",
+"1d168accd105f71e": "2026-11-19",
+"1d6f81a631716ab2": "baseline",
+"1e1c611a64f2f8f6": "baseline",
+"206731376232f733": "baseline",
+"22a0335e5da8ea1e": "baseline",
+"2442b60699cc99da": "2026-11-20",
+"2479539807128321": "2026-11-28",
+"2480716160f851c8": "baseline",
+"24ad9e3592305631": "baseline",
+"25bb4273caece69b": "baseline",
+"25ee2781040a8e0b": "baseline",
+"2627ef44a6653c9d": "baseline",
+"2746f288a2a5cbd4": "baseline",
+"27bd234ca004fde2": "baseline",
+"294a8c6782f51583": "baseline",
+"2997ce0d659b9057": "baseline",
+"2a07a0e69f512325": "baseline",
+"2a942fa64578b5e2": "baseline",
+"2c045c92174aa5e5": "baseline",
+"2c5240aabc9fa99a": "baseline",
+"2cc9897fafef3ee2": "baseline",
+"2d0754bc8b2b2be3": "baseline",
+"2da3456bd82e373d": "baseline",
+"2f42cb1972511537": "baseline",
+"304e6db6931d0a1e": "baseline",
+"30a7551ba4dc99bf": "baseline",
+"313c607a0bc6806c": "baseline",
+"31c459ebcb4fc516": "baseline",
+"31f3669163a6babf": "baseline",
+"31f6b346b68229bd": "baseline",
+"3210ec9177933432": "2026-11-30",
+"3281d0577a72df2e": "2026-11-22",
+"32ce9ff1d9b2b5fd": "baseline",
+"332405dfd4639865": "baseline",
+"362e1a5006865d08": "baseline",
+"36b71a6e41357e54": "baseline",
+"3957c1b185f0ad8d": "baseline",
+"39c10a6adbad2a33": "baseline",
+"3a202f5834b0cae9": "baseline",
+"3c927de0f686af8b": "baseline",
+"3f1897edad197877": "baseline",
+"40351c31d2a13d9b": "baseline",
+"42481b688535e64e": "baseline",
+"42694391f06f2e6e": "2026-11-19",
+"42bdd64964b32560": "baseline",
+"4502028d49868743": "baseline",
+"481cb7d9026a5328": "baseline",
+"49ead3fadf1dfefd": "baseline",
+"4aefc1d16eb567bd": "baseline",
+"4c507eae436f61c1": "baseline",
+"4c717246cc1d139e": "baseline",
+"4ec5848c2dde389a": "baseline",
+"4efce7b0ceb02e0d": "baseline",
+"4f463c106087fa44": "baseline",
+"51f761313f8aaabc": "baseline",
+"52dc62e859cac007": "baseline",
+"5425a2f3dc66d50a": "baseline",
+"54807a9ae381c66f": "2026-11-21",
+"561a161af773b50e": "baseline",
+"56b72010a4e6a70e": "baseline",
+"5a94ebe6cddc2b5a": "baseline",
+"5ab28d05577ced46": "baseline",
+"5bbbfb0b8433f222": "baseline",
+"5c074495785429cc": "baseline",
+"5e42532fbafa6861": "2026-11-23",
+"60bf58039ca43e45": "2026-11-28",
+"61ad157720a09a02": "baseline",
+"6204d2fc6dcf9901": "2026-11-29",
+"631ee901044d51a9": "baseline",
+"637370e7b313bf4c": "baseline",
+"647767753f18712a": "2026-11-22",
+"649d2f18fac48f34": "baseline",
+"64aef01c9bbe5dbd": "baseline",
+"651daf03f06e1fdf": "baseline",
+"66f738efc597bd58": "baseline",
+"68a0b7135780039e": "baseline",
+"68e61bc66aa2bf82": "baseline",
+"6d2ea5647cb49c60": "baseline",
+"71286ce9d943bcc9": "2026-11-22",
+"714e49f57b42e59c": "2026-11-28",
+"7168032cb4308230": "baseline",
+"71937c977a2c0d96": "baseline",
+"721cc60f5600c828": "baseline",
+"738f7d9d6d63add4": "baseline",
+"746ea1bcb315d4ce": "baseline",
+"77df970ce0e2bb05": "baseline",
+"7bad2ea8860cdea0": "baseline",
+"7ea4a6ed33b475d8": "baseline",
+"81de0b7586f45e9f": "baseline",
+"8565544ca65731c6": "baseline",
+"85b770c9ce917530": "baseline",
+"87ada08a66487397": "2026-11-27",
+"87b0a35a39a7f4dc": "baseline",
+"881c0b2c9104188a": "baseline",
+"89f224f7cda28826": "baseline",
+"8b6ed4584e92fe50": "baseline",
+"8bfa2a326e7dde68": "baseline",
+"8c50d336dc54c4bf": "baseline",
+"8c66043b31a6f94b": "2026-11-19",
+"8ef00c09b7520ee4": "baseline",
+"901a7bb304171626": "baseline",
+"92a16468f60bc14e": "baseline",
+"9339d599b1747323": "2026-11-26",
+"94b755d0f8dd6840": "baseline",
+"963b779994072d2c": "2026-11-21",
+"968247a47c225c03": "baseline",
+"97b713c2a3f2838b": "baseline",
+"99dd5323ab279ab5": "baseline",
+"9ca419d89825e947": "baseline",
+"9df633b11b9987c5": "baseline",
+"9e69352ba9845e82": "baseline",
+"9f1c76cf316f87ba": "baseline",
+"a0ecd44b05d03820": "2026-11-27",
+"a15307b230635bdc": "baseline",
+"a3795f5807b35fcf": "baseline",
+"a3ea675d66121ffe": "baseline",
+"a3ee6697bbb50965": "baseline",
+"a49efa1d81308972": "baseline",
+"a5c314ea29dde3bf": "baseline",
+"a60b7183a6b54365": "2026-11-25",
+"a69ece2a9bdec912": "baseline",
+"a6ea8066291fd876": "2026-11-27",
+"a748c3f3001ed8d1": "baseline",
+"a8328f527bebc630": "baseline",
+"a8556b5d9e042e22": "baseline",
+"a8b731e2031e6bdb": "baseline",
+"a8c264fb4e7b326c": "baseline",
+"aaf59d4700d56af3": "baseline",
+"abe626ef15ef1e20": "2026-11-20",
+"ac55391c1833250a": "2026-11-19",
+"ae28a6efc95cc315": "baseline",
+"af229c89861ae36f": "baseline",
+"afbae371f4e87d7d": "baseline",
+"b18f9734b922237a": "baseline",
+"b2dfe535a2ac71ac": "baseline",
+"b38e347897323b78": "baseline",
+"b401f07745a7afc0": "baseline",
+"b5fa68b771edf5d4": "baseline",
+"b665b08fe8332b9c": "2026-11-24",
+"b747a034908e7754": "baseline",
+"b8d8ed3a92bdd79b": "baseline",
+"bad3ec016fc03c8e": "baseline",
+"bb54076d015743a2": "baseline",
+"bea75863401292e6": "baseline",
+"bfbbd5f994e63b9b": "baseline",
+"bfe5e134062c3d34": "2026-11-24",
+"c05eb80d2d5890cf": "baseline",
+"c07a600fd6f09feb": "2026-11-19",
+"c0d9f4983d27a0cb": "baseline",
+"c123a26111da8805": "baseline",
+"c144306a839702d8": "2026-11-29",
+"c297fffb5ff4efe7": "baseline",
+"c3ca911c84984b1b": "baseline",
+"c487b1be032df26c": "baseline",
+"c54c24859573c380": "baseline",
+"c5835685521a027a": "baseline",
+"c78be2c00a0f7901": "baseline",
+"c887762f03e83b98": "baseline",
+"cb15a0048bea7519": "baseline",
+"cba3cc1f9be66c4f": "baseline",
+"ce2cfc8bdc319efa": "baseline",
+"cefd82128a68b1b2": "baseline",
+"cfb47fcff8648b75": "baseline",
+"d15a17ba0a67cdcb": "baseline",
+"d1cc9fd7e0540d9c": "baseline",
+"d2f6af155e3cfb36": "baseline",
+"d3591a2a2c34f70c": "baseline",
+"d4a1316ec98eda7c": "baseline",
+"d4fa46b4429a0425": "baseline",
+"d69db15417a305f0": "baseline",
+"d8381b4f5a39f585": "baseline",
+"db32caa65787ab8c": "baseline",
+"db3c6962f182105b": "baseline",
+"dbad62c89c6ad8d6": "baseline",
+"dbbc6f2d26b73989": "baseline",
+"dbcf8ddbe8dac1b4": "baseline",
+"dbf4c07433fb3c00": "baseline",
+"dbf4f8c28b0aad35": "baseline",
+"dce642b3ebdb4991": "baseline",
+"de70f7b263133ef6": "baseline",
+"e21cdd1939d087b0": "baseline",
+"e38189ffce53e028": "baseline",
+"e4f66cc4cde140a6": "baseline",
+"e530b3bdd1c1f773": "baseline",
+"e54bad84b75f566e": "baseline",
+"e5cfb600f907d498": "baseline",
+"e5db21d53866a125": "baseline",
+"e62967d7ee5e5e90": "baseline",
+"e65a309e44f4fda4": "baseline",
+"e6a86d556da85f45": "baseline",
+"e6ab84d5ecc439e8": "baseline",
+"e767b3a3b4dddf1e": "baseline",
+"e87e37eebd3d0bf7": "baseline",
+"e8cc76acd5abebf8": "baseline",
+"e8fba2726cb9715c": "baseline",
+"ed18f4963cf50688": "2026-11-19",
+"eda803ea5cf51591": "baseline",
+"ee458e27088c3600": "baseline",
+"eebf6315f51dd258": "baseline",
+"efb0c862521b7f3c": "baseline",
+"f0dd227ee01cbbee": "baseline",
+"f23781be73aaa083": "baseline",
+"f46d64b820ed3f85": "baseline",
+"f63eb7ad16e8b1d4": "baseline",
+"f8b729e524f0d55c": "baseline",
+"fdd1f173a80ef27f": "baseline"
+},
+"incidents": {
+"1password-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-25"
+},
+"ai-inference-providers-prompt-theft-2026": {
+"changed": "2026-11-23",
+"first": "2026-11-23",
+"updated": "2026-11-22"
+},
+"artex-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-20",
+"updated": "2026-11-28"
+},
+"austria-foreign-ministry-2026": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"updated": "2026-11-21"
+},
+"beget-2026": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"updated": "2026-11-09"
+},
+"bell-canada-2026": {
+"changed": "2026-11-23",
+"first": "2026-11-23",
+"updated": "2026-11-23"
+},
+"binance-theft-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-20",
+"updated": "2026-11-27"
+},
+"chainalysis-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-19"
+},
+"checkpoint-sms-gt13-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"updated": "2026-11-24"
+},
+"cia-osint-system-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"updated": "2026-11-25"
+},
+"cisco-expressway-cve-2026-76466": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-23"
+},
+"cleverbridge-2026": {
+"changed": "2026-11-23",
+"first": "2026-11-22",
+"updated": "2026-11-23"
+},
+"college-board-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"updated": "2026-11-28"
+},
+"dod-dmdc-personnel-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"updated": "2026-10-01"
+},
+"drupal-fail2install-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"updated": "2026-11-27"
+},
+"equinor-2026": {
+"changed": "2026-11-21",
+"first": "2026-11-20",
+"updated": "2026-11-21"
+},
+"european-commission-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-20",
+"updated": "2026-11-23"
+},
+"fbi-ncic-2026": {
+"changed": "2026-11-21",
+"first": "2026-11-21",
+"updated": "2026-11-21"
+},
+"fifa-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-26"
+},
+"fincen-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"updated": "2026-11-25"
+},
+"flight-centre-2026": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"updated": "2026-11-26"
+},
+"france-supermarket-refrigeration-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-21",
+"updated": "2026-11-25"
+},
+"gl-inet-goodcloud-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-23"
+},
+"hexpm-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"updated": "2026-11-25"
+},
+"hk-urbtix-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"updated": "2026-11-30"
+},
+"infoblox-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-17"
+},
+"korea-post-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"updated": "2026-11-29"
+},
+"microsoft-agent-framework-pypi-2026": {
+"changed": "2026-11-23",
+"first": "2026-11-23",
+"updated": "2026-11-20"
+},
+"microsoft-entra-connect-health-2026": {
+"changed": "2026-11-22",
+"first": "2026-11-22",
+"updated": "2026-11-22"
+},
+"mitel-micollab-zero-days-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"updated": "2026-11-26"
+},
+"mycolorado-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-24"
+},
+"n-able-mail-assure-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-23"
+},
+"operation-snowball-broadworks-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-11"
+},
+"optimizely-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-22",
+"updated": "2026-11-24"
+},
+"plaid-karte-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"updated": "2026-11-29"
+},
+"qubole-aws-2026": {
+"changed": "2026-11-22",
+"first": "2026-11-20",
+"updated": "2026-11-20"
+},
+"rackspace-spot-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-21"
+},
+"radware-cloud-waf-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-24"
+},
+"riken-fugaku-2026": {
+"changed": "2026-11-24",
+"first": "2026-11-24",
+"updated": "2026-11-18"
+},
+"sap-github-2026": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"updated": "2026-11-27"
+},
+"softwareok-qdir-desktopok-2026": {
+"changed": "2026-11-30",
+"first": "2026-11-30",
+"updated": "2026-11-27"
+},
+"tanker-cyberattacks-2026": {
+"changed": "2026-11-25",
+"first": "2026-11-25",
+"updated": "2026-11-24"
+},
+"todoist-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-25"
+},
+"tsmc-employee-data-2026": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"updated": "2026-11-15"
+},
+"turnitin-2026": {
+"changed": "2026-11-26",
+"first": "2026-11-26",
+"updated": "2026-11-24"
+},
+"uk-dwp-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-29",
+"updated": "2026-11-29"
+},
+"usaf-cloud-one-2026": {
+"changed": "2026-11-29",
+"first": "2026-11-27",
+"updated": "2026-11-28"
+},
+"usda-2026": {
+"changed": "2026-11-21",
+"first": "2026-11-21",
+"updated": "2026-11-20"
+},
+"weavelotus-redops-2026": {
+"changed": "2026-11-27",
+"first": "2026-11-27",
+"updated": "2026-11-26"
+}
+}
+}

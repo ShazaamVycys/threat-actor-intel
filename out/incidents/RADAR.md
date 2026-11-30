@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-30T12:24Z
+# Incident radar — 2026-11-30T16:29Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
