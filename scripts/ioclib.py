@@ -95,7 +95,7 @@ def from_text(txt):
         s=line.strip()
         if not s: continue
         if s.startswith(':') or s.startswith('//'): continue                                    # asciidoc attributes / comments
-        if re.fullmatch(r'[A-Z][A-Za-z0-9 &/()\-]{2,80}:',s) or (s.endswith(":") and len(s)<260): head=s.rstrip(':').lstrip('=# '); continue
+        if re.fullmatch(r'[A-Z][A-Za-z0-9 &/()\-]{2,80}:',s) or (s.endswith(":") and len(s)<260): head=s.rstrip(':').lstrip('=#- '); continue
         if re.match(r'(?i)^(https?://|- https?://)',s): continue          # plain reference links are sources, not IOCs
         if re.fullmatch(r"[=#]*\s*[A-Za-z][\w &()'+,:-]{1,70}",s) and not re.search(r'[0-9A-Fa-f]{32}',s): head=s.strip(' -*#=:'); continue   # short label line (malware name / heading above a hash block); no dots, slashes or IOC-like text
         ctx=lambda tok: clean((head+' — ' if head else '')+re.sub(r'[`|+]{1,}',' ',re.sub(r'\s+',' ',s.replace(tok,'').strip(' -–()')))[:200]).strip(' —')

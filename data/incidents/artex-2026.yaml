@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-11-28   # College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-11-30   # CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -62,6 +62,7 @@ summary: >
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks", reporter: "CISA alert \"Defending Against Malicious Use of Agentic Offensive Frameworks\" (not read - fetch blocked; check for IOCs)", date: 2026-11-30}
   - {url: "https://www.livenowfox.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service", reporter: FOX (Reuters) - College Board, date: 2026-11-28}
   - {url: "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/", reporter: Microsoft Threat Intelligence, date: 2026-11-25}
   - {url: "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool", reporter: The Record (Microsoft), date: 2026-11-25}
@@ -222,3 +223,5 @@ notes: >
   indicators to investigate rather than block outright. Generic user agents (curl, python-requests, Python-urllib) are omitted.
   SentinelOne's appendix also lists SHA-256 hashes for VAPOR PANDA's GameHook binary and BLOODALCHEMY loader/payload, an ARTEX TLS
   certificate hash and Hunt.io-sourced IPs; they were not added because the page could not be read verbatim past mid-appendix.
+  CISA published an alert on 30 Nov 2026, "Defending Against Malicious Use of Agentic Offensive Frameworks"; it could not be
+  fetched on 2026-12-01, so its content (frameworks named, any IOCs) is not yet captured here.

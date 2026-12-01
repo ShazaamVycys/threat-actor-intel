@@ -1,0 +1,33 @@
+id: pcloud-pass-2026
+name: pCloud Pass password manager breach exposing user emails and encrypted vault copies
+category: breach
+status: contained
+activity: 2026-11 (users reported suspicious login alerts on Reddit "late last week" before 30 Nov)
+disclosed: 2026-11-30
+updated: 2026-11-30   # SecurityWeek 11-30 read 2026-12-01; pCloud's notice (Reddit) not read
+victims: >
+  pCloud Pass (pCloud's password manager): per pCloud via SecurityWeek, "attackers could access email addresses and fully encrypted
+  copies of pCloud Pass data"; the data "remains unreadable without users' master passwords, which were not compromised". No user
+  count given ("a small number of pCloud Pass user email addresses were exposed"). Other pCloud storage services not affected.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [pCloud, pCloud Pass]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (30 Nov 2026): pCloud Pass "was targeted in a cyberattack that was quickly contained". Users first reported Pass
+  notification emails about new devices (a device named 'pd', from pCloud IP addresses) that showed as successful logins despite
+  2FA; pCloud first said a small number of user email addresses were exposed and login attempts were made, then confirmed attackers
+  could access email addresses and fully encrypted copies of pCloud Pass data. Master passwords were not compromised. The attack
+  "only targeted pCloud Pass". pCloud urged users to watch for phishing impersonating pCloud. Initial access method not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/", reporter: SecurityWeek, date: 2026-11-30}
+  - {url: "https://www.reddit.com/r/pcloud/comments/1y9f2ov/hackers_could_see_your_entire_pcloud_pass_data/", reporter: "pCloud notification as linked by SecurityWeek (not read)"}
+ioc_feeds: []
+iocs: []
+notes: >
+  No attribution and no IOCs published. pCloud's own notice was not read; check it for intrusion dates, access method and affected
+  user numbers.

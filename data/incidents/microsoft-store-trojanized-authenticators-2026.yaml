@@ -1,0 +1,33 @@
+id: microsoft-store-trojanized-authenticators-2026
+name: Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store
+category: malware-campaign
+status: contained
+activity: 2026-09 to 2026-11 (2FA Code Engine active 2026-09-22 to 2026-10-15; MSIX/Electron wave to November)
+disclosed: 2026-11-29
+updated: 2026-11-29
+victims: >
+  Windows users who installed four Microsoft Store apps (2FA Code Engine, Ascalora, Velora Auth, Vespera Auth); victim count not
+  given. Unit 42 coordinated removal with Microsoft.
+sectors: [Consumers, Technology]
+countries: []
+watch: true
+keywords: [Microsoft Store, 2FA Code Engine, Ascalora, Velora Auth, Vespera Auth, lodercheck, lodertech, Mikepreston1, ExtExe, works-host, DocFolio]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Palo Alto Networks Unit 42 (IOC note dated 2026-11-25, published 2026-11-29): four Trojanized apps published in the Microsoft Store
+  from September through November 2026. Victims searching for "authenticator" got a Microsoft-signed store installer (Velora Auth,
+  Vespera Auth or Ascalora) that abuses UWP runFullTrust to run with full user privileges; the apps work as decoys (TOTP 2FA or image
+  upscaler) while a ~182 MB Electron wrapper beacons to C2 on user actions. An earlier, delisted Win32/WinGet loader (2FA Code Engine,
+  signed "FILIP KOZJAK" and Caphyon SRL) contacted the same staging host, lodercheck[.]xyz. C2 domains are resolved through Telegram
+  dead drops; hosts are fingerprinted into an Ethereum-style ID; execution aborts if non-Defender antivirus is found. Final-stage
+  payloads (trojanized Boost Note and Fileside archives, Chrome/Edge extension downloaders) were hosted on GitHub (Mikepreston1/pssw13).
+cves: []
+techniques: []
+sources:
+  - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt", reporter: Palo Alto Networks Unit 42, date: 2026-11-29}
+ioc_feeds:
+  - unit42:2026-11-29-Trojanized-applications-in-app-store.txt
+iocs: []
+notes: >
+  Not attributed by Unit 42. IOCs come from the Unit 42 file via ioc_feeds (exact values).

@@ -1,4 +1,4 @@
-# Incident radar — 2026-11-30T18:50Z
+# Incident radar — 2026-12-01T00:51Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -34,11 +34,13 @@
 - `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
 - `microsoft-entra-connect-health-2026` Microsoft Entra Connect Health flaw abused to access tenant contact and configuration metadata
+- `microsoft-store-trojanized-authenticators-2026` Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store
 - `mitel-micollab-zero-days-2026` Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)
 - `mycolorado-2026` myColorado state app cyberattack with data of about 150,000 people likely stolen
 - `n-able-mail-assure-2026` N-able Mail Assure / SpamExperts Hosted Cloud server breach (CVE-2026-134624 disclosed)
 - `operation-snowball-broadworks-2026` Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)
 - `optimizely-2026` Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites
+- `pcloud-pass-2026` pCloud Pass password manager breach exposing user emails and encrypted vault copies
 - `plaid-karte-2026` PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
 - `qubole-aws-2026` Qubole cross-account AWS access abused to breach customer cloud environments
 - `rackspace-spot-2026` Rackspace Spot breach using leaked credentials exposing customer Kubernetes secrets
