@@ -1,15 +1,15 @@
 # What's new — last 7 days (2026-11-25 to 2026-12-01)
 
-Built 2026-12-01 00:52 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-01 06:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
-| Incidents — new / updated | 29 / 5 |
+| Incidents — new / updated | 30 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 130 |
-| CISA KEV additions | 13 |
+| CISA KEV additions | 15 |
 | New vendor IOC reports (radar) | 4 |
 | Leads waiting in the incident queue | 1 |
 
@@ -28,6 +28,7 @@ Built 2026-12-01 00:52 UTC. Newest first. "New" = first added to this dataset in
 
 ## Major incidents
 **New**
+- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [wusf.org](https://www.wusf.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 52 IOCs (sha256 21, md5 1, ipv4 5, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
 - `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
@@ -52,10 +53,10 @@ Built 2026-12-01 00:52 UTC. Newest first. "New" = first added to this dataset in
 - `2026-11-26` **myColorado state app cyberattack with data of about 150,000 people likely stolen** (`mycolorado-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-24 — [therecord.media](https://therecord.media/mycolorado-app-down-data-breach)
 - `2026-11-26` **Turnitin cyberattack on customer-facing systems** (`turnitin-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-24 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/)
 - `2026-11-26` **Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)** (`operation-snowball-broadworks-2026`) — UNATTRIBUTED, Unnamed Chinese-speaking operator (Operation Snowball) (Malbear Labs: activity consistent with a Chinese-origin operator; not linked to a state actor (Infosecurity Magazine paraphrase)); exploitation, historical; no IOCs yet; reported 2026-11-08, updated 2026-11-11 — [malbearlabs.com](https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign)
+- `2026-11-25` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
 - `2026-11-25` **Breach of an unclassified CIA/ODNI open-source intelligence analysis system** (`cia-osint-system-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [nytimes.com](https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html)
 - `2026-11-25` **US Treasury FinCEN intrusion forcing systems offline** (`fincen-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [bsaefiling.fincen.gov](https://bsaefiling.fincen.gov/newsroom)
 - `2026-11-25` **Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)** (`hexpm-2026`) — UNATTRIBUTED; supply-chain, contained; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [hex.pm](https://hex.pm/blog/security-incident-on-hexpm)
-- `2026-11-25` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-24 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
 - `2026-11-25` **Cyberattacks on up to 50 energy tankers investigated by the US (Iran suspected)** (`tanker-cyberattacks-2026`) — UNATTRIBUTED, Iran (suspected, unconfirmed) (WSJ via Reuters: "Iran is a primary suspect in the attacks, and Russia also is seen by US authorities as a possible culprit"; Maritime Executive: the administration "asserts no evidence has been found indicating Iranian involvement"); other, ongoing; no IOCs yet; reported 2026-11-23, updated 2026-11-24 — [wsj.com](https://www.wsj.com/politics/national-security/iran-us-cyberattack-suspect-fed78942)
 
 **Updated**
@@ -77,6 +78,8 @@ _No new malware hashes._
 - `2026-11-25` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — domain 4, file-name 1, other 1, user-agent 2
 
 ## CISA KEV additions
+- `2026-11-30` [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
+- `2026-11-30` [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) — TYPO3 CMS Information Disclosure Vulnerability
 - `2026-11-27` [CVE-2026-136716](https://nvd.nist.gov/vuln/detail/CVE-2026-136716) — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
 - `2026-11-27` [CVE-2026-129243](https://nvd.nist.gov/vuln/detail/CVE-2026-129243) — OSGeo GeoServer Incorrect Authorization Vulnerability
 - `2026-11-27` [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) — OSGeo GeoServer XML Injection Vulnerability

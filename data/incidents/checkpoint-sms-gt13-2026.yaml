@@ -4,7 +4,7 @@ category: exploitation
 status: ongoing
 activity: 2026-10-02 to 2026-11-02 (GreyNoise expects the campaign is ongoing)
 disclosed: 2026-11-23
-updated: 2026-11-24
+updated: 2026-11-30   # CISA KEV added CVE-2026-61500 (Rejetto HFS) 2026-11-30, catalog read 2026-12-01
 victims: >
   GreyNoise: 24 Check Point Security Management servers compromised across at least 22 organizations; victim assets in the UK,
   Ireland, France, Netherlands, Greece, Germany, Austria, Bulgaria, Poland, India, Thailand, Vietnam, South Korea, Hong Kong,
@@ -34,6 +34,7 @@ techniques: []
 sources:
   - {url: "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign", reporter: GreyNoise, date: 2026-11-23}
   - {url: "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/", reporter: SecurityWeek, date: 2026-11-24}
+  - {url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", reporter: CISA KEV (CVE-2026-61500 added; forensic triage required; due 2026-12-03), date: 2026-11-30}
 ioc_feeds: []
 iocs:
   # GreyNoise Indicators table

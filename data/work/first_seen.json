@@ -1184,6 +1184,12 @@
 "hash": "7069084fd137062f",
 "updated": "2026-11-27"
 },
+"canada-government-ai-intrusion-2026": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "b19623e2503f1df6",
+"updated": "2026-11-30"
+},
 "chainalysis-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -1191,10 +1197,10 @@
 "updated": "2026-11-19"
 },
 "checkpoint-sms-gt13-2026": {
-"changed": "2026-11-25",
+"changed": "2026-12-01",
 "first": "2026-11-25",
-"hash": "8263a6dcaceeccd3",
-"updated": "2026-11-24"
+"hash": "962f8c3e369757bd",
+"updated": "2026-11-30"
 },
 "chu-bordeaux-2026": {
 "changed": "2026-11-30",

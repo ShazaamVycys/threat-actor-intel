@@ -1,4 +1,6 @@
 First Seen,CVE,Vendor / Product,Name,Date Added,Ransomware Use,Due,Matches watched incident,Link
+2026-12-01T06:41Z,CVE-2026-125160,TYPO3 TYPO3 CMS,TYPO3 CMS Information Disclosure Vulnerability,2026-11-30,Unknown,2026-12-14,,https://www.cve.org/CVERecord?id=CVE-2026-125160
+2026-12-01T06:41Z,CVE-2026-61500,Rejetto HTTP File Server (HFS),Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability,2026-11-30,Unknown,2026-12-03,checkpoint-sms-gt13-2026,https://www.cve.org/CVERecord?id=CVE-2026-61500
 2026-11-28T06:41Z,CVE-2026-120705,OSGeo GeoServer,OSGeo GeoServer XML Injection Vulnerability,2026-11-27,Unknown,2026-11-30,,https://www.cve.org/CVERecord?id=CVE-2026-120705
 2026-11-28T06:41Z,CVE-2026-129243,OSGeo GeoServer,OSGeo GeoServer Incorrect Authorization Vulnerability,2026-11-27,Unknown,2026-11-30,,https://www.cve.org/CVERecord?id=CVE-2026-129243
 2026-11-28T06:41Z,CVE-2026-136716,Drupal Core,Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability,2026-11-27,Unknown,2026-11-30,,https://www.cve.org/CVERecord?id=CVE-2026-136716

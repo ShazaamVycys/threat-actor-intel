@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-01T00:51Z
+# Incident radar — 2026-12-01T06:44Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -11,6 +11,7 @@
 - `beget-2026` Destructive wiper attack on Russian hosting provider Beget's cloud platform
 - `bell-canada-2026` Bell Canada "agentic threat actor" intrusion stealing customer data
 - `binance-theft-2026` Binance $6.3 billion cryptocurrency theft
+- `canada-government-ai-intrusion-2026` Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)
 - `chainalysis-2026` Chainalysis platform breach exposing all users' credentials and tokens
 - `checkpoint-sms-gt13-2026` GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)
 - `chu-bordeaux-2026` CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)

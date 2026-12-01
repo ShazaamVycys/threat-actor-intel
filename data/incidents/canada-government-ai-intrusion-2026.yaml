@@ -1,0 +1,36 @@
+id: canada-government-ai-intrusion-2026
+name: Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)
+category: breach
+status: ongoing
+activity: 2026-11 (detected "over the past several weeks"; export-permit system breach discovered 25 Nov)
+disclosed: 2026-11-30
+updated: 2026-11-30   # AP via NPR/WUSF 2026-12-01 01:21Z read 2026-12-01; NPR original fetch-blocked; no Government of Canada statement read directly
+victims: >
+  Government of Canada networks; Canada's foreign ministry online system used to issue export permits (shut down, restored
+  Saturday 28 Nov). Some public websites and services may go offline as a precaution while patches are installed. The government
+  did not say whether any information was accessed or stolen.
+sectors: [Government]
+countries: [Canada]
+watch: true
+keywords: [Government of Canada, Office of the Chief Information Officer, export permit, Global Affairs Canada, Anita Anand, Canadian Centre for Cyber Security, ARTEX]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AP (30 Nov 2026, via NPR/WUSF): the Government of Canada said it had detected unauthorized activity in its networks "apparently
+  involving artificial intelligence tools", detected over the past several weeks according to the Office of the Chief Information
+  Officer, and warned that some public websites and services may temporarily go offline as a precaution while security patches are
+  installed. Foreign Affairs Minister Anita Anand said the foreign ministry discovered a breach on 25 Nov involving an online system
+  used to issue export permits, which was shut down and restored on Saturday; she said the breach "was uncovered following the
+  detection of unauthorized activity within Government of Canada networks that appears to be the result of malicious cyber threats
+  using AI-enabled tools." Affected users are being contacted. The government did not identify the attackers, did not say whether
+  data was accessed or stolen, and did not link the activity to the European Commission or UK DWP attacks.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.wusf.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack", reporter: Associated Press (via NPR / WUSF), date: 2026-12-01}
+  - {url: "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack", reporter: Associated Press (via NPR; not read, fetch blocked), date: 2026-12-01}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs, CVEs or tool names published as of 2026-12-01. The AI tool used was not named; not linked to ARTEX by any source read.
+  Government of Canada / Global Affairs Canada statements and any Canadian Centre for Cyber Security advisory not read directly.
