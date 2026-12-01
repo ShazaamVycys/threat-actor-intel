@@ -1,16 +1,16 @@
 # What's new — last 7 days (2026-11-25 to 2026-12-01)
 
-Built 2026-12-01 12:22 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-01 18:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 12 / 0 |
-| Incidents — new / updated | 33 / 5 |
+| Incidents — new / updated | 34 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 130 |
 | CISA KEV additions | 15 |
-| New vendor IOC reports (radar) | 4 |
+| New vendor IOC reports (radar) | 5 |
 | Leads waiting in the incident queue | 0 |
 
 ## Recent activity by state-sponsored actors
@@ -29,10 +29,11 @@ Built 2026-12-01 12:22 UTC. Newest first. "New" = first added to this dataset in
 
 ## Major incidents
 **New**
-- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [wusf.org](https://www.wusf.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack)
+- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [abcnews.com](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610)
 - `2026-12-01` **Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack** (`czech-government-portals-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [therecord.media](https://therecord.media/czechia-cyberattack-europe-hackers)
 - `2026-12-01` **JERA (Japan's largest power generator) network intrusion** (`jera-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/japan-jera-cyberattack-energy)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
+- `2026-12-01` **Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)** (`wolters-kluwer-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [welingelichtekringen.nl](https://welingelichtekringen.nl/economie/wolters-kluwer-onderzoekt-incident-met-cyberveiligheid)
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 52 IOCs (sha256 21, md5 1, ipv4 5, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
 - `2026-12-01` **PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)** (`polinrider-2026`) — STATE, WageMole; supply-chain, ongoing; no IOCs yet; reported 2026-03, updated 2026-11-29 — [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
 - `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
@@ -100,6 +101,7 @@ _No new malware hashes._
 
 ## New vendor IOC reports (radar)
 - `2026-12-01` Unit 42 — 2026-11-29-Trojanized-applications-in-app-store.txt
+- `2026-12-01` ESET — tzrat
 - `2026-11-26` Unit 42 — 2026-11-25-Vote_to_list_token-social-lure-for-crypto-wallet-drainers.txt
 - `2026-11-25` Unit 42 — 2026-11-24-ClickFix-campaign-for-ACR-Stealer.txt
 - `2026-11-25` Unit 42 — 2026-11-23-OAuth-Misuse.txt

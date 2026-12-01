@@ -1192,8 +1192,8 @@
 "canada-government-ai-intrusion-2026": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
-"hash": "b19623e2503f1df6",
-"updated": "2026-11-30"
+"hash": "e989376eaebf44fd",
+"updated": "2026-12-01"
 },
 "chainalysis-2026": {
 "changed": "2026-11-24",
@@ -1488,6 +1488,12 @@
 "first": "2026-11-27",
 "hash": "1dffcf3cecb4e539",
 "updated": "2026-11-26"
+},
+"wolters-kluwer-2026": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "09123f1db573ad51",
+"updated": "2026-11-30"
 }
 }
 }

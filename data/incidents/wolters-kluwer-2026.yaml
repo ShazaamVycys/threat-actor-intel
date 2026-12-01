@@ -1,0 +1,35 @@
+id: wolters-kluwer-2026
+name: Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)
+category: breach
+status: ongoing
+activity: 2026-11
+disclosed: 2026-11-29
+updated: 2026-11-30   # ANP via welingelichtekringen.nl 2026-11-30 09:39Z read 2026-12-01; company incident page not read (403)
+victims: >
+  Wolters Kluwer (Dutch global information services, software and publishing company). Scope unknown; the company says business
+  continues and all systems used by the company and its customers are operational, and it will contact customers directly if
+  they are affected.
+sectors: [Information Services, Technology, Publishing]
+countries: [Netherlands]
+watch: true
+keywords: [Wolters Kluwer, Direwolf, Dire Wolf, CCH, UpToDate]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  ANP (30 Nov 2026): Wolters Kluwer is urgently investigating a cybersecurity incident with internal teams and external
+  specialists to determine its scope and whether company information is affected. The company said "We begrijpen het belang van
+  deze zaak en behandelen deze met de hoogste prioriteit" and "We zullen rechtstreeks met onze klanten communiceren als we
+  constateren dat ze geraakt zijn"; operations continue and all systems used by Wolters Kluwer and its customers are operational.
+  The company has not confirmed data theft or named an attacker.
+cves: []
+techniques: []
+sources:
+  - {url: "https://welingelichtekringen.nl/economie/wolters-kluwer-onderzoekt-incident-met-cyberveiligheid", reporter: ANP (wire reprint), date: 2026-11-30}
+  - {url: "https://cybernews.com/security/wolters-kluwer-security-incident/", reporter: Cybernews (lead only; not read, fetch failed), date: 2026-11}
+ioc_feeds: []
+iocs: []
+notes: >
+  The Direwolf ransomware group reportedly listed Wolters Kluwer on its leak site on 27 Nov 2026 and claimed about 18 TB of data;
+  this is the gang's unverified claim, seen only in secondary briefings (not read from a primary or established outlet), and the
+  company neither confirmed nor denied it. Hence attribution UNATTRIBUTED. Company incident page and the ABM Financial News report
+  (debeurs.nl) not read. No IOCs or CVEs published.
