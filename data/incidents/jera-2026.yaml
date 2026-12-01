@@ -1,0 +1,30 @@
+id: jera-2026
+name: JERA (Japan's largest power generator) network intrusion
+category: breach
+status: ongoing
+activity: 2026-11 (intrusion confirmed shortly before the 29 Nov notice)
+disclosed: 2026-11-29
+updated: 2026-11-30   # The Record 11-30 read 2026-12-01; JERA notices 11-29 and 11-30 not read directly
+victims: >
+  JERA Co. (Japan's largest power generator): an external party accessed "a total of 428 items"; JERA says the data may include
+  email addresses and some business partner information; no personal financial data confirmed leaked. No impact on power supply
+  or plant operation confirmed.
+sectors: [Energy, Critical infrastructure]
+countries: [Japan]
+watch: true
+keywords: [JERA]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (30 Nov 2026), citing JERA notices of 29 and 30 Nov: JERA confirmed unauthorized access by an external party to 428
+  items, possibly including email addresses and business-partner information. No group has claimed responsibility and neither
+  notice mentions ransomware or extortion. Initial access method not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/japan-jera-cyberattack-energy", reporter: The Record, date: 2026-11-30}
+  - {url: "https://www.jera.co.jp/news/notice/20261129_2615", reporter: "JERA notice (not read)", date: 2026-11-29}
+  - {url: "https://www.jera.co.jp/news/notice/20261130_2616", reporter: "JERA notice (not read)", date: 2026-11-30}
+ioc_feeds: []
+iocs: []
+notes: ""

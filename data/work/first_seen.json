@@ -1110,6 +1110,11 @@
 "first": "baseline",
 "hash": "be7af40c2624ce2f"
 },
+"WageMole|https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html|1": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "0d986d9e44f6b60d"
+},
 "WageMole|https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1232,6 +1237,12 @@
 "hash": "b886c9eaa4bc37d7",
 "updated": "2026-11-28"
 },
+"czech-government-portals-2026": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "dd9136a365d9afaa",
+"updated": "2026-11-30"
+},
 "dod-dmdc-personnel-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1316,6 +1327,12 @@
 "hash": "a5e956374e513a50",
 "updated": "2026-11-30"
 },
+"jera-2026": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "ab92ba2dcbe3420d",
+"updated": "2026-11-30"
+},
 "korea-post-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1380,6 +1397,12 @@
 "changed": "2026-11-29",
 "first": "2026-11-29",
 "hash": "e771f2a23dafa7b2",
+"updated": "2026-11-29"
+},
+"polinrider-2026": {
+"changed": "2026-12-01",
+"first": "2026-12-01",
+"hash": "d5025fe7ade83509",
 "updated": "2026-11-29"
 },
 "qubole-aws-2026": {

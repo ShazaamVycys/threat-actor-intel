@@ -1,0 +1,40 @@
+id: polinrider-2026
+name: PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)
+category: supply-chain
+status: ongoing
+activity: 2025-02 to 2026-11 (on-chain stages written Feb 2025; npm packages May 2025; victim infections from around the turn of 2025/26)
+disclosed: 2026-03
+updated: 2026-11-29   # CSA research note 11-29 read 2026-12-01 (cites THN 11-26 / Apiiro and SafeDep 11-24, upd. 11-28); THN, Apiiro, SafeDep not read directly
+victims: >
+  Developers and their GitHub repositories: per CSA citing The Hacker News, Apiiro estimated "at least 7,609 GitHub repositories
+  owned by 2,330 accounts were infected". SafeDep found the Python loader in 375 public repositories under 260 accounts, plus a
+  TypeScript variant in 528 more repositories. Spread also across npm, Packagist, Go modules and Chrome extensions.
+sectors: [Technology, Software development]
+countries: []
+watch: true
+keywords: [PolinRider, NullReceiver, Contagious Interview, temp_auto_push.bat, huntrole.assessment-tool, EtherHiding]
+attribution: STATE
+actors:
+  - name: Operation Contagious Interview
+    attribution: "CSA: researchers link PolinRider to North Korea's Contagious Interview operation (G1052); \"assessed to be a sub-cluster operating in parallel with Contagious Interview\"; attribution \"should be treated as a well-supported assessment rather than a confirmed government finding\""
+summary: >
+  Cloud Security Alliance research note (29 Nov 2026), summarising Apiiro (via The Hacker News, 26 Nov), SafeDep (24/28 Nov), Socket
+  and OpenSourceMalware: malicious code is injected into developers' GitHub repositories and spreads via a "temp_auto_push.bat" script
+  that amends the latest commit and force-pushes it. Execution triggers include .vscode/tasks.json with "runOn": "folderOpen". A
+  58-line Python loader reads the newest self-sent transaction from an Ethereum wallet, decodes its calldata into a ~31 KB
+  JavaScript stage and runs it with Node.js; the NullReceiver technique encodes the C2 IP in a fabricated destination wallet address.
+  A malicious VS Code Marketplace extension "huntrole.assessment-tool" was used as a lure. Related to fake-recruiter take-home
+  assessments of Contagious Interview.
+cves: []
+techniques: []
+sources:
+  - {url: "https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/", reporter: Cloud Security Alliance, date: 2026-11-29}
+  - {url: "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html", reporter: "The Hacker News (Apiiro research; not read)", date: 2026-11-26}
+  - {url: "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata", reporter: "SafeDep (not read, fetch blocked)", date: 2026-11-24}
+  - {url: "https://socket.dev/blog/polinrider-github-packagist", reporter: "Socket (not read in this run)"}
+ioc_feeds: []
+iocs: []
+notes: >
+  Queued by Aaron/daily refresh 2026-11-30; 7,600+ figure verified in the CSA note (Apiiro: 7,609 repos / 2,330 accounts).
+  CSA lists Ethereum wallets and two C2 IPs (95.135.181.x) drawn from SafeDep/THN; not keyed in because they are a secondary table
+  and the SafeDep original could not be read. Add from SafeDep's own IOC list on a later run.

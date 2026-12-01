@@ -1,19 +1,20 @@
 # What's new — last 7 days (2026-11-25 to 2026-12-01)
 
-Built 2026-12-01 06:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-01 12:22 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
-| Incidents — new / updated | 30 / 5 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 12 / 0 |
+| Incidents — new / updated | 33 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 130 |
 | CISA KEV additions | 15 |
 | New vendor IOC reports (radar) | 4 |
-| Leads waiting in the incident queue | 1 |
+| Leads waiting in the incident queue | 0 |
 
 ## Recent activity by state-sponsored actors
+- `2026-12-01` **WageMole** (North Korea) — reported as Operation Contagious Interview · _2025-02 to 2026-11 (reported 2026-11-26/29)_ — Apiiro (via The Hacker News) and SafeDep, summarised by Cloud Security Alliance (PolinRider, "assessed to be a sub-cluster operating in parallel with Contagious Interview"; North Korea link rests on shared code, keys and infrastructure): GitHub repository-poisoning campaign infecting at least 7,609 repositories owned … [thehackernews.com](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html) · [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
 - `2026-11-30` **MuddyWater** (Iran) · _late Aug/Sep 2025 to 2026-11 (reported 2026-11-24)_ — Check Point Research (new cluster Volant Manticore, assessed "with high confidence" as Iran nexus and "with medium confidence" at least historically linked to MOIS; assessed with medium confidence to consist of former MuddyWater operators running as a separate spin-off, recorded here under MuddyWater as the closest … [blog.checkpoint.com](https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east) · [thehackernews.com](https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html)
 - `2026-11-29` **MuddyWater** (Iran) · _early 2026 (reported 2026-05-06)_ — Rapid7 (attribution to MuddyWater "with moderate confidence"; infrastructure previously linked to MuddyWater): intrusion at an unnamed organization whose employees were approached via Microsoft Teams, using the Darkcomp RAT (Game.exe), AnyDesk, DWAgent and RDP; Chaos ransomware artifacts were left as a false flag and … [rapid7.com](https://www.rapid7.com/blog/post/tr-muddying-tracks-state-sponsored-shadow-behind-chaos-ransomware/) · [securityweek.com](https://www.securityweek.com/iranian-apt-intrusion-masquerades-as-chaos-ransomware-attack/)
 - `2026-11-29` **Kimsuky** (North Korea) · _2025 to early 2026 (reported 2026-07-22)_ — ENKI WhiteHat (via The Record): Kimsuky (APT43) compromised South Korean groupware/collaboration-software vendors via login-page tampering and a remote code execution flaw on a mail server, then reached their SaaS customers' servers, deploying Gomir and new Gomir-family variants. [enki.co.kr](https://www.enki.co.kr/en/media-center/blog/analysis-of-kimsuky-s-attack-on-a-south-korean-groupware-vendor-using-a-new-gomir-family-variant) · [therecord.media](https://therecord.media/kimsuky-north-korea-espionage-groupware-companies)
@@ -29,8 +30,11 @@ Built 2026-12-01 06:44 UTC. Newest first. "New" = first added to this dataset in
 ## Major incidents
 **New**
 - `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [wusf.org](https://www.wusf.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack)
+- `2026-12-01` **Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack** (`czech-government-portals-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [therecord.media](https://therecord.media/czechia-cyberattack-europe-hackers)
+- `2026-12-01` **JERA (Japan's largest power generator) network intrusion** (`jera-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/japan-jera-cyberattack-energy)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 52 IOCs (sha256 21, md5 1, ipv4 5, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
+- `2026-12-01` **PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)** (`polinrider-2026`) — STATE, WageMole; supply-chain, ongoing; no IOCs yet; reported 2026-03, updated 2026-11-29 — [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
 - `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
 - `2026-11-30` **Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data** (`hk-urbtix-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-30 — [dimsumdaily.hk](https://www.dimsumdaily.hk/hackers-breach-urbtix-ticketing-system-exposing-personal-data-of-1-3-million-users/)
 - `2026-11-30` **Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data** (`jagex-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [secure.runescape.com](https://secure.runescape.com/m=news/november-28-downtime)
@@ -101,5 +105,4 @@ _No new malware hashes._
 - `2026-11-25` Unit 42 — 2026-11-23-OAuth-Misuse.txt
 
 ## Leads waiting in the incident queue
-_Unverified — keyed in or queued for the next run to research._
-- **PolinRider GitHub supply-chain expansion (reported 7,600+ repos, North Korea-linked)** — [safedep.io](https://safedep.io/blog/polinrider-python-loader-ethereum-calldata) — queued by daily refresh 2026-11-30: THN/primary reports could not be opened; verify scale and attribution; incident watch 2026-11-30 18:50Z: Socket hub page and Sep 17 Packagist post read (108 …
+_Queue is empty._

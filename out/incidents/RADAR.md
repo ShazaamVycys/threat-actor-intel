@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-01T06:44Z
+# Incident radar — 2026-12-01T12:22Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -19,6 +19,7 @@
 - `cisco-expressway-cve-2026-76466` Cisco Expressway CVE-2026-76466 exploited to breach internal networks
 - `cleverbridge-2026` Cleverbridge payment platform breach exposing card numbers and CVVs of software vendors' customers
 - `college-board-2026` College Board account-creation and financial-aid systems breach (ARTEX reportedly used)
+- `czech-government-portals-2026` Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack
 - `drupal-fail2install-2026` Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover
 - `equinor-2026` Equinor IT systems cyberattack
 - `european-commission-2026` European Commission AI-assisted cyberattack disrupting internal services
@@ -32,6 +33,7 @@
 - `hk-urbtix-2026` Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data
 - `infoblox-2026` Infoblox company data accessed through a compromised third-party data migration vendor
 - `jagex-2026` Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data
+- `jera-2026` JERA (Japan's largest power generator) network intrusion
 - `korea-post-2026` Korea Post Internet Post Office breach exposing registered-mail recipients' personal data
 - `microsoft-agent-framework-pypi-2026` Microsoft Agent Framework PyPI package compromised with a cloud-credential stealer
 - `microsoft-entra-connect-health-2026` Microsoft Entra Connect Health flaw abused to access tenant contact and configuration metadata
@@ -43,6 +45,7 @@
 - `optimizely-2026` Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites
 - `pcloud-pass-2026` pCloud Pass password manager breach exposing user emails and encrypted vault copies
 - `plaid-karte-2026` PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
+- `polinrider-2026` PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)
 - `qubole-aws-2026` Qubole cross-account AWS access abused to breach customer cloud environments
 - `rackspace-spot-2026` Rackspace Spot breach using leaked credentials exposing customer Kubernetes secrets
 - `radware-cloud-waf-2026` Radware Cloud WAF management API breach exposing customer log-export cloud credentials

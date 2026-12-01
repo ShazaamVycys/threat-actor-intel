@@ -1,0 +1,33 @@
+id: czech-government-portals-2026
+name: Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack
+category: other
+status: ongoing
+activity: 2026-11-28 to 2026-11-30
+disclosed: 2026-11-28
+updated: 2026-11-30   # The Record 11-30 read 2026-12-01; Czech DIA statement not read (fetch blocked)
+victims: >
+  Czech government: Citizen Portal (Portál občana), Public Administration Portal and the eDoklady digital ID app suspended from
+  Saturday 28 Nov to Monday 30 Nov; DIA's initial investigation found "no evidence of a data leak". Same weekend, Andorra's national
+  police and several government websites and Diari d'Andorra were hit; earlier in November, Porto's municipal site and Portugal's
+  Public Prosecutor's Office.
+sectors: [Government]
+countries: [Czech Republic, Andorra, Portugal]
+watch: true
+keywords: [Portál občana, eDoklady, Gothic Panda enterprises, DIA, NÚKIB]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (30 Nov 2026): the Czech Digital and Information Agency (DIA) detected an attempted attack on Saturday morning and took
+  the Citizen Portal, Public Administration Portal and eDoklady offline as a precaution; a defacement message read "Hacked by Gothic
+  Panda enterprises". Czech authorities "have not attributed the incident to China or any specific hacking group, and there is no
+  confirmed evidence linking the attackers to APT3"; it is unclear whether the Czech, Andorran and Portuguese incidents share the
+  same attackers. NÚKIB declined further comment for security and operational reasons.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/czechia-cyberattack-europe-hackers", reporter: The Record, date: 2026-11-30}
+  - {url: "http://dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana", reporter: "Czech DIA statement (not read)", date: 2026-11-28}
+ioc_feeds: []
+iocs: []
+notes: >
+  The "Gothic Panda" defacement tag is not an attribution; actors left empty so the incident does not resolve to APT3.
