@@ -76,3 +76,19 @@ For each, read the vendor's report and add a row to `data/curation/vendor_report
   set `reported_as` = the cluster name, `sponsor` = the country, `attribution_wording` = the vendor's words, `action` = include;
 - criminal, hacktivist, offensive framework or no attribution → `action` = exclude, with the reason.
 Use the vendor's own wording. Then re-run `./run_all.sh` (the file should then list 0 reports).
+
+## 7. Vulnerability radar (zero-days, n-days, PoCs)
+`scripts/vuln_radar.py` (run by `./run_all.sh` and `scripts/radar.sh`) lists new public PoCs/exploits for CVEs tied to a tracked
+actor or incident and for critical CVEs (CVSS 9.0+, published in the last year) in `out/vulns/VULN_RADAR.md`, and adds them to
+`out/WHATS_NEW.md` (Highlighted first). No notifications are sent for these; they are reported in the daily refresh summary.
+1. **Highlighted** rows (tracked actor/incident, or critical and on KEV / CISA-reported exploitation): read each line. If an
+   actively exploited critical CVE is part of a major campaign not yet in `data/incidents/`, treat it as a lead for section 5.
+   If a highlighted CVE belongs to a watched incident, add the CVE to that incident's `cves:`/`keywords:` if missing.
+2. **Zero-days / n-days not yet on KEV:** in the section 5 news sweep, also look for vendor or agency reports of
+   "actively exploited" / "exploited in the wild" / "zero-day" for widely deployed products; record a major one as an incident
+   (category `exploitation`) with its CVEs, which makes the radar track its PoCs. The "Likely exploited, not on KEV" list
+   (EPSS newly >= 0.5) is a lead list for the same check.
+3. Never download, clone or run PoC code. Repositories tagged *bulk publisher* are usually auto-generated; treat a CVE whose only
+   PoCs are bulk-generated as unconfirmed.
+4. The `vulns:` line printed by the build must show `formula-like cells: 0`.
+

@@ -70,6 +70,9 @@ python3 -I "$SC/build_incidents_xlsx.py" "$OUT/incidents" "$D/work/versions.txt"
 python3 -I "$SC/changes.py" "$D/work/prev" "$ST" "$OUT/CHANGES.md" | sed 's/^/   /'
 log "Incident radar (new vendor IOC reports, new CISA KEV entries)"
 python3 -I "$SC/incident_radar.py" "$D" "$ST" "$OUT/incidents"
+log "Vulnerability radar (new PoCs/exploits for critical or tracked CVEs; EPSS n-days not on KEV)"
+python3 -I "$SC/vuln_radar.py" "$D" "$ST" "$OUT"
+python3 -I "$SC/build_vulns_xlsx.py" "$OUT/vulns" | sed 's/^/   /'
 log "What's new (last ${WHATS_NEW_DAYS:-7} days) -> out/WHATS_NEW.md"
 python3 -I "$SC/whats_new.py" "$D" "$ST" "$OUT" | sed 's/^/   /'
 date -u +%Y-%m-%dT%H:%MZ > "$OUT/LAST_BUILD"

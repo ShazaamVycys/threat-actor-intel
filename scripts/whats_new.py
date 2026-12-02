@@ -83,6 +83,23 @@ if os.path.exists(rs):
     vend=sorted(((d,k) for k,d in st.get('vendor_reports',{}).items() if inwin(d) and d!=base),reverse=True)
 incname={r['Incident ID']:r['Incident'] for r in read(os.path.join(OUT,'incidents','incidents.csv'))}
 
+# ---------- vulnerability radar (data/vulns/poc_events.csv, epss_jumps.csv): critical or tracked CVEs with new public PoCs/exploits
+vrows=[r for r in read(os.path.join(D,'vulns','poc_events.csv')) if inwin(r.get('First Added',''))]
+vjump=[r for r in read(os.path.join(D,'vulns','epss_jumps.csv')) if inwin(r.get('First Added',''))]
+def vgroup(rows):
+    g=collections.OrderedDict()
+    for r in sorted(rows,key=lambda r:(r['First Added'],r['CVE']),reverse=True): g.setdefault(r['CVE'],[]).append(r)
+    return g
+vh=vgroup([r for r in vrows if r['Priority']=='HIGHLIGHT']); vc=vgroup([r for r in vrows if r['Priority']=='CRITICAL'])
+def vline(c,rs,full=True):
+    r=rs[0]; vp=' '.join(x for x in (r.get('Vendor',''),r.get('Product','')) if x and x!='n/a')
+    sev=f"CVSS {r['CVSS']}" if r.get('CVSS') else (r.get('Severity') or 'no CVSS yet')
+    srcs=collections.Counter(x['Source'] for x in rs)
+    links=' · '.join(link(x['Link'],x['Source']) for x in rs[:3])+(f' +{len(rs)-3}' if len(rs)>3 else '')
+    bulk=all('bulk publisher' in x.get('Note','') for x in rs if x['Source']=='GitHub') and set(srcs)=={'GitHub'}
+    return (f"- `{r['First Added']}` **{link(r['CVE Record'],c)}** {cell(vp)} — {short(r.get('Title'),110 if full else 80)} · {sev}"+(f" · EPSS {r['EPSS']}" if r.get('EPSS') else '')+
+            (f" · _{cell(r['Why'])}_" if full and r.get('Why') else '')+(' · _bulk-generated PoC only_' if bulk else '')+f" — {links}")
+
 # ---------- queue
 queue=[]
 qp=os.path.join(D,'incidents','queue.txt')
@@ -101,7 +118,18 @@ L+=["| Item | New in window |","|---|---|",
     f"| Incident IOCs | {len(iioc_new)} |",
     f"| CISA KEV additions | {len(kev)} |",
     f"| New vendor IOC reports (radar) | {len(vend)} |",
-    f"| Leads waiting in the incident queue | {len(queue)} |",""]
+    f"| Leads waiting in the incident queue | {len(queue)} |",
+    f"| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **{len(vh)}** |",
+    f"| Other critical CVEs with new PoCs/exploits | {len(vc)} |",
+    f"| Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | {len(vjump)} |",""]
+L+=["## Highlighted vulnerabilities — new public PoC or exploit",
+    "_CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). "
+    "PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulns/vulnerabilities.xlsx`._"]
+L+=[vline(c,rs) for c,rs in vh.items()] or ["_None._"]
+if vjump:
+    L+=["","**Likely exploited but not on CISA KEV (EPSS newly >= 0.5)**"]
+    L+=[f"- `{r['First Added']}` **{link(r['CVE Record'],r['CVE'])}** {cell(r.get('Vendor',''))} {cell(r.get('Product',''))} — {short(r.get('Title'),100)} · CVSS {r.get('CVSS') or '?'} · EPSS {r['EPSS']}" for r in vjump]
+L.append("")
 
 def act_line(d,r):
     sp=sponsor.get(r['actor'],''); ra=r.get('reported_as') or ''
@@ -169,6 +197,12 @@ for d,k in vend[:40]:
 if len(vend)>40: L.append(f"- …and {len(vend)-40} more (see `incidents/RADAR.md`)")
 L.append("")
 
+L.append("## Other critical CVEs with new PoCs/exploits")
+L.append("_CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._" if vc else "_None._")
+L+=[vline(c,rs,False) for c,rs in list(vc.items())[:60]]
+if len(vc)>60: L.append(f"- …and {len(vc)-60} more (see `vulns/vulnerabilities.xlsx`)")
+L.append("")
+
 L.append("## Leads waiting in the incident queue")
 L.append("_Unverified — keyed in or queued for the next run to research._" if queue else "_Queue is empty._")
 for q in queue:
@@ -179,5 +213,6 @@ L.append("")
 open(os.path.join(OUT,'WHATS_NEW.md'),'w',encoding='utf-8').write('\n'.join(L))
 json.dump(state,open(SP,'w'),indent=0,sort_keys=True)
 print(f"whats new ({DAYS} days): {len(acts)} new / {len(act_upd)} updated activity, {len(new_inc)} new / {len(upd_inc)} updated incidents, {len(ioc_new)} actor IOCs, "
-      f"{len(hash_new)} hashes, {len(iioc_new)} incident IOCs, {len(kev)} KEV, {len(vend)} vendor reports, {len(queue)} queued"
+      f"{len(hash_new)} hashes, {len(iioc_new)} incident IOCs, {len(kev)} KEV, {len(vend)} vendor reports, {len(queue)} queued, "
+      f"{len(vh)} highlighted / {len(vc)} other critical CVEs with new PoCs"
       +(" (first run: baseline recorded)" if fresh else ''))

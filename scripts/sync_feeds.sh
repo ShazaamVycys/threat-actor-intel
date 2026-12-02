@@ -17,3 +17,24 @@ K="$D/ext/kev/known_exploited_vulnerabilities.json"
 if curl -sSfL -m 120 -o "$K.new" https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json \
    && python3 -I "$(dirname "$0")/check_json.py" "$K.new"; then mv "$K.new" "$K"; echo "   kev @ $(python3 -I -c 'import json,sys;d=json.load(open(sys.argv[1]));print(d["catalogVersion"],d["count"])' "$K")"
 else rm -f "$K.new"; echo "   WARNING: could not refresh CISA KEV; using last good copy"; fi
+
+# Vulnerability radar feeds (metadata only; PoC code is never downloaded or run): GitHub PoC index, Exploit-DB, Metasploit, Nuclei, EPSS
+sync_full https://github.com/nomi-sec/PoC-in-GitHub.git "$D/ext/poc"
+mkdir -p "$D/ext/vuln"
+getv(){ # url file check(json|jsonl|csv|gz)
+  local url=$1 out="$D/ext/vuln/$2" kind=$3 ok=1
+  if curl -sSfL -m 300 -o "$out.new" "$url"; then
+    case $kind in
+      json) python3 -I -c "import json,sys;json.load(open(sys.argv[1]))" "$out.new" 2>/dev/null || ok=0;;
+      jsonl) python3 -I -c "import json,sys;[json.loads(l) for l in open(sys.argv[1]) if l.strip()]" "$out.new" 2>/dev/null || ok=0;;
+      csv) head -1 "$out.new" | grep -q '^id,file,description' || ok=0;;
+      gz) gzip -t "$out.new" 2>/dev/null || ok=0;;
+    esac
+  else ok=0; fi
+  if [ $ok = 1 ]; then mv "$out.new" "$out"; echo "   $2 ok ($(du -h "$out" | cut -f1))"
+  else rm -f "$out.new"; echo "   WARNING: could not refresh $2; using last good copy"; fi
+}
+getv https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/cves.json nuclei_cves.json jsonl
+getv https://raw.githubusercontent.com/rapid7/metasploit-framework/master/db/modules_metadata_base.json msf.json json
+getv https://gitlab.com/exploit-database/exploitdb/-/raw/main/files_exploits.csv edb.csv csv
+getv https://epss.empiricalsecurity.com/epss_scores-current.csv.gz epss.csv.gz gz
