@@ -1,0 +1,35 @@
+id: easydns-2026
+name: easyDNS registrar breach exposing customer data and stored AWS API keys
+category: breach
+status: ongoing
+activity: 2026-11-25 (discovered 2026-11-26)
+disclosed: 2026-11-26
+updated: 2026-12-01   # SecurityWeek 12-01 and BleepingComputer 11-30 read 2026-12-02; easyDNS blog posts 11-26 / 11-27 not read directly (fetch blocked)
+victims: >
+  easyDNS (Canadian domain registrar and DNS provider) and its customers: about 100,000 active users notified; about 550
+  easyRoute53 customers (~600 BYOK AWS keys and 150 sub-account keys) told earlier to rotate AWS keys stored in the control panel.
+sectors: [Technology]
+countries: [Canada]
+watch: true
+keywords: [easyDNS, easyRoute53, easyMail, Mark Jeftovic]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (1 Dec 2026) and BleepingComputer (30 Nov 2026): the incident occurred on 25 Nov and was discovered the next day,
+  first signalled by an unauthorized AWS login. Attackers gained command execution on servers through an internal monitoring system,
+  exfiltrated customer database tables and accessed customer AWS API keys stored for easyRoute53. Exposed: names, addresses, emails,
+  phone/fax numbers, limited billing information, unsalted SHA256 password hashes for 28,941 easyMail mailboxes (14,780 domains), and
+  a legacy file of 6,413 outbound SMTP passwords. Not exposed per easyDNS: payment card numbers, control-panel passwords, REST API
+  keys, DYN tokens and recovery codes. easyMail passwords have since moved to salted SHA512-CRYPT. No attacker named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/", reporter: SecurityWeek, date: 2026-12-01}
+  - {url: "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/", reporter: BleepingComputer, date: 2026-11-30}
+  - {url: "https://easydns.com/blog/2026/11/27/easydns-data-breach/", reporter: easyDNS (not read directly), date: 2026-11-27}
+  - {url: "https://easydns.com/blog/2026/11/26/urgent-rotate-aws-keys-stored-in-easydns-cp-immediately/", reporter: easyDNS (not read directly), date: 2026-11-26}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs, CVEs or attribution published in the reporting read. easyDNS's own disclosure posts could not be fetched this run;
+  check them for any IOCs or root-cause details.

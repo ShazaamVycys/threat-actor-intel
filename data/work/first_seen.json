@@ -1213,8 +1213,8 @@
 "canada-government-ai-intrusion-2026": {
 "changed": "2026-12-02",
 "first": "2026-12-01",
-"hash": "68693d10ff95eb5a",
-"updated": "2026-12-01"
+"hash": "251688df813a0372",
+"updated": "2026-12-02"
 },
 "chainalysis-2026": {
 "changed": "2026-11-24",
@@ -1275,6 +1275,12 @@
 "first": "2026-11-30",
 "hash": "42bff1a1a11318c0",
 "updated": "2026-11-27"
+},
+"easydns-2026": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "ca1e0227f7b6527a",
+"updated": "2026-12-01"
 },
 "equinor-2026": {
 "changed": "2026-11-21",

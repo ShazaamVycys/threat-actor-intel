@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-02T12:22Z
+# Incident radar — 2026-12-02T18:50Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -22,6 +22,7 @@
 - `college-board-2026` College Board account-creation and financial-aid systems breach (ARTEX reportedly used)
 - `czech-government-portals-2026` Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack
 - `drupal-fail2install-2026` Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover
+- `easydns-2026` easyDNS registrar breach exposing customer data and stored AWS API keys
 - `equinor-2026` Equinor IT systems cyberattack
 - `european-commission-2026` European Commission AI-assisted cyberattack disrupting internal services
 - `fbi-ncic-2026` FBI National Crime Information Center (NCIC) breach

@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-11 (detected "over the past several weeks"; export-permit system breach discovered 25 Nov)
 disclosed: 2026-11-30
-updated: 2026-12-01   # Canadian Press via BNN Bloomberg (upd. 2026-12-01 18:33 EST) read 2026-12-02; AP via ABC News read 2026-12-01; TBS statement 11-30 not read directly
+updated: 2026-12-02   # AP via SecurityWeek (2026-12-02 11:33 UTC) read 2026-12-02; Canadian Press via BNN Bloomberg (upd. 2026-12-01 18:33 EST) read 2026-12-02; AP via ABC News read 2026-12-01; TBS statement 11-30 not read directly
 victims: >
   Government of Canada networks; Canada's foreign ministry online system used to issue export permits (shut down, restored
   Saturday 28 Nov). Some public websites and services may go offline as a precaution while patches are installed. Prime Minister
@@ -14,7 +14,7 @@ victims: >
 sectors: [Government]
 countries: [Canada]
 watch: true
-keywords: [Mark Carney, Government of Canada, Office of the Chief Information Officer, export permit, Global Affairs Canada, Anita Anand, Canadian Centre for Cyber Security, NEXCOL, National Defence, ARTEX]
+keywords: [Mark Carney, Government of Canada, military recruitment, Office of the Chief Information Officer, export permit, Global Affairs Canada, Anita Anand, Canadian Centre for Cyber Security, NEXCOL, National Defence, ARTEX]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -36,9 +36,12 @@ summary: >
   Security. Defence Minister David McGuinty said "a few" departments were affected, including National Defence, and declined to
   say when the attacks occurred or whether Canadians' personal data was compromised. A Treasury Board Secretariat statement (30 Nov)
   said "AI-enabled tools allow bad actors to automate and repeat their attacks across various targets." No attribution.
+  AP (2 Dec, via SecurityWeek): McGuinty said several websites had been temporarily shut down, including a military recruitment
+  site, without saying whether recruitment data was stolen; "Authorities have not identified the attackers."
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/", reporter: Associated Press (via SecurityWeek), date: 2026-12-02}
   - {url: "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/", reporter: The Canadian Press (via BNN Bloomberg), date: 2026-12-01}
   - {url: "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html", reporter: Treasury Board of Canada Secretariat (not read directly), date: 2026-11-30}
   - {url: "https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610", reporter: Associated Press (via ABC News), date: 2026-12-01}

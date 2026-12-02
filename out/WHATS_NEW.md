@@ -1,16 +1,16 @@
 # What's new — last 7 days (2026-11-26 to 2026-12-02)
 
-Built 2026-12-02 12:22 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-02 18:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 14 / 0 |
-| Incidents — new / updated | 34 / 5 |
+| Incidents — new / updated | 35 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 122 |
 | CISA KEV additions | 5 |
-| New vendor IOC reports (radar) | 3 |
+| New vendor IOC reports (radar) | 4 |
 | Leads waiting in the incident queue | 0 |
 
 ## Recent activity by state-sponsored actors
@@ -33,10 +33,11 @@ Built 2026-12-02 12:22 UTC. Newest first. "New" = first added to this dataset in
 **New**
 - `2026-12-02` **Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)** (`greece-ministries-2026`) — STATE, Vapor Panda; espionage, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [en.protothema.gr](https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/)
 - `2026-12-02` **Osaic Wealth breach exposing data of 3.3 million individuals** (`osaic-wealth-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [securityweek.com](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
+- `2026-12-02` **easyDNS registrar breach exposing customer data and stored AWS API keys** (`easydns-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-26, updated 2026-12-01 — [securityweek.com](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
 - `2026-12-02` **React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts** (`react2keys-2026`) — UNATTRIBUTED, React2Keys operator (unnamed) (SecurityWeek: 'The threat actor' (unnamed); Dark Reading: 'The unnamed threat actor'. No actor, country or AI framework named; ARTEX not mentioned.); exploitation, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [cloudsek.com](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft)
 - `2026-12-02` **Mass exploitation of critical WP Rocket WordPress plugin RCE (CVE-2026-125812)** (`wp-rocket-cve-2026-125812`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-11-19, updated 2026-12-01 — [securityweek.com](https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/)
 - `2026-12-02` **Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)** (`bazaarvoice-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [scworld.com](https://www.scworld.com/brief/german-retailer-dm-reports-data-breach-at-third-party-service-provider-bazaarvoice)
-- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [bnnbloomberg.ca](https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/)
+- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [securityweek.com](https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/)
 - `2026-12-01` **Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack** (`czech-government-portals-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [therecord.media](https://therecord.media/czechia-cyberattack-europe-hackers)
 - `2026-12-01` **JERA (Japan's largest power generator) network intrusion** (`jera-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/japan-jera-cyberattack-energy)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
@@ -91,6 +92,7 @@ _No new malware hashes._
 - `2026-11-27` [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) — OSGeo GeoServer XML Injection Vulnerability
 
 ## New vendor IOC reports (radar)
+- `2026-12-02` Unit 42 — 2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt
 - `2026-12-01` Unit 42 — 2026-11-29-Trojanized-applications-in-app-store.txt
 - `2026-12-01` ESET — tzrat
 - `2026-11-26` Unit 42 — 2026-11-25-Vote_to_list_token-social-lure-for-crypto-wallet-drainers.txt
