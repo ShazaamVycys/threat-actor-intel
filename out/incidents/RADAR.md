@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-02T00:50Z
+# Incident radar — 2026-12-02T06:51Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -30,6 +30,7 @@
 - `flight-centre-2026` Flight Centre third-party accommodation booking system breach exposing customer records and some passport details
 - `france-supermarket-refrigeration-2026` Destructive attacks on French supermarket refrigeration controllers
 - `gl-inet-goodcloud-2026` GL.iNet GoodCloud remote-management compromise pushing malware to customer routers and KVMs
+- `greece-ministries-2026` Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)
 - `hexpm-2026` Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)
 - `hk-urbtix-2026` Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data
 - `infoblox-2026` Infoblox company data accessed through a compromised third-party data migration vendor

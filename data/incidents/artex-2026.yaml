@@ -4,13 +4,14 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-11-30   # CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-02   # Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
-  The College Board (US; reported 28 Nov, see college-board-2026)
+  The College Board (US; reported 28 Nov, see college-board-2026); Greek Foreign and Justice ministries (Vapor Panda per
+  ProtoThema / CrowdStrike; see greece-ministries-2026)
 sectors: [Financial services, Cryptocurrency, Government, Telecommunications, Defense, Aerospace, Semiconductors, Technology, Software, Pharmaceuticals]
-countries: [South Korea, Southeast Asia, Global]
+countries: [South Korea, Southeast Asia, Greece, Global]
 attribution: MIXED
 watch: true                          # radar flags new vendor reports / KEV entries matching the keywords below
 keywords: [ARTEX, Sub2API, lanmao666, BLOODALCHEMY, Storm-0940, Storm-3358, Vapor Panda, tomicdd, Salt Typhoon, Crystal Typhoon, Onyx Sleet, Pearl Sleet, ThreatBook]
@@ -18,7 +19,7 @@ actors:
   - name: Storm-0940
     attribution: "Microsoft: China-state aligned actor"
   - name: Vapor Panda
-    attribution: "CrowdStrike (via Talos): China-nexus espionage campaign from 17 Oct 2026"
+    attribution: "CrowdStrike (via Talos, BleepingComputer): China-nexus espionage campaign from 17 Oct 2026 against 200+ organizations in 14 countries"
   - name: Salt Typhoon
     attribution: "Microsoft (via The Record, 2026-11-25): Chinese state-backed group that has integrated Artex"
   - name: Crystal Typhoon
@@ -59,9 +60,17 @@ summary: >
   to one threat actor"; Wiz tracks about a dozen campaigns, including "ARTEX-Harvester" (more than a dozen organizations, late Oct to
   mid-Nov), cites Censys counting 1,400+ exposed ARTEX consoles in early November, and publishes 74 IPs (stolen-credential use,
   ARTEX operator hosts, spraying).
+  CrowdStrike (via BleepingComputer / Cybersecurity Dive; CrowdStrike page not read): VAPOR PANDA used ARTEX with DeepSeek and a
+  second commercial model from 17 Oct against 200+ organizations in 14 countries, confirming compromise of at least nine (government
+  ministries in Greece, Latin America and the Middle East, telecoms in the US and Belgium, US pharma) and deploying BLOODALCHEMY.
+  On 1 Dec Greece's cybersecurity authority head said "a Chinese group" breached the foreign and justice ministries; ProtoThema
+  ties this to Vapor Panda (see [[greece-ministries-2026]]).
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/", reporter: BleepingComputer (CrowdStrike VAPOR PANDA report), date: 2026-11-02}
+  - {url: "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/", reporter: "CrowdStrike (not read - fetch failed; check for IOC table)", date: 2026-11-02}
+  - {url: "https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/", reporter: ProtoThema English (Greek ministries), date: 2026-12-02}
   - {url: "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks", reporter: "CISA alert \"Defending Against Malicious Use of Agentic Offensive Frameworks\" (not read - fetch blocked; check for IOCs)", date: 2026-11-30}
   - {url: "https://www.livenowfox.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service", reporter: FOX (Reuters) - College Board, date: 2026-11-28}
   - {url: "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/", reporter: Microsoft Threat Intelligence, date: 2026-11-25}
@@ -225,3 +234,5 @@ notes: >
   certificate hash and Hunt.io-sourced IPs; they were not added because the page could not be read verbatim past mid-appendix.
   CISA published an alert on 30 Nov 2026, "Defending Against Malicious Use of Agentic Offensive Frameworks"; it could not be
   fetched on 2026-12-01, so its content (frameworks named, any IOCs) is not yet captured here.
+  CrowdStrike's VAPOR PANDA blog ("VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign") could not be fetched on
+  2026-12-02; its IOC table, if any, is not captured.

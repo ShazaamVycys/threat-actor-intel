@@ -1,0 +1,51 @@
+id: greece-ministries-2026
+name: Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)
+category: espionage
+status: ongoing
+activity: 2026-10 to 2026-11 (wider Vapor Panda campaign began 17 Oct 2026; Greek breach dates not given)
+disclosed: 2026-11-30
+updated: 2026-12-02   # ProtoThema 12-02, AFP via Arab News 12-01, Keep Talking Greece 12-01 read 2026-12-02; BleepingComputer (CrowdStrike) read 2026-12-02; CrowdStrike blog not read (fetch failed)
+victims: >
+  Greek Ministry of Foreign Affairs (unclassified e-mail system and, per ProtoThema, the internal network) and the Ministry of Justice
+  (described as "at an early stage"). The classified network is described as not exposed to the internet. Per Greek media the breach
+  was found by a private cybersecurity company / third party that found files online, not by ministry staff.
+sectors: [Government]
+countries: [Greece]
+watch: true
+keywords: [Vapor Panda, BLOODALCHEMY, ARTEX, Greek Ministry of Foreign Affairs, Greek Ministry of Justice, Bletsas, National Cybersecurity Authority]
+attribution: STATE
+actors:
+  - name: Vapor Panda
+    attribution: >-
+      Head of Greece's National Cybersecurity Authority Michael Bletsas (AFP, 1 Dec): "it appeared to be a Chinese group, known in our
+      field" (group not named). ProtoThema (2 Dec): other sources identified it as Vapor Panda, which CrowdStrike says is "backed by
+      the Chinese state". BleepingComputer (CrowdStrike report) lists government organizations in Greece among Vapor Panda's victims.
+summary: >
+  AFP (1 Dec 2026, via Arab News): files of Greece's foreign and justice ministries were exposed in what officials called "low-level
+  hacking". Michael Bletsas, head of the Greek cybersecurity authority, told Skai TV it "appeared to be a Chinese group, known in our
+  field", and that attacks happen daily and have intensified. Government spokesman Pavlos Marinakis said the national cybersecurity
+  authority found "nothing concerning"; PM Mitsotakis chaired a cybersecurity cabinet meeting (with the EYP intelligence service).
+  The National Cybersecurity Authority said the attempts were dealt with effectively and did not spread to other networks.
+  ProtoThema (2 Dec), citing CrowdStrike, Kathimerini and CyberScoop: the actor is reported as Vapor Panda, part of a campaign from
+  17 Oct that targeted 200+ organizations in at least 14 countries in 11 days using the ARTEX agentic AI framework with DeepSeek and
+  a second commercial model. Per CrowdStrike's description of an unnamed Greek government body (apparently the Foreign Ministry),
+  the agents used authentication material from a 2022 mail-server file that may never have been rotated to gain admin-level mailbox
+  access (BleepingComputer: forged an administrator token and read mailboxes), and later reached the internal network using VPN
+  information found in correspondence and a credential from a May 2024 e-mail leak. No CVE named; no ransom or leak reported.
+  See [[artex-2026]].
+cves: []
+techniques: []
+sources:
+  - {url: "https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/", reporter: ProtoThema English, date: 2026-12-02}
+  - {url: "https://www.arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717", reporter: AFP (via Arab News), date: 2026-12-01}
+  - {url: "https://www.keeptalkinggreece.com/2026/12/01/chinese-hackers-behind-cyberattacks-at-greeces-foreign-and-justice-ministries", reporter: Keep Talking Greece, date: 2026-12-01}
+  - {url: "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/", reporter: BleepingComputer (CrowdStrike), date: 2026-11-02}
+  - {url: "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/", reporter: "CrowdStrike (not read - fetch failed; check for IOC table)", date: 2026-11-02}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published by Greek authorities. CrowdStrike's VAPOR PANDA report could not be read on 2026-12-02, so any IOC table in it
+  is not captured; Vapor Panda / BLOODALCHEMY indicators from SentinelOne are in artex-2026. The link between the Greek disclosure
+  and Vapor Panda comes from ProtoThema and BleepingComputer's account of the CrowdStrike report; Greek officials did not name a group.
+  Sources differ on dates (BleepingComputer/Cybersecurity Dive dated 2 Nov; Cybersecurity Dive says the CrowdStrike report was
+  "released Thursday").

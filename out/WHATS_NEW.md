@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-11-26 to 2026-12-02)
 
-Built 2026-12-02 00:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-02 06:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
-| Incidents — new / updated | 31 / 5 |
+| Incidents — new / updated | 32 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 122 |
@@ -28,6 +28,7 @@ Built 2026-12-02 00:50 UTC. Newest first. "New" = first added to this dataset in
 
 ## Major incidents
 **New**
+- `2026-12-02` **Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)** (`greece-ministries-2026`) — STATE, Vapor Panda; espionage, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [en.protothema.gr](https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/)
 - `2026-12-02` **React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts** (`react2keys-2026`) — UNATTRIBUTED, React2Keys operator (unnamed) (SecurityWeek: 'The threat actor' (unnamed); Dark Reading: 'The unnamed threat actor'. No actor, country or AI framework named; ARTEX not mentioned.); exploitation, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [cloudsek.com](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft)
 - `2026-12-02` **Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)** (`bazaarvoice-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [scworld.com](https://www.scworld.com/brief/german-retailer-dm-reports-data-breach-at-third-party-service-provider-bazaarvoice)
 - `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [bnnbloomberg.ca](https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/)
@@ -61,7 +62,7 @@ Built 2026-12-02 00:50 UTC. Newest first. "New" = first added to this dataset in
 - `2026-11-26` **Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)** (`operation-snowball-broadworks-2026`) — UNATTRIBUTED, Unnamed Chinese-speaking operator (Operation Snowball) (Malbear Labs: activity consistent with a Chinese-origin operator; not linked to a state actor (Infosecurity Magazine paraphrase)); exploitation, historical; no IOCs yet; reported 2026-11-08, updated 2026-11-11 — [malbearlabs.com](https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign)
 
 **Updated**
-- `2026-12-01` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-11-30 — [cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
+- `2026-12-02` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-12-02 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/)
 - `2026-12-01` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
 - `2026-11-30` **Binance $6.3 billion cryptocurrency theft** (`binance-theft-2026`) — STATE, Lazarus Group; TraderTraitor; crypto-theft, contained; no IOCs yet; reported 2026-11-01, updated 2026-11-27 — [coindesk.com](https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack)
 - `2026-11-26` **Destructive attacks on French supermarket refrigeration controllers** (`france-supermarket-refrigeration-2026`) — STATE, Cyber Av3ngers; destructive, historical; no IOCs yet; reported 2026-10, updated 2026-11-25 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/)

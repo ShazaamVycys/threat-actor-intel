@@ -1160,10 +1160,10 @@
 "updated": "2026-11-22"
 },
 "artex-2026": {
-"changed": "2026-12-01",
+"changed": "2026-12-02",
 "first": "2026-11-20",
-"hash": "16a05987876473ee",
-"updated": "2026-11-30"
+"hash": "756abbf5f552e77f",
+"updated": "2026-12-02"
 },
 "austria-foreign-ministry-2026": {
 "changed": "2026-11-22",
@@ -1308,6 +1308,12 @@
 "first": "2026-11-24",
 "hash": "ef68dbd7a45c615c",
 "updated": "2026-11-23"
+},
+"greece-ministries-2026": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "8590655e366f65ff",
+"updated": "2026-12-02"
 },
 "hexpm-2026": {
 "changed": "2026-11-25",
