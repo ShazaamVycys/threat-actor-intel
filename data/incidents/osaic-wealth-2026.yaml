@@ -1,0 +1,30 @@
+id: osaic-wealth-2026
+name: Osaic Wealth breach exposing data of 3.3 million individuals
+category: breach
+status: ongoing
+activity: 2026-11-01 to 2026-11-09
+disclosed: 2026-12-02
+updated: 2026-12-02   # SecurityWeek 12-02 read 2026-12-02; breach notices not read
+victims: >
+  Osaic Wealth, Inc. (Scottsdale, Arizona wealth-management firm, formerly Advisor Group): 3,336,120 individuals per an Oregon DOJ
+  breach filing (via SecurityWeek); names, Social Security numbers, account numbers, email addresses and phone numbers.
+sectors: [Financial services]
+countries: [United States]
+watch: true
+keywords: [Osaic, Osaic Wealth, Advisor Group]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (2 Dec 2026): Osaic Wealth found evidence of unauthorized access on 9 November 2026; the attacker accessed its
+  systems between 1 and 9 November and obtained personal and account data of 3.3 million people. SecurityWeek "has not seen any
+  known cybercrime group taking credit". Initial access method not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/", reporter: SecurityWeek, date: 2026-12-02}
+  - {url: "https://oag.ca.gov/system/files/Osaic%20-%20California%20Notification.pdf", reporter: "Osaic breach notice (California AG; not read)"}
+ioc_feeds: []
+iocs: []
+notes: >
+  No attribution and no IOCs published. Breach notices not read; check them and any ransomware leak-site claims reported by
+  reliable outlets.

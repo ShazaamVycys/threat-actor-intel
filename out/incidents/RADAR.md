@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-02T06:51Z
+# Incident radar — 2026-12-02T12:22Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -45,6 +45,7 @@
 - `n-able-mail-assure-2026` N-able Mail Assure / SpamExperts Hosted Cloud server breach (CVE-2026-134624 disclosed)
 - `operation-snowball-broadworks-2026` Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)
 - `optimizely-2026` Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites
+- `osaic-wealth-2026` Osaic Wealth breach exposing data of 3.3 million individuals
 - `pcloud-pass-2026` pCloud Pass password manager breach exposing user emails and encrypted vault copies
 - `plaid-karte-2026` PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
 - `polinrider-2026` PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)
@@ -64,3 +65,4 @@
 - `usda-2026` US Department of Agriculture security incident forcing multi-day system outages
 - `weavelotus-redops-2026` WeaveLotus "RedOps" espionage campaign breaching Thai and Philippine military, legislative and government networks
 - `wolters-kluwer-2026` Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)
+- `wp-rocket-cve-2026-125812` Mass exploitation of critical WP Rocket WordPress plugin RCE (CVE-2026-125812)

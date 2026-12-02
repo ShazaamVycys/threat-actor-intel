@@ -220,6 +220,11 @@
 "first": "baseline",
 "hash": "5aef5bd89d5a1977"
 },
+"Cyber Av3ngers|https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/|1": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "2a6ef2be39597ab5"
+},
 "Cyber Av3ngers|https://www.recordedfuture.com/research/iran-ai-asymmetric-playbook|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -504,6 +509,11 @@
 "changed": "2026-11-29",
 "first": "2026-11-29",
 "hash": "92114b789f4f8887"
+},
+"Kimsuky|https://www.genians.co.kr/en/blog/threat_intelligence/operation-gitpower|1": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "9cbe5107d28bc82e"
 },
 "Kimsuky|https://www.koreajoongangdaily.com/korea/north-korealinked-hackers-suspected-of-targeting-national-assembly-seminar-attendee/12974662|1": {
 "changed": "2026-11-19",
@@ -1110,6 +1120,11 @@
 "first": "baseline",
 "hash": "be7af40c2624ce2f"
 },
+"WageMole|https://expel.com/blog/inside-lazarus-how-north-korea-uses-ai-to-industrialize-attacks-on-developers/|1": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "c1d50f67e008340b"
+},
 "WageMole|https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html|1": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
@@ -1399,6 +1414,12 @@
 "hash": "08dd4b6f4e741b84",
 "updated": "2026-11-24"
 },
+"osaic-wealth-2026": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "53bcf3a0f2a0c17f",
+"updated": "2026-12-02"
+},
 "pcloud-pass-2026": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
@@ -1512,6 +1533,12 @@
 "first": "2026-12-01",
 "hash": "09123f1db573ad51",
 "updated": "2026-11-30"
+},
+"wp-rocket-cve-2026-125812": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "0aab159e1cf47edd",
+"updated": "2026-12-01"
 }
 }
 }
