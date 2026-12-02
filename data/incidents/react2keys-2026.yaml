@@ -1,0 +1,42 @@
+id: react2keys-2026
+name: React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts
+category: exploitation
+status: ongoing
+activity: 2026-11-09 to 2026-11-19 (mass exploitation 9-18 Nov; last exfiltration 19 Nov, per SecurityWeek)
+disclosed: 2026-11-30
+updated: 2026-12-01   # SecurityWeek 12-01, Hackread 11-30, Dark Reading read 2026-12-02; CloudSEK blog not read (fetch blocked)
+victims: >
+  CloudSEK (via SecurityWeek / Dark Reading / Hackread): more than 50,000 credentials stolen from more than 19,000 Next.js hosts;
+  over 400 organizations with CI/CD, cloud and AI infrastructure compromised. Top five affected organizations named by SecurityWeek:
+  SoftBank, Mercell, Fonasa, Senkadagala Finance, Harvard University. Cloud providers and small to large organizations across dozens
+  of countries; most affected Brazil, then India, Germany, Russia, France.
+sectors: [Technology, Cloud, Education, Finance, Healthcare, Telecommunications]
+countries: [Brazil, India, Germany, Russia, France, Japan, Chile, Sri Lanka, United States]
+watch: true
+keywords: [React2Keys, React2Shell, CVE-2025-55182, Next.js, React Server Components, CloudSEK]
+attribution: UNATTRIBUTED
+actors:
+  - name: React2Keys operator (unnamed)
+    attribution: "SecurityWeek: 'The threat actor' (unnamed); Dark Reading: 'The unnamed threat actor'. No actor, country or AI framework named; ARTEX not mentioned."
+summary: >
+  CloudSEK research (30 Nov 2026), as reported by SecurityWeek (1 Dec), Hackread (30 Nov) and Dark Reading: an AI-assisted
+  campaign CloudSEK calls React2Keys exploited React2Shell (CVE-2025-55182, CVSS 10 unauthenticated RCE in React Server Components /
+  Next.js Server Actions) against unpatched Node.js / Next.js servers. Targets were found by watching public Certificate Transparency
+  logs for new certificates. The actor dumped environment variables and stole AI-provider keys (OpenAI, Anthropic, Google Gemini),
+  cloud, database, payment, domain-registrar and cryptocurrency credentials, validated and ranked them by estimated value (using AI
+  services to test API keys), reused stolen cloud tokens to grow its scanning capacity, and planted SSH keys for persistence.
+  Recovered attacker records include a 1.9-million-line log and a toolkit of 900,000+ files. CloudSEK published an exposure checker
+  (exposure.cloudsek.com/react2keys). Patching does not revoke stolen secrets; affected teams must rotate secrets and remove planted keys.
+cves: [CVE-2025-55182]
+techniques: []
+sources:
+  - {url: "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft", reporter: CloudSEK (not read; fetch blocked), date: 2026-11-30}
+  - {url: "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/", reporter: SecurityWeek, date: 2026-12-01}
+  - {url: "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/", reporter: Hackread, date: 2026-11-30}
+  - {url: "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell", reporter: Dark Reading, date: 2026-12-01}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs in the news reports read. CloudSEK's own blog (which may hold an IOC section) could not be fetched in this run; capture
+  its indicators verbatim on a later run. Countries list adds the home countries of the named top-five victims (Japan, Chile, Sri
+  Lanka, US) to SecurityWeek's top-five country list; Mercell's country not stated. BleepingComputer and TechRadar coverage not read.

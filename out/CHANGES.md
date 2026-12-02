@@ -1,4 +1,4 @@
-# What changed — build 2026-12-01 18:44 UTC
+# What changed — build 2026-12-02 00:50 UTC
 
 | Item | Added | Removed | Total |
 |---|---|---|---|
@@ -10,8 +10,9 @@
 | Recent-activity entries | 0 | 0 | 224 |
 | Malware hashes | 0 | 0 | 1677 |
 | Actor IOCs (vendor reports) | 0 | 0 | 10653 |
-| Incidents | 1 | 0 | 58 |
+| Incidents | 2 | 0 | 60 |
 | Incident IOCs | 0 | 0 | 2777 |
 
 ## New incidents
-- **Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)** (`wolters-kluwer-2026`)
+- **Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)** (`bazaarvoice-2026`)
+- **React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts** (`react2keys-2026`)

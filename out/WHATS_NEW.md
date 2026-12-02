@@ -1,16 +1,16 @@
-# What's new — last 7 days (2026-11-25 to 2026-12-01)
+# What's new — last 7 days (2026-11-26 to 2026-12-02)
 
-Built 2026-12-01 18:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-02 00:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) — new / updated | 12 / 0 |
-| Incidents — new / updated | 34 / 5 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
+| Incidents — new / updated | 31 / 5 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
-| Incident IOCs | 130 |
-| CISA KEV additions | 15 |
-| New vendor IOC reports (radar) | 5 |
+| Incident IOCs | 122 |
+| CISA KEV additions | 5 |
+| New vendor IOC reports (radar) | 3 |
 | Leads waiting in the incident queue | 0 |
 
 ## Recent activity by state-sponsored actors
@@ -25,11 +25,12 @@ Built 2026-12-01 18:44 UTC. Newest first. "New" = first added to this dataset in
 - `2026-11-27` **Silent Chollima** (North Korea) — reported as Onyx Sleet · _2026 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via Infosecurity Magazine and Help Net Security): named among "Democratic People's Republic of Korea (DPRK)-linked actors Onyx Sleet and Pearl Sleet" observed leveraging the ARTEX agentic AI pentest framework, which actors used to automate "network reconnaissance, credential attacks, and … [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
 - `2026-11-27` **Pearl Sleet** (North Korea) · _2026 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via Infosecurity Magazine and Help Net Security): named with Onyx Sleet as a DPRK-linked actor observed leveraging the ARTEX agentic AI pentest framework to automate reconnaissance, credential attacks and web application exploitation; no specific targets or dates given. [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
 - `2026-11-26` **GhostEmperor** (China) — reported as Salt Typhoon · _2026-07 to 2026-11 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via The Record): "Chinese state-backed groups Crystal Typhoon and Salt Typhoon have integrated Artex", the agentic AI framework released in July 2026, into operations for "network reconnaissance, credential attacks, and web application exploitation"; Microsoft says ARTEX "does not … [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [therecord.media](https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool)
-- `2026-11-25` **DarkBlinders** (Iran) · _2026-08 to 2026-10 (reported 2026-11-02)_ — Dream Research Labs (via The Hacker News; "Iran-nexus", "Iran state-aligned threat actor"; overlaps Elastic REF8685, Palo Alto CL-STA-1178, UNC5795 and Dust Specter; Dream assesses with medium confidence that UNC5795 and UNC5187 "may represent related sub-clusters within the broader APT34 group"): compromise of a … [dreamgroup.com](https://dreamgroup.com/blog/darkblinders-inside-an-active-espionage-campaign) · [thehackernews.com](https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html)
 
 ## Major incidents
 **New**
-- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [abcnews.com](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610)
+- `2026-12-02` **React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts** (`react2keys-2026`) — UNATTRIBUTED, React2Keys operator (unnamed) (SecurityWeek: 'The threat actor' (unnamed); Dark Reading: 'The unnamed threat actor'. No actor, country or AI framework named; ARTEX not mentioned.); exploitation, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [cloudsek.com](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft)
+- `2026-12-02` **Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)** (`bazaarvoice-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [scworld.com](https://www.scworld.com/brief/german-retailer-dm-reports-data-breach-at-third-party-service-provider-bazaarvoice)
+- `2026-12-01` **Government of Canada network intrusion using "AI-enabled tools" (foreign ministry export-permit system breached)** (`canada-government-ai-intrusion-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [bnnbloomberg.ca](https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/)
 - `2026-12-01` **Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack** (`czech-government-portals-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [therecord.media](https://therecord.media/czechia-cyberattack-europe-hackers)
 - `2026-12-01` **JERA (Japan's largest power generator) network intrusion** (`jera-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/japan-jera-cyberattack-energy)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
@@ -58,18 +59,13 @@ Built 2026-12-01 18:44 UTC. Newest first. "New" = first added to this dataset in
 - `2026-11-26` **myColorado state app cyberattack with data of about 150,000 people likely stolen** (`mycolorado-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-24 — [therecord.media](https://therecord.media/mycolorado-app-down-data-breach)
 - `2026-11-26` **Turnitin cyberattack on customer-facing systems** (`turnitin-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-24 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/)
 - `2026-11-26` **Operation Snowball - jailbroken AI agent intrusion at a European telecom via Cisco BroadWorks (CVE-2026-20320)** (`operation-snowball-broadworks-2026`) — UNATTRIBUTED, Unnamed Chinese-speaking operator (Operation Snowball) (Malbear Labs: activity consistent with a Chinese-origin operator; not linked to a state actor (Infosecurity Magazine paraphrase)); exploitation, historical; no IOCs yet; reported 2026-11-08, updated 2026-11-11 — [malbearlabs.com](https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign)
-- `2026-11-25` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
-- `2026-11-25` **Breach of an unclassified CIA/ODNI open-source intelligence analysis system** (`cia-osint-system-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [nytimes.com](https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html)
-- `2026-11-25` **US Treasury FinCEN intrusion forcing systems offline** (`fincen-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [bsaefiling.fincen.gov](https://bsaefiling.fincen.gov/newsroom)
-- `2026-11-25` **Hex.pm package registry servers compromised via CVSS 10.0 RCE (CVE-2026-129514)** (`hexpm-2026`) — UNATTRIBUTED; supply-chain, contained; no IOCs yet; reported 2026-11-24, updated 2026-11-25 — [hex.pm](https://hex.pm/blog/security-incident-on-hexpm)
-- `2026-11-25` **Cyberattacks on up to 50 energy tankers investigated by the US (Iran suspected)** (`tanker-cyberattacks-2026`) — UNATTRIBUTED, Iran (suspected, unconfirmed) (WSJ via Reuters: "Iran is a primary suspect in the attacks, and Russia also is seen by US authorities as a possible culprit"; Maritime Executive: the administration "asserts no evidence has been found indicating Iranian involvement"); other, ongoing; no IOCs yet; reported 2026-11-23, updated 2026-11-24 — [wsj.com](https://www.wsj.com/politics/national-security/iran-us-cyberattack-suspect-fed78942)
 
 **Updated**
 - `2026-12-01` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-11-30 — [cisa.gov](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
+- `2026-12-01` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
 - `2026-11-30` **Binance $6.3 billion cryptocurrency theft** (`binance-theft-2026`) — STATE, Lazarus Group; TraderTraitor; crypto-theft, contained; no IOCs yet; reported 2026-11-01, updated 2026-11-27 — [coindesk.com](https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack)
 - `2026-11-26` **Destructive attacks on French supermarket refrigeration controllers** (`france-supermarket-refrigeration-2026`) — STATE, Cyber Av3ngers; destructive, historical; no IOCs yet; reported 2026-10, updated 2026-11-25 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/)
 - `2026-11-26` **European Commission AI-assisted cyberattack disrupting internal services** (`european-commission-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-11-23 — [euronews.com](https://euronews.com/2026/11/23/exclusive-china-backed-hackers-suspected-behind-ongoing-eu-commission-cyberattack)
-- `2026-11-25` **Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites** (`optimizely-2026`) — UNATTRIBUTED; supply-chain, contained; 8 IOCs (sha256 1, domain 5, url 2); reported 2026-11-16, updated 2026-11-24 — [blog.report-uri.com](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)
 
 ## Actor IOCs from vendor reports
 _Nothing new._
@@ -80,7 +76,6 @@ _No new malware hashes._
 ## Incident IOCs
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — domain 7, ipv4 5, md5 1, sha256 21, url 18
 - `2026-11-28` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — ipv4 70
-- `2026-11-25` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — domain 4, file-name 1, other 1, user-agent 2
 
 ## CISA KEV additions
 - `2026-11-30` [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
@@ -88,23 +83,11 @@ _No new malware hashes._
 - `2026-11-27` [CVE-2026-136716](https://nvd.nist.gov/vuln/detail/CVE-2026-136716) — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
 - `2026-11-27` [CVE-2026-129243](https://nvd.nist.gov/vuln/detail/CVE-2026-129243) — OSGeo GeoServer Incorrect Authorization Vulnerability
 - `2026-11-27` [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) — OSGeo GeoServer XML Injection Vulnerability
-- `2026-11-25` [CVE-2026-133469](https://nvd.nist.gov/vuln/detail/CVE-2026-133469) — Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability
-- `2026-11-25` [CVE-2026-133324](https://nvd.nist.gov/vuln/detail/CVE-2026-133324) — Mitel MiCollab Not Failing Securely Vulnerability
-- `2026-11-25` [CVE-2026-133323](https://nvd.nist.gov/vuln/detail/CVE-2026-133323) — Mitel MiCollab OS Command Injection Vulnerability
-- `2026-11-25` [CVE-2026-133311](https://nvd.nist.gov/vuln/detail/CVE-2026-133311) — Mitel MiCollab Weak Authentication Vulnerability
-- `2026-11-25` [CVE-2026-133303](https://nvd.nist.gov/vuln/detail/CVE-2026-133303) — Mitel MiCollab XML Injection Vulnerability
-- `2026-11-25` [CVE-2026-133275](https://nvd.nist.gov/vuln/detail/CVE-2026-133275) — Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability
-- `2026-11-25` [CVE-2026-103406](https://nvd.nist.gov/vuln/detail/CVE-2026-103406) — Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability
-- `2026-11-25` [CVE-2025-41450](https://nvd.nist.gov/vuln/detail/CVE-2025-41450) — Danfoss AK-SM 800A Series Improper Authentication Vulnerability
-- `2026-11-25` [CVE-2023-25915](https://nvd.nist.gov/vuln/detail/CVE-2023-25915) — Danfoss AK-SM 800A Series Improper Input Validation Vulnerability
-- `2026-11-25` [CVE-2023-25914](https://nvd.nist.gov/vuln/detail/CVE-2023-25914) — Danfoss AK-SM 800A Series Path Traversal Vulnerability
 
 ## New vendor IOC reports (radar)
 - `2026-12-01` Unit 42 — 2026-11-29-Trojanized-applications-in-app-store.txt
 - `2026-12-01` ESET — tzrat
 - `2026-11-26` Unit 42 — 2026-11-25-Vote_to_list_token-social-lure-for-crypto-wallet-drainers.txt
-- `2026-11-25` Unit 42 — 2026-11-24-ClickFix-campaign-for-ACR-Stealer.txt
-- `2026-11-25` Unit 42 — 2026-11-23-OAuth-Misuse.txt
 
 ## Leads waiting in the incident queue
 _Queue is empty._

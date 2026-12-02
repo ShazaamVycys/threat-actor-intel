@@ -1,0 +1,33 @@
+id: bazaarvoice-2026
+name: Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)
+category: supply-chain
+status: ongoing
+activity: 2026-10-15 to 2026-10-22
+disclosed: 2026-11-30
+updated: 2026-11-30   # SC Media brief 11-30 read 2026-12-02 (relays BleepingComputer); BleepingComputer, dm and Bazaarvoice notices not read (fetch blocked)
+victims: >
+  Bazaarvoice (Austin, Texas; product-review service used by 13,000+ brands). Downstream: German drugstore chain dm notified customers
+  in its European subsidiaries, with exposure differing between Germany, Austria and the Czech Republic; New Zealand retailer Noel
+  Leeming "also disclosed a related impact". Bazaarvoice has not said how many clients are affected.
+sectors: [Retail, Technology]
+countries: [United States, Germany, Austria, Czech Republic, New Zealand]
+watch: true
+keywords: [Bazaarvoice, dm-drogerie markt, Noel Leeming]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SC Media (30 Nov 2026, citing BleepingComputer): "Hackers gained unauthorized access to Bazaarvoice systems between Oct. 15 and Oct.
+  22." Exposed data "varies by region but may include names, email addresses, order numbers and order values"; dm said no account
+  passwords or payment details were accessed and its own systems remain secure, and it is evaluating criminal complaints. Bazaarvoice
+  blocked the access and is working with cybersecurity experts to investigate. No evidence of data misuse so far; intrusion method
+  not described; no threat actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.scworld.com/brief/german-retailer-dm-reports-data-breach-at-third-party-service-provider-bazaarvoice", reporter: SC Media, date: 2026-11-30}
+  - {url: "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/", reporter: BleepingComputer (not read; fetch blocked), date: 2026-11-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Facts come from SC Media relaying BleepingComputer; dm's customer notice and any Bazaarvoice statement not read
+  directly. Older (2024) Mogilevich claims about Bazaarvoice are unrelated and not used.

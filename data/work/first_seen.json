@@ -1171,6 +1171,12 @@
 "hash": "45cc7fb8e2abb49f",
 "updated": "2026-11-21"
 },
+"bazaarvoice-2026": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "d40bf95d1de79d49",
+"updated": "2026-11-30"
+},
 "beget-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
@@ -1190,9 +1196,9 @@
 "updated": "2026-11-27"
 },
 "canada-government-ai-intrusion-2026": {
-"changed": "2026-12-01",
+"changed": "2026-12-02",
 "first": "2026-12-01",
-"hash": "e989376eaebf44fd",
+"hash": "68693d10ff95eb5a",
 "updated": "2026-12-01"
 },
 "chainalysis-2026": {
@@ -1422,6 +1428,12 @@
 "first": "2026-11-24",
 "hash": "da9a470537cbb2f8",
 "updated": "2026-11-24"
+},
+"react2keys-2026": {
+"changed": "2026-12-02",
+"first": "2026-12-02",
+"hash": "9dfdcc6b4b806fcf",
+"updated": "2026-12-01"
 },
 "riken-fugaku-2026": {
 "changed": "2026-11-24",

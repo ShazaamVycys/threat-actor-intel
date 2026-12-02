@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-01T18:44Z
+# Incident radar — 2026-12-02T00:50Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -8,6 +8,7 @@
 - `ai-inference-providers-prompt-theft-2026` Months-long prompt theft at AI inference providers (OpenRouter removes three providers)
 - `artex-2026` ARTEX agentic AI penetration-testing framework abused in intrusions
 - `austria-foreign-ministry-2026` Austrian Foreign Ministry website breach exposing staff contact details
+- `bazaarvoice-2026` Bazaarvoice product-review platform breach exposing retailer customers' data (dm, Noel Leeming)
 - `beget-2026` Destructive wiper attack on Russian hosting provider Beget's cloud platform
 - `bell-canada-2026` Bell Canada "agentic threat actor" intrusion stealing customer data
 - `binance-theft-2026` Binance $6.3 billion cryptocurrency theft
@@ -49,6 +50,7 @@
 - `qubole-aws-2026` Qubole cross-account AWS access abused to breach customer cloud environments
 - `rackspace-spot-2026` Rackspace Spot breach using leaked credentials exposing customer Kubernetes secrets
 - `radware-cloud-waf-2026` Radware Cloud WAF management API breach exposing customer log-export cloud credentials
+- `react2keys-2026` React2Keys AI-assisted mass exploitation of React2Shell (CVE-2025-55182) stealing 50,000+ credentials from 19,000+ Next.js hosts
 - `riken-fugaku-2026` RIKEN Fugaku supercomputer intrusion forcing shutdown and exposing user credentials
 - `sap-github-2026` SAP software-development compromise via stolen employee GitHub tokens ("Project Granite")
 - `softwareok-qdir-desktopok-2026` Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT
