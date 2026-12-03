@@ -1546,6 +1546,12 @@
 "hash": "677e4593916cbe15",
 "updated": "2026-11-20"
 },
+"veeam-vspc-cve-2026-58072": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "6a52892df76dbf02",
+"updated": "2026-12-02"
+},
 "weavelotus-redops-2026": {
 "changed": "2026-11-27",
 "first": "2026-11-27",

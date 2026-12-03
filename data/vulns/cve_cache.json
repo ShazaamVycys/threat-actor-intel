@@ -21,7 +21,7 @@
 },
 "CVE-2011-2523": {
 "assigner": "redhat",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "vsftpd",
 "published": "2019-11-27",
@@ -1350,6 +1350,32 @@
 "title": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
 "vendor": "n/a"
 },
+"CVE-2023-51412": {
+"assigner": "Patchstack",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Piotnet Forms",
+"published": "2023-12-29",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "WordPress Piotnet Forms Plugin <= 1.0.25 is vulnerable to Arbitrary File Upload",
+"vendor": "Piotnet"
+},
+"CVE-2023-5822": {
+"assigner": "Wordfence",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Drag and Drop Multiple File Upload for Contact Form 7",
+"published": "2023-11-22",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Drag and Drop Multiple File Upload - Contact Form 7 <= 1.3.7.3 - Unauthenticated Arbitrary File Upload",
+"vendor": "glenwpcoder"
+},
 "CVE-2024-0582": {
 "assigner": "redhat",
 "cvss": 7.8,
@@ -1379,6 +1405,21 @@
 "state": "PUBLISHED",
 "title": "Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, \u2026",
 "vendor": "Synology"
+},
+"CVE-2024-2123": {
+"assigner": "Wordfence",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Ultimate Member \u2013 User Profile, Registration, Login, Member Directory, Content \u2026",
+"published": "2024-03-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting",
+"vendor": "ultimatemember"
 },
 "CVE-2024-21413": {
 "assigner": "microsoft",
@@ -1529,6 +1570,21 @@
 "state": "PUBLISHED",
 "title": "Argument Injection in PHP-CGI",
 "vendor": "PHP Group"
+},
+"CVE-2024-53504": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "n/a",
+"published": "2024-11-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "A SQL injection vulnerability has been identified in Siyuan 3.1.11 via the notebook parameter in /searchHistory.",
+"vendor": "n/a"
 },
 "CVE-2024-55591": {
 "assigner": "fortinet",
@@ -1819,7 +1875,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "next.js",
 "published": "2025-03-21",
@@ -2014,6 +2070,21 @@
 "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2025-53837": {
+"assigner": "GitHub_M",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "xwiki-rendering",
+"published": "2026-09-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "org.xwiki.rendering:xwiki-rendering-xml has an Eval Injection issue",
+"vendor": "xwiki"
+},
 "CVE-2025-54416": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -2118,6 +2189,21 @@
 "state": "PUBLISHED",
 "title": "Rucio: Improper Authentication via SSH Challenge Tokens",
 "vendor": "rucio"
+},
+"CVE-2026-10054": {
+"assigner": "eclipse",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Eclipse Theia",
+"published": "2026-07-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In affected versions of Eclipse Theia (1.8.1 and later), the browser backend exposes privileged terminal RPC over WebSocket (/services/shell-terminal, /services/terminals/:id) without service-level \u2026",
+"vendor": "Eclipse Foundation"
 },
 "CVE-2026-101034": {
 "assigner": "symantec",
@@ -2689,6 +2775,21 @@
 "title": "Apache Iggy: Deleted user's HTTP token authenticates as the account that reuses its user ID",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-110644": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "nodejs-whisper",
+"published": "2026-10-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "nodejs-whisper through 0.3.1 OS Command Injection via convertToWavType",
+"vendor": "ChetanXpro"
+},
 "CVE-2026-110858": {
 "assigner": "VulnCheck",
 "cvss": 9.2,
@@ -3018,6 +3119,21 @@
 "state": "PUBLISHED",
 "title": "Out-of-bounds Read in Git",
 "vendor": "Git"
+},
+"CVE-2026-114494": {
+"assigner": "GitHub_M",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "codebase-memory-mcp",
+"published": "2026-11-20",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
+"vendor": "DeusData"
 },
 "CVE-2026-114495": {
 "assigner": "GitHub_M",
@@ -4599,7 +4715,7 @@
 "assigner": "DSF",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "Django",
 "published": "2026-12-02",
@@ -5271,6 +5387,14 @@
 "state": "PUBLISHED",
 "title": "NLTK: Downloader cyclic collection indices cause an infinite closure walk",
 "vendor": "nltk"
+},
+"CVE-2026-128456": {
+"fetched": "2026-12-03",
+"found": false
+},
+"CVE-2026-128457": {
+"fetched": "2026-12-03",
+"found": false
 },
 "CVE-2026-128616": {
 "fetched": "2026-12-02",
@@ -8432,6 +8556,21 @@
 "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
 "vendor": "pion"
 },
+"CVE-2026-135392": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "dtls",
+"published": "2026-11-24",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+"vendor": "pion"
+},
 "CVE-2026-135436": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -9407,6 +9546,21 @@
 "title": "Zefan-Cai R-KV FlashInfer weight loader loader.py _shard_files path traversal",
 "vendor": "Zefan-Cai"
 },
+"CVE-2026-136351": {
+"assigner": "Joomla",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Easy Store extension for Joomla",
+"published": "2026-12-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Joomla Extension - joomshaper.com - Unauthenticated disclosure of guest order details in payment success task in Easy Store extension 1.0.0-3.1.1",
+"vendor": "joomshaper.com"
+},
 "CVE-2026-136404": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -9722,6 +9876,19 @@
 "title": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
 "vendor": "voidzero-dev"
 },
+"CVE-2026-137191": {
+"assigner": "GitHub_M",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "vite-plus",
+"published": "2026-11-30",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+"vendor": "voidzero-dev"
+},
 "CVE-2026-137199": {
 "assigner": "GitHub_M",
 "cvss": 9.2,
@@ -9736,6 +9903,19 @@
 "state": "PUBLISHED",
 "title": "cross-spawn: Command injection on Windows when spawning batch files",
 "vendor": "moxystudio"
+},
+"CVE-2026-137200": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "socket.io",
+"published": "2026-11-30",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+"vendor": "socketio"
 },
 "CVE-2026-137305": {
 "assigner": "VulnCheck",
@@ -10014,6 +10194,10 @@
 "title": "mysql2 before 3.25.0 SQL Injection via Placeholder Escaping under NO_BACKSLASH_ESCAPES",
 "vendor": "sidorares"
 },
+"CVE-2026-139995": {
+"fetched": "2026-12-03",
+"found": false
+},
 "CVE-2026-139996": {
 "assigner": "GitHub_M",
 "cvss": 7.4,
@@ -10044,6 +10228,34 @@
 "title": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
 "vendor": "faye"
 },
+"CVE-2026-140002": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "websocket-driver-node",
+"published": "2026-11-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+"vendor": "faye"
+},
+"CVE-2026-140003": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "websocket-driver-node",
+"published": "2026-11-30",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+"vendor": "faye"
+},
 "CVE-2026-140004": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -10059,6 +10271,36 @@
 "title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
 "vendor": "faye"
 },
+"CVE-2026-140005": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "websocket-driver-node",
+"published": "2026-11-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+"vendor": "faye"
+},
+"CVE-2026-140008": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "minimatch",
+"published": "2026-11-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+"vendor": "isaacs"
+},
 "CVE-2026-140009": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -10073,6 +10315,21 @@
 "state": "PUBLISHED",
 "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
 "vendor": "websockets"
+},
+"CVE-2026-140010": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "html-minifier-next",
+"published": "2026-11-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "HTML Minifier Next: Regular expressions in `minify()` cause O(n\u00b2) backtracking on ignored and custom-fragment content",
+"vendor": "j9t"
 },
 "CVE-2026-140095": {
 "assigner": "GitHub_M",
@@ -10115,6 +10372,19 @@
 "title": "changedetection.io before 0.71.1 Missing Authentication via static_content Handler under SALTED_PASS",
 "vendor": "dgtlmoon"
 },
+"CVE-2026-140235": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+"vendor": "isaacs"
+},
 "CVE-2026-140238": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -10128,6 +10398,94 @@
 "ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+"vendor": "isaacs"
+},
+"CVE-2026-140239": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+"vendor": "isaacs"
+},
+"CVE-2026-140240": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+"vendor": "isaacs"
+},
+"CVE-2026-140241": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+"vendor": "isaacs"
+},
+"CVE-2026-140242": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "node-tar: non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+"vendor": "isaacs"
+},
+"CVE-2026-140245": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+"vendor": "isaacs"
+},
+"CVE-2026-140249": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
 "vendor": "isaacs"
 },
 "CVE-2026-140250": {
@@ -10244,6 +10602,19 @@
 "title": "CyberPanel 2.4.2 before 3.0.12 Missing Authentication via AI Scanner Live-Progress Endpoint",
 "vendor": "usmannasir"
 },
+"CVE-2026-142612": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "framework",
+"published": "2026-12-02",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Laravel: Denial of service via crafted JSON request body",
+"vendor": "laravel"
+},
 "CVE-2026-14265": {
 "assigner": "AMZN",
 "cvss": 7.7,
@@ -10273,6 +10644,21 @@
 "state": "PUBLISHED",
 "title": "WP Duplicate <= 1.1.11 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'files_data' Parameter in handle_batch_upload_files",
 "vendor": "revmakx"
+},
+"CVE-2026-14535": {
+"assigner": "BombadilSystems",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "fickling",
+"published": "2026-07-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Fickling MLAllowlist analysis pass rendered inoperative by shared mutable state in AnalysisContext.shorten_code()",
+"vendor": "trailofbits"
 },
 "CVE-2026-14662": {
 "assigner": "PostgreSQL",
@@ -10800,6 +11186,51 @@
 "title": "ESX insufficient logging vulnerability",
 "vendor": "VMware"
 },
+"CVE-2026-43499": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Linux",
+"published": "2026-05-21",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "rtmutex: Use waiter::task instead of current in remove_waiter()",
+"vendor": "Linux"
+},
+"CVE-2026-45083": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "goobi-viewer-core",
+"published": "2026-05-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Goobi viewer: Unauthenticated Solr Streaming Expression Proxy",
+"vendor": "intranda"
+},
+"CVE-2026-46364": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "phpmyfaq",
+"published": "2026-05-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "phpMyFAQ - SQL Injection via User-Agent Header in BuiltinCaptcha",
+"vendor": "thorsten"
+},
 "CVE-2026-46495": {
 "assigner": "GitHub_M",
 "cvss": 9.2,
@@ -10814,6 +11245,51 @@
 "state": "PUBLISHED",
 "title": "OpenDJ Pre-Auth RCE via Java Deserialization in JMX RMI",
 "vendor": "OpenIdentityPlatform"
+},
+"CVE-2026-53552": {
+"assigner": "GitHub_M",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "goploy",
+"published": "2026-08-31",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Goploy: Cross-namespace IDOR and RCE via body-supplied row id in project and project_file handlers",
+"vendor": "zhenorzz"
+},
+"CVE-2026-58072": {
+"assigner": "hackerone",
+"cvss": 9.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Service Provider Console",
+"published": "2026-08-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+"vendor": "Veeam"
+},
+"CVE-2026-58073": {
+"assigner": "hackerone",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Service Provider Console",
+"published": "2026-08-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+"vendor": "Veeam"
 },
 "CVE-2026-58250": {
 "assigner": "GitHub_M",
@@ -10845,6 +11321,21 @@
 "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key",
 "vendor": "rejetto"
 },
+"CVE-2026-61534": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "yayson",
+"published": "2026-09-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Yayson: Prototype pollution in the Store/LegacyStore deserialization",
+"vendor": "confetti"
+},
 "CVE-2026-61832": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -10860,6 +11351,51 @@
 "title": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
 "vendor": "nukeviet"
 },
+"CVE-2026-63192": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "bahmni-core",
+"published": "2026-11-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Bahmni-Core: Exfiltration of patient data stored in Bahmni through SQL injection through boolean blind and error based exfil",
+"vendor": "Bahmni"
+},
+"CVE-2026-63194": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "bahmni-core",
+"published": "2026-11-11",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Bahmni-Core: Path traversal may lead to arbitrary file write in the admin CSV import",
+"vendor": "Bahmni"
+},
+"CVE-2026-67429": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "flyto-core",
+"published": "2026-07-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)",
+"vendor": "flytohub"
+},
 "CVE-2026-69210": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -10874,6 +11410,21 @@
 "state": "PUBLISHED",
 "title": "Http4s: WebSocket decoder accepts negative length, causing infinite decode loop",
 "vendor": "http4s"
+},
+"CVE-2026-72920": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "seaweedfs",
+"published": "2026-08-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SeaweedFS: Unauthenticated filer IAM gRPC service grants S3 administrative control",
+"vendor": "seaweedfs"
 },
 "CVE-2026-76466": {
 "assigner": "cisco",
@@ -10904,6 +11455,36 @@
 "state": "PUBLISHED",
 "title": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability",
 "vendor": "Cisco"
+},
+"CVE-2026-78676": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "GitPython",
+"published": "2026-08-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GitPython before 3.1.59 Remote Code Execution via Config Injection",
+"vendor": "gitpython-developers"
+},
+"CVE-2026-85400": {
+"assigner": "TYPO3",
+"cvss": 7.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "TYPO3 CMS",
+"published": "2026-09-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "TYPO3 CMS - Missing Authorization in lowlevel commands",
+"vendor": "TYPO3"
 },
 "CVE-2026-94561": {
 "assigner": "GitHub_M",

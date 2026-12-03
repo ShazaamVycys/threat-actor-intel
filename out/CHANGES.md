@@ -1,4 +1,4 @@
-# What changed — build 2026-12-03 00:50 UTC
+# What changed — build 2026-12-03 06:52 UTC
 
 | Item | Added | Removed | Total |
 |---|---|---|---|
@@ -10,10 +10,5 @@
 | Recent-activity entries | 0 | 0 | 227 |
 | Malware hashes | 0 | 0 | 1677 |
 | Actor IOCs (vendor reports) | 0 | 0 | 10653 |
-| Incidents | 3 | 0 | 67 |
+| Incidents | 0 | 0 | 68 |
 | Incident IOCs | 0 | 0 | 2777 |
-
-## New incidents
-- **Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)** (`accenture-inc-2026`)
-- **Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million** (`foxconn-whitearmor-2026`)
-- **Autonomous AI attacker using the Cairn harness targets Perplexity's Amazon Bedrock account (and at least two other companies)** (`perplexity-cairn-2026`)

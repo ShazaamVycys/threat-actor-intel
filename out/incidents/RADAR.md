@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-03T00:50Z
+# Incident radar — 2026-12-03T06:52Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -67,6 +67,7 @@
 - `uk-dwp-2026` UK Department for Work and Pensions cyberattack taking pension and benefits services offline
 - `usaf-cloud-one-2026` Breach of the US Air Force Cloud One enterprise cloud platform
 - `usda-2026` US Department of Agriculture security incident forcing multi-day system outages
+- `veeam-vspc-cve-2026-58072` Veeam Service Provider Console critical flaws (CVE-2026-58072, CVE-2026-58073) exploited in the wild
 - `weavelotus-redops-2026` WeaveLotus "RedOps" espionage campaign breaching Thai and Philippine military, legislative and government networks
 - `wolters-kluwer-2026` Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)
 - `wp-rocket-cve-2026-125812` Mass exploitation of critical WP Rocket WordPress plugin RCE (CVE-2026-125812)

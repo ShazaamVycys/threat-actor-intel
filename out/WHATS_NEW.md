@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-11-27 to 2026-12-03)
 
-Built 2026-12-03 00:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
+Built 2026-12-03 06:52 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 13 / 0 |
-| Incidents — new / updated | 32 / 3 |
+| Incidents — new / updated | 33 / 3 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 122 |
@@ -13,7 +13,7 @@ Built 2026-12-03 00:50 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 4 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **28** |
-| Other critical CVEs with new PoCs/exploits | 134 |
+| Other critical CVEs with new PoCs/exploits | 143 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -67,6 +67,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-03` **Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)** (`accenture-inc-2026`) — CRIMINAL, INC Ransom; extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
 - `2026-12-03` **Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million** (`foxconn-whitearmor-2026`) — CRIMINAL, Whitearmor; extortion, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
 - `2026-12-03` **Autonomous AI attacker using the Cairn harness targets Perplexity's Amazon Bedrock account (and at least two other companies)** (`perplexity-cairn-2026`) — UNATTRIBUTED; tool-abuse, contained; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [techcrunch.com](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+- `2026-12-03` **Veeam Service Provider Console critical flaws (CVE-2026-58072, CVE-2026-58073) exploited in the wild** (`veeam-vspc-cve-2026-58072`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [cyber.gc.ca](https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777)
 - `2026-12-02` **Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)** (`greece-ministries-2026`) — STATE, Vapor Panda; espionage, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [en.protothema.gr](https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/)
 - `2026-12-02` **Osaic Wealth breach exposing data of 3.3 million individuals** (`osaic-wealth-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [securityweek.com](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/)
 - `2026-12-02` **easyDNS registrar breach exposing customer data and stored AWS API keys** (`easydns-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-26, updated 2026-12-01 — [securityweek.com](https://www.securityweek.com/easydns-data-breach-impacts-customer-information/)
@@ -127,6 +128,15 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-03` **[CVE-2026-78676](https://www.cve.org/CVERecord?id=CVE-2026-78676)** gitpython-developers GitPython — GitPython before 3.1.59 Remote Code Execution via Config Injection · CVSS 9.8 · EPSS 0.0056 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-78676)
+- `2026-12-03` **[CVE-2026-72920](https://www.cve.org/CVERecord?id=CVE-2026-72920)** seaweedfs seaweedfs — SeaweedFS: Unauthenticated filer IAM gRPC service grants S3 administrative … · CVSS 9.8 · EPSS 0.0041 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-72920)
+- `2026-12-03` **[CVE-2026-67429](https://www.cve.org/CVERecord?id=CVE-2026-67429)** flytohub flyto-core — Flyto2 Core: Arbitrary file write via image.download (and other file-writing … · CVSS 10.0 · EPSS 0.0057 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-67429)
+- `2026-12-03` **[CVE-2026-61534](https://www.cve.org/CVERecord?id=CVE-2026-61534)** confetti yayson — Yayson: Prototype pollution in the Store/LegacyStore deserialization · CVSS 9.1 · EPSS 0.0058 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-61534)
+- `2026-12-03` **[CVE-2026-53552](https://www.cve.org/CVERecord?id=CVE-2026-53552)** zhenorzz goploy — Goploy: Cross-namespace IDOR and RCE via body-supplied row id in project and … · CVSS 9.6 · EPSS 0.0020 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-53552)
+- `2026-12-03` **[CVE-2026-46364](https://www.cve.org/CVERecord?id=CVE-2026-46364)** thorsten phpmyfaq — phpMyFAQ - SQL Injection via User-Agent Header in BuiltinCaptcha · CVSS 9.8 · EPSS 0.0171 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-46364)
+- `2026-12-03` **[CVE-2026-45083](https://www.cve.org/CVERecord?id=CVE-2026-45083)** intranda goobi-viewer-core — Goobi viewer: Unauthenticated Solr Streaming Expression Proxy · CVSS 9.8 · EPSS 0.0041 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-45083)
+- `2026-12-03` **[CVE-2026-110644](https://www.cve.org/CVERecord?id=CVE-2026-110644)** ChetanXpro nodejs-whisper — nodejs-whisper through 0.3.1 OS Command Injection via convertToWavType · CVSS 9.8 · EPSS 0.0269 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-110644)
+- `2026-12-03` **[CVE-2025-53837](https://www.cve.org/CVERecord?id=CVE-2025-53837)** xwiki xwiki-rendering — org.xwiki.rendering:xwiki-rendering-xml has an Eval Injection issue · CVSS 9.9 · EPSS 0.0064 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2025-53837)
 - `2026-12-02` **[CVE-2026-46495](https://www.cve.org/CVERecord?id=CVE-2026-46495)** OpenIdentityPlatform OpenDJ — OpenDJ Pre-Auth RCE via Java Deserialization in JMX RMI · CVSS 9.2 · EPSS 0.0073 — [GitHub](https://github.com/CXu0630/CVE-2026-46495_OpenDJ_RCE_Proof-of-Concept)
 - `2026-12-02` **[CVE-2026-33439](https://www.cve.org/CVERecord?id=CVE-2026-33439)** OpenIdentityPlatform OpenAM — Pre-Authentication Remote Code Execution via `jato.clientSession` … · CVSS 9.3 · EPSS 0.0953 — [GitHub](https://github.com/RockKingdom/CVE-2026-33439-Python-PoC)
 - `2026-12-02` **[CVE-2026-30956](https://www.cve.org/CVERecord?id=CVE-2026-30956)** OneUptime oneuptime — OneUptime has authorization bypass via client‑controlled is-multi-tenant-query … · CVSS 10.0 · EPSS 0.0054 — [GitHub](https://github.com/Zwique/CVE-2026-30956)
@@ -178,16 +188,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-133493](https://www.cve.org/CVERecord?id=CVE-2026-133493)** D-Link DIR-600L — D-Link DIR-600L GENA gena.cgi genacgi_main os command injection · CVSS 10.0 · EPSS 0.0367 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-133493)
 - `2026-12-02` **[CVE-2026-133336](https://www.cve.org/CVERecord?id=CVE-2026-133336)** chronoengine.com ChronoForms extension for Joomla — Joomla Extension - chronoengine.com - Unauthenticated arbitrary file upload in … · CVSS 9.5 · EPSS 0.0076 — [GitHub](https://github.com/googlesky/CVE-2026-133336) · [GitHub](https://github.com/Rayaauy/CVE-2026-133336)
 - `2026-12-02` **[CVE-2026-133325](https://www.cve.org/CVERecord?id=CVE-2026-133325)** Apache Software Foundation Apache Tomcat — Apache Tomcat: Cluster TLS-PSK configured to use TLS 1.3 does not validate peer · CVSS 9.8 · EPSS 0.0058 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-133325)
-- `2026-12-02` **[CVE-2026-133250](https://www.cve.org/CVERecord?id=CVE-2026-133250)** fastify/middie fastify/middie — fastify/middie vulnerable to path-scoped middleware bypass via request path … · CVSS 9.1 · EPSS 0.0074 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-133250)
-- `2026-12-02` **[CVE-2026-133185](https://www.cve.org/CVERecord?id=CVE-2026-133185)** elazarl goproxy — Elazarl goproxy before 1.9.4 Predictable MITM Leaf Certificate Private Keys · CVSS 9.1 · EPSS 0.0030 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-133185)
-- `2026-12-02` **[CVE-2026-132660](https://www.cve.org/CVERecord?id=CVE-2026-132660)** EnterpriseDB Postgres Enterprise Manager — In Postgres Enterprise Manager (PEM), several SECURITY DEFINER functions in the … · CVSS 9.4 · EPSS 0.0063 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-132660)
-- `2026-12-02` **[CVE-2026-132659](https://www.cve.org/CVERecord?id=CVE-2026-132659)** EnterpriseDB Postgres Enterprise Manager — In Postgres Enterprise Manager (PEM), the row-level security policies on … · CVSS 9.4 · EPSS 0.0044 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-132659)
-- `2026-12-02` **[CVE-2026-132658](https://www.cve.org/CVERecord?id=CVE-2026-132658)** EnterpriseDB Postgres Enterprise Manager — In Postgres Enterprise Manager (PEM), the pem_agent role, which every PEM agent … · CVSS 9.4 · EPSS 0.0051 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-132658)
-- `2026-12-02` **[CVE-2026-132079](https://www.cve.org/CVERecord?id=CVE-2026-132079)** Apache Software Foundation Apache Iggy Go SDK — Apache Iggy Go SDK: Go TCP client creates personal access tokens that outlive … · CVSS 9.8 · EPSS 0.0055 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-132079)
-- `2026-12-02` **[CVE-2026-130778](https://www.cve.org/CVERecord?id=CVE-2026-130778)** lxc incus — Incus before 7.6.0 Authentication Bypass via Unverified Client Certificate … · CVSS 10.0 · EPSS 0.0038 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-130778)
-- `2026-12-02` **[CVE-2026-130648](https://www.cve.org/CVERecord?id=CVE-2026-130648)** WWBN AVideo — WWBN AVideo from 6.5 Stored XSS via Embed Video videoLink iframe src · CVSS 9.3 · EPSS 0.0037 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-130648)
-- `2026-12-02` **[CVE-2026-129991](https://www.cve.org/CVERecord?id=CVE-2026-129991)** Dokploy dokploy — Dokploy: Authenticated Command Injection via unescaped backup.prefix in … · CVSS 9.9 · EPSS 0.0052 — [GitHub](https://github.com/cveForge/CVE-2026-129991) · [GitHub](https://github.com/The-G0lden/CVE-2026-129991-dokploy)
-- …and 74 more (see `vulns/vulnerabilities.xlsx`)
+- …and 83 more (see `vulns/vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._
