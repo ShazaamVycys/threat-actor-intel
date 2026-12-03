@@ -10,6 +10,10 @@ sync_full(){ # full shallow clone or update
   echo "   $(basename "$dir") @ $(git -C "$dir" rev-parse --short HEAD) ($(git -C "$dir" log -1 --format=%cs))"
 }
 sync_full https://github.com/eset/malware-ioc.git "$D/ext/eset"
+# full ESET history (text only, a few MB): dates each IOC by the commit that first published it (STIX retention window)
+H="$D/ext/eset_hist.git"
+if [ -d "$H" ]; then git -C "$H" fetch -q origin '+refs/heads/*:refs/heads/*'
+else git clone -q --bare https://github.com/eset/malware-ioc.git "$H"; fi || echo "   WARNING: could not refresh eset history; using last good copy"
 sync_full https://github.com/Cisco-Talos/IOCs.git "$D/ext/talos"
 sync_full https://github.com/volexity/threat-intel.git "$D/ext/volexity"
 sync_full https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel.git "$D/ext/unit42"

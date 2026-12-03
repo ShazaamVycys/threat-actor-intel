@@ -101,23 +101,32 @@ Outputs: `out/vulns/VULN_RADAR.md` (this run), `out/vulns/vulnerabilities.xlsx` 
 **PoC repositories are unvetted and often fake or malicious — treat them as a signal, never run them.**
 
 ## STIX 2.1 export (Splunk Enterprise Security)
-`scripts/stix_export.py` runs in every `./run_all.sh` and writes STIX 2.1 bundles to `out/stix/` (all of them zipped in
-`out/stix_iocs.zip`):
-- `state_actor_iocs.partNN.stix.json`: every actor IOC (split into self-contained files of 5 MB or less; `STIX_PART_MB=10 ./run_all.sh` changes the limit)
-- `state_malware_hashes.stix.json`: hashes of named custom malware (one indicator per file, SHA-256 OR SHA-1 OR MD5)
-- `incident_iocs.stix.json`: major-incident IOCs, grouped by incident in STIX `report` objects
+`scripts/stix_export.py` runs in every `./run_all.sh` and writes two sets of STIX 2.1 bundles. Each set has
+`state_actor_iocs`, `state_malware_hashes` and `incident_iocs`:
+- **`out/stix/current/` → `out/stix_iocs.zip`: upload this daily.** It holds only IOCs whose source was published within the
+  retention window: **network indicators (IPs, domains, URLs, emails) 30 days, file hashes and names 90 days**. Change the windows
+  with `STIX_DAYS_NETWORK=… STIX_DAYS_FILE=… ./run_all.sh`. An IOC drops out of this set the day its window ends.
+- `out/stix/all/` → `out/stix_iocs_all.zip`: the full archive of every IOC ever collected. Large bundles are split into
+  self-contained parts of 5 MB or less (`STIX_PART_MB`).
+
+**Source date** (what the window counts from): the vendor report's publication date (Talos, Volexity, Unit 42). ESET IOC files
+carry no dates, so for ESET it is the date the value **first appeared** in the ESET `malware-ioc` git history. Old IOCs in a folder
+that ESET updates keep their original date. The history is kept in `data/ext/eset_hist.git` and the result is cached in
+`data/work/eset_ioc_dates.json`. Incident IOCs, and anything else without a date, use **First Added**. Every indicator gets
+`valid_from` = source date and `valid_until` = source date + window.
 
 Each IOC is an `indicator` with a STIX pattern on the **refanged** value. It is linked by `indicates` relationships to its
 `threat-actor` (sponsor country in the description and in a `sponsor:` label) and its `malware` family, and it points to the
 vendor report in `external_references`. Labels: `state-sponsored`, `vendor:<name>`, `state-link:<High|Medium>`, `incident:<id>`.
 Confidence is 80 for values copied exactly from vendor IOC files and 30 for hand-transcribed incident IOCs, which are also
-labelled `transcribed-verify-before-blocking`. IDs are deterministic (UUIDv5) and dates come from **First Added**, so uploading
-again updates indicators instead of duplicating them. Left out: http-header, docker-image, app-id and "other" incident values,
-which have no standard STIX observable.
+labelled `transcribed-verify-before-blocking`. IDs are deterministic (UUIDv5), so uploading again updates indicators instead of
+duplicating them. Left out: http-header, docker-image, app-id and "other" incident values, which have no standard STIX observable.
 
 **Loading into Splunk ES:** go to Configure > Threat Intelligence > Threat Intelligence Management (ES 8) or Threat
-Intelligence Uploads (ES 7). Upload each `.stix.json` file, or set a threat-intelligence source to read them. Indicators land
-in the ES threat-intel collections (ip_intel, file_intel, http_intel, email_intel) that threat-match searches use.
+Intelligence Uploads (ES 7). Upload the three files in `stix_iocs.zip` every day, or point a threat-intelligence source at them.
+Uploading a smaller file does not by itself delete indicators Splunk already holds. To make Splunk drop expired IOCs, set the
+source's retention (maximum age) to a few days so that anything not re-sent in recent uploads ages out. Check how your ES version
+treats STIX `valid_until`.
 
 ## Licences
 Sigma rules and signature-base are under the Detection Rule License 1.1 — keep author
