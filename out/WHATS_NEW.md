@@ -1,16 +1,16 @@
 # What's new — last 7 days (2026-11-27 to 2026-12-03)
 
-Built 2026-12-03 17:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-03 18:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 16 / 0 |
-| Incidents — new / updated | 34 / 3 |
+| Incidents — new / updated | 36 / 3 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 117 |
 | CISA KEV additions | 5 |
-| New vendor IOC reports (radar) | 4 |
+| New vendor IOC reports (radar) | 5 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **28** |
 | Other critical CVEs with new PoCs/exploits | 151 |
@@ -67,8 +67,10 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-03` **BRED Banque Populaire cyberattack exposing customer identity data and IBANs; online banking suspended** (`bred-banque-populaire-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-03 — [therecord.media](https://therecord.media/france-cyberattack-bred-breach)
 - `2026-12-03` **Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)** (`accenture-inc-2026`) — CRIMINAL, INC Ransom; extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
 - `2026-12-03` **Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million** (`foxconn-whitearmor-2026`) — CRIMINAL, Whitearmor; extortion, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
+- `2026-12-03` **INIT ticketing-platform cyberattack disrupting German public-transport apps (Deutschlandticket, Berlin VBB and others)** (`init-ticketing-platform-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-01, updated 2026-12-02 — [therecord.media](https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted)
 - `2026-12-03` **Autonomous AI attacker using the Cairn harness targets Perplexity's Amazon Bedrock account (and at least two other companies)** (`perplexity-cairn-2026`) — UNATTRIBUTED; tool-abuse, contained; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [techcrunch.com](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
 - `2026-12-03` **Veeam Service Provider Console critical flaws (CVE-2026-58072, CVE-2026-58073) exploited in the wild** (`veeam-vspc-cve-2026-58072`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [cyber.gc.ca](https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777)
 - `2026-12-03` **Fireworks AI breach and downstream compromise of Cursor, Uber and Notion** (`fireworks-ai-supply-chain-2026`) — CRIMINAL, unnamed financially motivated group (Fireworks (via Security Affairs): 'a financially motivated cybercriminal group' seeking to sell stolen AI access tokens; no group named and no public claim); supply-chain, contained; no IOCs yet; reported 2026-11-09, updated 2026-11-17 — [thehackernews.com](https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html)
@@ -126,6 +128,7 @@ _No new malware hashes._
 
 ## New vendor IOC reports (radar)
 - `2026-12-03` Unit 42 — 2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt
+- `2026-12-03` Cisco Talos — 2026/12/uat-10147
 - `2026-12-02` Unit 42 — 2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt
 - `2026-12-01` Unit 42 — 2026-11-29-Trojanized-applications-in-app-store.txt
 - `2026-12-01` ESET — tzrat

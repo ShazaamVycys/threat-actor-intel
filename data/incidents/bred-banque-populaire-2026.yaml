@@ -1,0 +1,32 @@
+id: bred-banque-populaire-2026
+name: BRED Banque Populaire cyberattack exposing customer identity data and IBANs; online banking suspended
+category: breach
+status: ongoing
+activity: 2026-12-01 to 2026-12-02
+disclosed: 2026-12-02
+updated: 2026-12-03   # The Record 2026-12-03 read 2026-12-03
+victims: >
+  BRED Banque Populaire (French cooperative bank, Groupe BPCE). Personal identification information and IBANs of some customers
+  compromised; the bank says fewer than 3% of its 1.7 million customers were affected (no exact number). Online banking site and
+  app shut down and some transactions restricted; card payments, contactless, Apple Pay and Google Pay unaffected.
+sectors: [Financial Services]
+countries: [France]
+watch: true
+keywords: [BRED, Banque Populaire, BPCE]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (3 Dec 2026): BRED "temporarily suspended online banking services and restricted financial transactions" after a
+  cyberattack; on Wednesday 2 Dec the bank confirmed hackers had breached its systems a day earlier, compromising personal
+  identification information and IBANs of some customers (fewer than 3% of 1.7 million customers). No fraud or financial losses
+  found so far. Customers began reporting access problems on Tuesday 1 Dec. The bank did not disclose how access was gained or who
+  was behind it, citing an ongoing investigation; it notified France's data protection authority and filed a criminal complaint.
+  The Record: "There is no publicly established connection" with the November incidents at Crédit Mutuel Arkéa and Banque Delubac.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/france-cyberattack-bred-breach", reporter: The Record, date: 2026-12-03}
+  - {url: "https://www.bred.fr/securite/questions-reponses", reporter: BRED (customer FAQ; linked by The Record, not read)}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or technical details published. BRED's own FAQ and Le Parisien's 2 Dec report were not readable from this run; facts are from The Record."

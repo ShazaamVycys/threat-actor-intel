@@ -1812,7 +1812,7 @@
 "CVE-2026-96951": "2026-10-13",
 "CVE-2026-97229": "2026-10-29"
 },
-"last_run": "2026-12-03T17:49Z",
+"last_run": "2026-12-03T18:50Z",
 "vendor_reports": {
 "Cisco Talos|2022/04/hasker-zingostealer": "2026-11-20",
 "Cisco Talos|2022/04/haskers-gang-zingostealer": "2026-11-20",
@@ -1974,6 +1974,7 @@
 "Cisco Talos|2026/10/uat-6275-silent-lynx": "2026-11-20",
 "Cisco Talos|2026/11/artex-and-beyond": "2026-11-20",
 "Cisco Talos|2026/11/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing": "2026-11-20",
+"Cisco Talos|2026/12/uat-10147": "2026-12-03",
 "ESET|GhostRedirector": "2026-11-20",
 "ESET|PlushDaemon": "2026-11-20",
 "ESET|UAC-0099": "2026-11-20",

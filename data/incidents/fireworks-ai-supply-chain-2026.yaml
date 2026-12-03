@@ -4,14 +4,15 @@ category: supply-chain
 status: contained
 activity: 2026-10 (Uber data accessed 2026-10-07; trojanized Claude Code build in Cursor's marketplace cache 2026-10-29)
 disclosed: 2026-11-09
-updated: 2026-11-17   # THN 11-15 and Security Affairs 11-17 read 2026-12-03; Fireworks and Cursor bulletins could not be fetched
+updated: 2026-11-17   # THN 11-15 and Security Affairs 11-17 read 2026-12-03; BleepingComputer/eSecurityPlanet 11-11 (Notion) and Bloomberg Government 11-09 read 2026-12-03 18:5x; Fireworks and Cursor bulletins could not be fetched
 victims: >
   Fireworks AI (AI inference provider): customer account and billing details, secrets, datasets and unfinished AI models of
   "a small number of customers". Downstream: Uber (149,346 individuals per an Oregon filing; names, home addresses, dates of
   birth, driver's license numbers and images of driver's licenses and other government IDs); Cursor (data in a read-only bucket
   shared with Fireworks: coding-agent traces from non-Privacy-Mode sessions, archived non-production repos, limited support data,
-  some credentials; up to 5,000 users potentially received a malicious Claude Code extension build); Notion (confirmed data taken,
-  details not reported).
+  some credentials; up to 5,000 users potentially received a malicious Claude Code extension build); Notion (Notion AI chat
+  transcripts from its Insights feature; Notion says under 1% of users (BleepingComputer) / workspaces (eSecurityPlanet) affected,
+  most transcripts not attributable to an author or workspace); Render (per its CEO, via eSecurityPlanet).
 sectors: [Technology, AI, Transportation]
 countries: [United States]
 watch: true
@@ -28,13 +29,24 @@ summary: >
   not fire. Cursor (via The Hacker News) said an attacker obtained an access key Cursor had issued to Fireworks, copied a
   read-only bucket and used exposed SaaS credentials to place trojanized Claude Code extension builds 2.1.312 and 2.1.313 in
   Cursor's VS Code marketplace cache for about 11 hours on 29 October (THN: the payload attempted to install a persistent SSH
-  backdoor); no further malicious activity after 1 November. Notion also confirmed data was taken.
+  backdoor); no further malicious activity after 1 November. Two Fireworks incidents (BleepingComputer, eSecurityPlanet, Bloomberg
+  Government): the first, detected 6 Oct and disclosed 9 Oct, exposed secrets (API keys, access tokens) in environment variables of
+  evaluation jobs for a limited number of accounts; in the second, attackers reached Fireworks' development/R&D environment via a
+  third-party cloud provider's security incident on 23 Oct (eSecurityPlanet: access on 24 Oct), exposing resource metadata, billing
+  and shipping addresses, invoices, payment histories, account balances and credit usage, and for some customers incomplete model
+  weights and datasets (Fireworks says it stores no card numbers). Notion was alerted on 2 Nov, cut traffic to Fireworks, had its
+  data deleted and disabled the Insights feature; it says Fireworks had committed to zero data retention for Notion data. The
+  evidence does not establish that the same actors were behind both October incidents (eSecurityPlanet).
 cves: []
 techniques: []
 sources:
   - {url: "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html", reporter: The Hacker News (quoting Cursor), date: 2026-11-15}
   - {url: "https://securityaffairs.com/203339/data-breach/fireworks-ai-breach-exposes-uber-data-and-highlights-supply-chain-risks.html", reporter: Security Affairs (Fireworks update, Uber filings), date: 2026-11-17}
   - {url: "https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/", reporter: SecurityWeek, date: 2026-11-16}
+  - {url: "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/", reporter: BleepingComputer (quoting Notion), date: 2026-11-11}
+  - {url: "https://www.esecurityplanet.com/threats/news-fireworks-ai-second-breach-notion-chat-transcripts/", reporter: eSecurityPlanet, date: 2026-11-11}
+  - {url: "https://news.bgov.com/artificial-intelligence/nvidia-backed-fireworks-ai-discloses-its-second-hack-in-weeks", reporter: Bloomberg Government (paywalled), date: 2026-11-09}
+  - {url: "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor-nov9", reporter: "Notion (not read)"}
   - {url: "https://cursor.com/blog/security-incident-update", reporter: "Cursor (not read)"}
   - {url: "https://fireworks.ai/security/bulletins/october-2026-security-incident-update", reporter: "Fireworks AI (not read)"}
 ioc_feeds: []

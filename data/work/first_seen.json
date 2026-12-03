@@ -1231,6 +1231,12 @@
 "hash": "7069084fd137062f",
 "updated": "2026-11-27"
 },
+"bred-banque-populaire-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "00ffa369e0a33c80",
+"updated": "2026-12-03"
+},
 "canada-government-ai-intrusion-2026": {
 "changed": "2026-12-02",
 "first": "2026-12-01",
@@ -1336,7 +1342,7 @@
 "fireworks-ai-supply-chain-2026": {
 "changed": "2026-12-03",
 "first": "2026-12-03",
-"hash": "faaf236eff881383",
+"hash": "a0a48408af53f1e5",
 "updated": "2026-11-17"
 },
 "flight-centre-2026": {
@@ -1386,6 +1392,12 @@
 "first": "2026-11-24",
 "hash": "be5cd99eac1beece",
 "updated": "2026-11-17"
+},
+"init-ticketing-platform-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "9d474a0eeb9739c8",
+"updated": "2026-12-02"
 },
 "jagex-2026": {
 "changed": "2026-11-30",
