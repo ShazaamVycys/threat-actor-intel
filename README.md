@@ -100,6 +100,25 @@ Outputs: `out/vulns/VULN_RADAR.md` (this run), `out/vulns/vulnerabilities.xlsx` 
 `data/vulns/poc_events.csv` (First Added); state `data/vulns/vuln_state.json`; CVE fact cache `data/vulns/cve_cache.json`.
 **PoC repositories are unvetted and often fake or malicious — treat them as a signal, never run them.**
 
+## STIX 2.1 export (Splunk Enterprise Security)
+`scripts/stix_export.py` runs in every `./run_all.sh` and writes STIX 2.1 bundles to `out/stix/` (all of them zipped in
+`out/stix_iocs.zip`):
+- `state_actor_iocs.partNN.stix.json`: every actor IOC (split into self-contained files of 5 MB or less; `STIX_PART_MB=10 ./run_all.sh` changes the limit)
+- `state_malware_hashes.stix.json`: hashes of named custom malware (one indicator per file, SHA-256 OR SHA-1 OR MD5)
+- `incident_iocs.stix.json`: major-incident IOCs, grouped by incident in STIX `report` objects
+
+Each IOC is an `indicator` with a STIX pattern on the **refanged** value. It is linked by `indicates` relationships to its
+`threat-actor` (sponsor country in the description and in a `sponsor:` label) and its `malware` family, and it points to the
+vendor report in `external_references`. Labels: `state-sponsored`, `vendor:<name>`, `state-link:<High|Medium>`, `incident:<id>`.
+Confidence is 80 for values copied exactly from vendor IOC files and 30 for hand-transcribed incident IOCs, which are also
+labelled `transcribed-verify-before-blocking`. IDs are deterministic (UUIDv5) and dates come from **First Added**, so uploading
+again updates indicators instead of duplicating them. Left out: http-header, docker-image, app-id and "other" incident values,
+which have no standard STIX observable.
+
+**Loading into Splunk ES:** go to Configure > Threat Intelligence > Threat Intelligence Management (ES 8) or Threat
+Intelligence Uploads (ES 7). Upload each `.stix.json` file, or set a threat-intelligence source to read them. Indicators land
+in the ES threat-intel collections (ip_intel, file_intel, http_intel, email_intel) that threat-match searches use.
+
 ## Licences
 Sigma rules and signature-base are under the Detection Rule License 1.1 — keep author
 attribution when sharing. MITRE ATT&CK © The MITRE Corporation (royalty-free licence).
