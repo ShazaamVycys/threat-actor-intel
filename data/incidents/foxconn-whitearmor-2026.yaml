@@ -1,0 +1,33 @@
+id: foxconn-whitearmor-2026
+name: Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million
+category: extortion
+status: ongoing
+activity: 2026-11
+disclosed: 2026-11-30
+updated: 2026-12-02   # The Record 2026-12-02 read 2026-12-03; BleepingComputer 12-02 not read (fetch failed); leak-site claim not read
+victims: Foxconn (Hon Hai Precision Industry, Taiwan; Apple/Nvidia supplier); WhiteArmor claims 12 GB of data on employees, suppliers and factories
+sectors: [Manufacturing, Electronics]
+countries: [Taiwan, Global]
+watch: true
+keywords: [Foxconn, Hon Hai, WhiteArmor]
+attribution: CRIMINAL
+actors:
+  - name: WhiteArmor
+    attribution: "The Record: extortion gang that emerged in November 2026; listed Foxconn on its leak site (claim not independently verified)"
+summary: >
+  The Record (2 Dec 2026): the WhiteArmor gang, which emerged in November 2026, listed Foxconn on its leak site on 30 Nov,
+  claiming 12 GB of data on employees, suppliers, factories and more and demanding $15 million. Foxconn said it is aware of
+  "recent dark web claims of stolen data", that its IT teams "have secured the compromised servers and patched the relevant
+  security vulnerabilities", and that "no instances of malicious encryption of host systems have been detected"; operations
+  remain normal with no material impact. The vulnerabilities and affected units were not named. Separate from Foxconn's
+  May 2026 ransomware attack on its North American factories.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/accenture-foxconn-ransomware-cyber", reporter: The Record, date: 2026-12-02}
+  - {url: "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/", reporter: BleepingComputer, date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. BleepingComputer article not read (fetch failed). The patched vulnerabilities are not identified; add CVEs
+  if Foxconn or reporters name them.

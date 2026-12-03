@@ -1168,6 +1168,12 @@
 "hash": "7b9e8dcd785fa2e0",
 "updated": "2026-11-25"
 },
+"accenture-inc-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "54dcdb6a6eef08eb",
+"updated": "2026-12-02"
+},
 "ai-inference-providers-prompt-theft-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
@@ -1318,6 +1324,12 @@
 "hash": "dfd45ae6cfba04de",
 "updated": "2026-11-26"
 },
+"foxconn-whitearmor-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "8dbac02a8e4a1948",
+"updated": "2026-12-02"
+},
 "france-supermarket-refrigeration-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-21",
@@ -1431,6 +1443,12 @@
 "first": "2026-12-01",
 "hash": "242ba79c433f997d",
 "updated": "2026-11-30"
+},
+"perplexity-cairn-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "fc08cc3a0b63f1f8",
+"updated": "2026-12-02"
 },
 "plaid-karte-2026": {
 "changed": "2026-11-29",

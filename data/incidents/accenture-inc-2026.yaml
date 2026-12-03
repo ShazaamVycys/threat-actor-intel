@@ -1,0 +1,30 @@
+id: accenture-inc-2026
+name: Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)
+category: extortion
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-02
+updated: 2026-12-02   # The Record 2026-12-02 read 2026-12-03; leak-site claim (via H4ckmanac X post) not read
+victims: Accenture (global IT services and consulting); INC claims 35 GB of data about employees and network infrastructure
+sectors: [Technology, IT services]
+countries: [Global]
+watch: true
+keywords: [Accenture, INC Ransom, INC ransomware]
+attribution: CRIMINAL
+actors:
+  - name: INC Ransom
+    attribution: "The Record: claimed by the INC ransomware gang on its leak site (claim not independently verified)"
+summary: >
+  The Record (2 Dec 2026): the INC ransomware gang listed Accenture on its leak site on 2 Dec, claiming 35 GB of data about
+  employees and network infrastructure. Accenture confirmed it "is aware of claims made by the INC ransomware gang and are
+  investigating the incident", adding that "the matter is limited to a single environment and there is no evidence of widespread
+  impact to Accenture or client systems". The affected environment, intrusion dates and access vector were not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/accenture-foxconn-ransomware-cyber", reporter: The Record, date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Claim details (35 GB, data types) are the gang's claims as reported by The Record. Watch for an Accenture
+  disclosure, client notifications or vendor reporting on the intrusion vector.

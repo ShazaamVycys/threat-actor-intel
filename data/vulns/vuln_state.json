@@ -4496,7 +4496,7 @@
 "CVE-2026-97229",
 "CVE-2026-98432"
 ],
-"last_run": "2026-12-02T20:07Z",
+"last_run": "2026-12-03T00:50Z",
 "msf": [
 "auxiliary/admin/2wire/xslt_password_reset",
 "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
@@ -5286,6 +5286,7 @@
 "exploit/linux/http/cisco_rv32x_rce",
 "exploit/linux/http/cisco_rv340_lan",
 "exploit/linux/http/cisco_rv_series_authbypass_and_rce",
+"exploit/linux/http/cisco_sdwan_manager_auth_bypass_rce",
 "exploit/linux/http/cisco_ucs_cloupia_script_rce",
 "exploit/linux/http/cisco_ucs_rce",
 "exploit/linux/http/control_web_panel_api_cmd_exec",
@@ -13566,5 +13567,5 @@
 "1481231116": "2026-12-02",
 "1481236287": "2026-12-02"
 },
-"poc_watermark": "2026-12-02T20:07Z"
+"poc_watermark": "2026-12-03T00:50Z"
 }

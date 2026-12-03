@@ -1,0 +1,32 @@
+id: perplexity-cairn-2026
+name: Autonomous AI attacker using the Cairn harness targets Perplexity's Amazon Bedrock account (and at least two other companies)
+category: tool-abuse
+status: contained
+activity: 2026-11
+disclosed: 2026-12-02
+updated: 2026-12-02   # TechCrunch 2026-12-02 read 2026-12-03; Perplexity post-mortem not read (fetch not approved)
+victims: Perplexity (attack fended off); at least two other companies ("Company A" and "Company B") targeted in a similar way
+sectors: [Technology, Artificial intelligence]
+countries: [United States]
+watch: true
+keywords: [Cairn, Perplexity, Amazon Bedrock, ARTEX]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  TechCrunch (2 Dec 2026), citing Perplexity's post-mortem published the same day: for the first week of November 2026 an
+  autonomous attacker using Cairn, an open-source agentic harness "similar to the Artex harness", spent a few days quietly
+  gathering credentials and then flooded Perplexity servers with privilege-escalation attempts aimed at hijacking Perplexity's
+  Amazon Bedrock account. Perplexity says it fended off the attack and found one of the attacker's command-and-control servers
+  left publicly exposed. At least two other companies were targeted in a similar way, with the goal of compromising accounts
+  that can access frontier models. No actor named. Related: Cairn tooling was also seen in microsoft-agent-framework-pypi-2026;
+  see artex-2026 for agentic-framework abuse.
+cves: []
+techniques: []
+sources:
+  - {url: "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/", reporter: TechCrunch, date: 2026-12-02}
+  - {url: "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker", reporter: Perplexity, date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: >
+  Perplexity's post-mortem could not be read this run; it may contain IOCs (C2 server, request patterns) and the initial
+  credential source. Not captured yet.

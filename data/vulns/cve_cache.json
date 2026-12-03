@@ -10890,6 +10890,21 @@
 "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
 "vendor": "Cisco"
 },
+"CVE-2026-76504": {
+"assigner": "cisco",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Cisco Catalyst SD-WAN Manager",
+"published": "2026-09-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability",
+"vendor": "Cisco"
+},
 "CVE-2026-94561": {
 "assigner": "GitHub_M",
 "cvss": 7.2,

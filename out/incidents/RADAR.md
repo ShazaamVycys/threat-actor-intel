@@ -1,10 +1,11 @@
-# Incident radar — 2026-12-02T20:07Z
+# Incident radar — 2026-12-03T00:50Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
 ## Watched incidents
 
 - `1password-2026` 1Password internal systems breach via compromised employee GitHub account
+- `accenture-inc-2026` Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)
 - `ai-inference-providers-prompt-theft-2026` Months-long prompt theft at AI inference providers (OpenRouter removes three providers)
 - `artex-2026` ARTEX agentic AI penetration-testing framework abused in intrusions
 - `austria-foreign-ministry-2026` Austrian Foreign Ministry website breach exposing staff contact details
@@ -29,6 +30,7 @@
 - `fifa-2026` FIFA cyberattack stealing a limited set of personal and business information
 - `fincen-2026` US Treasury FinCEN intrusion forcing systems offline
 - `flight-centre-2026` Flight Centre third-party accommodation booking system breach exposing customer records and some passport details
+- `foxconn-whitearmor-2026` Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million
 - `france-supermarket-refrigeration-2026` Destructive attacks on French supermarket refrigeration controllers
 - `gl-inet-goodcloud-2026` GL.iNet GoodCloud remote-management compromise pushing malware to customer routers and KVMs
 - `greece-ministries-2026` Greek Foreign and Justice ministries breached (Greek authority says "a Chinese group"; reported as Vapor Panda using ARTEX)
@@ -48,6 +50,7 @@
 - `optimizely-2026` Optimizely supply-chain attack injecting malicious JavaScript into 178 organizations' websites
 - `osaic-wealth-2026` Osaic Wealth breach exposing data of 3.3 million individuals
 - `pcloud-pass-2026` pCloud Pass password manager breach exposing user emails and encrypted vault copies
+- `perplexity-cairn-2026` Autonomous AI attacker using the Cairn harness targets Perplexity's Amazon Bedrock account (and at least two other companies)
 - `plaid-karte-2026` PLAID KARTE customer-experience platform breach exposing client companies' data and integration secrets (New Balance Japan up to 3.74M records)
 - `polinrider-2026` PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)
 - `qubole-aws-2026` Qubole cross-account AWS access abused to breach customer cloud environments
