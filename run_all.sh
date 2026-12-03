@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Rebuilds every threat-actor file from the latest public sources.
+# Rebuilds everything from the latest public sources.
 # Usage: ./run_all.sh   (needs network access to GitHub raw, apt.etda.or.th)
+# Working files go to build/ (not tracked). Deliverables are published to out/ by scripts/publish.sh:
+#   WHATS_NEW.md, iocs.csv, iocs.stix.json, threat_actors.xlsx, incidents.xlsx, vulnerabilities.xlsx.
+# Small reference files that the incident watch needs between builds are saved in data/state/.
 set -euo pipefail
-P="$(cd "$(dirname "$0")" && pwd)"; SC="$P/scripts"; D="$P/data"; OUT="$P/out"
-FULL="$OUT/all_actors"; ST="$OUT/state_sponsored"; export CTI_STATE="$ST"
-mkdir -p "$D"/{dl,etda,mitre,work,ext} "$FULL" "$ST"
+P="$(cd "$(dirname "$0")" && pwd)"; SC="$P/scripts"; D="$P/data"; OUT="$P/out"; B="$P/build"
+FULL="$B/all_actors"; ST="$B/state_sponsored"; export CTI_STATE="$ST"
+mkdir -p "$D"/{dl,etda,mitre,work,ext,state} "$FULL" "$ST" "$B/incidents" "$B/vulns" "$OUT"
 log(){ echo "[$(date -u +%H:%M:%S)] $*"; }
 
-# keep the previous state-sponsored build for the change report
-rm -rf "$D/work/prev" "$D/work/prev_incidents"; [ -f "$ST/state_actors_summary.csv" ] && cp -r "$ST" "$D/work/prev"
-[ -d "$OUT/incidents" ] && cp -r "$OUT/incidents" "$D/work/prev_incidents"
 
 log "1/9 Downloading sources"
 fetch(){ # download to a temp file; keep the last good copy (committed in the repo) if the source is unreachable
@@ -59,23 +59,22 @@ python3 -I "$SC/hashes.py" "$D" "$ST"
 log "8c/9 State-sponsored actor IOCs (all IOC types from single-actor vendor reports)"
 python3 -I "$SC/state_iocs.py" "$D" "$ST"
 log "8d/9 Major incidents (data/incidents/*.yaml + vendor IOC files)"
-python3 -I "$SC/incidents.py" "$D" "$FULL" "$ST" "$OUT/incidents"
-log "9/9 Workbooks + zip"
+python3 -I "$SC/incidents.py" "$D" "$FULL" "$ST" "$B/incidents"
+log "9/9 Workbooks, IOC list, radars, publish"
 python3 -I "$SC/versions.py" "$D" | sed 's/^/   /'
-python3 -I "$SC/build_full_xlsx.py" "$FULL" "$FULL/threat_actor_intel.xlsx" | tail -1
 python3 -I "$SC/build_state_xlsx.py" "$FULL" "$ST/state_sponsored_threat_actor_intel.xlsx" | tail -1
-python3 -I "$SC/build_incidents_xlsx.py" "$OUT/incidents" "$D/work/versions.txt"
-(cd "$ST" && rm -f ../state_sponsored_threat_actors.zip && zip -qj ../state_sponsored_threat_actors.zip ./*)
-(cd "$OUT/incidents" && rm -f ../major_incidents.zip && zip -qj ../major_incidents.zip ./*)
+python3 -I "$SC/build_incidents_xlsx.py" "$B/incidents" "$D/work/versions.txt"
 log "Unified IOC list (all sources, deduplicated) -> out/iocs.csv + out/iocs.stix.json (current, for Splunk ES)"
 python3 -I "$SC/ioc_export.py" "$D" "$OUT" | sed 's/^/   /'
-python3 -I "$SC/changes.py" "$D/work/prev" "$ST" "$OUT/CHANGES.md" | sed 's/^/   /'
 log "Incident radar (new vendor IOC reports, new CISA KEV entries)"
-python3 -I "$SC/incident_radar.py" "$D" "$ST" "$OUT/incidents"
+python3 -I "$SC/incident_radar.py" "$D" "$ST" "$B/incidents"
 log "Vulnerability radar (new PoCs/exploits for critical or tracked CVEs; EPSS n-days not on KEV)"
-python3 -I "$SC/vuln_radar.py" "$D" "$ST" "$OUT"
-python3 -I "$SC/build_vulns_xlsx.py" "$OUT/vulns" | sed 's/^/   /'
-log "What's new (last ${WHATS_NEW_DAYS:-7} days) -> out/WHATS_NEW.md"
-python3 -I "$SC/whats_new.py" "$D" "$ST" "$OUT" | sed 's/^/   /'
-date -u +%Y-%m-%dT%H:%MZ > "$OUT/LAST_BUILD"
-log "Done. Outputs in $OUT"
+python3 -I "$SC/vuln_radar.py" "$D" "$ST" "$B"
+python3 -I "$SC/build_vulns_xlsx.py" "$B/vulns" | sed 's/^/   /'
+# reference files the incident watch (scripts/radar.sh) and scripts/rec2.py need between builds
+cp "$ST/state_actors_summary.csv" "$ST/state_actors_alias_index.csv" "$B/incidents/incidents.csv" "$D/state/"
+cp "$FULL/alias_index.csv" "$D/state/all_actors_alias_index.csv"
+date -u +%Y-%m-%dT%H:%MZ > "$D/state/LAST_BUILD"
+log "What's new (last ${WHATS_NEW_DAYS:-7} days) + publish -> out/"
+"$SC/publish.sh"
+log "Done. Deliverables in $OUT"

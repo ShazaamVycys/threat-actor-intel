@@ -1,4 +1,4 @@
-# Builds out/vulns/vulnerabilities.xlsx from the CSVs written by vuln_radar.py.
+# Builds build/vulns/vulnerabilities.xlsx (published as out/vulnerabilities.xlsx) from the CSVs written by vuln_radar.py.
 # Usage: build_vulns_xlsx.py <vulns out dir>
 import csv,sys,os
 from openpyxl import Workbook

@@ -1,4 +1,16 @@
 {
+"CVE-2000-1200": {
+"assigner": "mitre",
+"fetched": "2026-12-03",
+"found": true,
+"product": "n/a",
+"published": "2002-03-09",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQueryInformationPolicy policy function via a null session and using the SID to list the users.",
+"vendor": "n/a"
+},
 "CVE-2006-3464": {
 "assigner": "redhat",
 "fetched": "2026-12-02",
@@ -1524,6 +1536,21 @@
 "title": "The issue was addressed with improved checks. This issue is fixed in Safari 17.5, iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5. An attacker with \u2026",
 "vendor": "Apple"
 },
+"CVE-2024-28988": {
+"assigner": "SolarWinds",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Web Help Desk",
+"published": "2025-09-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SolarWinds Web Help Desk Java Deserialization Remote Code Execution Vulnerability",
+"vendor": "SolarWinds"
+},
 "CVE-2024-30088": {
 "assigner": "microsoft",
 "cvss": 7.0,
@@ -1869,6 +1896,36 @@
 "title": "Advanced Custom Fields: Extended 0.9.0.5 - 0.9.1.1 - Unauthenticated Remote Code Execution in prepare_form",
 "vendor": "hwk-fr"
 },
+"CVE-2025-13605": {
+"assigner": "CERT-PL",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "GW1101-1D(RS-485)-TB-P",
+"published": "2026-05-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Shell command injection in 3onedata GW1101-1D(RS-485)-TB-P modbus gateway",
+"vendor": "3onedata"
+},
+"CVE-2025-13773": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Print Invoice & Delivery Notes for WooCommerce",
+"published": "2025-12-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Print Invoice & Delivery Notes for WooCommerce <= 5.8.0 - Unauthenticated Remote Code Execution",
+"vendor": "tychesoftwares"
+},
 "CVE-2025-14174": {
 "assigner": "Chrome",
 "cvss": 8.8,
@@ -1883,6 +1940,66 @@
 "state": "PUBLISHED",
 "title": "Out of bounds memory access in ANGLE in Google Chrome on Mac prior to 143.0.7499.110 allowed a remote attacker to perform out of bounds memory access via a crafted HTML page. (Chromium security \u2026",
 "vendor": "Google"
+},
+"CVE-2025-15503": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Operation and Maintenance Management System",
+"published": "2026-01-10",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Sangfor Operation and Maintenance Management System common.jsp unrestricted upload",
+"vendor": "Sangfor"
+},
+"CVE-2025-1974": {
+"assigner": "kubernetes",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "ingress-nginx",
+"published": "2025-03-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "ingress-nginx admission controller RCE escalation",
+"vendor": "kubernetes"
+},
+"CVE-2025-22214": {
+"assigner": "mitre",
+"cvss": 4.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "n/a",
+"published": "2025-01-02",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Landray EIS 2001 through 2006 allows Message/fi_message_receiver.aspx?replyid= SQL injection.",
+"vendor": "n/a"
+},
+"CVE-2025-2294": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Kubio AI Page Builder",
+"published": "2025-03-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Kubio AI Page Builder <= 2.5.1 - Unauthenticated Local File Inclusion",
+"vendor": "extendthemes"
 },
 "CVE-2025-23061": {
 "assigner": "mitre",
@@ -2018,6 +2135,21 @@
 "state": "PUBLISHED",
 "title": "Internet Shortcut Files Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2025-38616": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Linux",
+"published": "2025-08-22",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "tls: handle data disappearing from under the TLS ULP",
+"vendor": "Linux"
 },
 "CVE-2025-41450": {
 "assigner": "Danfoss",
@@ -2762,7 +2894,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -2787,6 +2919,21 @@
 "state": "PUBLISHED",
 "title": "RCE via stale global state",
 "vendor": "PHP Group"
+},
+"CVE-2026-109652": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "erpnext",
+"published": "2026-10-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Frappe ERPNext before 15.119.1 Server-Side Template Injection via Message Fields",
+"vendor": "frappe"
 },
 "CVE-2026-109883": {
 "assigner": "Patchstack",
@@ -3507,6 +3654,21 @@
 "state": "PUBLISHED",
 "title": "Apache Tomcat: Jakarta Authentication secureResponse AuthException sends unprotected HTTP 200 response",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-116591": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "compress",
+"published": "2026-10-26",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "compress zstd: Panic on two-block frames",
+"vendor": "klauspost"
 },
 "CVE-2026-116606": {
 "assigner": "Mandiant",
@@ -5366,6 +5528,21 @@
 "state": "PUBLISHED",
 "title": "JeecgBoot flow-run Endpoint a.class RestTemplate.exchange server-side request forgery",
 "vendor": "n/a"
+},
+"CVE-2026-127148": {
+"assigner": "CERTVDE",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Control RTE (SL)",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Out-of-bounds Write in CODESYS Control",
+"vendor": "CODESYS"
 },
 "CVE-2026-127224": {
 "assigner": "VulnCheck",
@@ -8704,6 +8881,21 @@
 "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
 "vendor": "pion"
 },
+"CVE-2026-135390": {
+"assigner": "GitHub_M",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "dtls",
+"published": "2026-11-24",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+"vendor": "pion"
+},
 "CVE-2026-135392": {
 "assigner": "GitHub_M",
 "cvss": 8.7,
@@ -10155,6 +10347,19 @@
 "title": "GNU mtools through 4.0.50 Divide-by-Zero via Sectors-per-Cluster in calc_num_clus()",
 "vendor": "GNU"
 },
+"CVE-2026-137330": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "vBulletin",
+"published": "2026-12-02",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 Unauthenticated RCE via PHP Object Injection (vBulletin2Shell)",
+"vendor": "vBulletin"
+},
 "CVE-2026-137389": {
 "assigner": "twcert",
 "cvss": 8.8,
@@ -10793,6 +10998,21 @@
 "title": "WP Duplicate <= 1.1.11 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'files_data' Parameter in handle_batch_upload_files",
 "vendor": "revmakx"
 },
+"CVE-2026-14534": {
+"assigner": "BombadilSystems",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "fickling",
+"published": "2026-07-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Fickling check_safety() bypass via unlisted standard library modules (_posixsubprocess, site, atexit)",
+"vendor": "trailofbits"
+},
 "CVE-2026-14535": {
 "assigner": "BombadilSystems",
 "cvss": 8.8,
@@ -11002,6 +11222,21 @@
 "state": "PUBLISHED",
 "title": "A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. \u2026",
 "vendor": "Cisco"
+},
+"CVE-2026-20637": {
+"assigner": "apple",
+"cvss": 6.2,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-03-25",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 18.7.7 and iPadOS 18.7.7, iOS 26.3 and iPadOS 26.3, macOS Sequoia 15.7.5, macOS Sonoma 14.8.5, macOS \u2026",
+"vendor": "Apple"
 },
 "CVE-2026-20700": {
 "assigner": "apple",
@@ -11349,6 +11584,21 @@
 "title": "ESX insufficient logging vulnerability",
 "vendor": "VMware"
 },
+"CVE-2026-42140": {
+"assigner": "GitHub_M",
+"cvss": 4.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "macro-plantuml",
+"published": "2026-05-04",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Server-Side Request Forgery (SSRF) in PlantUML Macro via 'server' parameter",
+"vendor": "xwiki-contrib"
+},
 "CVE-2026-43499": {
 "assigner": "Linux",
 "cvss": 7.8,
@@ -11665,6 +11915,21 @@
 "state": "PUBLISHED",
 "title": "GitPython before 3.1.59 Remote Code Execution via Config Injection",
 "vendor": "gitpython-developers"
+},
+"CVE-2026-85259": {
+"assigner": "GoogleCloud",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Gemini CLI",
+"published": "2026-12-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Remote Code Execution and Credential Exfiltration in Gemini CLI GitHub Actions Triage Workflows",
+"vendor": "Google"
 },
 "CVE-2026-85400": {
 "assigner": "TYPO3",

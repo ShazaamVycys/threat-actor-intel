@@ -1,4 +1,4 @@
-# Writes out/WHATS_NEW.md: a rolling, newest-first view of everything that entered the dataset in the last N days
+# Writes <out>/WHATS_NEW.md (published to out/ by scripts/publish.sh): a rolling, newest-first view of everything that entered the dataset in the last N days
 # (default 7; env WHATS_NEW_DAYS): recent-activity entries, new and updated incidents, actor IOCs, malware hashes,
 # incident IOCs, CISA KEV additions, new vendor IOC reports seen by the radar, and leads still waiting in the queue.
 # "New" means new to this dataset (first seen by a build), not the article date.
@@ -52,7 +52,7 @@ for line in open(os.path.join(D,'work','web.jsonl'),encoding='utf-8'):
     elif inwin(s.get('changed')): act_upd.append((s['changed'],r))
 for k in [k for k,v in act_seen.items() if not isinstance(v,dict) or k not in live]: del act_seen[k]   # drop removed/legacy keys
 
-# ---------- incidents (out/incidents/incidents.csv)
+# ---------- incidents (build/incidents/incidents.csv)
 new_inc,upd_inc=[],[]
 for r in read(os.path.join(OUT,'incidents','incidents.csv')):
     i=r['Incident ID']; s=inc_seen.get(i)
@@ -109,7 +109,7 @@ if os.path.exists(qp):
 # ---------- write
 L=[f"# What's new — last {DAYS} days ({SINCE} to {TODAY})","",
    f"Built {NOW:%Y-%m-%d %H:%M} UTC. Newest first. \"New\" = first added to this dataset in the window (the date shown), "
-   "not the article date. For the full tables open the workbooks; for this build alone see `CHANGES.md`.",""]
+   "not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.",""]
 L+=["| Item | New in window |","|---|---|",
     f"| Recent-activity entries (state-sponsored actors) — new / updated | {len(acts)} / {len(act_upd)} |",
     f"| Incidents — new / updated | {len(new_inc)} / {len(upd_inc)} |",
@@ -124,7 +124,7 @@ L+=["| Item | New in window |","|---|---|",
     f"| Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | {len(vjump)} |",""]
 L+=["## Highlighted vulnerabilities — new public PoC or exploit",
     "_CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). "
-    "PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulns/vulnerabilities.xlsx`._"]
+    "PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._"]
 L+=[vline(c,rs) for c,rs in vh.items()] or ["_None._"]
 if vjump:
     L+=["","**Likely exploited but not on CISA KEV (EPSS newly >= 0.5)**"]
@@ -194,13 +194,13 @@ L.append("## New vendor IOC reports (radar)")
 if not vend: L.append("_None._")
 for d,k in vend[:40]:
     L.append(f"- `{d}` {cell(k.replace('|',' — '))}")
-if len(vend)>40: L.append(f"- …and {len(vend)-40} more (see `incidents/RADAR.md`)")
+if len(vend)>40: L.append(f"- …and {len(vend)-40} more (see `build/incidents/RADAR.md`)")
 L.append("")
 
 L.append("## Other critical CVEs with new PoCs/exploits")
 L.append("_CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._" if vc else "_None._")
 L+=[vline(c,rs,False) for c,rs in list(vc.items())[:60]]
-if len(vc)>60: L.append(f"- …and {len(vc)-60} more (see `vulns/vulnerabilities.xlsx`)")
+if len(vc)>60: L.append(f"- …and {len(vc)-60} more (see `vulnerabilities.xlsx`)")
 L.append("")
 
 L.append("## Leads waiting in the incident queue")

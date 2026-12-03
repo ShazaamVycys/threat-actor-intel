@@ -1,4 +1,4 @@
-# Builds out/incidents/major_incidents.xlsx from the CSVs written by incidents.py.
+# Builds build/incidents/major_incidents.xlsx (published as out/incidents.xlsx) from the CSVs written by incidents.py.
 # Usage: build_incidents_xlsx.py <incidents out dir> <versions.txt>
 import csv,sys,os,collections
 from openpyxl import Workbook
@@ -43,7 +43,7 @@ flat(wb.create_sheet('IOC Summary'),SR,[('Incident',36),('Total',8),('Newest Add
 def hx(r,h,c):
     if h=='Provenance' and r[h].startswith('transcribed'): c.font=FI
 XC=[('Incident',30),('Type',10),('Indicator',48),('Context',60),('Provenance',26),('First Added',11),('Source',60),('Incident ID',18)]
-flat(wb.create_sheet('IOCs'),X,XC,hx)
+pass   # the IOCs themselves are in out/iocs.csv (one deduplicated list of every IOC)
 k=wb.create_sheet('Key')
 items=[('What this is','Major breaches, compromises, supply-chain attacks and campaigns in the news, whether or not a state is behind them. One YAML file per incident in data/incidents/; key new ones into data/incidents/queue.txt.'),
  ('Attribution','STATE = a government attributes it to a state actor; STATE_ALIGNED = vendor assesses state alignment; CRIMINAL; HACKTIVIST; INSIDER; UNATTRIBUTED; MIXED = several unrelated actors (e.g. a tool used by many groups).'),
@@ -52,9 +52,9 @@ items=[('What this is','Major breaches, compromises, supply-chain attacks and ca
  ('Defanged indicators','IPs, domains, URLs and emails are defanged (1.2.3[.]4, evil[.]com, hxxps://) so they cannot be clicked or auto-linked. Refang before loading into a blocklist or SIEM. Hashes are plain lowercase hex.'),
  ('Provenance','vendor IOC repo (exact) = copied by the build from the vendor\'s own IOC file (Cisco Talos, Unit 42, ESET, Volexity). transcribed (grey italic) = keyed in from a report web page; verify against the source before blocking.'),
  ('Not all indicators are malicious','Some reports (e.g. ARTEX) list infrastructure also used for authorized testing. Read the Context and Notes before blocking.'),
- ('Excluded values','Private/reserved IPs, placeholder domains (.invalid, .example), well-known legitimate domains and files the source calls legitimate or decoys are left out; see incident_ioc_exclusions.csv.'),
+ ('Excluded values','Private/reserved IPs, placeholder domains (.invalid, .example), well-known legitimate domains and files the source calls legitimate or decoys are left out; see build/incidents/incident_ioc_exclusions.csv.'),
  ('First Added','The build that first recorded the indicator. The list is cumulative.'),
- ('Watching','Yes = the incident watch keeps checking new vendor IOC reports and CISA KEV entries for its keywords (out/incidents/RADAR.md) and new reporting on the web, and adds new IOCs as they are published.'),
+ ('Watching','Yes = the incident watch keeps checking new vendor IOC reports and CISA KEV entries for its keywords (build/incidents/RADAR.md) and new reporting on the web, and adds new IOCs as they are published.'),
  ('Data versions',open(V).read() if os.path.exists(V) else '')]
 for i,(a,b) in enumerate(items,1):
     k.cell(i,1,a).font=FB; c=k.cell(i,2,b); c.font=F; c.alignment=Alignment(wrap_text=True,vertical='top')
