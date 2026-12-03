@@ -10,6 +10,7 @@ Writes:
   <out>/iocs.csv        ONE row per indicator value, all sources merged (actors, incidents, malware, reports), with
                         Published (newest source date), Expires and Current. Values are refanged so they can be searched.
   <out>/iocs.stix.json  the rows with Current = Yes, as STIX 2.1 indicators (upload to Splunk ES daily).
+  <out>/iocs.ndjson     the same current IOCs, one JSON object per line (Splunk HEC or a monitored file).
 Retention window, counted from the newest source publication date: network indicators (IP, domain, URL, email, user agent)
 STIX_DAYS_NETWORK (30) days, file hashes and names STIX_DAYS_FILE (90) days.
 Source date = vendor report date; ESET files carry no dates, so the date the value first appeared in ESET's malware-ioc
@@ -206,6 +207,16 @@ def main():
                 "; ".join(sorted(e["actors"])), "; ".join(sorted(e["sponsors"])), "; ".join(sorted(e["incidents"])),
                 "; ".join(sorted(e["malware"])), "verified" if e["verified"] else "transcribed - verify before blocking",
                 "; ".join(sorted(e["sources"]))[:400], " ".join(e["links"][:3]), " | ".join(e["context"][:2])[:240])])
+    # NDJSON: one JSON object per line, the current IOCs (same set as iocs.stix.json), for Splunk HEC / file monitoring
+    with open(os.path.join(out, "iocs.ndjson"), "w", encoding="utf-8") as f:
+        for e in E:
+            if e["current"]:
+                f.write(json.dumps({
+                    "type": e["t"], "indicator": e["v"], "published": e["pub"], "expires": e["exp"], "first_added": e["first"],
+                    "actors": sorted(e["actors"]), "sponsors": sorted(e["sponsors"]), "incidents": sorted(e["incidents"]),
+                    "malware": sorted(e["malware"]), "confidence": "verified" if e["verified"] else "transcribed",
+                    "sources": sorted(e["sources"]), "links": e["links"][:5], "context": " | ".join(e["context"][:2])[:240],
+                }, ensure_ascii=False, separators=(",", ":")) + "\n")
     objs = [{"type": "identity", "spec_version": "2.1", "id": IDENTITY, "created": "2026-01-01T00:00:00.000Z",
              "modified": "2026-01-01T00:00:00.000Z", "name": "threat-actor-intel pipeline", "identity_class": "system"}]
     for e in E:
@@ -238,7 +249,7 @@ def main():
     for e in cur:
         by[e["t"]] = by.get(e["t"], 0) + 1
     print(f"iocs: {len(E)} unique indicators ({len(cur)} current: {by}); window network {DAYS_NET}d, files {DAYS_FILE}d; "
-          f"iocs.csv + iocs.stix.json ({os.path.getsize(os.path.join(out, 'iocs.stix.json')) // 1024} KB)")
+          f"iocs.csv + iocs.stix.json + iocs.ndjson ({os.path.getsize(os.path.join(out, 'iocs.stix.json')) // 1024} KB)")
 
 
 if __name__ == "__main__":

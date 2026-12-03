@@ -2,7 +2,7 @@
 # Rebuilds everything from the latest public sources.
 # Usage: ./run_all.sh   (needs network access to GitHub raw, apt.etda.or.th)
 # Working files go to build/ (not tracked). Deliverables are published to out/ by scripts/publish.sh:
-#   WHATS_NEW.md, iocs.csv, iocs.stix.json, threat_actors.xlsx, incidents.xlsx, vulnerabilities.xlsx.
+#   WHATS_NEW.md, iocs.csv, iocs.stix.json, iocs.ndjson, threat_actors.xlsx, incidents.xlsx, vulnerabilities.xlsx.
 # Small reference files that the incident watch needs between builds are saved in data/state/.
 set -euo pipefail
 P="$(cd "$(dirname "$0")" && pwd)"; SC="$P/scripts"; D="$P/data"; OUT="$P/out"; B="$P/build"
@@ -64,7 +64,7 @@ log "9/9 Workbooks, IOC list, radars, publish"
 python3 -I "$SC/versions.py" "$D" | sed 's/^/   /'
 python3 -I "$SC/build_state_xlsx.py" "$FULL" "$ST/state_sponsored_threat_actor_intel.xlsx" | tail -1
 python3 -I "$SC/build_incidents_xlsx.py" "$B/incidents" "$D/work/versions.txt"
-log "Unified IOC list (all sources, deduplicated) -> out/iocs.csv + out/iocs.stix.json (current, for Splunk ES)"
+log "Unified IOC list (all sources, deduplicated) -> out/iocs.csv + current IOCs as out/iocs.stix.json and out/iocs.ndjson"
 python3 -I "$SC/ioc_export.py" "$D" "$OUT" | sed 's/^/   /'
 log "Incident radar (new vendor IOC reports, new CISA KEV entries)"
 python3 -I "$SC/incident_radar.py" "$D" "$ST" "$B/incidents"

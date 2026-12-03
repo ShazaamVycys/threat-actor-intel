@@ -9,16 +9,17 @@ public sources.
 | `WHATS_NEW.md` | **Start here.** Everything new or updated in the last 7 days, newest first: highlighted vulnerabilities, recent actor activity, new and updated incidents, new IOCs, CISA KEV additions, queued leads |
 | `iocs.csv` | **Every IOC, once.** One row per indicator value from all sources (vendor actor reports, named-malware hashes, incidents), with Current, Published, Expires, Actors, Incidents, Malware, Confidence and Sources |
 | `iocs.stix.json` | The current IOCs (Current = Yes) as STIX 2.1. **Upload to Splunk ES daily** |
+| `iocs.ndjson` | The same current IOCs, one JSON object per line (for Splunk HEC, a monitored file, or any SIEM/script) |
 | `threat_actors.xlsx` | State-sponsored actors: descriptions, recent activity, linked incidents, attribution review, aliases, malware, ATT&CK TTPs, host artifacts, IOC and hash counts per actor |
 | `incidents.xlsx` | Major breaches, compromises and campaigns (any attribution), with IOC counts per incident |
 | `vulnerabilities.xlsx` | New public PoCs/exploits for critical CVEs and for CVEs tied to tracked actors or incidents |
 
-The data appears once. The IOCs themselves live only in `iocs.csv`/`iocs.stix.json`; the workbooks only count them.
+The data appears once. The IOCs live only in `iocs.csv`, with the current slice in two formats (`iocs.stix.json`, `iocs.ndjson`); the workbooks only count them.
 
 ## Repository layout
 | Path | Purpose |
 |---|---|
-| `out/` | The six deliverables above |
+| `out/` | The seven deliverables above |
 | `data/incidents/*.yaml`, `queue.txt` | One file per incident. Key new leads into `queue.txt` (`name \| report URL \| note`) |
 | `data/work/web.jsonl` | Research log of recent actor activity (appended by the daily refresh) |
 | `data/curation/` | Manual decisions: actor attribution reviews, vendor-report attributions, commercial-tool exclusions |
@@ -125,6 +126,8 @@ incident, malware family and report that reported it.
 - `out/iocs.csv`: every indicator ever collected, refanged so it can be searched. Columns: Type, Indicator, Current, Published
   (newest source date), Expires, First Added, Actors, Sponsor, Incidents, Malware, Confidence, Sources, Links, Context.
 - `out/iocs.stix.json`: only the rows with Current = Yes, as STIX 2.1 indicators. **Upload this to Splunk ES daily.**
+- `out/iocs.ndjson`: the same current IOCs, one JSON object per line: `type`, `indicator`, `published`, `expires`,
+  `first_added`, `actors`, `sponsors`, `incidents`, `malware` (lists), `confidence` (verified/transcribed), `sources`, `links`, `context`.
 
 **Retention**, counted from the newest source publication date: network indicators (IPs, domains, URLs, emails, user agents)
 30 days, file hashes and names 90 days (`STIX_DAYS_NETWORK`, `STIX_DAYS_FILE`). The source date is the vendor report date. ESET

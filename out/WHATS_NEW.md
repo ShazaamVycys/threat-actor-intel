@@ -1,6 +1,6 @@
 # What's new — last 7 days (2026-11-27 to 2026-12-03)
 
-Built 2026-12-03 17:35 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-03 17:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
@@ -8,7 +8,7 @@ Built 2026-12-03 17:35 UTC. Newest first. "New" = first added to this dataset in
 | Incidents — new / updated | 34 / 3 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
-| Incident IOCs | 122 |
+| Incident IOCs | 117 |
 | CISA KEV additions | 5 |
 | New vendor IOC reports (radar) | 4 |
 | Leads waiting in the incident queue | 0 |
@@ -83,7 +83,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-01` **JERA (Japan's largest power generator) network intrusion** (`jera-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/japan-jera-cyberattack-energy)
 - `2026-12-01` **pCloud Pass password manager breach exposing user emails and encrypted vault copies** (`pcloud-pass-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-30, updated 2026-11-30 — [securityweek.com](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/)
 - `2026-12-01` **Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)** (`wolters-kluwer-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [welingelichtekringen.nl](https://welingelichtekringen.nl/economie/wolters-kluwer-onderzoekt-incident-met-cyberveiligheid)
-- `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 52 IOCs (sha256 21, md5 1, ipv4 5, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
+- `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 47 IOCs (sha256 21, ipv4 1, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
 - `2026-12-01` **PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)** (`polinrider-2026`) — STATE, WageMole; supply-chain, ongoing; no IOCs yet; reported 2026-03, updated 2026-11-29 — [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
 - `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
 - `2026-11-30` **Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data** (`hk-urbtix-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-30 — [dimsumdaily.hk](https://www.dimsumdaily.hk/hackers-breach-urbtix-ticketing-system-exposing-personal-data-of-1-3-million-users/)
@@ -114,7 +114,7 @@ _Nothing new._
 _No new malware hashes._
 
 ## Incident IOCs
-- `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — domain 7, ipv4 5, md5 1, sha256 21, url 18
+- `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — domain 7, ipv4 1, sha256 21, url 18
 - `2026-11-28` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — ipv4 70
 
 ## CISA KEV additions

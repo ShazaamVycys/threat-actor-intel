@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Regenerates the 7-day summary and copies the deliverables from build/ to out/.
 # Called by ./run_all.sh and scripts/radar.sh; run it on its own after a git pull to refresh out/WHATS_NEW.md.
-# out/ holds only: WHATS_NEW.md, iocs.csv, iocs.stix.json, threat_actors.xlsx, incidents.xlsx, vulnerabilities.xlsx.
+# out/ holds only: WHATS_NEW.md, iocs.csv, iocs.stix.json, iocs.ndjson, threat_actors.xlsx, incidents.xlsx, vulnerabilities.xlsx.
 set -euo pipefail
 P="$(cd "$(dirname "$0")/.." && pwd)"; D="$P/data"; OUT="$P/out"; B="$P/build"
 "$P/scripts/restore_state.sh"

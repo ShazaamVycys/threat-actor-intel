@@ -89,6 +89,8 @@ STIX=re.compile(r"(ipv4-addr|ipv6-addr|domain-name|url|email-addr):value\s*=\s*'
 STYPE={'ipv4-addr':'ipv4','ipv6-addr':'ipv6','domain-name':'domain','url':'url','email-addr':'email','SHA-256':'sha256','SHA-1':'sha1','MD5':'md5'}
 MISPT={'ip-dst':'ip','ip-src':'ip','domain':'domain','hostname':'domain','url':'url','link':None,'md5':'md5','sha1':'sha1','sha256':'sha256','email-src':'email','email-dst':'email','filename':'file-name','user-agent':'user-agent'}
 NOTMAL=re.compile(r'(?i)\b(legitimate|benign|clean file|decoy|signed by microsoft|not malicious)\b')
+KEYCTX=re.compile(r'(?i)\b(key|password|passphrase|token|salt|iv|secret|nonce)\b[^0-9A-Fa-f]{0,12}$')
+NOTIP=re.compile(r'(?i)\b(version|ver|build|v|cis|benchmark|rule|control|section)\.?\s*[:#]?\s*$')
 def from_text(txt):
     head=''
     for line in txt.splitlines():
@@ -101,8 +103,12 @@ def from_text(txt):
         ctx=lambda tok: clean((head+' — ' if head else '')+re.sub(r'[`|+]{1,}',' ',re.sub(r'\s+',' ',s.replace(tok,'').strip(' -–()')))[:200]).strip(' —')
         for m in re.finditer(r'([A-Za-z0-9-]+(?:\[\.\][A-Za-z0-9-]+)*)\[\.\]\(([a-z|]{2,40})\)',s):     # name[.](xyz|com)
             for tld in m.group(2).split('|'): yield 'domain',m.group(1)+'.'+tld,ctx(m.group(0))
-        for m in re.finditer(r'(?<![0-9A-Fa-f])([0-9A-Fa-f]{64}|[0-9A-Fa-f]{40}|[0-9A-Fa-f]{32})(?![0-9A-Fa-f])',s): yield 'hash',m.group(1),ctx(m.group(1))
-        for m in re.finditer(r'(?<![\d.])(\d{1,3}(?:\[?\.\]?\d{1,3}){3})(?![\d.]|\[\.\])',s): yield 'ip',m.group(1),ctx(m.group(1))
+        for m in re.finditer(r'(?<![0-9A-Fa-f])([0-9A-Fa-f]{64}|[0-9A-Fa-f]{40}|[0-9A-Fa-f]{32})(?![0-9A-Fa-f])',s):
+            if KEYCTX.search(s[:m.start()]): continue                                           # an encryption key / token, not a file hash
+            yield 'hash',m.group(1),ctx(m.group(1))
+        for m in re.finditer(r'(?<![\w.])(\d{1,3}(?:\[?\.\]?\d{1,3}){3})(?![\w.]|\[\.\])',s):   # not inside names like App_1.0.7.0_x64 or v1.4.2.0
+            if NOTIP.search(s[:m.start()]): continue                                            # version numbers, benchmark IDs (CIS 18.10.65.1)
+            yield 'ip',m.group(1),ctx(m.group(1))
         for m in re.finditer(r'(?i)\bhxxps?\[?:\]?//\S+',s): yield 'url',m.group(0).rstrip('.,);'),ctx(m.group(0))
         for m in re.finditer(r'(?i)(?<![\w@/.\[])((?:[a-z0-9-]+(?:\[\.\]|\.))+?[a-z0-9-]+\[\.\][a-z]{2,24})(?![\w(\[])',s):
             if '@' not in s[max(0,m.start()-1):m.start()] : yield 'domain',m.group(1),ctx(m.group(1))
