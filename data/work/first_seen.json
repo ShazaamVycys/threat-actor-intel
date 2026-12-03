@@ -70,6 +70,11 @@
 "first": "baseline",
 "hash": "946f20c5a21f4be9"
 },
+"APT29|https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft/|1": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "8e15551be2d0bb86"
+},
 "APT29|https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits|1": {
 "changed": "2026-11-19",
 "first": "2026-11-19",
@@ -505,6 +510,11 @@
 "first": "baseline",
 "hash": "885b8fd9c2ae9b01"
 },
+"Kimsuky|https://nsfocusglobal.com/nsfocus-monthly-apt-insights-september-2026/|1": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "401c4d160292b4ac"
+},
 "Kimsuky|https://www.enki.co.kr/en/media-center/blog/analysis-of-kimsuky-s-attack-on-a-south-korean-groupware-vendor-using-a-new-gomir-family-variant|1": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -829,6 +839,11 @@
 "changed": "baseline",
 "first": "baseline",
 "hash": "0c7077d7f3c41f9d"
+},
+"SideCopy|https://nsfocusglobal.com/nsfocus-monthly-apt-insights-september-2026/|1": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "db30af410cc0b2ba"
 },
 "SideWinder|https://nsfocusglobal.com/?p=40731|1": {
 "changed": "baseline",
@@ -1317,6 +1332,12 @@
 "first": "2026-11-25",
 "hash": "50cb439cf2b35949",
 "updated": "2026-11-25"
+},
+"fireworks-ai-supply-chain-2026": {
+"changed": "2026-12-03",
+"first": "2026-12-03",
+"hash": "faaf236eff881383",
+"updated": "2026-11-17"
 },
 "flight-centre-2026": {
 "changed": "2026-11-27",

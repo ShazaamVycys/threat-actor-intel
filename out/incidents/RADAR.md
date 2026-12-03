@@ -1,4 +1,4 @@
-# Incident radar — 2026-12-03T06:52Z
+# Incident radar — 2026-12-03T12:22Z
 
 0 new vendor IOC report(s), 0 new CISA KEV entries since the last radar run.
 
@@ -29,6 +29,7 @@
 - `fbi-ncic-2026` FBI National Crime Information Center (NCIC) breach
 - `fifa-2026` FIFA cyberattack stealing a limited set of personal and business information
 - `fincen-2026` US Treasury FinCEN intrusion forcing systems offline
+- `fireworks-ai-supply-chain-2026` Fireworks AI breach and downstream compromise of Cursor, Uber and Notion
 - `flight-centre-2026` Flight Centre third-party accommodation booking system breach exposing customer records and some passport details
 - `foxconn-whitearmor-2026` Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million
 - `france-supermarket-refrigeration-2026` Destructive attacks on French supermarket refrigeration controllers

@@ -1,0 +1,44 @@
+id: fireworks-ai-supply-chain-2026
+name: Fireworks AI breach and downstream compromise of Cursor, Uber and Notion
+category: supply-chain
+status: contained
+activity: 2026-10 (Uber data accessed 2026-10-07; trojanized Claude Code build in Cursor's marketplace cache 2026-10-29)
+disclosed: 2026-11-09
+updated: 2026-11-17   # THN 11-15 and Security Affairs 11-17 read 2026-12-03; Fireworks and Cursor bulletins could not be fetched
+victims: >
+  Fireworks AI (AI inference provider): customer account and billing details, secrets, datasets and unfinished AI models of
+  "a small number of customers". Downstream: Uber (149,346 individuals per an Oregon filing; names, home addresses, dates of
+  birth, driver's license numbers and images of driver's licenses and other government IDs); Cursor (data in a read-only bucket
+  shared with Fireworks: coding-agent traces from non-Privacy-Mode sessions, archived non-production repos, limited support data,
+  some credentials; up to 5,000 users potentially received a malicious Claude Code extension build); Notion (confirmed data taken,
+  details not reported).
+sectors: [Technology, AI, Transportation]
+countries: [United States]
+watch: true
+keywords: [Fireworks AI, Fireworks, Cursor, Notion, Uber, Claude Code extension, LLMjacking]
+attribution: CRIMINAL
+actors:
+  - name: unnamed financially motivated group
+    attribution: "Fireworks (via Security Affairs): 'a financially motivated cybercriminal group' seeking to sell stolen AI access tokens; no group named and no public claim"
+summary: >
+  Fireworks AI (Nov 9 update, via Security Affairs) said attackers accessed customer account and billing details, secrets,
+  datasets and unfinished models of a small number of customers, with no further successful access after 25 October; it engaged
+  Palo Alto Networks Unit 42 and notified law enforcement. Uber said a provider notified it on 9 October of compromised
+  credentials; the attackers had accessed Uber data on 7 October using Fireworks' own internal credentials, so Uber's alerts did
+  not fire. Cursor (via The Hacker News) said an attacker obtained an access key Cursor had issued to Fireworks, copied a
+  read-only bucket and used exposed SaaS credentials to place trojanized Claude Code extension builds 2.1.312 and 2.1.313 in
+  Cursor's VS Code marketplace cache for about 11 hours on 29 October (THN: the payload attempted to install a persistent SSH
+  backdoor); no further malicious activity after 1 November. Notion also confirmed data was taken.
+cves: []
+techniques: []
+sources:
+  - {url: "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html", reporter: The Hacker News (quoting Cursor), date: 2026-11-15}
+  - {url: "https://securityaffairs.com/203339/data-breach/fireworks-ai-breach-exposes-uber-data-and-highlights-supply-chain-risks.html", reporter: Security Affairs (Fireworks update, Uber filings), date: 2026-11-17}
+  - {url: "https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/", reporter: SecurityWeek, date: 2026-11-16}
+  - {url: "https://cursor.com/blog/security-incident-update", reporter: "Cursor (not read)"}
+  - {url: "https://fireworks.ai/security/bulletins/october-2026-security-incident-update", reporter: "Fireworks AI (not read)"}
+ioc_feeds: []
+iocs: []
+notes: >
+  Added by the daily refresh 2026-12-03 (missed earlier). Fireworks and Cursor primary bulletins could not be fetched in this run;
+  the Cursor extension notice may hold IOCs - check it and add them only if copied verbatim. No IOC table in the articles read.

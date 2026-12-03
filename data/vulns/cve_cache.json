@@ -996,6 +996,21 @@
 "title": "Apache Log4j2 JNDI features do not protect against attacker controlled LDAP and other JNDI related endpoints",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2021-4458": {
+"assigner": "Wordfence",
+"cvss": 5.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Modern Events Calendar Lite",
+"published": "2025-07-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Modern Events Calendar Lite <= 6.3.0 - Unauthenticated SQL Injection",
+"vendor": "webnus/"
+},
 "CVE-2021-45046": {
 "assigner": "apache",
 "cvss": 9.0,
@@ -1350,6 +1365,19 @@
 "title": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
 "vendor": "n/a"
 },
+"CVE-2023-51411": {
+"assigner": "Patchstack",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Frontend Admin by DynamiApps",
+"published": "2023-12-29",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "WordPress Frontend Admin by DynamiApps Plugin <= 3.18.3 is vulnerable to Arbitrary File Upload",
+"vendor": "Shabti Kaplan"
+},
 "CVE-2023-51412": {
 "assigner": "Patchstack",
 "cvss": 9.0,
@@ -1405,6 +1433,36 @@
 "state": "PUBLISHED",
 "title": "Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, \u2026",
 "vendor": "Synology"
+},
+"CVE-2024-13744": {
+"assigner": "Wordfence",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Booster for WooCommerce",
+"published": "2025-04-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Booster for WooCommerce 4.0.1 - 7.2.4 - Unauthenticated Arbitrary File Upload",
+"vendor": "pluggabl"
+},
+"CVE-2024-2087": {
+"assigner": "Wordfence",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Brizy \u2013 Page Builder",
+"published": "2024-06-05",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Brizy \u2013 Page Builder <= 2.4.43 - Unauthenticated Stored Cross-Site Scripting via Form",
+"vendor": "themefusecom"
 },
 "CVE-2024-2123": {
 "assigner": "Wordfence",
@@ -2203,6 +2261,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "In affected versions of Eclipse Theia (1.8.1 and later), the browser backend exposes privileged terminal RPC over WebSocket (/services/shell-terminal, /services/terminals/:id) without service-level \u2026",
+"vendor": "Eclipse Foundation"
+},
+"CVE-2026-10055": {
+"assigner": "eclipse",
+"cvss": 8.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Eclipse Theia",
+"published": "2026-07-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In Eclipse Theia since version 1.26.0, the backend /services/request-service RPC accepts an attacker-controlled URL from any client connected to the standard /services messaging endpoint, performs \u2026",
 "vendor": "Eclipse Foundation"
 },
 "CVE-2026-101034": {
@@ -3225,6 +3298,21 @@
 "title": "In iceoryx2 versions from 0.6.0 to 0.10.0, The C API getters that copy a service's hash into a caller-provided buffer (e.g. iox2_port_factory_pub_sub_service_hash and its other messaging protocol \u2026",
 "vendor": "Eclipse Foundation"
 },
+"CVE-2026-115252": {
+"assigner": "WPScan",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Confection WordPress Cable",
+"published": "2026-11-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Confection 0.4.0 - 0.4.7 - Unauthenticated RCE via Write Key Option",
+"vendor": "Unknown"
+},
 "CVE-2026-115375": {
 "assigner": "VulnCheck",
 "cvss": 9.9,
@@ -3329,6 +3417,21 @@
 "state": "PUBLISHED",
 "title": "Low privilege condition filter escapes Twig sandbox, recovers \"securityKey\" and reaches RCE",
 "vendor": "craftcms"
+},
+"CVE-2026-116069": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "niubigeo",
+"published": "2026-10-25",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NiubiGEO before 0.3.2 Unauthenticated SSRF via /audit-plan domain Field",
+"vendor": "Albert-Weasker"
 },
 "CVE-2026-116196": {
 "assigner": "VulnCheck",
@@ -4863,7 +4966,7 @@
 "assigner": "Patchstack",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "WP Rocket",
 "published": "2026-11-25",
@@ -5248,6 +5351,21 @@
 "state": "PUBLISHED",
 "title": "Philips Hue Bridge hap_pair_setup_handler Heap-based Buffer Overflow Remote Code Execution Vulnerability",
 "vendor": "Philips"
+},
+"CVE-2026-126997": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "JeecgBoot",
+"published": "2026-11-12",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "JeecgBoot flow-run Endpoint a.class RestTemplate.exchange server-side request forgery",
+"vendor": "n/a"
 },
 "CVE-2026-127224": {
 "assigner": "VulnCheck",
@@ -8453,6 +8571,21 @@
 "title": "MISP Login and OTP Lockout Bypass via Unicode Case Folding and NUL-Byte Password Enumeration",
 "vendor": "MISP"
 },
+"CVE-2026-135273": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "WP Directory Kit",
+"published": "2026-12-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WP Directory Kit <= 1.6.3 - Unauthenticated SQL Injection via 'post_id' Parameter",
+"vendor": "wpdirectorykit"
+},
 "CVE-2026-135288": {
 "assigner": "VulnCheck",
 "cvss": 6.3,
@@ -8554,6 +8687,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+"vendor": "pion"
+},
+"CVE-2026-135389": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "dtls",
+"published": "2026-11-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
 "vendor": "pion"
 },
 "CVE-2026-135392": {
@@ -10690,6 +10838,21 @@
 "title": "RCE in TEGSOFT Management's Tegsoft Contact Center",
 "vendor": "Tegsoft Y\u00f6netim ve Bili\u015fim Hizmetleri Tic. Ltd. \u015eti."
 },
+"CVE-2026-15090": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Link Library",
+"published": "2026-10-15",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter",
+"vendor": "jackdewey"
+},
 "CVE-2026-15723": {
 "assigner": "GitLab",
 "cvss": 8.2,
@@ -11246,6 +11409,10 @@
 "title": "OpenDJ Pre-Auth RCE via Java Deserialization in JMX RMI",
 "vendor": "OpenIdentityPlatform"
 },
+"CVE-2026-48739": {
+"fetched": "2026-12-03",
+"found": false
+},
 "CVE-2026-53552": {
 "assigner": "GitHub_M",
 "cvss": 9.6,
@@ -11260,6 +11427,21 @@
 "state": "PUBLISHED",
 "title": "Goploy: Cross-namespace IDOR and RCE via body-supplied row id in project and project_file handlers",
 "vendor": "zhenorzz"
+},
+"CVE-2026-56081": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-03",
+"found": true,
+"product": "capgo",
+"published": "2026-06-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Cap-go - Account Lockout via 2FA Misconfiguration on Unverified Email",
+"vendor": "Cap-go"
 },
 "CVE-2026-58072": {
 "assigner": "hackerone",
@@ -11396,6 +11578,19 @@
 "title": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)",
 "vendor": "flytohub"
 },
+"CVE-2026-69180": {
+"assigner": "GitHub_M",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-03",
+"found": true,
+"product": "TastyIgniter",
+"published": "2026-12-02",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+"vendor": "tastyigniter"
+},
 "CVE-2026-69210": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -11531,9 +11726,19 @@
 "title": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
 "vendor": "nukeviet"
 },
+"CVE-2026-98232": {
+"assigner": "Linux",
+"fetched": "2026-12-03",
+"found": true,
+"product": "Linux",
+"published": "2026-10-06",
+"state": "PUBLISHED",
+"title": "scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()",
+"vendor": "Linux"
+},
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-02",
+"fetched": "2026-12-03",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

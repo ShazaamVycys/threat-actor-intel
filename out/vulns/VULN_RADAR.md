@@ -1,4 +1,4 @@
-# Vulnerability radar — 2026-12-03T06:52Z
+# Vulnerability radar — 2026-12-03T12:22Z
 
 
 New public PoCs/exploits this run (critical or tied to a tracked actor/incident; critical = CVSS 9+ published in the last year): 0 highlighted CVE(s), 0 other critical. Critical or tracked CVEs newly likely-exploited (EPSS >= 0.5, not on KEV): 0. Not listed: 0.
