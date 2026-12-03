@@ -67,10 +67,8 @@ python3 -I "$SC/build_state_xlsx.py" "$FULL" "$ST/state_sponsored_threat_actor_i
 python3 -I "$SC/build_incidents_xlsx.py" "$OUT/incidents" "$D/work/versions.txt"
 (cd "$ST" && rm -f ../state_sponsored_threat_actors.zip && zip -qj ../state_sponsored_threat_actors.zip ./*)
 (cd "$OUT/incidents" && rm -f ../major_incidents.zip && zip -qj ../major_incidents.zip ./*)
-log "STIX 2.1 bundles for Splunk ES -> out/stix/current (retention window) and out/stix/all (archive)"
-python3 -I "$SC/stix_export.py" "$D" "$OUT" | sed 's/^/   /'
-(cd "$OUT/stix/current" && rm -f ../../stix_iocs.zip && zip -qj ../../stix_iocs.zip ./*.stix.json)
-(cd "$OUT/stix/all" && rm -f ../../stix_iocs_all.zip && zip -qj ../../stix_iocs_all.zip ./*.stix.json)
+log "Unified IOC list (all sources, deduplicated) -> out/iocs.csv + out/iocs.stix.json (current, for Splunk ES)"
+python3 -I "$SC/ioc_export.py" "$D" "$OUT" | sed 's/^/   /'
 python3 -I "$SC/changes.py" "$D/work/prev" "$ST" "$OUT/CHANGES.md" | sed 's/^/   /'
 log "Incident radar (new vendor IOC reports, new CISA KEV entries)"
 python3 -I "$SC/incident_radar.py" "$D" "$ST" "$OUT/incidents"
