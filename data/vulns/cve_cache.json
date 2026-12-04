@@ -1007,7 +1007,7 @@
 "assigner": "apache",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2021-10-05",
@@ -1355,6 +1355,18 @@
 "title": "In Progress MOVEit Transfer before 2021.0.6 (13.0.6), 2021.1.4 (13.1.4), 2022.0.4 (14.0.4), 2022.1.5 (14.1.5), and 2023.0.1 (15.0.1), a SQL injection vulnerability has been found in the MOVEit \u2026",
 "vendor": "n/a"
 },
+"CVE-2023-35042": {
+"assigner": "mitre",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2023-06-12",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via java.lang.Runtime.getRuntime().exec in wps:LiteralData within a wps:Execute request, as exploited in the \u2026",
+"vendor": "n/a"
+},
 "CVE-2023-3519": {
 "assigner": "Citrix",
 "cvss": 9.8,
@@ -1601,6 +1613,21 @@
 "title": "Windows Kernel Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2024-30265": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "voila",
+"published": "2024-04-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Voil\u00e0 Local file inclusion",
+"vendor": "voila-dashboards"
+},
 "CVE-2024-3094": {
 "assigner": "redhat",
 "cvss": 10.0,
@@ -1676,6 +1703,21 @@
 "title": "DHCP routing options can manipulate interface-based VPN traffic",
 "vendor": "IETF"
 },
+"CVE-2024-39205": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2024-10-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary code via a crafted HTTP request.",
+"vendor": "n/a"
+},
 "CVE-2024-4577": {
 "assigner": "php",
 "cvss": 9.8,
@@ -1690,6 +1732,21 @@
 "state": "PUBLISHED",
 "title": "Argument Injection in PHP-CGI",
 "vendor": "PHP Group"
+},
+"CVE-2024-47769": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "idurar-erp-crm",
+"published": "2024-10-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "IDURAR has a Path Traversal (unauthenticated user can read sensitive data)",
+"vendor": "idurar"
 },
 "CVE-2024-53504": {
 "assigner": "mitre",
@@ -10219,6 +10276,21 @@
 "title": "Spotweb Login SpotTemplateHelper.php redirect",
 "vendor": "n/a"
 },
+"CVE-2026-136998": {
+"assigner": "Docker",
+"cvss": 5.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Docker Sandboxes",
+"published": "2026-12-01",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Docker Sandboxes credential disclosure through unapproved kit destinations",
+"vendor": "Docker"
+},
 "CVE-2026-137035": {
 "assigner": "redhat",
 "cvss": 6.1,
@@ -10574,6 +10646,21 @@
 "state": "PUBLISHED",
 "title": "GNU mtools through 4.0.50 Divide-by-Zero via Sectors-per-Cluster in calc_num_clus()",
 "vendor": "GNU"
+},
+"CVE-2026-137328": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "vBulletin",
+"published": "2026-12-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 Unauthenticated Private Message Disclosure via Missing Authorization",
+"vendor": "vBulletin"
 },
 "CVE-2026-137330": {
 "assigner": "VulnCheck",
@@ -11099,6 +11186,10 @@
 "title": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
 "vendor": "isaacs"
 },
+"CVE-2026-141380": {
+"fetched": "2026-12-04",
+"found": false
+},
 "CVE-2026-141416": {
 "assigner": "GitHub_M",
 "cvss": 6.1,
@@ -11210,6 +11301,49 @@
 "state": "PUBLISHED",
 "title": "RCE via Deserialization in AWS Advanced JDBC Wrapper",
 "vendor": "AWS"
+},
+"CVE-2026-143961": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Foodle Add-on for Democracy Poll",
+"published": "2026-12-03",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Foodle Add-on for Democracy Poll before 2.6.1.3 Unauthenticated SQL Injection via foodle_id",
+"vendor": "Michael Finkenberger"
+},
+"CVE-2026-144437": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "pappl",
+"published": "2026-12-03",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "PAPPL through 1.4.13 Divide-by-Zero DoS via papplJobFilterImage",
+"vendor": "michaelrsweet"
+},
+"CVE-2026-144438": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "pappl",
+"published": "2026-12-03",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "PAPPL 1.2.0 through 1.4.13 Integer Overflow via papplJobFilterImage",
+"vendor": "michaelrsweet"
 },
 "CVE-2026-14492": {
 "assigner": "Wordfence",
@@ -11420,6 +11554,21 @@
 "state": "PUBLISHED",
 "title": "Smart Popup by Supsystic <= 1.12.0 - Unauthenticated Privilege Escalation to Administrator",
 "vendor": "supsysticcom"
+},
+"CVE-2026-19630": {
+"assigner": "isc",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "BIND 9",
+"published": "2026-10-21",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Amplified resource exhaustion in inbound message processing",
+"vendor": "ISC"
 },
 "CVE-2026-19868": {
 "assigner": "sonicwall",
@@ -11917,9 +12066,39 @@
 "title": "OpenDJ Pre-Auth RCE via Java Deserialization in JMX RMI",
 "vendor": "OpenIdentityPlatform"
 },
+"CVE-2026-46728": {
+"assigner": "mitre",
+"cvss": 8.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "U-Boot",
+"published": "2026-05-16",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Das U-Boot before 2026.04 allows FIT (Flat Image Tree) signature verification bypass because hashed-nodes is omitted from a hash.",
+"vendor": "denx"
+},
 "CVE-2026-48739": {
 "fetched": "2026-12-03",
 "found": false
+},
+"CVE-2026-49943": {
+"assigner": "mitre",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "BIRD",
+"published": "2026-06-02",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CZ.NIC BIRD Internet Routing Daemon through 2.19.0 contains a stack-based buffer overflow in the BGP AS_PATH mask matching implementation in nest/a-path.c. The as_path_match() function uses a \u2026",
+"vendor": "NIC"
 },
 "CVE-2026-53552": {
 "assigner": "GitHub_M",
@@ -12144,6 +12323,21 @@
 "title": "Http4s: WebSocket decoder accepts negative length, causing infinite decode loop",
 "vendor": "http4s"
 },
+"CVE-2026-71851": {
+"assigner": "GitHub_M",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "crypto-js",
+"published": "2026-08-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "crypto-js: Insufficient Entropy in Cryptographic Secret Generation via Vulnerable CryptoJS Dependency Chain",
+"vendor": "brix"
+},
 "CVE-2026-72920": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -12158,6 +12352,21 @@
 "state": "PUBLISHED",
 "title": "SeaweedFS: Unauthenticated filer IAM gRPC service grants S3 administrative control",
 "vendor": "seaweedfs"
+},
+"CVE-2026-7383": {
+"assigner": "openssl",
+"cvss": 8.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "OpenSSL",
+"published": "2026-06-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Possible Heap Buffer Overflow in ASN.1 Multibyte String Conversion",
+"vendor": "OpenSSL"
 },
 "CVE-2026-76466": {
 "assigner": "cisco",

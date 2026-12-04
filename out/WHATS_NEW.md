@@ -1,6 +1,6 @@
 # What's new — last 7 days (2026-11-28 to 2026-12-04)
 
-Built 2026-12-04 00:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-04 06:41 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
@@ -9,11 +9,11 @@ Built 2026-12-04 00:51 UTC. Newest first. "New" = first added to this dataset in
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 153 |
-| CISA KEV additions | 2 |
+| CISA KEV additions | 3 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **29** |
-| Other critical CVEs with new PoCs/exploits | 155 |
+| Other critical CVEs with new PoCs/exploits | 156 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -119,6 +119,7 @@ _No new malware hashes._
 - `2026-11-28` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — ipv4 70
 
 ## CISA KEV additions
+- `2026-12-03` [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) — Acronis Acronis Backup Incorrect Authorization Vulnerability
 - `2026-11-30` [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
 - `2026-11-30` [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) — TYPO3 CMS Information Disclosure Vulnerability
 
@@ -132,6 +133,7 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-04` **[CVE-2026-71851](https://www.cve.org/CVERecord?id=CVE-2026-71851)** brix crypto-js — crypto-js: Insufficient Entropy in Cryptographic Secret Generation via … · CVSS 9.0 · EPSS 0.0042 — [GitHub](https://github.com/tasee1/weakrng-sweep)
 - `2026-12-04` **[CVE-2026-65840](https://www.cve.org/CVERecord?id=CVE-2026-65840)** getfider fider — Fider: Cross-Tenant Authentication Bypass via Missing tenant_id Filter in … · CVSS 9.6 · EPSS 0.0033 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-65840)
 - `2026-12-04` **[CVE-2026-27626](https://www.cve.org/CVERecord?id=CVE-2026-27626)** OliveTin OliveTin — OliveTin vulnerable to OS Command Injection via `password` argument type and … · CVSS 10.0 · EPSS 0.0063 — [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/olivetin_action_command_injection.rb)
 - `2026-12-04` **[CVE-2026-137330](https://www.cve.org/CVERecord?id=CVE-2026-137330)** vBulletin vBulletin — vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level … · CVSS 9.8 · EPSS 0.0103 — [GitHub](https://github.com/zepilintraleet/CVE-2026-137330) · [GitHub](https://github.com/Christbowel/CVE-2026-137330-POC)
@@ -191,8 +193,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-134882](https://www.cve.org/CVERecord?id=CVE-2026-134882)** TOTOLINK A7100RU — TOTOLINK A7100RU CGI cstecgi.cgi exportOvpn os command injection · CVSS 10.0 · EPSS 0.0320 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-134882)
 - `2026-12-02` **[CVE-2026-134838](https://www.cve.org/CVERecord?id=CVE-2026-134838)** Weblate Weblate — Weblate before 2026.11 Account Takeover via Unicode E-mail Matching in Password … · CVSS 9.1 · EPSS 0.0107 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-134838)
 - `2026-12-02` **[CVE-2026-134815](https://www.cve.org/CVERecord?id=CVE-2026-134815)** steveukx simple-git — simple-git before 4.1.0 Argument Injection via --exec Option in ls-remote · CVSS 9.2 · EPSS 0.0107 — [GitHub](https://github.com/googlesky/CVE-2026-134815) · [GitHub](https://github.com/cveForge/CVE-2026-134815) · [GitHub](https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit)
-- `2026-12-02` **[CVE-2026-134814](https://www.cve.org/CVERecord?id=CVE-2026-134814)** keichi binary-parser — binary-parser before 2.3.1 Code Injection via String-Typed Parser Options · CVSS 9.2 · EPSS 0.0213 — [GitHub](https://github.com/googlesky/CVE-2026-134814) · [GitHub](https://github.com/abraxas/cve-2026-134814-binary-parser-option-injection) · [GitHub](https://github.com/cveForge/CVE-2026-134814)
-- …and 95 more (see `vulnerabilities.xlsx`)
+- …and 96 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._
