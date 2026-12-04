@@ -1285,6 +1285,12 @@
 "hash": "b886c9eaa4bc37d7",
 "updated": "2026-11-28"
 },
+"cyberstrikeai-isp-2026": {
+"changed": "2026-12-04",
+"first": "2026-12-04",
+"hash": "0bfef43f002fd6e2",
+"updated": "2026-12-01"
+},
 "czech-government-portals-2026": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
@@ -1297,6 +1303,12 @@
 "hash": "142b325a5668ba71",
 "updated": "2026-10-01"
 },
+"doordash-2026": {
+"changed": "2026-12-04",
+"first": "2026-12-04",
+"hash": "237731d67bc8fac5",
+"updated": "2026-12-03"
+},
 "drupal-fail2install-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
@@ -1308,6 +1320,12 @@
 "first": "2026-12-02",
 "hash": "ca1e0227f7b6527a",
 "updated": "2026-12-01"
+},
+"entra-device-code-phishing-2026": {
+"changed": "2026-12-04",
+"first": "2026-12-04",
+"hash": "4ecfbf47d839e6e5",
+"updated": "2026-12-03"
 },
 "equinor-2026": {
 "changed": "2026-11-21",

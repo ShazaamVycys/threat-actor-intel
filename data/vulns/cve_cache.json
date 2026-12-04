@@ -31,6 +31,41 @@
 "title": "Directory traversal vulnerability in SafeNet Sentinel Protection Server 7.0.0 through 7.4.0 and possibly earlier versions, and Sentinel Keys Server 1.0.3 and possibly earlier versions, allows remote \u2026",
 "vendor": "n/a"
 },
+"CVE-2008-4668": {
+"assigner": "mitre",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2008-10-22",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in the Image Browser (com_imagebrowser) 0.1.5 component for Joomla! allows remote attackers to include and execute arbitrary local files via a .. (dot dot) in the \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-0738": {
+"assigner": "redhat",
+"cvss": 3.7,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2010-04-28",
+"severity": "LOW",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "The JMX-Console web application in JBossAs in Red Hat JBoss Enterprise Application Platform (aka JBoss EAP or JBEAP) 4.2 before 4.2.0.CP09 and 4.3 before 4.3.0.CP08 performs access control only for \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-4239": {
+"assigner": "redhat",
+"fetched": "2026-12-04",
+"found": true,
+"product": "CMS Groupware",
+"published": "2019-10-28",
+"state": "PUBLISHED",
+"title": "Tiki Wiki CMS Groupware 5.2 has Local File Inclusion",
+"vendor": "Tiki Wiki"
+},
 "CVE-2011-2523": {
 "assigner": "redhat",
 "fetched": "2026-12-03",
@@ -1294,7 +1329,7 @@
 "assigner": "qualcomm",
 "cvss": 8.4,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Snapdragon",
 "published": "2023-12-05",
@@ -1956,6 +1991,21 @@
 "title": "Sangfor Operation and Maintenance Management System common.jsp unrestricted upload",
 "vendor": "Sangfor"
 },
+"CVE-2025-1661": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "HUSKY \u2013 Products Filter Professional for WooCommerce",
+"published": "2025-03-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "HUSKY \u2013 Products Filter Professional for WooCommerce <= 1.3.6.5 - Unauthenticated Local File Inclusion",
+"vendor": "realmag777"
+},
 "CVE-2025-1974": {
 "assigner": "kubernetes",
 "cvss": 9.8,
@@ -1971,6 +2021,66 @@
 "title": "ingress-nginx admission controller RCE escalation",
 "vendor": "kubernetes"
 },
+"CVE-2025-2010": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "JobWP \u2013 Job Board, Job Listing, Career Page and Recruitment Plugin",
+"published": "2025-04-19",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "JobWP \u2013 Job Board, Job Listing, Career Page and Recruitment Plugin <= 2.3.9 - Unauthenticated SQL Injection",
+"vendor": "mhmrajib"
+},
+"CVE-2025-20188": {
+"assigner": "cisco",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Cisco IOS XE Software",
+"published": "2025-05-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "A vulnerability in the Out-of-Band Access Point (AP) Image Download, the Clean Air Spectral Recording, and the client debug bundles features of Cisco IOS XE Software for Wireless LAN Controllers \u2026",
+"vendor": "Cisco"
+},
+"CVE-2025-20281": {
+"assigner": "cisco",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Cisco Identity Services Engine Software",
+"published": "2025-06-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Cisco ISE API Unauthenticated Remote Code Execution Vulnerability",
+"vendor": "Cisco"
+},
+"CVE-2025-20282": {
+"assigner": "cisco",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Cisco Identity Services Engine Software",
+"published": "2025-06-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco ISE API Unauthenticated Remote Code Execution Vulnerability",
+"vendor": "Cisco"
+},
 "CVE-2025-22214": {
 "assigner": "mitre",
 "cvss": 4.3,
@@ -1985,6 +2095,36 @@
 "state": "PUBLISHED",
 "title": "Landray EIS 2001 through 2006 allows Message/fi_message_receiver.aspx?replyid= SQL injection.",
 "vendor": "n/a"
+},
+"CVE-2025-22457": {
+"assigner": "ivanti",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Connect Secure",
+"published": "2025-04-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A stack-based buffer overflow in Ivanti Connect Secure before version 22.7R2.6, Ivanti Policy Secure before version 22.7R1.4, and Ivanti ZTA Gateways before version 22.8R2.2 allows a remote \u2026",
+"vendor": "Ivanti"
+},
+"CVE-2025-22777": {
+"assigner": "Patchstack",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "GiveWP",
+"published": "2025-01-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress GiveWP Plugin <= 3.19.3 - PHP Object Injection vulnerability",
+"vendor": "StellarWP"
 },
 "CVE-2025-2294": {
 "assigner": "Wordfence",
@@ -2015,6 +2155,36 @@
 "state": "PUBLISHED",
 "title": "Mongoose before 8.9.5 can improperly use a nested $where filter with a populate() match, leading to search injection. NOTE: this issue exists because of an incomplete fix for CVE-2024-53900.",
 "vendor": "mongoosejs"
+},
+"CVE-2025-23211": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "recipes",
+"published": "2025-01-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Tandoor Recipes - SSTI - Remote Code Execution",
+"vendor": "TandoorRecipes"
+},
+"CVE-2025-24016": {
+"assigner": "GitHub_M",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "wazuh",
+"published": "2025-02-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Remote code execution in Wazuh server",
+"vendor": "wazuh"
 },
 "CVE-2025-24813": {
 "assigner": "apache",
@@ -2844,6 +3014,21 @@
 "state": "PUBLISHED",
 "title": "Joomla Extension - valorapps.com - Unauthenticated Remote Code Execution in Easy File Uploader < 2.9.7",
 "vendor": "valorapps.com"
+},
+"CVE-2026-107934": {
+"assigner": "redhat",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via whitespace-padded kerberos principal names (incomplete fix of cve-2025-4404 / cve-2025-7493)",
+"vendor": "Red Hat"
 },
 "CVE-2026-108574": {
 "assigner": "VulDB",
@@ -3759,6 +3944,21 @@
 "state": "PUBLISHED",
 "title": "Tutor LMS <= 4.2.0 - Missing Authorization to Authenticated (Subscriber+) Arbitrary Content Deletion via 'question_id' Parameter",
 "vendor": "themeum"
+},
+"CVE-2026-118148": {
+"assigner": "microsoft",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-11-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-11824": {
 "assigner": "VulnCheck",
@@ -6845,6 +7045,19 @@
 "title": "Joomla Extension - vi-solutions - Missing SQL statement permission check in Maxsubmissions plugin in Visforms extension 1.0.0-5.6.5, 6.0.0-6.2.2",
 "vendor": "vi-solutions"
 },
+"CVE-2026-133347": {
+"assigner": "Joomla",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Joomla! CMS",
+"published": "2026-12-01",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Joomla! Core - [20261201] - Core - PHP object injection through file cache guard handling in Joomla 1.5.0-5.4.11, 6.0.0-6.2.1",
+"vendor": "Joomla! Project"
+},
 "CVE-2026-133430": {
 "assigner": "redhat",
 "cvss": 5.4,
@@ -8911,6 +9124,21 @@
 "title": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
 "vendor": "pion"
 },
+"CVE-2026-135414": {
+"assigner": "AMZN",
+"cvss": 5.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Amazon OpenSearch Service",
+"published": "2026-11-24",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
+"vendor": "Amazon"
+},
 "CVE-2026-135436": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -10351,7 +10579,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "found": true,
 "product": "vBulletin",
 "published": "2026-12-02",
@@ -11430,6 +11658,21 @@
 "title": "Svelte affected by XSS in SSR `<option>` element",
 "vendor": "sveltejs"
 },
+"CVE-2026-27626": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "OliveTin",
+"published": "2026-02-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OliveTin vulnerable to OS Command Injection via `password` argument type and webhook JSON extraction bypasses shell safety checks",
+"vendor": "OliveTin"
+},
 "CVE-2026-29000": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -11508,6 +11751,21 @@
 "state": "PUBLISHED",
 "title": "crypto: algif_aead - Revert to operating out-of-place",
 "vendor": "Linux"
+},
+"CVE-2026-33017": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "langflow",
+"published": "2026-03-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Langflow has Unauthenticated Remote Code Execution via Public Flow Build Endpoint",
+"vendor": "langflow-ai"
 },
 "CVE-2026-33203": {
 "assigner": "GitHub_M",
@@ -11813,6 +12071,36 @@
 "title": "Bahmni-Core: Path traversal may lead to arbitrary file write in the admin CSV import",
 "vendor": "Bahmni"
 },
+"CVE-2026-65840": {
+"assigner": "GitHub_M",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "fider",
+"published": "2026-11-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Fider: Cross-Tenant Authentication Bypass via Missing tenant_id Filter in getVerificationByKey",
+"vendor": "getfider"
+},
+"CVE-2026-66373": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Redis",
+"published": "2026-07-25",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Redis before 8.8.0, in the unusual case where an authenticated attacker can execute RESTORE, allows remote code execution via a RESTORE payload where the same NACK (pending entry) is referenced by \u2026",
+"vendor": "Redis"
+},
 "CVE-2026-67429": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -12003,7 +12291,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

@@ -1,0 +1,28 @@
+id: doordash-2026
+name: DoorDash customer-data breach (contact details taken 22 Oct to 25 Nov 2026)
+category: breach
+status: contained
+activity: 2026-10-22 to 2026-11-25
+disclosed: 2026-12-03
+updated: 2026-12-03   # Global News 12-03 read 2026-12-04; Bloomberg/CBC 12-04 headlines only (not read)
+victims: DoorDash customers (number not disclosed); Bloomberg headline says customers in the US, Canada and Australia
+sectors: [Retail, Technology]
+countries: [United States, Canada, Australia]
+watch: true
+keywords: [DoorDash]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  DoorDash notified customers on 3 Dec 2026 that names, phone numbers, email addresses and delivery addresses were accessed and
+  taken from its systems between 22 Oct and 25 Nov 2026 (Global News); government ID, driver's licence, payment card data and
+  passwords were not accessed. DoorDash said the affected systems were quickly patched, unauthorized access was shut down and
+  police were notified; it did not say how many accounts were affected. Headlines from Bloomberg ("DoorDash Says AI Used to Hack
+  Customers in US, Canada, Australia") and CBC ("AI-assisted cybersecurity breach") report that DoorDash described the attack as
+  AI-assisted; those articles were not read, and Global News does not attribute AI use to the attackers. Some outlets say
+  Dasher and merchant data were also taken (not confirmed from a read source). Not the same as DoorDash's October 2025 breach.
+cves: []
+sources:
+  - {url: "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/", reporter: Global News, date: 2026-12-03}
+  - {url: "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia", reporter: Bloomberg, date: 2026-12-04}
+  - {url: "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175", reporter: CBC, date: 2026-12-04}
+notes: "No IOCs published. Initial access method, AI-use details and victim count not yet reported in a read source; check DoorDash's own notice and Bloomberg/CBC."

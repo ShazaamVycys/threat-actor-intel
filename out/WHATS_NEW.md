@@ -1,23 +1,24 @@
-# What's new — last 7 days (2026-11-27 to 2026-12-03)
+# What's new — last 7 days (2026-11-28 to 2026-12-04)
 
-Built 2026-12-03 18:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-04 00:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) — new / updated | 16 / 0 |
-| Incidents — new / updated | 36 / 3 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 13 / 0 |
+| Incidents — new / updated | 34 / 4 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
-| Incident IOCs | 117 |
-| CISA KEV additions | 5 |
-| New vendor IOC reports (radar) | 5 |
+| Incident IOCs | 153 |
+| CISA KEV additions | 2 |
+| New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **28** |
-| Other critical CVEs with new PoCs/exploits | 151 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **29** |
+| Other critical CVEs with new PoCs/exploits | 155 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-04` **[CVE-2026-33017](https://www.cve.org/CVERecord?id=CVE-2026-33017)** langflow-ai langflow — Langflow has Unauthenticated Remote Code Execution via Public Flow Build Endpoint · CVSS 9.3 · EPSS 0.9681 · _CISA KEV 2026-03-25; CISA ADP: exploitation active_ — [GitHub](https://github.com/K3ysTr0K3R/CVE-2026-33017)
 - `2026-12-03` **[CVE-2026-76504](https://www.cve.org/CVERecord?id=CVE-2026-76504)** Cisco Cisco Catalyst SD-WAN Manager — Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability · CVSS 9.8 · EPSS 0.4407 · _CISA KEV 2026-09-30; CISA ADP: exploitation active_ — [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/cisco_sdwan_manager_auth_bypass_rce.rb)
 - `2026-12-03` **[CVE-2026-125812](https://www.cve.org/CVERecord?id=CVE-2026-125812)** WP Media WP Rocket — WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability · CVSS 9.8 · EPSS 0.0732 · _incident: wp-rocket-cve-2026-125812_ — [GitHub](https://github.com/3tternp/wp-rocket-cve-2026-125812-check) · [GitHub](https://github.com/kurumisanz/CVE-2026-125812) · [GitHub](https://github.com/joshuavanderpoll/CVE-2026-125812) +2
 - `2026-12-03` **[CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618)** PHP Group PHP — RCE via OOM corruption · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/php2shell-cve/php2shell-cve-2026-109618-cve-2026-109619) · [GitHub](https://github.com/bipul-unexpected/CVE-2026-109618-2026-109619) · [GitHub](https://github.com/cveForge/CVE-2026-109618) +4
@@ -61,12 +62,12 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-11-28` **Webworm** (China) · _2026 (artifact uploaded to VirusTotal mid-Jan 2026; reported 2026-11-23)_ — Rapid7 (tool attributed to "China-aligned" Webworm "with moderate confidence"): custom toolkit netcapa.exe and a modified SoftEther VPN Bridge 4.44 build 9807 rebranded "NtMonitor VPN" (changed endpoints, PNG watermark) used for covert remote access without conventional malware against government entities, IT services … [rapid7.com](https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge/) · [thehackernews.com](https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html)
 - `2026-11-28` **Operation C-Major** (Pakistan) — reported as APT36 · _2026-04 to 2026-09 (reported 2026-11)_ — Trellix CyberThreat Report November 2026: Pakistan-nexus APT36 accounted for 13.33% of Trellix's US APT detections, rising quarter on quarter; tools include Poseidon Agent, GlobShell and PyShellFox with python.exe/PowerShell abuse. [trellix.com](https://www.trellix.com/advanced-research-center/threat-reports/november-2026/)
 - `2026-11-28` **Gamaredon Group** (Russia) · _2026-04 to 2026-09 (reported 2026-11)_ — Trellix CyberThreat Report November 2026: "the Russian-linked Gamaredon Group remains the primary driver" of observed APT activity, accounting for 19.88% of US detections, focused on Ukrainian military and political targets with Pteranodon, QuietSieve and UltraVNC plus LOLBins. [trellix.com](https://www.trellix.com/advanced-research-center/threat-reports/november-2026/)
-- `2026-11-27` **Storm-1849** (Unknown) · _2026 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via The Record and The Register): Crystal Typhoon (formerly Storm-1849, the ArcaneDoor actor), a "Chinese state-backed" group, has integrated ARTEX into operations alongside Salt Typhoon for network reconnaissance, credential attacks and web application exploitation; no victims named. [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [theregister.com](https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433)
-- `2026-11-27` **Silent Chollima** (North Korea) — reported as Onyx Sleet · _2026 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via Infosecurity Magazine and Help Net Security): named among "Democratic People's Republic of Korea (DPRK)-linked actors Onyx Sleet and Pearl Sleet" observed leveraging the ARTEX agentic AI pentest framework, which actors used to automate "network reconnaissance, credential attacks, and … [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
-- `2026-11-27` **Pearl Sleet** (North Korea) · _2026 (reported 2026-11-25)_ — Microsoft Threat Intelligence (via Infosecurity Magazine and Help Net Security): named with Onyx Sleet as a DPRK-linked actor observed leveraging the ARTEX agentic AI pentest framework to automate reconnaissance, credential attacks and web application exploitation; no specific targets or dates given. [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
 
 ## Major incidents
 **New**
+- `2026-12-04` **DoorDash customer-data breach (contact details taken 22 Oct to 25 Nov 2026)** (`doordash-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-03, updated 2026-12-03 — [globalnews.ca](https://globalnews.ca/news/12178026/doordash-ai-cyberattack/)
+- `2026-12-04` **Device-code phishing campaign registering 468 rogue devices in 305 Microsoft Entra ID tenants (Huntress)** (`entra-device-code-phishing-2026`) — UNATTRIBUTED, Unattributed device-code phishing operators (Huntress: "we have not tied any of these operations to a named threat actor"; overlaps with Storm-2372 tradecraft do not definitively tie it to Storm-2372); malware-campaign, ongoing; 32 IOCs (ipv4 5, other 27); reported 2026-12-03, updated 2026-12-03 — [huntress.com](https://www.huntress.com/blog/device-code-phishing-m365-registrations)
+- `2026-12-04` **CyberStrikeAI AI-assisted intrusion at an ISP stealing subscriber records (Microsoft)** (`cyberstrikeai-isp-2026`) — UNATTRIBUTED, CyberStrikeAI (Microsoft: infrastructure linked to a "threat actor–controlled CyberStrikeAI instance"; no actor name, nation or motivation given); tool-abuse, contained; 4 IOCs (sha256 1, ipv4 2, domain 1); reported 2026-12-01, updated 2026-12-01 — [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
 - `2026-12-03` **BRED Banque Populaire cyberattack exposing customer identity data and IBANs; online banking suspended** (`bred-banque-populaire-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-03 — [therecord.media](https://therecord.media/france-cyberattack-bred-breach)
 - `2026-12-03` **Accenture breach claimed by INC ransomware gang (35 GB of employee and network-infrastructure data)** (`accenture-inc-2026`) — CRIMINAL, INC Ransom; extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
 - `2026-12-03` **Foxconn servers compromised; WhiteArmor gang claims 12 GB stolen and demands $15 million** (`foxconn-whitearmor-2026`) — CRIMINAL, Whitearmor; extortion, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-02 — [therecord.media](https://therecord.media/accenture-foxconn-ransomware-cyber)
@@ -98,16 +99,12 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-11-29` **UK Department for Work and Pensions cyberattack taking pension and benefits services offline** (`uk-dwp-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-11-29 — [gov.uk](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)
 - `2026-11-29` **College Board account-creation and financial-aid systems breach (ARTEX reportedly used)** (`college-board-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-28, updated 2026-11-28 — [livenowfox.com](https://www.livenowfox.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service)
 - `2026-11-29` **Pentagon Defense Manpower Data Center breach exposing personnel records of over 3 million people** (`dod-dmdc-personnel-2026`) — UNATTRIBUTED; data-theft, contained; no IOCs yet; reported 2026-09, updated 2026-10-01 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/hackers-breach-pentagon-human-resources-management-system-steal-data-of-nearly-3-million-people/)
-- `2026-11-27` **Breach of the US Air Force Cloud One enterprise cloud platform** (`usaf-cloud-one-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-11-28 — [reuters.com](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)
-- `2026-11-27` **SAP software-development compromise via stolen employee GitHub tokens ("Project Granite")** (`sap-github-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-26, updated 2026-11-27 — [handelsblatt.com](https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-bei-sap-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html)
-- `2026-11-27` **Flight Centre third-party accommodation booking system breach exposing customer records and some passport details** (`flight-centre-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-26, updated 2026-11-26 — [abc.net.au](https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534)
-- `2026-11-27` **WeaveLotus "RedOps" espionage campaign breaching Thai and Philippine military, legislative and government networks** (`weavelotus-redops-2026`) — STATE, WeaveLotus (SOCRadar STRU: "a Vietnam-sponsored threat actor tracked as WeaveLotus"; attributes the campaign to WeaveLotus "with moderate confidence, based on Vietnamese-language code comments, UTC+7 working hours and regional strategic targeting"; link to OceanLotus/APT32 assessed with low confidence); espionage, ongoing; no IOCs yet; reported 2026-11-26, updated 2026-11-26 — [socradar.io](https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/)
-- `2026-11-27` **TSMC current and former employee data leaked via a cloud service provider** (`tsmc-employee-data-2026`) — UNATTRIBUTED, SmithBianl (BleepingComputer: hacker-forum user who posted the sample and auctioned the data; no group named); data-theft, ongoing; no IOCs yet; reported 2026-11-15, updated 2026-11-15 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/)
 
 **Updated**
 - `2026-12-02` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-12-02 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/)
 - `2026-12-01` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
 - `2026-11-30` **Binance $6.3 billion cryptocurrency theft** (`binance-theft-2026`) — STATE, Lazarus Group; TraderTraitor; crypto-theft, contained; no IOCs yet; reported 2026-11-01, updated 2026-11-27 — [coindesk.com](https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack)
+- `2026-11-29` **Breach of the US Air Force Cloud One enterprise cloud platform** (`usaf-cloud-one-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-11-28 — [reuters.com](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)
 
 ## Actor IOCs from vendor reports
 _Nothing new._
@@ -116,17 +113,17 @@ _Nothing new._
 _No new malware hashes._
 
 ## Incident IOCs
+- `2026-12-04` **Device-code phishing campaign registering 468 rogue devices in 305 Microsoft Entra ID tenants (Huntress)** (`entra-device-code-phishing-2026`) — ipv4 5, other 27
+- `2026-12-04` **CyberStrikeAI AI-assisted intrusion at an ISP stealing subscriber records (Microsoft)** (`cyberstrikeai-isp-2026`) — domain 1, ipv4 2, sha256 1
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — domain 7, ipv4 1, sha256 21, url 18
 - `2026-11-28` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — ipv4 70
 
 ## CISA KEV additions
 - `2026-11-30` [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
 - `2026-11-30` [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) — TYPO3 CMS Information Disclosure Vulnerability
-- `2026-11-27` [CVE-2026-136716](https://nvd.nist.gov/vuln/detail/CVE-2026-136716) — Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability
-- `2026-11-27` [CVE-2026-129243](https://nvd.nist.gov/vuln/detail/CVE-2026-129243) — OSGeo GeoServer Incorrect Authorization Vulnerability
-- `2026-11-27` [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) — OSGeo GeoServer XML Injection Vulnerability
 
 ## New vendor IOC reports (radar)
+- `2026-12-04` Unit 42 — 2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt
 - `2026-12-03` Unit 42 — 2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt
 - `2026-12-03` Cisco Talos — 2026/12/uat-10147
 - `2026-12-02` Unit 42 — 2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt
@@ -135,6 +132,11 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-04` **[CVE-2026-65840](https://www.cve.org/CVERecord?id=CVE-2026-65840)** getfider fider — Fider: Cross-Tenant Authentication Bypass via Missing tenant_id Filter in … · CVSS 9.6 · EPSS 0.0033 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-65840)
+- `2026-12-04` **[CVE-2026-27626](https://www.cve.org/CVERecord?id=CVE-2026-27626)** OliveTin OliveTin — OliveTin vulnerable to OS Command Injection via `password` argument type and … · CVSS 10.0 · EPSS 0.0063 — [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/olivetin_action_command_injection.rb)
+- `2026-12-04` **[CVE-2026-137330](https://www.cve.org/CVERecord?id=CVE-2026-137330)** vBulletin vBulletin — vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level … · CVSS 9.8 · EPSS 0.0103 — [GitHub](https://github.com/zepilintraleet/CVE-2026-137330) · [GitHub](https://github.com/Christbowel/CVE-2026-137330-POC)
+- `2026-12-04` **[CVE-2026-133347](https://www.cve.org/CVERecord?id=CVE-2026-133347)** Joomla! Project Joomla! CMS — Joomla! Core - [20261201] - Core - PHP object injection through file cache … · CVSS 9.4 · EPSS 0.0071 — [GitHub](https://github.com/joshuavanderpoll/CVE-2026-133347)
+- `2026-12-04` **[CVE-2026-107934](https://www.cve.org/CVERecord?id=CVE-2026-107934)** Red Hat Red Hat Enterprise Linux 10 — Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via … · CVSS 9.1 · EPSS 0.0057 — [GitHub](https://github.com/piratemoo/CVE-2026-107934-nday-mooipa)
 - `2026-12-03` **[CVE-2026-85259](https://www.cve.org/CVERecord?id=CVE-2026-85259)** Google Gemini CLI — Unauthenticated Remote Code Execution and Credential Exfiltration in Gemini CLI … · CVSS 10.0 · EPSS 0.0087 — [GitHub](https://github.com/xiangmaster/cve-2026-85259-repro)
 - `2026-12-03` **[CVE-2026-78676](https://www.cve.org/CVERecord?id=CVE-2026-78676)** gitpython-developers GitPython — GitPython before 3.1.59 Remote Code Execution via Config Injection · CVSS 9.8 · EPSS 0.0056 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-78676)
 - `2026-12-03` **[CVE-2026-72920](https://www.cve.org/CVERecord?id=CVE-2026-72920)** seaweedfs seaweedfs — SeaweedFS: Unauthenticated filer IAM gRPC service grants S3 administrative … · CVSS 9.8 · EPSS 0.0041 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-72920)
@@ -144,7 +146,6 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-03` **[CVE-2026-53552](https://www.cve.org/CVERecord?id=CVE-2026-53552)** zhenorzz goploy — Goploy: Cross-namespace IDOR and RCE via body-supplied row id in project and … · CVSS 9.6 · EPSS 0.0020 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-53552)
 - `2026-12-03` **[CVE-2026-46364](https://www.cve.org/CVERecord?id=CVE-2026-46364)** thorsten phpmyfaq — phpMyFAQ - SQL Injection via User-Agent Header in BuiltinCaptcha · CVSS 9.8 · EPSS 0.0171 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-46364)
 - `2026-12-03` **[CVE-2026-45083](https://www.cve.org/CVERecord?id=CVE-2026-45083)** intranda goobi-viewer-core — Goobi viewer: Unauthenticated Solr Streaming Expression Proxy · CVSS 9.8 · EPSS 0.0041 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-45083)
-- `2026-12-03` **[CVE-2026-137330](https://www.cve.org/CVERecord?id=CVE-2026-137330)** vBulletin vBulletin — vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level … · CVSS 9.8 · EPSS 0.0103 — [GitHub](https://github.com/Christbowel/CVE-2026-137330-POC)
 - `2026-12-03` **[CVE-2026-135389](https://www.cve.org/CVERecord?id=CVE-2026-135389)** pion dtls — Pion DTLS: Client authentication bypass through premature DTLS 1.2 session … · CVSS 9.1 · EPSS 0.0073 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-135389)
 - `2026-12-03` **[CVE-2026-127148](https://www.cve.org/CVERecord?id=CVE-2026-127148)** CODESYS Control RTE (SL) — Out-of-bounds Write in CODESYS Control · CVSS 9.8 · EPSS 0.0097 — [GitHub](https://github.com/dinosn/cve-2026-127148-poc)
 - `2026-12-03` **[CVE-2026-115252](https://www.cve.org/CVERecord?id=CVE-2026-115252)** Unknown Confection WordPress Cable — Confection 0.4.0 - 0.4.7 - Unauthenticated RCE via Write Key Option · CVSS 10.0 · EPSS 0.0049 — [GitHub](https://github.com/SangSenimanWartefak/CVE-2026-115252)
@@ -191,11 +192,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-134838](https://www.cve.org/CVERecord?id=CVE-2026-134838)** Weblate Weblate — Weblate before 2026.11 Account Takeover via Unicode E-mail Matching in Password … · CVSS 9.1 · EPSS 0.0107 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-134838)
 - `2026-12-02` **[CVE-2026-134815](https://www.cve.org/CVERecord?id=CVE-2026-134815)** steveukx simple-git — simple-git before 4.1.0 Argument Injection via --exec Option in ls-remote · CVSS 9.2 · EPSS 0.0107 — [GitHub](https://github.com/googlesky/CVE-2026-134815) · [GitHub](https://github.com/cveForge/CVE-2026-134815) · [GitHub](https://github.com/tc4dy/CVE-2026-134815-PoC-Exploit)
 - `2026-12-02` **[CVE-2026-134814](https://www.cve.org/CVERecord?id=CVE-2026-134814)** keichi binary-parser — binary-parser before 2.3.1 Code Injection via String-Typed Parser Options · CVSS 9.2 · EPSS 0.0213 — [GitHub](https://github.com/googlesky/CVE-2026-134814) · [GitHub](https://github.com/abraxas/cve-2026-134814-binary-parser-option-injection) · [GitHub](https://github.com/cveForge/CVE-2026-134814)
-- `2026-12-02` **[CVE-2026-134401](https://www.cve.org/CVERecord?id=CVE-2026-134401)** Google Chrome — Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 … · CVSS 9.6 · EPSS 0.0223 — [GitHub](https://github.com/abraxas/cve-2026-134401-chrome-variations-http-seed) · [GitHub](https://github.com/Mahgal/chrome-sandbox-check)
-- `2026-12-02` **[CVE-2026-134292](https://www.cve.org/CVERecord?id=CVE-2026-134292)** surrealdb surrealdb — SurrealDB 1.0.0 before 4.0.0 Function Capability Bypass via JavaScript Built-in … · CVSS 9.8 · EPSS 0.0087 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-134292)
-- `2026-12-02` **[CVE-2026-134287](https://www.cve.org/CVERecord?id=CVE-2026-134287)** openremote core — OpenRemote before 1.34.0 Authentication Bypass via X.509 MQTT Provisioning · CVSS 9.2 · EPSS 0.0057 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-134287)
-- `2026-12-02` **[CVE-2026-134262](https://www.cve.org/CVERecord?id=CVE-2026-134262)** Admidio admidio — Admidio 5.0.0 before 5.0.18 Stored XSS via Role Name in Profile View · CVSS 9.2 · EPSS 0.0063 — [GitHub](https://github.com/ShoIsMyName/CVE-2026-134262)
-- …and 91 more (see `vulnerabilities.xlsx`)
+- …and 95 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

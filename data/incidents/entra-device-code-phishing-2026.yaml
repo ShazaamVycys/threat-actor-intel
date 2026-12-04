@@ -1,0 +1,63 @@
+id: entra-device-code-phishing-2026
+name: Device-code phishing campaign registering 468 rogue devices in 305 Microsoft Entra ID tenants (Huntress)
+category: malware-campaign
+status: ongoing
+activity: 2026-10 to 2026-12 (infrastructure from 7 Oct; 468 registrations observed in November)
+disclosed: 2026-12-03
+updated: 2026-12-03   # Huntress blog 12-03 read 2026-12-04 (full page incl. IOC table)
+victims: 305 organizations (326 identities) with rogue Windows devices registered in Entra ID; scripted sign-ins hit 361 accounts in 337 organizations; sign-ins mostly from US and UK broadband
+sectors: [Multiple]
+countries: [United States, United Kingdom]
+watch: true
+keywords: [device code phishing, ROADtools, GraphSpy, Primary Refresh Token, MH-, Entra ID, Storm-2372]
+attribution: UNATTRIBUTED
+actors:
+  - name: Unattributed device-code phishing operators
+    attribution: "Huntress: \"we have not tied any of these operations to a named threat actor\"; overlaps with Storm-2372 tradecraft do not definitively tie it to Storm-2372"
+summary: >
+  Huntress (3 Dec 2026): an ongoing Microsoft 365 device-code phishing campaign (lures posing as an Adobe-protected NDA, via the
+  Microsoft Authentication Broker) steals session tokens, then registers attacker Windows devices in the victim's Entra ID with
+  ROADtools so the device's Primary Refresh Token keeps access after a password reset; access is used against Exchange,
+  OneDrive, SharePoint and Office. In November Huntress saw 468 rogue device registrations across 326 identities in 305
+  organizations, grouped into Operation A ("MH-" + 16 hex device names, high confidence), B and C (GraphSpy, low confidence).
+  Five datacenter IPs ran scripted python-requests sign-ins; phished sign-ins came through residential proxies (DataImpulse,
+  Oxylabs, NodeMaven, IPRoyal, Shifter). Remediation requires deleting the rogue device, not only resetting the password.
+cves: []
+techniques: [T1583, T1588.002, T1078.004, T1566, T1098.005, T1528, T1550.001, T1090.002]
+sources:
+  - {url: "https://www.huntress.com/blog/device-code-phishing-m365-registrations", reporter: Huntress, date: 2026-12-03}
+  - {url: "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/", reporter: BleepingComputer, date: 2026-12-03}
+iocs:
+  - {type: ipv4, value: "181.214.147.42", context: "Huntress: scripted python-requests sign-in IP (hosting: BK Customers)", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: ipv4, value: "92.62.251.249", context: "Huntress: scripted python-requests sign-in IP (hosting: FREAKHOSTING LTD)", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: ipv4, value: "37.252.11.196", context: "Huntress: scripted python-requests sign-in IP (hosting: Artnet Sp. z o.o.)", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: ipv4, value: "146.103.38.149", context: "Huntress: scripted python-requests sign-in IP (hosting: BK Customers)", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: ipv4, value: "193.109.193.166", context: "Huntress: scripted python-requests sign-in IP (hosting: Datacamp Limited)", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-51FB898341CEA47A", context: "Huntress: rogue Entra ID device name seen in 24 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-AD72DAD766A59028", context: "Huntress: rogue Entra ID device name seen in 18 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-4AE06D5094ABCAD7", context: "Huntress: rogue Entra ID device name seen in 17 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-F80EA97CA5FB3E90", context: "Huntress: rogue Entra ID device name seen in 14 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-8588A5E037F15197", context: "Huntress: rogue Entra ID device name seen in 11 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-0355F2C9C8243D00", context: "Huntress: rogue Entra ID device name seen in 6 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-0A25978CCAE9BF67", context: "Huntress: rogue Entra ID device name seen in 6 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-88FC3793D7573345", context: "Huntress: rogue Entra ID device name seen in 6 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-711B0E99A370D9AE", context: "Huntress: rogue Entra ID device name seen in 6 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-565CE7A7663C3537", context: "Huntress: rogue Entra ID device name seen in 6 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-5A7AEAE27625C08C", context: "Huntress: rogue Entra ID device name seen in 5 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-9080E619FEE30740", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-4875FDDA044C1170", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-03516759F1A18C8A", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-E35633E1CD0BCF6E", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-9C2686409597FA15", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-A3683B4F6172C4EF", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-7B5D21B381407940", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-B310BCD916422135", context: "Huntress: rogue Entra ID device name seen in 3 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-5B545550D4428ECE", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-200D84D6F12600F7", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-6A37CCE723B02095", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-EAB789529406F809", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-414CBAFC7E1395DC", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-94E1895B7BF8A4A9", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-7356DD826FE9F93F", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+  - {type: other, value: "MH-8A7B73C33ABF9D42", context: "Huntress: rogue Entra ID device name seen in 2 organizations", source: "https://www.huntress.com/blog/device-code-phishing-m365-registrations"}
+notes: "All 5 IPs and all 27 MH- device names from Huntress's 34-row IOC table captured. Not added: device-name regex ^MH-[0-9A-F]{16}$, generic user agents (python-requests, node-fetch, axios, Dsreg/10.0 with build 10.0.19041.928, etc.) because they match legitimate traffic; hunt on them in Entra audit logs instead."

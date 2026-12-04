@@ -1,0 +1,38 @@
+id: cyberstrikeai-isp-2026
+name: CyberStrikeAI AI-assisted intrusion at an ISP stealing subscriber records (Microsoft)
+category: tool-abuse
+status: contained
+activity: 2026 (dates not given by Microsoft)
+disclosed: 2026-12-01
+updated: 2026-12-01   # Microsoft blog 12-01 read 2026-12-04 (full page incl. IOC table)
+victims: Unnamed internet service provider (country not stated); subscriber records queried. Microsoft also describes seven other intrusions likely driven by AI-enabled offensive tooling (not confirmed CyberStrikeAI or one campaign)
+sectors: [Telecommunications]
+countries: []
+watch: true
+keywords: [CyberStrikeAI, Hounded, ARTEX, internet-money, ntfy]
+attribution: UNATTRIBUTED
+actors:
+  - name: CyberStrikeAI
+    attribution: "Microsoft: infrastructure linked to a \"threat actor–controlled CyberStrikeAI instance\"; no actor name, nation or motivation given"
+summary: >
+  Microsoft (1 Dec 2026): an operation using AI-assisted offensive framework CyberStrikeAI gained command execution on an
+  ISP's Linux server through a custom PHP application, queried subscriber records (telephone numbers, account identifiers,
+  names, addresses, connection locations, subscriber-equipment network identifiers) about seven minutes after the first
+  recovered command, and within 13 minutes uploaded PHP shells to three peer servers via the peer application's upload
+  handler; when direct outbound connections failed it set up an internal relay. Everything happened within a few hours from
+  first console contact to containment. The console IP was CyberStrikeAI infrastructure, replaced within the past month by a
+  modified ARTEX build rebranded "Hounded" (see [[artex-2026]]). Microsoft says the evidence does not show how work was
+  divided between operator and AI and does not establish complete autonomy. Seven other intrusions (PHP, WebLogic, Talend,
+  Next.js execution paths; gift-card data queries, credentials/keys from backups, ntfy.sh webhook exfiltration) are likely
+  also AI-tool driven but not confirmed as CyberStrikeAI or one campaign.
+cves: []
+techniques: [T1190, T1059.004, T1505.003, T1098.004, T1053.003, T1548.003, T1068, T1070.004, T1518.001, T1552.001, T1552.004, T1003.008, T1187, T1557.001, T1649, T1082, T1083, T1046, T1021.004, T1570, T1005, T1213, T1090.001, T1105, T1041, T1567.004]
+sources:
+  - {url: "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/", reporter: Microsoft Security Research, date: 2026-12-01}
+  - {url: "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/", reporter: BleepingComputer, date: 2026-12-02}
+iocs:
+  - {type: ipv4, value: "2[.]26[.]80[.]51", context: "Microsoft: incident console contact; active CyberStrikeAI infrastructure", source: "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"}
+  - {type: domain, value: "internet-money[.]xyz", context: "Microsoft: domain associated with the console IP", source: "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"}
+  - {type: ipv4, value: "78[.]47[.]123[.]137", context: "Microsoft: executable downloads, connectivity tests, configured relay destination", source: "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"}
+  - {type: sha256, value: "9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1", context: "Microsoft: PHP web shell", source: "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"}
+notes: "All four rows of Microsoft's Table 5 captured. ntfy.sh appears only in Microsoft's hunting queries (legitimate service, not added). BleepingComputer article not read (fetch error)."
