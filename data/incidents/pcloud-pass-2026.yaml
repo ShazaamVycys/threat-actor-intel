@@ -4,7 +4,7 @@ category: breach
 status: contained
 activity: 2026-11 (users reported suspicious login alerts on Reddit "late last week" before 30 Nov)
 disclosed: 2026-11-30
-updated: 2026-11-30   # SecurityWeek 11-30 read 2026-12-01; pCloud's notice (Reddit) not read
+updated: 2026-12-03   # SecurityWeek 11-30 read 2026-12-01; Help Net Security 12-03 read 2026-12-04; pCloud notice not read
 victims: >
   pCloud Pass (pCloud's password manager): per pCloud via SecurityWeek, "attackers could access email addresses and fully encrypted
   copies of pCloud Pass data"; the data "remains unreadable without users' master passwords, which were not compromised". No user
@@ -26,8 +26,10 @@ techniques: []
 sources:
   - {url: "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/", reporter: SecurityWeek, date: 2026-11-30}
   - {url: "https://www.reddit.com/r/pcloud/comments/1y9f2ov/hackers_could_see_your_entire_pcloud_pass_data/", reporter: "pCloud notification as linked by SecurityWeek (not read)"}
+  - {url: "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/", reporter: Help Net Security, date: 2026-12-03}
 ioc_feeds: []
 iocs: []
 notes: >
+  2026-12-03 (Help Net Security): pCloud says it "detected and stopped the Incident within hours on the same day", fixed the vulnerability, signed out all sessions and notified cybersecurity and data-protection authorities; it tells 2FA users to disable and re-enrol 2FA with a new authenticator. Still no user count.
   No attribution and no IOCs published. pCloud's own notice was not read; check it for intrusion dates, access method and affected
   user numbers.

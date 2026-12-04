@@ -1,0 +1,34 @@
+id: woolworths-2026
+name: Woolworths Group (Australia) customer database breach, ~14 million records
+category: breach
+status: contained
+activity: 2026-12 (breach and detection dates not disclosed)
+disclosed: 2026-12-04
+updated: 2026-12-04   # ABC News (upd. 2026-12-04 17:10 AEDT) and Cyber Daily 12-04 read 2026-12-04; ASX announcement and BleepingComputer not read
+victims: >
+  Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
+  "the number of impacted members and customers is being assessed". New Zealand customers not affected.
+sectors: [Retail]
+countries: [Australia]
+watch: true
+keywords: [Woolworths, Everyday Rewards]
+attribution: CRIMINAL
+actors: []
+summary: >
+  Woolworths Group (ASX disclosure and press conference, 4 Dec 2026): "We have identified unauthorised access by cyber criminals to
+  Woolworths Group's customer database." Data exposed: first and last name, date of birth, address, email, phone number and
+  Everyday Rewards card number; credit card details, bank details and passwords not affected per Woolworths. The database was
+  contained and taken offline, and access to the Everyday Rewards app and website was restricted. CEO Amanda Bardwell said no
+  ransom demand had been received and the company does not pay. ACSC and OAIC notified. ABC: potentially the largest data breach
+  in Australian history. No group named; initial access not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078", reporter: ABC News, date: 2026-12-04}
+  - {url: "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted", reporter: Cyber Daily, date: 2026-12-04}
+  - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: >
+  14 million is the size of the database, not a confirmed count of affected people. No IOCs or attribution published; check for an
+  extortion claim, the ASX announcement and an affected-customer count.

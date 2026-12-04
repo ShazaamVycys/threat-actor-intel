@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-11 (detected "over the past several weeks"; export-permit system breach discovered 25 Nov)
 disclosed: 2026-11-30
-updated: 2026-12-02   # AP via SecurityWeek (2026-12-02 11:33 UTC) read 2026-12-02; Canadian Press via BNN Bloomberg (upd. 2026-12-01 18:33 EST) read 2026-12-02; AP via ABC News read 2026-12-01; TBS statement 11-30 not read directly
+updated: 2026-12-03   # Canadian Press via Kelowna Daily Courier (12-03) read 2026-12-04; AP via SecurityWeek (12-02) read 2026-12-02; Canadian Press via BNN Bloomberg read 2026-12-02; TBS statement 11-30 not read directly
 victims: >
   Government of Canada networks; Canada's foreign ministry online system used to issue export permits (shut down, restored
   Saturday 28 Nov). Some public websites and services may go offline as a precaution while patches are installed. Prime Minister
@@ -47,8 +47,10 @@ sources:
   - {url: "https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610", reporter: Associated Press (via ABC News), date: 2026-12-01}
   - {url: "https://www.wusf.org/2026-12-01/canadian-government-detects-suspected-ai-assisted-cyberattack", reporter: Associated Press (via NPR / WUSF), date: 2026-12-01}
   - {url: "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack", reporter: Associated Press (via NPR; not read, fetch blocked), date: 2026-12-01}
+  - {url: "https://www.kelownadailycourier.ca/news/national_news/article_0f22da0a-23ad-586c-908d-cc25a73f411c.html", reporter: The Canadian Press (via Kelowna Daily Courier), date: 2026-12-03}
 ioc_feeds: []
 iocs: []
 notes: >
+  2026-12-03 (Canadian Press): the Cyber Centre says no other incidents compromised information beyond the export-control data breach; the Canadian Armed Forces recruitment portal was taken offline as a precaution and "no data was lost". Carney said Canada has offensive cyber capabilities and would use them "if appropriate"; AI Minister Solomon said the attack is "not a one-time thing". No actor named.
   No IOCs, CVEs or tool names published as of 2026-12-02. The AI tool used was not named; not linked to ARTEX by any source read.
   Government of Canada / Global Affairs Canada statements and any Canadian Centre for Cyber Security advisory not read directly.

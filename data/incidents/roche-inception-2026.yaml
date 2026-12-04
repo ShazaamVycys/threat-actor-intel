@@ -1,0 +1,38 @@
+id: roche-inception-2026
+name: Roche data-theft claim by the Inception extortion group (~3 million people, 169 GB claimed)
+category: extortion
+status: ongoing
+activity: 2026-11 to 2026-12 (claim posted by 2026-12-03)
+disclosed: 2026-12-03
+updated: 2026-12-04   # Reuters via WTAQ 12-04, The News 12-04, Bluewin (Keystone-SDA) 12-03/04 read 2026-12-04; Der Bund not read
+victims: >
+  F. Hoffmann-La Roche (Swiss pharmaceutical and diagnostics company): the attackers claim ~169 GB of data on ~3 million people
+  (patients, employees and healthcare workers). Unverified; Roche has not confirmed data theft.
+sectors: [Healthcare, Pharmaceuticals]
+countries: [Switzerland]
+watch: true
+keywords: [Roche, Hoffmann-La Roche]
+attribution: CRIMINAL
+actors:
+  - name: Inception extortion group (leak site)
+    attribution: "Data-leak site claim (CH Media via Keystone-SDA / The News); unverified"
+summary: >
+  CH Media reported late on 3 Dec 2026 that hackers claimed on a dark-web leak site to have stolen ~169 GB of data on ~3 million
+  patients, employees and healthcare workers from Roche and threatened to publish it on 4 Dec; the claim is attributed to the
+  "Inception" extortion group. Roche (via Reuters, 4 Dec) is "aware of reports concerning a potential cybersecurity incident", has
+  activated its incident-response protocols with internal and external specialists, and says the supply of medicines and
+  diagnostics is protected. Help Net Security (24 Nov): the Inception leak site appeared on 16 Nov 2026; Okta says a crew it tracks
+  as O-UNC-053, which earlier supplied victims to the ShinyHunters leak site, "very likely changed their brand affiliation" (not
+  stated to run Inception).
+cves: []
+techniques: []
+sources:
+  - {url: "https://wtaq.com/2026/12/04/roche-activates-security-protocols-after-potential-cyber-attack/", reporter: Reuters (via WTAQ), date: 2026-12-04}
+  - {url: "https://www.bluewin.ch/en/news/hackers-claim-to-have-stolen-data-on-three-million-patients-li.3697802", reporter: Keystone-SDA / CH Media (via Bluewin), date: 2026-12-03}
+  - {url: "https://thenews.com.pk/latest/1426335-roche-hit-by-alleged-cyberattack-as-hackers-claim-patient-data-theft", reporter: The News (Pakistan), date: 2026-12-04}
+  - {url: "https://www.helpnetsecurity.com/?p=392153", reporter: "Help Net Security (Inception background)", date: 2026-11-24}
+ioc_feeds: []
+iocs: []
+notes: >
+  Claim only; Roche has not confirmed theft. Reuters notes Switzerland's BACS said five Swiss companies and critical-infrastructure
+  operators were targeted in late November (no link to Roche shown). No IOCs published.

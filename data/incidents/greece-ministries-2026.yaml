@@ -4,7 +4,7 @@ category: espionage
 status: ongoing
 activity: 2026-10 to 2026-11 (wider Vapor Panda campaign began 17 Oct 2026; Greek breach dates not given)
 disclosed: 2026-11-30
-updated: 2026-12-02   # ProtoThema 12-02, AFP via Arab News 12-01, Keep Talking Greece 12-01 read 2026-12-02; BleepingComputer (CrowdStrike) read 2026-12-02; CrowdStrike blog not read (fetch failed)
+updated: 2026-12-04   # ProtoThema 12-04 read 2026-12-04; ProtoThema 12-02, AFP via Arab News 12-01, Keep Talking Greece 12-01 read 2026-12-02; CrowdStrike blog not read (fetch failed)
 victims: >
   Greek Ministry of Foreign Affairs (unclassified e-mail system and, per ProtoThema, the internal network) and the Ministry of Justice
   (described as "at an early stage"). The classified network is described as not exposed to the internet. Per Greek media the breach
@@ -41,9 +41,11 @@ sources:
   - {url: "https://www.keeptalkinggreece.com/2026/12/01/chinese-hackers-behind-cyberattacks-at-greeces-foreign-and-justice-ministries", reporter: Keep Talking Greece, date: 2026-12-01}
   - {url: "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/", reporter: BleepingComputer (CrowdStrike), date: 2026-11-02}
   - {url: "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/", reporter: "CrowdStrike (not read - fetch failed; check for IOC table)", date: 2026-11-02}
+  - {url: "https://en.protothema.gr/2026/12/04/cyberattack-targets-greeces-general-secretariat-for-information-systems/", reporter: ProtoThema English, date: 2026-12-04}
 ioc_feeds: []
 iocs: []
 notes: >
+  2026-12-04 (ProtoThema): a separate cyberattack targeted the General Secretariat for Information Systems and Digital Governance over the past few days and has been contained per sources; no sign of data breach or service disruption, source unknown; ProtoThema does not link it to the Foreign and Justice ministry breaches.
   No IOCs published by Greek authorities. CrowdStrike's VAPOR PANDA report could not be read on 2026-12-02, so any IOC table in it
   is not captured; Vapor Panda / BLOODALCHEMY indicators from SentinelOne are in artex-2026. The link between the Greek disclosure
   and Vapor Panda comes from ProtoThema and BleepingComputer's account of the CrowdStrike report; Greek officials did not name a group.

@@ -1163,6 +1163,16 @@
 "title": "Argo CD login screen allows message spoofing if SSO is enabled",
 "vendor": "argoproj"
 },
+"CVE-2022-28005": {
+"assigner": "mitre",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2022-05-06",
+"state": "PUBLISHED",
+"title": "An issue was discovered in the 3CX Phone System Management Console prior to version 18 Update 3 FINAL. An unauthenticated attacker could abuse improperly secured access to arbitrary files on the \u2026",
+"vendor": "n/a"
+},
 "CVE-2022-29464": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -2532,6 +2542,36 @@
 "title": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, \u2026",
 "vendor": "Meta"
 },
+"CVE-2025-57773": {
+"assigner": "GitHub_M",
+"cvss": 8.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "dataease",
+"published": "2025-08-25",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Dataease DB2 Aspectweaver Deserialization Arbitrary File Write Vulnerability",
+"vendor": "dataease"
+},
+"CVE-2025-58045": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "dataease",
+"published": "2025-09-15",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Dataease server-side request forgery via unfiltered DB2 JDBC ldap parameter",
+"vendor": "dataease"
+},
 "CVE-2025-58447": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -2546,6 +2586,36 @@
 "state": "PUBLISHED",
 "title": "rAthena has heap-based buffer overflow in login server",
 "vendor": "rathena"
+},
+"CVE-2025-58748": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "dataease",
+"published": "2025-09-15",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Dataease H2 data source JDBC URL validation bypass leads to remote code execution",
+"vendor": "dataease"
+},
+"CVE-2025-68155": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "vite-plugin-react",
+"published": "2025-12-16",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "vitejs/plugin-rsc has Arbitrary File Read via `/__vite_rsc_findSourceMapURL` Endpoint on Development",
+"vendor": "vitejs"
 },
 "CVE-2025-8088": {
 "assigner": "ESET",
@@ -4247,6 +4317,21 @@
 "title": "Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-119741": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "rsync",
+"published": "2026-11-03",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "rsync < 3.5.2 Denial of Service via hash_search() Checksum Collisions",
+"vendor": "RsyncProject"
+},
 "CVE-2026-119776": {
 "assigner": "NetDEF",
 "cvss": 6.1,
@@ -5741,6 +5826,21 @@
 "title": "File Resumable Upload - Moderately critical - Improper authorization - SA-CONTRIB-2026-338",
 "vendor": "Drupal"
 },
+"CVE-2026-126752": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Dagu",
+"published": "2026-11-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Dagu 1.23.0 < 2.0.0 Unauthenticated RCE via /api/v2/dag-runs",
+"vendor": "dagu-org"
+},
 "CVE-2026-126967": {
 "assigner": "zdi",
 "cvss": 8.8,
@@ -6501,6 +6601,21 @@
 "state": "PUBLISHED",
 "title": "Apache Iggy Go SDK: Go TCP client creates personal access tokens that outlive the requested expiry",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-132092": {
+"assigner": "DSF",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Django",
+"published": "2026-12-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Potential SQL injection in range and in lookups",
+"vendor": "djangoproject"
 },
 "CVE-2026-132165": {
 "assigner": "drupal",
@@ -9022,7 +9137,7 @@
 "assigner": "Wordfence",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "found": true,
 "product": "WP Directory Kit",
 "published": "2026-12-02",
@@ -10246,6 +10361,21 @@
 "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
 "vendor": "Drupal"
 },
+"CVE-2026-136858": {
+"assigner": "JetBrains",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "TeamCity",
+"published": "2026-12-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"vendor": "JetBrains"
+},
 "CVE-2026-136950": {
 "assigner": "VulDB",
 "cvss": 6.3,
@@ -11274,6 +11404,21 @@
 "title": "CyberPanel 2.4.2 before 3.0.12 Missing Authentication via AI Scanner Live-Progress Endpoint",
 "vendor": "usmannasir"
 },
+"CVE-2026-142596": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "mongoose",
+"published": "2026-12-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+"vendor": "Automattic"
+},
 "CVE-2026-142612": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -11301,6 +11446,34 @@
 "state": "PUBLISHED",
 "title": "RCE via Deserialization in AWS Advanced JDBC Wrapper",
 "vendor": "AWS"
+},
+"CVE-2026-142651": {
+"assigner": "GitHub_M",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "whodb",
+"published": "2026-12-03",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WhoDB: Unauthenticated host file read through forged profile trust",
+"vendor": "clidey"
+},
+"CVE-2026-142652": {
+"assigner": "GitHub_M",
+"cvss": 7.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "agenta",
+"published": "2026-12-03",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Agenta: SQL injection in tracing full-text content filter",
+"vendor": "Agenta-AI"
 },
 "CVE-2026-143961": {
 "assigner": "VulnCheck",
@@ -11664,7 +11837,7 @@
 "assigner": "atlassian",
 "cvss": 8.7,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Jira Software Data Center",
 "published": "2026-11-17",
@@ -12220,6 +12393,21 @@
 "title": "NukeViet CMS: PHP Object Injection to RCE in extension store via unverified HTTP response",
 "vendor": "nukeviet"
 },
+"CVE-2026-63077": {
+"assigner": "JetBrains",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "TeamCity",
+"published": "2026-07-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol",
+"vendor": "JetBrains"
+},
 "CVE-2026-63192": {
 "assigner": "GitHub_M",
 "cvss": 7.1,
@@ -12412,6 +12600,21 @@
 "state": "PUBLISHED",
 "title": "GitPython before 3.1.59 Remote Code Execution via Config Injection",
 "vendor": "gitpython-developers"
+},
+"CVE-2026-83603": {
+"assigner": "GitHub_M",
+"cvss": 8.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "netdata",
+"published": "2026-09-22",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Netdata: Local Root via ndsudo Arbitrary socket_path \u2192 fail2ban-client Pickle RCE",
+"vendor": "netdata"
 },
 "CVE-2026-85259": {
 "assigner": "GoogleCloud",
