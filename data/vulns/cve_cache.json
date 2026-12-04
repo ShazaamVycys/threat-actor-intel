@@ -1028,6 +1028,18 @@
 "title": "SQL injection in osTicket before 1.14.8 and 1.15.4 login and password reset process allows attackers to access the osTicket administration profile functionality.",
 "vendor": "n/a"
 },
+"CVE-2021-42574": {
+"assigner": "mitre",
+"fetched": "2026-12-04",
+"found": true,
+"product": "n/a",
+"published": "2021-11-01",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "An issue was discovered in the Bidirectional Algorithm in the Unicode Specification through 14.0. It permits the visual reordering of characters via control sequences, which can be used to craft \u2026",
+"vendor": "n/a"
+},
 "CVE-2021-44228": {
 "assigner": "apache",
 "cvss": 10.0,
@@ -1117,6 +1129,21 @@
 "state": "PUBLISHED",
 "title": "On F5 BIG-IP 16.1.x versions prior to 16.1.2.2, 15.1.x versions prior to 15.1.5.1, 14.1.x versions prior to 14.1.4.6, 13.1.x versions prior to 13.1.5, and all 12.1.x and 11.6.x versions, undisclosed \u2026",
 "vendor": "F5"
+},
+"CVE-2022-22947": {
+"assigner": "vmware",
+"cvss": 10.0,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Spring Cloud Gateway",
+"published": "2022-03-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "In spring cloud gateway versions prior to 3.1.1+ and 3.0.7+ , applications are vulnerable to a code injection attack when the Gateway Actuator endpoint is enabled, exposed and unsecured. A remote \u2026",
+"vendor": "n/a"
 },
 "CVE-2022-22954": {
 "assigner": "vmware",
@@ -1612,7 +1639,7 @@
 "assigner": "microsoft",
 "cvss": 7.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Windows 10 Version 1507",
 "published": "2024-06-11",
@@ -1757,6 +1784,21 @@
 "state": "PUBLISHED",
 "title": "IDURAR has a Path Traversal (unauthenticated user can read sensitive data)",
 "vendor": "idurar"
+},
+"CVE-2024-4956": {
+"assigner": "Sonatype",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Nexus Repository",
+"published": "2024-05-16",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Nexus Repository 3 - Path Traversal",
+"vendor": "Sonatype"
 },
 "CVE-2024-53504": {
 "assigner": "mitre",
@@ -2646,6 +2688,21 @@
 "state": "PUBLISHED",
 "title": "In approvalLevelForDomainInternal of DomainVerificationService.java, there is a possible way to hijack an arbitrary app link due to a logic error in the code. This could lead to local escalation of \u2026",
 "vendor": "Google"
+},
+"CVE-2026-0322": {
+"assigner": "palo_alto",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Cloud NGFW",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface",
+"vendor": "Palo Alto Networks"
 },
 "CVE-2026-0770": {
 "assigner": "zdi",
@@ -3906,6 +3963,21 @@
 "state": "PUBLISHED",
 "title": "Rclone before v1.75.2 B2 Credential Leak on Redirect via --b2-download-url",
 "vendor": "rclone"
+},
+"CVE-2026-116331": {
+"assigner": "PostgreSQL",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "PostgreSQL",
+"published": "2026-11-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "PostgreSQL min/max aggregate type confusion executes arbitrary code",
+"vendor": "n/a"
 },
 "CVE-2026-116442": {
 "assigner": "dell",
@@ -5466,6 +5538,21 @@
 "title": "Qemu-kvm: client-triggered assertion failure in nbd_negotiate_options via nbd_opt_set_meta_context with over-long option length",
 "vendor": "Red Hat"
 },
+"CVE-2026-125742": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-04",
+"found": true,
+"product": "7-Zip",
+"published": "2026-11-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "7-Zip before 26.06 Heap Out-of-Bounds Write via LZX Decoder in CAB Extraction",
+"vendor": "7-Zip"
+},
 "CVE-2026-125812": {
 "assigner": "Patchstack",
 "cvss": 9.8,
@@ -5890,7 +5977,7 @@
 "assigner": "CERTVDE",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Control RTE (SL)",
 "published": "2026-11-30",
@@ -7279,7 +7366,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-04",
 "found": true,
 "product": "xen-orchestra",
 "published": "2026-11-23",
@@ -10391,6 +10478,21 @@
 "title": "Ghostty macOS OSC 8 Hyperlink injection",
 "vendor": "n/a"
 },
+"CVE-2026-136988": {
+"assigner": "Wordfence",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Extra Product Options & Add-Ons for WooCommerce",
+"published": "2026-12-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Extra Product Options & Add-Ons for WooCommerce <= 7.6.2 - Unauthenticated Arbitrary File Upload via 'wc_bookings_calculate_costs' AJAX Action",
+"vendor": "ThemeComplete"
+},
 "CVE-2026-136991": {
 "assigner": "VulDB",
 "cvss": 5.3,
@@ -10978,6 +11080,19 @@
 "state": "PUBLISHED",
 "title": "Umami through 3.5.0 SQL Injection via Reports API Filter Prefix",
 "vendor": "umami-software"
+},
+"CVE-2026-139281": {
+"assigner": "Linux",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Linux",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset",
+"vendor": "Linux"
 },
 "CVE-2026-139877": {
 "assigner": "VulnCheck",
@@ -12183,7 +12298,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-04",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -12699,6 +12814,19 @@
 "published": "2026-10-06",
 "state": "PUBLISHED",
 "title": "scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()",
+"vendor": "Linux"
+},
+"CVE-2026-98260": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-04",
+"found": true,
+"product": "Linux",
+"published": "2026-10-06",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "exec: Cleanup POSIX timers right after de_thread()",
 "vendor": "Linux"
 },
 "CVE-2026-99491": {

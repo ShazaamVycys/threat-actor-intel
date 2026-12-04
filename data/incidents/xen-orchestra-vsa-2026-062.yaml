@@ -1,0 +1,39 @@
+id: xen-orchestra-vsa-2026-062
+name: Xen Orchestra authentication bypass (CVE-2026-133469, VSA-2026-062) exploited to take over XCP-ng virtualization hosts
+category: exploitation
+status: ongoing
+activity: 2026-11 (exploitation reported by Vates on 10 Nov 2026)
+disclosed: 2026-11-10
+updated: 2026-12-04
+victims: Organisations running internet-reachable Xen Orchestra / Xen Orchestra Appliance (number not reported); compromise can lead to full XCP-ng host takeover as root
+sectors: [Unknown]
+countries: []
+watch: true
+keywords: [Xen Orchestra, XCP-ng, Vates, VSA-2026-062, VSA-2026-063, CVE-2026-133469, pivot2, zz-ustar]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Vates (via Daily CyberSecurity, 16 Nov 2026): Vates disclosed on 10 Nov 2026 that a critical Xen Orchestra authentication
+  bypass (VSA-2026-062) is "actively exploited by a threat actor"; a crafted REST cookie turns the login token into an empty
+  object so the token store returns the first saved token, giving an unauthenticated attacker admin rights. Fixed in Xen
+  Orchestra 6.10.1 and 6.9.2 (xo-server 5.213.1 / 5.211.2). A second advisory, VSA-2026-063, covers a VM (XVA) import path
+  that attackers abused with stolen admin access to take over XCP-ng hosts (no fix at the time). Vates: "Xen Orchestra
+  compromise can lead to arbitrary code execution on managed pools and a full XCP-ng node takeover as root"; it recommends
+  blocking eight attacker IPs and a Tor service, rotating every stored secret, and a full reinstall because cleanup cannot
+  guarantee removal of backdoors. Reported host artifacts: a VM named pivot2, serial-file VM settings, cron files zz-ustar
+  and zz-ustar2. CISA added CVE-2026-133469 to KEV on 25 Nov 2026 (due 28 Nov; forensic triage required).
+cves: [CVE-2026-133469]
+techniques: []
+sources:
+  - {url: "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/", reporter: Vates VSA-2026-062 (primary; not read this run), date: 2026-11-10}
+  - {url: "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-063/", reporter: Vates VSA-2026-063 (primary; not read this run)}
+  - {url: "https://securityonline.info/xen-orchestra-authentication-bypass-exploited/", reporter: Daily CyberSecurity, date: 2026-11-16}
+  - {url: "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/", reporter: BleepingComputer (not read; fetch failed)}
+  - {url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", reporter: CISA KEV (CVE-2026-133469 added), date: 2026-11-25}
+ioc_feeds: []
+iocs: []
+notes: >
+  Vates' advisories list eight IP addresses and a Tor onion service to block, but the advisories could not be opened in this run;
+  the only IP quoted in secondary reporting (one of the eight, port 8001) was not keyed in because it was not copied from
+  Vates' own IOC list. Capture all eight IPs and the onion address from VSA-2026-062 when it can be read. No attribution reported.
+  The CVE ID comes from the CISA KEV entry, which links VSA-2026-062.

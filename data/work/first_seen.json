@@ -1643,6 +1643,12 @@
 "first": "2026-12-02",
 "hash": "0aab159e1cf47edd",
 "updated": "2026-12-01"
+},
+"xen-orchestra-vsa-2026-062": {
+"changed": "2026-12-04",
+"first": "2026-12-04",
+"hash": "604ec6be9a182e16",
+"updated": "2026-12-04"
 }
 }
 }
