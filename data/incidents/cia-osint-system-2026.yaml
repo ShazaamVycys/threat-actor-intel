@@ -4,7 +4,7 @@ category: breach
 status: contained
 activity: 2026-11 (dates not reported)
 disclosed: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-04   # NYT China/ARTEX suspicion report (via TNND, Interesting Engineering) read 2026-12-05
 victims: >
   CIA (AP source); CyberScoop reports the CIA and the Office of the Director of National Intelligence (ODNI). An unclassified
   system that handles open-source intelligence; classified networks and information not involved per sources.
@@ -26,6 +26,11 @@ summary: >
   Geospatial-Intelligence Agency alongside CIA and ODNI; "NYT says initial signs, including the use of ARTEX, suggests that China
   may be behind it" (two people familiar with the breach). China calls the allegations "baseless". ODNI (via Bloomberg): "there
   have been no disruptions to critical capabilities or classified systems." No claim of responsibility.
+  Update 4 Dec: The New York Times (4 Dec, via TNND and Interesting Engineering; NYT not read) reports US officials suspect
+  "China-linked hackers may have used a tool known as ARTEX" in intrusions at the CIA, the FBI (NCIC) and the Agriculture
+  Department; "investigators have not confirmed who was behind the activity or what, if anything, was taken". Reuters could not
+  independently verify the report; the FBI has not publicly linked ARTEX to the agency breaches; China's embassy rejected the
+  allegations as "politically motivated disinformation".
 cves: []
 techniques: []
 sources:
@@ -34,6 +39,8 @@ sources:
   - {url: "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/", reporter: Associated Press (via SecurityWeek), date: 2026-11-24}
   - {url: "https://www.techradar.com/pro/security/hackers-breach-cia-system-in-possible-artex-cyberattack-and-leak-unclassified-data", reporter: TechRadar (relaying NYT), date: 2026-11-25}
   - {url: "https://www.insurancejournal.com/news/national/2026/11/25/893731.htm", reporter: Bloomberg (via Insurance Journal), date: 2026-11-25}
+  - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
+  - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
 ioc_feeds: []
 iocs: []
 notes: >

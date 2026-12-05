@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-02   # Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-04   # NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -65,6 +65,9 @@ summary: >
   ministries in Greece, Latin America and the Middle East, telecoms in the US and Belgium, US pharma) and deploying BLOODALCHEMY.
   On 1 Dec Greece's cybersecurity authority head said "a Chinese group" breached the foreign and justice ministries; ProtoThema
   ties this to Vapor Panda (see [[greece-ministries-2026]]).
+  On 4 Dec the NYT (via TNND / Interesting Engineering) reported US officials suspect China-linked hackers may have used ARTEX in the
+  CIA, FBI (NCIC) and USDA intrusions (see [[cia-osint-system-2026]], [[fbi-ncic-2026]], [[usda-2026]]); unconfirmed, and the FBI
+  has not linked ARTEX to them.
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
@@ -88,6 +91,8 @@ sources:
   - {url: "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/", reporter: SentinelOne, date: 2026-11-13}
   - {url: "https://badbyte.io/artex-backdoor-docker-image/", reporter: BadByte, date: 2026-11-04}
   - {url: "https://www.kodemsecurity.com/resources/artex-ai-pentest-framework-backdoored-docker-image-iocs-response-runbook", reporter: Kodem Security, date: 2026-11-17}
+  - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
+  - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
 ioc_feeds:
   - talos:2026/11/artex-and-beyond.json
   - unit42:2026-10-30-activity-using-ARTEX-agentic-AI.txt

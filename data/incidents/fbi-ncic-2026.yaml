@@ -4,12 +4,12 @@ category: breach
 status: ongoing
 activity: 2026-11 (intrusion discovered "in recent days" per BleepingComputer; breach date unknown)
 disclosed: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-04   # NYT China/ARTEX suspicion report (via TNND, Interesting Engineering) read 2026-12-05
 victims: FBI National Crime Information Center (NCIC), the nationwide criminal justice database shared with local, state and federal law enforcement
 sectors: [Government, Law Enforcement]
 countries: [United States]
 watch: true
-keywords: [NCIC, National Crime Information Center, FBI]
+keywords: [NCIC, National Crime Information Center, FBI, ARTEX]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -20,6 +20,11 @@ summary: >
   to AP; President Trump said "We just heard about it and I will say that it's not good." BleepingComputer: "There is currently
   no indication that the latest NCIC incident is connected to ShinyHunters or the earlier breach" (the September ShinyHunters
   claim against a platform tied to FBIJobs.gov).
+  Update 4 Dec: The New York Times (4 Dec, via TNND and Interesting Engineering; NYT not read) reports US officials suspect
+  "China-linked hackers may have used a tool known as ARTEX" in intrusions at the CIA, the FBI (NCIC) and the Agriculture
+  Department; "investigators have not confirmed who was behind the activity or what, if anything, was taken". Reuters could not
+  independently verify the report; the FBI has not publicly linked ARTEX to the agency breaches; China's embassy rejected the
+  allegations as "politically motivated disinformation".
 cves: []
 techniques: []
 sources:
@@ -27,6 +32,8 @@ sources:
   - {url: "https://www.livenowfox.com/news/fbis-ncic-criminal-database-hacked-sources-tell-ap", reporter: LiveNOW from FOX (AP reporting), date: 2026-11-21}
   - {url: "https://www.foxnews.com/politics/fbi-probes-second-cyberattack-months-hackers-breach-key-crime-database-sources-say", reporter: Fox News, date: 2026-11-21}
   - {url: "https://www.cnn.com/2026/11/20/politics/fbi-hacked-again-target-crime-database", reporter: CNN (first report; not read directly), date: 2026-11-20}
+  - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
+  - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
 ioc_feeds: []
 iocs: []
 notes: >

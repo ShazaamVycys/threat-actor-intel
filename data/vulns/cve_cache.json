@@ -66,6 +66,26 @@
 "title": "Tiki Wiki CMS Groupware 5.2 has Local File Inclusion",
 "vendor": "Tiki Wiki"
 },
+"CVE-2010-5286": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2012-11-26",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in Jstore (com_jstore) component for Joomla! allows remote attackers to read arbitrary files and possibly have unspecified other impact via a .. (dot dot) in the \u2026",
+"vendor": "n/a"
+},
+"CVE-2011-0518": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2011-01-20",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in core/lib/router.php in LotusCMS Fraise 3.0, when magic_quotes_gpc is disabled, allows remote attackers to include and execute arbitrary local files via the system \u2026",
+"vendor": "n/a"
+},
 "CVE-2011-2523": {
 "assigner": "redhat",
 "fetched": "2026-12-03",
@@ -86,6 +106,21 @@
 "title": "file/show.cgi in Webmin 1.590 and earlier allows remote authenticated users to execute arbitrary commands via an invalid character in a pathname, as demonstrated by a | (pipe) character.",
 "vendor": "n/a"
 },
+"CVE-2012-3152": {
+"assigner": "oracle",
+"cvss": 9.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2012-10-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Unspecified vulnerability in the Oracle Reports Developer component in Oracle Fusion Middleware 11.1.1.4, 11.1.1.6, and 11.1.2.0 allows remote attackers to affect confidentiality and integrity via \u2026",
+"vendor": "n/a"
+},
 "CVE-2012-5958": {
 "assigner": "certcc",
 "fetched": "2026-12-02",
@@ -94,6 +129,16 @@
 "published": "2013-01-31",
 "state": "PUBLISHED",
 "title": "Stack-based buffer overflow in the unique_service_name function in ssdp/ssdp_server.c in the SSDP parser in the portable SDK for UPnP Devices (aka libupnp, formerly the Intel SDK for UPnP devices) \u2026",
+"vendor": "n/a"
+},
+"CVE-2013-1965": {
+"assigner": "redhat",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2013-07-10",
+"state": "PUBLISHED",
+"title": "Apache Struts Showcase App 2.0.0 through 2.3.13, as used in Struts 2 before 2.3.14.3, allows remote attackers to execute arbitrary OGNL code via a crafted parameter name that is not properly handled \u2026",
 "vendor": "n/a"
 },
 "CVE-2013-2165": {
@@ -106,6 +151,21 @@
 "title": "ResourceBuilderImpl.java in the RichFaces 3.x through 5.x implementation in Red Hat JBoss Web Framework Kit before 2.3.0, Red Hat JBoss Web Platform through 5.2.0, Red Hat JBoss Enterprise \u2026",
 "vendor": "n/a"
 },
+"CVE-2013-2251": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2013-07-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Apache Struts 2.0.0 through 2.3.15 allows remote attackers to execute arbitrary OGNL expressions via a parameter with a crafted (1) action:, (2) redirect:, or (3) redirectAction: prefix.",
+"vendor": "n/a"
+},
 "CVE-2013-4786": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -116,6 +176,18 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "The IPMI 2.0 specification supports RMCP+ Authenticated Key-Exchange Protocol (RAKP) authentication, which allows remote attackers to obtain password hashes and conduct offline password guessing \u2026",
+"vendor": "n/a"
+},
+"CVE-2013-7285": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2019-05-15",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Xstream API versions up to 1.4.6 and version 1.4.10, if the security framework has not been initialized, may allow a remote attacker to run arbitrary shell commands by manipulating the processed \u2026",
 "vendor": "n/a"
 },
 "CVE-2014-0160": {
@@ -133,6 +205,111 @@
 "title": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process \u2026",
 "vendor": "n/a"
 },
+"CVE-2014-1203": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-10-24",
+"state": "PUBLISHED",
+"title": "The get_login_ip_config_file function in Eyou Mail System before 3.6 allows remote attackers to execute arbitrary commands via shell metacharacters in the domain parameter to \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-2321": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2014-03-11",
+"state": "PUBLISHED",
+"title": "web_shell_cmd.gch on ZTE F460 and F660 cable modems allows remote attackers to obtain administrative access via sendcmd requests, as demonstrated by using \"set TelnetCfg\" commands to enable a TELNET \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-2323": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2014-03-14",
+"state": "PUBLISHED",
+"title": "SQL injection vulnerability in mod_mysql_vhost.c in lighttpd before 1.4.35 allows remote attackers to execute arbitrary SQL commands via the host name, related to request_check_hostname.",
+"vendor": "n/a"
+},
+"CVE-2014-3206": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2018-02-23",
+"state": "PUBLISHED",
+"title": "Seagate BlackArmor NAS allows remote attackers to execute arbitrary code via the session parameter to localhost/backupmgt/localJob.php or the auth_name parameter to \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-3704": {
+"assigner": "redhat",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2014-10-16",
+"state": "PUBLISHED",
+"title": "The expandArguments function in the database abstraction API in Drupal core 7.x before 7.32 does not properly construct prepared statements, which allows remote attackers to conduct SQL injection \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-6271": {
+"assigner": "debian",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2014-09-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-8739": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2020-02-08",
+"state": "PUBLISHED",
+"title": "Unrestricted file upload vulnerability in server/php/UploadHandler.php in the jQuery File Upload Plugin 6.4.4 for jQuery, as used in the Creative Solutions Creative Contact Form (formerly Sexy \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-10141": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Xdebug",
+"published": "2025-07-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Xdebug Remote Debugger Unauthenticated OS Command Execution",
+"vendor": "Xdebug"
+},
+"CVE-2015-1635": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2015-04-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers to execute arbitrary code via crafted HTTP \u2026",
+"vendor": "n/a"
+},
 "CVE-2015-3306": {
 "assigner": "mitre",
 "cvss": 10.0,
@@ -146,6 +323,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The mod_copy module in ProFTPD 1.3.5 allows remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
+"vendor": "n/a"
+},
+"CVE-2015-4455": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-05-23",
+"state": "PUBLISHED",
+"title": "Unrestricted file upload vulnerability in includes/upload.php in the Aviary Image Editor Add-on For Gravity Forms plugin 3.0 beta for WordPress allows remote attackers to execute arbitrary code by \u2026",
 "vendor": "n/a"
 },
 "CVE-2015-4852": {
@@ -163,11 +350,56 @@
 "title": "The WLS Security component in Oracle WebLogic Server 10.3.6.0, 12.1.2.0, 12.1.3.0, and 12.2.1.0 allows remote attackers to execute arbitrary commands via a crafted serialized Java object in T3 \u2026",
 "vendor": "n/a"
 },
+"CVE-2015-7450": {
+"assigner": "ibm",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2016-01-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Serialized-object interfaces in certain IBM analytics, business solutions, cognitive, IT infrastructure, and mobile and social products allow remote attackers to execute arbitrary commands via a \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-7501": {
+"assigner": "redhat",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-11-09",
+"state": "PUBLISHED",
+"title": "Red Hat JBoss A-MQ 6.x; BPM Suite (BPMS) 6.x; BRMS 6.x and 5.x; Data Grid (JDG) 6.x; Data Virtualization (JDV) 6.x and 5.x; Enterprise Application Platform 6.x, 5.x, and 4.3.x; Fuse 6.x; Fuse Service \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-8351": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-09-11",
+"state": "PUBLISHED",
+"title": "PHP remote file inclusion vulnerability in the Gwolle Guestbook plugin before 1.5.4 for WordPress, when allow_url_include is enabled, allows remote authenticated users to execute arbitrary PHP code \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-9499": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2019-10-22",
+"state": "PUBLISHED",
+"title": "The Showbiz Pro plugin through 1.7.1 for WordPress has PHP code execution by uploading a .php file within a ZIP archive.",
+"vendor": "n/a"
+},
 "CVE-2016-10033": {
 "assigner": "mitre",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "n/a",
 "published": "2016-12-30",
@@ -176,6 +408,66 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The mailSend function in the isMail transport in PHPMailer before 5.2.18 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \\\" \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-15042": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "N-Media Post Front-end Form",
+"published": "2024-10-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Frontend File Manager < 4.0 & N-Media Post Front-end Form < 1.1 & - Arbitrary File Upload",
+"vendor": "nmedia"
+},
+"CVE-2016-15043": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "WP Mobile Detector",
+"published": "2025-07-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WP Mobile Detector <= 3.5 - Arbitrary File Upload",
+"vendor": "Websitez.com, LLC"
+},
+"CVE-2016-1555": {
+"assigner": "certcc",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-04-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "(1) boardData102.php, (2) boardData103.php, (3) boardDataJP.php, (4) boardDataNA.php, and (5) boardDataWW.php in Netgear WN604 before 3.3.3 and WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, and \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-3088": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2016-06-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "The Fileserver web application in Apache ActiveMQ 5.x before 5.14.0 allows remote attackers to upload and execute arbitrary files via an HTTP PUT followed by an HTTP MOVE request.",
 "vendor": "n/a"
 },
 "CVE-2016-4437": {
@@ -208,6 +500,36 @@
 "title": "Race condition in mm/gup.c in the Linux kernel 2.x through 4.x before 4.8.3 allows local users to gain privileges by leveraging incorrect handling of a copy-on-write (COW) feature to write to a \u2026",
 "vendor": "n/a"
 },
+"CVE-2016-5649": {
+"assigner": "certcc",
+"fetched": "2026-12-05",
+"found": true,
+"product": "DGN2200",
+"published": "2018-07-24",
+"state": "PUBLISHED",
+"title": "Netgear DGN2200 and DGND3700 disclose the administrator password",
+"vendor": "Netgear"
+},
+"CVE-2016-5674": {
+"assigner": "certcc",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2016-08-31",
+"state": "PUBLISHED",
+"title": "__debugging_center_utils___.php in NUUO NVRmini 2 1.7.5 through 3.0.0, NUUO NVRsolo 1.7.5 through 3.0.0, and NETGEAR ReadyNAS Surveillance 1.1.1 through 1.4.1 allows remote attackers to execute \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-5734": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2016-07-03",
+"state": "PUBLISHED",
+"title": "phpMyAdmin 4.0.x before 4.0.10.16, 4.4.x before 4.4.15.7, and 4.6.x before 4.6.3 does not properly choose delimiters to prevent use of the preg_replace e (aka eval) modifier, which might allow remote \u2026",
+"vendor": "n/a"
+},
 "CVE-2016-6816": {
 "assigner": "apache",
 "fetched": "2026-12-02",
@@ -235,6 +557,16 @@
 "title": "Remote code execution is possible with Apache Tomcat before 6.0.48, 7.x before 7.0.73, 8.x before 8.0.39, 8.5.x before 8.5.7, and 9.x before 9.0.0.M12 if JmxRemoteLifecycleListener is used and an \u2026",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2016-8869": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2016-11-04",
+"state": "PUBLISHED",
+"title": "The register method in the UsersModelRegistration class in controllers/user.php in the Users component in Joomla! before 3.6.4 allows remote attackers to gain privileges by leveraging incorrect use \u2026",
+"vendor": "n/a"
+},
 "CVE-2017-0144": {
 "assigner": "microsoft",
 "cvss": 8.8,
@@ -250,6 +582,16 @@
 "title": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; \u2026",
 "vendor": "Microsoft Corporation"
 },
+"CVE-2017-11467": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-07-20",
+"state": "PUBLISHED",
+"title": "OrientDB through 2.2.22 does not enforce privilege requirements during \"where\" or \"fetchplan\" or \"order by\" use, which allows remote attackers to execute arbitrary OS commands via a crafted request.",
+"vendor": "n/a"
+},
 "CVE-2017-11882": {
 "assigner": "microsoft",
 "cvss": 7.8,
@@ -264,6 +606,31 @@
 "state": "PUBLISHED",
 "title": "Microsoft Office 2007 Service Pack 3, Microsoft Office 2010 Service Pack 2, Microsoft Office 2013 Service Pack 1, and Microsoft Office 2016 allow an attacker to run arbitrary code in the context of \u2026",
 "vendor": "Microsoft Corporation"
+},
+"CVE-2017-12149": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "jbossas",
+"published": "2017-10-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "In Jboss Application Server as shipped with Red Hat Enterprise Application Platform 5.2, it was found that the doFilter method in the ReadOnlyAccessFilter of the HTTP Invoker does not restrict \u2026",
+"vendor": "Red Hat, Inc."
+},
+"CVE-2017-12542": {
+"assigner": "hpe",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Integrated Lights-out 4 (iLO 4)",
+"published": "2018-02-15",
+"state": "PUBLISHED",
+"title": "A authentication bypass and execution of code vulnerability in HPE Integrated Lights-out 4 (iLO 4) version prior to 2.53 was found.",
+"vendor": "Hewlett Packard Enterprise"
 },
 "CVE-2017-12615": {
 "assigner": "apache",
@@ -297,12 +664,47 @@
 },
 "CVE-2017-12629": {
 "assigner": "apache",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Apache Solr before 7.1 with Apache Lucene before 7.1",
 "published": "2017-10-14",
 "state": "PUBLISHED",
 "title": "Remote code execution occurs in Apache Solr before 7.1 with Apache Lucene before 7.1 by exploiting XXE in conjunction with use of a Config API add-listener command to reach the RunExecutableListener \u2026",
+"vendor": "n/a"
+},
+"CVE-2017-12635": {
+"assigner": "apache",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Apache CouchDB",
+"published": "2017-11-14",
+"state": "PUBLISHED",
+"title": "Due to differences in the Erlang-based JSON parser and JavaScript-based JSON parser, it is possible in Apache CouchDB before 1.7.0 and 2.x before 2.1.1 to submit _users documents with duplicate keys \u2026",
+"vendor": "Apache Software Foundation"
+},
+"CVE-2017-15944": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-12-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Palo Alto Networks PAN-OS before 6.1.19, 7.0.x before 7.0.19, 7.1.x before 7.1.14, and 8.0.x before 8.0.6 allows remote attackers to execute arbitrary code via vectors involving the management \u2026",
+"vendor": "n/a"
+},
+"CVE-2017-16562": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-11-09",
+"state": "PUBLISHED",
+"title": "The UserPro plugin before 4.9.17.1 for WordPress, when used on a site with the \"admin\" username, allows remote attackers to bypass authentication and obtain administrative access via a \"true\" value \u2026",
 "vendor": "n/a"
 },
 "CVE-2017-17215": {
@@ -314,6 +716,16 @@
 "state": "PUBLISHED",
 "title": "Huawei HG532 with some customized versions has a remote code execution vulnerability. An authenticated attacker could send malicious packets to port 37215 to launch attacks. Successful exploit could \u2026",
 "vendor": "Huawei Technologies Co., Ltd."
+},
+"CVE-2017-17733": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2017-12-18",
+"state": "PUBLISHED",
+"title": "Maccms 8.x allows remote command execution via the wd parameter in an index.php?m=vod-search request.",
+"vendor": "n/a"
 },
 "CVE-2017-20291": {
 "assigner": "symantec",
@@ -520,6 +932,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "In Pulse Secure Pulse Connect Secure (PCS) 8.2 before 8.2R12.1, 8.3 before 8.3R7.1, and 9.0 before 9.0R3.4, an unauthenticated remote attacker can send a specially crafted URI to perform an arbitrary \u2026",
+"vendor": "n/a"
+},
+"CVE-2019-12181": {
+"assigner": "mitre",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n/a",
+"published": "2019-06-17",
+"state": "PUBLISHED",
+"title": "A privilege escalation vulnerability exists in SolarWinds Serv-U before 15.1.7 for Linux.",
 "vendor": "n/a"
 },
 "CVE-2019-12735": {
@@ -1381,7 +1803,7 @@
 "assigner": "mitre",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "n/a",
 "published": "2023-06-02",
@@ -2899,6 +3321,21 @@
 "title": "EUSurvey 1.6 Unauthenticated Contribution Overwrite via Edit Endpoint",
 "vendor": "EUSurvey"
 },
+"CVE-2026-102182": {
+"assigner": "juniper",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Junos OS",
+"published": "2026-10-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Junos OS: MX Series: Certificate-based IKE packets cause root-level code execution",
+"vendor": "Juniper Networks"
+},
 "CVE-2026-102764": {
 "assigner": "BT",
 "cvss": 9.3,
@@ -3107,6 +3544,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Apache Camel: camel-netty-http matches security-constraint roles by substring instead of exact value",
+"vendor": "Apache Software Foundation"
+},
+"CVE-2026-106023": {
+"assigner": "apache",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2026-11-11",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash",
 "vendor": "Apache Software Foundation"
 },
 "CVE-2026-106125": {
@@ -3574,6 +4026,21 @@
 "title": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS \u2026",
 "vendor": "Apple"
 },
+"CVE-2026-112816": {
+"assigner": "canonical",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "LXD",
+"published": "2026-10-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Improper certificate validation in the HTTPS listener in LXD",
+"vendor": "Canonical"
+},
 "CVE-2026-113408": {
 "assigner": "GitLab",
 "cvss": 3.3,
@@ -3968,7 +4435,7 @@
 "assigner": "PostgreSQL",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-05",
 "found": true,
 "product": "PostgreSQL",
 "published": "2026-11-12",
@@ -4678,7 +5145,7 @@
 "assigner": "GitHub_M",
 "cvss": 8.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "geoserver",
 "published": "2026-11-30",
@@ -6289,12 +6756,31 @@
 "title": "Natural Language Toolkit (NLTK): Uncontrolled recursion (crash DoS) in Synset.tree()/acyclic_tree() via WordNet relation traversal",
 "vendor": "nltk"
 },
+"CVE-2026-129242": {
+"fetched": "2026-12-05",
+"found": false
+},
+"CVE-2026-129243": {
+"assigner": "GitHub_M",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "geoserver",
+"published": "2026-11-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS",
+"vendor": "geoserver"
+},
 "CVE-2026-129244": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": false
 },
 "CVE-2026-129245": {
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": false
 },
 "CVE-2026-129289": {
@@ -11085,7 +11571,7 @@
 "assigner": "Linux",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Linux",
 "published": "2026-11-30",
@@ -11106,6 +11592,21 @@
 "state": "PUBLISHED",
 "title": "mysql2 before 3.25.0 SQL Injection via Placeholder Escaping under NO_BACKSLASH_ESCAPES",
 "vendor": "sidorares"
+},
+"CVE-2026-139934": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Azure API Management (APIM)",
+"published": "2026-12-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Azure API Management Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-139995": {
 "fetched": "2026-12-03",
@@ -11533,6 +12034,21 @@
 "state": "PUBLISHED",
 "title": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
 "vendor": "Automattic"
+},
+"CVE-2026-142610": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "framework",
+"published": "2026-12-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+"vendor": "laravel"
 },
 "CVE-2026-142612": {
 "assigner": "GitHub_M",
@@ -12298,7 +12814,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -12417,6 +12933,21 @@
 "state": "PUBLISHED",
 "title": "Cap-go - Account Lockout via 2FA Misconfiguration on Unverified Email",
 "vendor": "Cap-go"
+},
+"CVE-2026-57227": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "suricata",
+"published": "2026-09-18",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Suricata mqtt: unbounded resource consumption from repeated pubrec and pubrel messages",
+"vendor": "OISF"
 },
 "CVE-2026-58072": {
 "assigner": "hackerone",
@@ -12761,6 +13292,21 @@
 "title": "TYPO3 CMS - Missing Authorization in lowlevel commands",
 "vendor": "TYPO3"
 },
+"CVE-2026-94127": {
+"assigner": "f5",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "BIG-IP",
+"published": "2026-09-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "BIG-IP APM OAuth vulnerability",
+"vendor": "F5"
+},
 "CVE-2026-94561": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -12806,9 +13352,24 @@
 "title": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
 "vendor": "nukeviet"
 },
+"CVE-2026-97629": {
+"assigner": "f5",
+"cvss": 8.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "NGINX Plus",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NGINX ngx_http_ssl_module vulnerability",
+"vendor": "F5"
+},
 "CVE-2026-98232": {
 "assigner": "Linux",
-"fetched": "2026-12-03",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
@@ -12831,7 +13392,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-04",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

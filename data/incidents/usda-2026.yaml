@@ -4,14 +4,14 @@ category: breach
 status: ongoing
 activity: 2026-11 (internally disclosed week of 16 Nov)
 disclosed: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-04   # NYT China/ARTEX suspicion report (via TNND, Interesting Engineering) read 2026-12-05
 victims: >
   US Department of Agriculture (Farm Production and Conservation Business Center); outages hit FSA loan software, NRCS ProTracts
   (farmer payments) and NRCS Service Desk software, plus other financial tools used for payments between USDA and farmers
 sectors: [Government, Agriculture]
 countries: [United States]
 watch: true
-keywords: [USDA, Department of Agriculture, ProTracts, Farm Service Agency, NRCS]
+keywords: [USDA, Department of Agriculture, ProTracts, Farm Service Agency, NRCS, ARTEX]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -21,12 +21,19 @@ summary: >
   Undersecretary Richard Fordyce called it a "cyberthreat", not a software update: "There was no Personally Identifiable
   Information (PII). No data was lost because the systems that protect against cybersecurity threats worked," and said most
   systems should be back online by close of business 20 Nov. NBC News (not read) reported USDA was breached by hackers.
+  Update 4 Dec: The New York Times (4 Dec, via TNND and Interesting Engineering; NYT not read) reports US officials suspect
+  "China-linked hackers may have used a tool known as ARTEX" in intrusions at the CIA, the FBI (NCIC) and the Agriculture
+  Department; "investigators have not confirmed who was behind the activity or what, if anything, was taken". Reuters could not
+  independently verify the report; the FBI has not publicly linked ARTEX to the agency breaches; China's embassy rejected the
+  allegations as "politically motivated disinformation".
 cves: []
 techniques: []
 sources:
   - {url: "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/", reporter: Nextgov/FCW, date: 2026-11-19}
   - {url: "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/19/usda-loan-software-systems-face-amid", reporter: DTN Progressive Farmer, date: 2026-11-20}
   - {url: "https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497", reporter: NBC News, date: 2026-11-20}
+  - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
+  - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
 ioc_feeds: []
 iocs: []
 notes: >
