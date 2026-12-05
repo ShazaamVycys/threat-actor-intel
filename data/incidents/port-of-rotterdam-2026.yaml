@@ -1,0 +1,31 @@
+id: port-of-rotterdam-2026
+name: Port of Rotterdam Authority cyberattack exposing employee data
+category: breach
+status: ongoing
+activity: 2026-11   # detection date not disclosed; statement issued Monday 2026-11-30
+disclosed: 2026-11-30
+updated: 2026-12-03   # BleepingComputer 2026-12-03 read 2026-12-05; Port Authority statement not read directly
+victims: >
+  Port of Rotterdam Authority (Havenbedrijf Rotterdam; operator of Europe's largest port, over 1,400 employees). Names, job
+  titles, business phone numbers and email addresses of affected employees accessed; number of people not disclosed. Port
+  operations not affected; no customer data or third-party (customer, supplier) data accessed, and no indication other parties in
+  the port area were affected.
+sectors: [Transportation, Maritime]
+countries: [Netherlands]
+watch: true
+keywords: [Port of Rotterdam, Havenbedrijf Rotterdam]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (3 Dec 2026): the Port of Rotterdam Authority said in a Monday statement that threat actors gained access to
+  employees' personal information in a recent cyberattack. "Following the initial indications of a cyber incident, measures were
+  immediately taken to protect internal systems and inform employees." Experts from the Port Authority are investigating with
+  external specialists. The Authority has not said when the incident was detected, which systems were breached, how access was
+  gained, or who was behind it. Operations were not impacted.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/", reporter: BleepingComputer, date: 2026-12-03}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, CVEs or attribution published. The Port Authority's own statement (30 Nov) was not read directly; facts are from BleepingComputer."

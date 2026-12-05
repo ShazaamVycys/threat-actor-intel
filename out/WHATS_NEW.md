@@ -1,24 +1,25 @@
 # What's new — last 7 days (2026-11-29 to 2026-12-05)
 
-Built 2026-12-05 00:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-05 06:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
-| Incidents — new / updated | 39 / 8 |
+| Incidents — new / updated | 40 / 8 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 83 |
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **31** |
-| Other critical CVEs with new PoCs/exploits | 161 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **32** |
+| Other critical CVEs with new PoCs/exploits | 162 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
 - `2026-12-05` **[CVE-2026-94127](https://www.cve.org/CVERecord?id=CVE-2026-94127)** F5 BIG-IP — BIG-IP APM OAuth vulnerability · CVSS 9.8 · EPSS 0.2805 · _CISA KEV 2026-09-22; CISA ADP: exploitation active_ — [GitHub](https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127)
+- `2026-12-05` **[CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436)** Apache Software Foundation Apache Axis 1.x (EOL) — Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName · CVSS 9.8 · EPSS 0.6663 · _CISA KEV 2026-11-18; CISA ADP: exploitation active_ — [GitHub](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)
 - `2026-12-04` **[CVE-2026-33017](https://www.cve.org/CVERecord?id=CVE-2026-33017)** langflow-ai langflow — Langflow has Unauthenticated Remote Code Execution via Public Flow Build Endpoint · CVSS 9.3 · EPSS 0.9681 · _CISA KEV 2026-03-25; CISA ADP: exploitation active_ — [GitHub](https://github.com/K3ysTr0K3R/CVE-2026-33017)
 - `2026-12-04` **[CVE-2026-133469](https://www.cve.org/CVERecord?id=CVE-2026-133469)** vatesfr xen-orchestra — Xen Orchestra: Empty-object login token · CVSS 9.8 · EPSS 0.3332 · _CISA KEV 2026-11-25; CISA ADP: exploitation active_ — [GitHub](https://github.com/alpha-bet-404/CVE-2026-133469-Exploit) · [GitHub](https://github.com/googlesky/CVE-2026-133469)
 - `2026-12-04` **[CVE-2024-30088](https://www.cve.org/CVERecord?id=CVE-2024-30088)** Microsoft Windows 10 Version 1507 — Windows Kernel Elevation of Privilege Vulnerability · CVSS 7.0 · EPSS 0.6861 · _state actor: OilRig; CISA KEV 2024-10-15 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/nyanfox87/CVE-2024-30088-IORING)
@@ -66,6 +67,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 ## Major incidents
 **New**
 - `2026-12-05` **Azure API Management Classic flaw (CVE-2026-139934) exploited to steal customer secrets, hitting Norwegian energy firms** (`azure-apim-classic-cve-2026-139934`) — UNATTRIBUTED, unknown threat actor (NSM (via BleepingComputer): an unknown threat actor); exploitation, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/)
+- `2026-12-05` **Port of Rotterdam Authority cyberattack exposing employee data** (`port-of-rotterdam-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-03 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
 - `2026-12-04` **Roche data-theft claim by the Inception extortion group (~3 million people, 169 GB claimed)** (`roche-inception-2026`) — CRIMINAL, Inception extortion group (leak site) (Data-leak site claim (CH Media via Keystone-SDA / The News); unverified); extortion, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [wtaq.com](https://wtaq.com/2026/12/04/roche-activates-security-protocols-after-potential-cyber-attack/)
 - `2026-12-04` **JetBrains TeamCity On-Premises authentication bypass CVE-2026-136858 exploited a day after disclosure** (`teamcity-cve-2026-136858`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
 - `2026-12-04` **Woolworths Group (Australia) customer database breach, ~14 million records** (`woolworths-2026`) — CRIMINAL; breach, contained; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [abc.net.au](https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078)
@@ -145,6 +147,9 @@ _No new malware hashes._
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
 - `2026-12-05` **[CVE-2026-139281](https://www.cve.org/CVERecord?id=CVE-2026-139281)** Linux Linux — netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset · CVSS 9.1 · EPSS 0.0171 — [GitHub](https://github.com/inputloop/frag6-healer) · [GitHub](https://github.com/techdevfun/fraggate) · [GitHub](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit) +1
+- `2026-12-05` **[CVE-2026-127148](https://www.cve.org/CVERecord?id=CVE-2026-127148)** CODESYS Control RTE (SL) — Out-of-bounds Write in CODESYS Control · CVSS 9.8 · EPSS 0.0199 — [GitHub](https://github.com/achrafzaryouh/CVE-2026-127148) · [GitHub](https://github.com/Christbowel/CVE-2026-127148-POC) · [GitHub](https://github.com/dinosn/cve-2026-127148-poc)
+- `2026-12-05` **[CVE-2026-126542](https://www.cve.org/CVERecord?id=CVE-2026-126542)** WWBN AVideo — WWBN AVideo 6.5 before 29.8.0 Authentication Bypass via Hybridauth Social Login · CVSS 9.8 · EPSS 0.0086 — [GitHub](https://github.com/im0xfay/CVE-2026-126542)
+- `2026-12-05` **[CVE-2026-123007](https://www.cve.org/CVERecord?id=CVE-2026-123007)** F5 NGINX Plus — NGINX ngx_http_v2_module vulnerability · CVSS 9.2 · EPSS 0.4598 — [GitHub](https://github.com/ikow/nginx2root-poc) · [GitHub](https://github.com/VABISMO/nginx2root) · [GitHub](https://github.com/Agampreet-Singh/Nginx2root-lab) +3
 - `2026-12-05` **[CVE-2026-112816](https://www.cve.org/CVERecord?id=CVE-2026-112816)** Canonical LXD — Improper certificate validation in the HTTPS listener in LXD · CVSS 10.0 · EPSS 0.0073 — [GitHub](https://github.com/joomo-enterprises/lxd-cve-2026-112816)
 - `2026-12-05` **[CVE-2026-102182](https://www.cve.org/CVERecord?id=CVE-2026-102182)** Juniper Networks Junos OS — Junos OS: MX Series: Certificate-based IKE packets cause root-level code … · CVSS 9.8 · EPSS 0.0041 — [GitHub](https://github.com/joomo-enterprises/juniper-cve-2026-102182)
 - `2026-12-04` **[CVE-2026-71851](https://www.cve.org/CVERecord?id=CVE-2026-71851)** brix crypto-js — crypto-js: Insufficient Entropy in Cryptographic Secret Generation via … · CVSS 9.0 · EPSS 0.0042 — [GitHub](https://github.com/tasee1/weakrng-sweep)
@@ -153,7 +158,6 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-04` **[CVE-2026-137330](https://www.cve.org/CVERecord?id=CVE-2026-137330)** vBulletin vBulletin — vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level … · CVSS 9.8 · EPSS 0.0103 — [GitHub](https://github.com/evenomn/CVE-2026-137330) · [GitHub](https://github.com/zepilintraleet/CVE-2026-137330) · [GitHub](https://github.com/Christbowel/CVE-2026-137330-POC)
 - `2026-12-04` **[CVE-2026-133347](https://www.cve.org/CVERecord?id=CVE-2026-133347)** Joomla! Project Joomla! CMS — Joomla! Core - [20261201] - Core - PHP object injection through file cache … · CVSS 9.4 · EPSS 0.0071 — [GitHub](https://github.com/joshuavanderpoll/CVE-2026-133347)
 - `2026-12-04` **[CVE-2026-132092](https://www.cve.org/CVERecord?id=CVE-2026-132092)** djangoproject Django — Potential SQL injection in range and in lookups · CVSS 9.8 · EPSS 0.0073 · _bulk-generated PoC only_ — [GitHub](https://github.com/foxcornlab/django-scanner)
-- `2026-12-04` **[CVE-2026-127148](https://www.cve.org/CVERecord?id=CVE-2026-127148)** CODESYS Control RTE (SL) — Out-of-bounds Write in CODESYS Control · CVSS 9.8 · EPSS 0.0199 — [GitHub](https://github.com/Christbowel/CVE-2026-127148-POC) · [GitHub](https://github.com/dinosn/cve-2026-127148-poc)
 - `2026-12-04` **[CVE-2026-126752](https://www.cve.org/CVERecord?id=CVE-2026-126752)** dagu-org Dagu — Dagu 1.23.0 < 2.0.0 Unauthenticated RCE via /api/v2/dag-runs · CVSS 9.8 · EPSS 0.0093 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-126752.yaml)
 - `2026-12-04` **[CVE-2026-107934](https://www.cve.org/CVERecord?id=CVE-2026-107934)** Red Hat Red Hat Enterprise Linux 10 — Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via … · CVSS 9.1 · EPSS 0.0057 — [GitHub](https://github.com/piratemoo/CVE-2026-107934-nday-mooipa)
 - `2026-12-03` **[CVE-2026-85259](https://www.cve.org/CVERecord?id=CVE-2026-85259)** Google Gemini CLI — Unauthenticated Remote Code Execution and Credential Exfiltration in Gemini CLI … · CVSS 10.0 · EPSS 0.0087 — [GitHub](https://github.com/xiangmaster/cve-2026-85259-repro)
@@ -202,9 +206,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-135300](https://www.cve.org/CVERecord?id=CVE-2026-135300)** pomerium pomerium — Pomerium 0.30.0 before 0.34.0 Missing Client Secret Verification via MCP Token … · CVSS 9.1 · EPSS 0.0091 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135300) · [GitHub](https://github.com/googlesky/CVE-2026-135300)
 - `2026-12-02` **[CVE-2026-135211](https://www.cve.org/CVERecord?id=CVE-2026-135211)** dataelement BISHENG — BISHENG before 3.0.0 Missing Authentication via /api/v2/workflow/invoke and … · CVSS 9.2 · EPSS 0.0175 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135211)
 - `2026-12-02` **[CVE-2026-135208](https://www.cve.org/CVERecord?id=CVE-2026-135208)** kerberos-io Kerberos Agent — Kerberos Agent before 3.14.4 Authentication Bypass via Hard-coded JWT Signing … · CVSS 9.8 · EPSS 0.0253 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135208) · [GitHub](https://github.com/googlesky/CVE-2026-135208)
-- `2026-12-02` **[CVE-2026-135202](https://www.cve.org/CVERecord?id=CVE-2026-135202)** wpconnectco Orders Sync to Airtable for WooCommerce — WP connect Plugins (Various Versions - Unauthenticated Remote Code Execution … · CVSS 9.8 · EPSS 0.0267 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135202)
-- `2026-12-02` **[CVE-2026-135171](https://www.cve.org/CVERecord?id=CVE-2026-135171)** Wing FTP Software Wing FTP Server — Wing FTP Server before 8.2.8 Predictable Administrator Session Identifier · CVSS 9.2 · EPSS 0.0065 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135171)
-- …and 101 more (see `vulnerabilities.xlsx`)
+- …and 102 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

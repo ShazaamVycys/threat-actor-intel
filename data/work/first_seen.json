@@ -1524,6 +1524,12 @@
 "hash": "d5025fe7ade83509",
 "updated": "2026-11-29"
 },
+"port-of-rotterdam-2026": {
+"changed": "2026-12-05",
+"first": "2026-12-05",
+"hash": "0efbe7533ca34f24",
+"updated": "2026-12-03"
+},
 "qubole-aws-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-20",
