@@ -1,19 +1,19 @@
 # What's new — last 7 days (2026-11-29 to 2026-12-05)
 
-Built 2026-12-05 12:20 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-05 18:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 11 / 0 |
-| Incidents — new / updated | 41 / 8 |
+| Incidents — new / updated | 42 / 8 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
-| Incident IOCs | 83 |
+| Incident IOCs | 88 |
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **32** |
-| Other critical CVEs with new PoCs/exploits | 165 |
+| Other critical CVEs with new PoCs/exploits | 167 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -68,6 +68,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 **New**
 - `2026-12-05` **Acquia cloud platform breach exposing customer configuration data and credentials** (`acquia-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 - `2026-12-05` **Azure API Management Classic flaw (CVE-2026-139934) exploited to steal customer secrets, hitting Norwegian energy firms** (`azure-apim-classic-cve-2026-139934`) — UNATTRIBUTED, unknown threat actor (NSM (via BleepingComputer): an unknown threat actor); exploitation, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/)
+- `2026-12-05` **G.SKILL website compromise serving backdoored RGB-lighting software downloads** (`gskill-website-2026`) — UNATTRIBUTED; supply-chain, ongoing; 5 IOCs (sha256 2, ipv4 1, domain 2); reported 2026-12-04, updated 2026-12-04 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 - `2026-12-05` **Port of Rotterdam Authority cyberattack exposing employee data** (`port-of-rotterdam-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-03 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
 - `2026-12-04` **Roche data-theft claim by the Inception extortion group (~3 million people, 169 GB claimed)** (`roche-inception-2026`) — CRIMINAL, Inception extortion group (leak site) (Data-leak site claim (CH Media via Keystone-SDA / The News); unverified); extortion, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [wtaq.com](https://wtaq.com/2026/12/04/roche-activates-security-protocols-after-potential-cyber-attack/)
 - `2026-12-04` **JetBrains TeamCity On-Premises authentication bypass CVE-2026-136858 exploited a day after disclosure** (`teamcity-cve-2026-136858`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
@@ -125,6 +126,7 @@ _Nothing new._
 _No new malware hashes._
 
 ## Incident IOCs
+- `2026-12-05` **G.SKILL website compromise serving backdoored RGB-lighting software downloads** (`gskill-website-2026`) — domain 2, ipv4 1, sha256 2
 - `2026-12-04` **Device-code phishing campaign registering 468 rogue devices in 305 Microsoft Entra ID tenants (Huntress)** (`entra-device-code-phishing-2026`) — ipv4 5, other 27
 - `2026-12-04` **CyberStrikeAI AI-assisted intrusion at an ISP stealing subscriber records (Microsoft)** (`cyberstrikeai-isp-2026`) — domain 1, ipv4 2, sha256 1
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — domain 7, ipv4 1, sha256 21, url 18
@@ -147,7 +149,9 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
-- `2026-12-05` **[CVE-2026-21858](https://www.cve.org/CVERecord?id=CVE-2026-21858)** n8n-io n8n — n8n Vulnerable to Unauthenticated File Access via Improper Webhook Request … · CVSS 10.0 · EPSS 0.7842 — [GitHub](https://github.com/spleyapp/n8n-hardened-railway)
+- `2026-12-05` **[CVE-2026-77647](https://www.cve.org/CVERecord?id=CVE-2026-77647)** SPIP SPIP — SPIP before 4.4.20 allows unauthenticated remote attackers to execute arbitrary … · CVSS 9.8 · EPSS 0.0335 — [GitHub](https://github.com/SangSenimanWartefak/CVE-2026-77647)
+- `2026-12-05` **[CVE-2026-21858](https://www.cve.org/CVERecord?id=CVE-2026-21858)** n8n-io n8n — n8n Vulnerable to Unauthenticated File Access via Improper Webhook Request … · CVSS 10.0 · EPSS 0.7842 — [GitHub](https://github.com/spleyapp/stackbay-mcp) · [GitHub](https://github.com/spleyapp/n8n-hardened-railway)
+- `2026-12-05` **[CVE-2026-144337](https://www.cve.org/CVERecord?id=CVE-2026-144337)** osTicket osTicket — osTicket before 1.17.9 and 1.18.0 before 1.18.5 Unauthenticated Stored XSS via … · CVSS 9.3 · EPSS 0.0071 — [GitHub](https://github.com/rahulreddykarne/CVE-2026-144337-osticket)
 - `2026-12-05` **[CVE-2026-139281](https://www.cve.org/CVERecord?id=CVE-2026-139281)** Linux Linux — netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset · CVSS 9.1 · EPSS 0.0171 — [GitHub](https://github.com/inputloop/frag6-healer) · [GitHub](https://github.com/techdevfun/fraggate) · [GitHub](https://github.com/Quaerendir/cve-2026-139281-99362-netfs-audit) +1
 - `2026-12-05` **[CVE-2026-127148](https://www.cve.org/CVERecord?id=CVE-2026-127148)** CODESYS Control RTE (SL) — Out-of-bounds Write in CODESYS Control · CVSS 9.8 · EPSS 0.0199 — [GitHub](https://github.com/achrafzaryouh/CVE-2026-127148) · [GitHub](https://github.com/Christbowel/CVE-2026-127148-POC) · [GitHub](https://github.com/dinosn/cve-2026-127148-poc)
 - `2026-12-05` **[CVE-2026-126542](https://www.cve.org/CVERecord?id=CVE-2026-126542)** WWBN AVideo — WWBN AVideo 6.5 before 29.8.0 Authentication Bypass via Hybridauth Social Login · CVSS 9.8 · EPSS 0.0086 — [GitHub](https://github.com/im0xfay/CVE-2026-126542)
@@ -205,9 +209,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-135743](https://www.cve.org/CVERecord?id=CVE-2026-135743)** FFmpeg FFmpeg — FFmpeg 4.3 before 9.1 Heap Out-of-Bounds Read/Write via dynaudnorm Filter · CVSS 9.2 · EPSS 0.0078 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135743)
 - `2026-12-02` **[CVE-2026-135736](https://www.cve.org/CVERecord?id=CVE-2026-135736)** FFmpeg FFmpeg — FFmpeg 4.4 before 9.1 Heap Out-of-Bounds Write via deband Filter Coupling … · CVSS 9.2 · EPSS 0.0094 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-135736)
 - `2026-12-02` **[CVE-2026-135693](https://www.cve.org/CVERecord?id=CVE-2026-135693)** rConfig rConfig Core — rConfig Core 8.0.0 before 8.2.17 and Pro before 8.4.0 Stored XSS via View … · CVSS 9.3 · EPSS 0.0079 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135693)
-- `2026-12-02` **[CVE-2026-135686](https://www.cve.org/CVERecord?id=CVE-2026-135686)** TriliumNext Trilium — Trilium through 0.107.0 SQL Injection via Sync Update Entity Name · CVSS 9.1 · EPSS 0.0072 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135686)
-- `2026-12-02` **[CVE-2026-135388](https://www.cve.org/CVERecord?id=CVE-2026-135388)** pion dtls — Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation · CVSS 9.1 · EPSS 0.0035 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-135388)
-- …and 105 more (see `vulnerabilities.xlsx`)
+- …and 107 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

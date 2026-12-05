@@ -1,0 +1,39 @@
+id: gskill-website-2026
+name: G.SKILL website compromise serving backdoored RGB-lighting software downloads
+category: supply-chain
+status: ongoing
+activity: 2026-11-23 to 2026-12-04 (download links pointed to gskill[.]cfd, registered 2026-12-01; exact start unknown)
+disclosed: 2026-12-04
+updated: 2026-12-04
+victims: >
+  Users who downloaded software (disguised as Trident Z Lighting Control) from the official G.SKILL website (Taiwanese PC memory
+  maker); number of downloads/infections unknown, at least one user reported infection
+sectors: [Technology, Consumer]
+countries: [Global]
+watch: true
+keywords: [G.SKILL, gskill, gskill.cfd, privatel11ayer, TechMaxliteTechSoft, Trident Z Lighting Control, Twake]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (4 Dec): download links on the official gskill.com site were changed to point to gskill[.]cfd (registered
+  1 Dec 2026), serving ZIP archives with an unsigned MSI disguised as Trident Z Lighting Control software. The installer drops
+  files into a "TechMaxliteTechSoft" folder and sideloads a JavaScript backdoor through a legitimately signed Twake Desktop
+  executable (Twake.exe, signed by Cozy Cloud) by replacing its resources/app.asar; gui/main.js runs at startup. The backdoor
+  persists at login, beacons to C2 privatel11ayer[.]com with computer name, username, victim ID and campaign IDs (e.g.
+  "gskill03"), polls for commands about every three minutes and can run JavaScript and download further malware. An archived
+  copy of the page from 23 Nov still had files on G.SKILL's own domain. G.SKILL had not responded. No actor named.
+cves: []
+techniques: [T1195.002, T1574.002, T1547.001, T1059.007]
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/", reporter: BleepingComputer, date: 2026-12-04}
+ioc_feeds: []
+iocs:
+  - {type: domain, value: "gskill[.]cfd", context: "Malicious download host the hijacked G.SKILL download links pointed to", source: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"}
+  - {type: ipv4, value: "91.219.238[.]66", context: "Hosting IP of gskill[.]cfd (Hungary)", source: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"}
+  - {type: domain, value: "privatel11ayer[.]com", context: "JavaScript backdoor C2 server", source: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"}
+  - {type: sha256, value: "bf878c05d10404c1f778c4e72771f7dd3d5488e008ad1c1ad80fd6e21f556d29", context: "Malicious app.asar replacing Twake Desktop resources (VirusTotal link in report)", source: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"}
+  - {type: sha256, value: "9ee40187db95128483518fb102b432e15ee9383c404342733c666a8d11d3d281", context: "Malicious gui/main.js backdoor loader inside app.asar (VirusTotal link in report)", source: "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"}
+notes: >
+  BleepingComputer is the primary (discovering) report; no G.SKILL statement or vendor IOC report yet. IOCs keyed in verbatim from
+  the article text and its VirusTotal link targets. Not captured: hashes of the MSI/ZIP and C2 URL paths (not published); host
+  artifacts (folder "TechMaxliteTechSoft", campaign ID "gskill03") kept in summary/keywords only. techniques inferred, not listed by source.

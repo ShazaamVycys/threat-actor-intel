@@ -12224,6 +12224,32 @@
 "title": "Foodle Add-on for Democracy Poll before 2.6.1.3 Unauthenticated SQL Injection via foodle_id",
 "vendor": "Michael Finkenberger"
 },
+"CVE-2026-144337": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "osTicket",
+"published": "2026-12-04",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 Unauthenticated Stored XSS via Email Collaborator Names",
+"vendor": "osTicket"
+},
+"CVE-2026-144408": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "vue-i18n",
+"published": "2026-12-03",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+"vendor": "intlify"
+},
 "CVE-2026-144409": {
 "assigner": "GitHub_M",
 "cvss": 7.3,
@@ -12281,6 +12307,19 @@
 "state": "PUBLISHED",
 "title": "WP Duplicate <= 1.1.11 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'files_data' Parameter in handle_batch_upload_files",
 "vendor": "revmakx"
+},
+"CVE-2026-144944": {
+"assigner": "VulnCheck",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "dolibarr",
+"published": "2026-12-04",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Dolibarr 22.0.0 before 24.0.4 Broken Object-Level Authorization in EventAttendees API",
+"vendor": "dolibarr"
 },
 "CVE-2026-14534": {
 "assigner": "BombadilSystems",
@@ -12466,7 +12505,7 @@
 "assigner": "Wordfence",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "Smart Popup by Supsystic",
 "published": "2026-08-05",
@@ -12793,6 +12832,10 @@
 "fetched": "2026-12-02",
 "found": false
 },
+"CVE-2026-30772": {
+"fetched": "2026-12-05",
+"found": false
+},
 "CVE-2026-30940": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -12912,6 +12955,21 @@
 "state": "PUBLISHED",
 "title": "Chamilo LMS Affected by Authenticated Arbitrary File Write via BigUpload endpoint",
 "vendor": "chamilo"
+},
+"CVE-2026-3854": {
+"assigner": "GitHub_P",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Enterprise Server",
+"published": "2026-03-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Remote code execution via git push option injection in GitHub Enterprise Server",
+"vendor": "GitHub"
 },
 "CVE-2026-3910": {
 "assigner": "Chrome",
@@ -13052,6 +13110,21 @@
 "title": "CZ.NIC BIRD Internet Routing Daemon through 2.19.0 contains a stack-based buffer overflow in the BGP AS_PATH mask matching implementation in nest/a-path.c. The as_path_match() function uses a \u2026",
 "vendor": "NIC"
 },
+"CVE-2026-53361": {
+"assigner": "Linux",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Linux",
+"published": "2026-07-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "af_unix: Set gc_in_progress to true in unix_gc().",
+"vendor": "Linux"
+},
 "CVE-2026-53552": {
 "assigner": "GitHub_M",
 "cvss": 9.6,
@@ -13096,6 +13169,21 @@
 "state": "PUBLISHED",
 "title": "Suricata mqtt: unbounded resource consumption from repeated pubrec and pubrel messages",
 "vendor": "OISF"
+},
+"CVE-2026-57516": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Ray",
+"published": "2026-07-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Ray < 2.56.0 Unsafe Deserialization RCE via WebDataset Reader",
+"vendor": "Anyscale, Inc"
 },
 "CVE-2026-58072": {
 "assigner": "hackerone",
@@ -13379,6 +13467,21 @@
 "state": "PUBLISHED",
 "title": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability",
 "vendor": "Cisco"
+},
+"CVE-2026-77647": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "SPIP",
+"published": "2026-08-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SPIP before 4.4.20 allows unauthenticated remote attackers to execute arbitrary code, as exploited in the wild in August 2026. This is related to incorrect identification of <?php blocks, and \u2026",
+"vendor": "SPIP"
 },
 "CVE-2026-78659": {
 "assigner": "Go",
