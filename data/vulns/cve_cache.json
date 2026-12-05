@@ -4191,6 +4191,21 @@
 "title": "Use of Hard-coded Cryptographic Key in ASUS Control Center Express allows a remote user to gain administrative privileges via a forged authentication token. Refer to the ' Security Update for ASUS \u2026",
 "vendor": "ASUS"
 },
+"CVE-2026-114432": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Contact Form 7",
+"published": "2026-11-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Contact Form 7 6.2 - 6.2.3 - Unauthenticated Arbitrary File Upload via Invalid UTF-8 Filename",
+"vendor": "Unknown"
+},
 "CVE-2026-114466": {
 "assigner": "GitLab",
 "cvss": 4.4,
@@ -5410,6 +5425,19 @@
 "state": "PUBLISHED",
 "title": "NGINX ngx_http_v3_module vulnerability",
 "vendor": "F5"
+},
+"CVE-2026-121827": {
+"assigner": "Zohocorp",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "Applications Manager",
+"published": "2026-12-04",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Remote code execution",
+"vendor": "Zohocorp"
 },
 "CVE-2026-121971": {
 "assigner": "Checkmarx",
@@ -12569,6 +12597,21 @@
 "title": "This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21606 was introduced in versions 10.3.26 and 11.3.12. This Path Traversal (Arbitrary Read/Write) \u2026",
 "vendor": "Atlassian"
 },
+"CVE-2026-21858": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-05",
+"found": true,
+"product": "n8n",
+"published": "2026-01-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "n8n Vulnerable to Unauthenticated File Access via Improper Webhook Request Handling",
+"vendor": "n8n-io"
+},
 "CVE-2026-22679": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -13103,7 +13146,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-05",
 "found": true,
 "product": "hfs",
 "published": "2026-07-13",

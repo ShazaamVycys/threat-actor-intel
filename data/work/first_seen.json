@@ -1194,6 +1194,12 @@
 "hash": "54dcdb6a6eef08eb",
 "updated": "2026-12-02"
 },
+"acquia-2026": {
+"changed": "2026-12-05",
+"first": "2026-12-05",
+"hash": "ea8a03ddc660d7c7",
+"updated": "2026-12-04"
+},
 "ai-inference-providers-prompt-theft-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",

@@ -1,0 +1,34 @@
+id: acquia-2026
+name: Acquia cloud platform breach exposing customer configuration data and credentials
+category: breach
+status: ongoing
+activity: 2026-11-19 to 2026-11-27   # malicious activity likely began 11-19; discovered 11-21; renewed suspicious activity 11-27
+disclosed: 2026-12-04
+updated: 2026-12-04   # SecurityWeek 2026-12-04 read 2026-12-05; Acquia status page and customer-actions page not read directly
+victims: >
+  Acquia (Drupal cloud hosting platform) and customers' hosted environments. Attackers may have copied configuration data
+  including environment variables and harvested credentials from secrets.settings.php, the nobackup directory, configs and
+  databases; SAML private keys and certificates may be affected. Number of affected customers not disclosed.
+sectors: [Technology, Cloud hosting]
+countries: [United States]
+watch: true
+keywords: [Acquia, Acquia Cloud, secrets.settings.php]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (4 Dec 2026), citing Acquia's incident updates: Acquia discovered a breach of its cloud platform on 21 Nov 2026;
+  malicious activity likely began on 19 Nov and customers are told to review logs from 16 Nov. Renewed suspicious activity was
+  found on 27 Nov, and some platform functions were still unavailable on 2 Dec. The attackers may have copied customer
+  configuration data, including environment variables, and harvested credentials from secrets.settings.php, the nobackup
+  directory, configuration files and databases; SAML private keys and certificates may also be affected. Acquia told customers to
+  revoke and reissue credentials and to block multiple IP addresses (listed on Acquia's incident page, not in the article). No
+  threat actor, initial-access method or CVE has been named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/", reporter: SecurityWeek, date: 2026-12-04}
+  - {url: "https://status.acquia.com/incidents/289tg0v47fx0", reporter: Acquia, date: 2026-12-02}
+  - {url: "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident", reporter: Acquia, date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: "Facts from SecurityWeek. Acquia's incident page lists IP addresses to block; it was not read, so no IOCs keyed in. Next run: read the Acquia status page and add its IPs verbatim."
