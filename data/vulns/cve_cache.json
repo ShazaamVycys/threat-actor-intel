@@ -1664,6 +1664,21 @@
 "title": "Apache Commons Text prior to 1.10.0 allows RCE when applied to untrusted input due to insecure interpolation defaults",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2022-46169": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "cacti",
+"published": "2022-12-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Unauthenticated Command Injection",
+"vendor": "Cacti"
+},
 "CVE-2023-20198": {
 "assigner": "cisco",
 "cvss": 10.0,
@@ -1883,6 +1898,21 @@
 "title": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
 "vendor": "n/a"
 },
+"CVE-2023-4911": {
+"assigner": "redhat",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "",
+"published": "2023-10-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Glibc: buffer overflow in ld.so leading to privilege escalation",
+"vendor": ""
+},
 "CVE-2023-51411": {
 "assigner": "Patchstack",
 "cvss": 10.0,
@@ -1921,6 +1951,19 @@
 "state": "PUBLISHED",
 "title": "Drag and Drop Multiple File Upload - Contact Form 7 <= 1.3.7.3 - Unauthenticated Arbitrary File Upload",
 "vendor": "glenwpcoder"
+},
+"CVE-2023-6931": {
+"assigner": "Google",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Linux Kernel",
+"published": "2023-12-19",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Out-of-bounds write in Linux kernel's Performance Events system component",
+"vendor": "Linux"
 },
 "CVE-2024-0582": {
 "assigner": "redhat",
@@ -2537,6 +2580,21 @@
 "title": "Sangfor Operation and Maintenance Management System common.jsp unrestricted upload",
 "vendor": "Sangfor"
 },
+"CVE-2025-1562": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "FunnelKit Automations \u2013 Email Marketing Automation and CRM for WordPress & \u2026",
+"published": "2025-06-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Recover WooCommerce Cart Abandonment, Newsletter, Email Marketing, Marketing Automation By FunnelKit <= 3.5.3 - Missing Authorization to Unauthenticated Arbitrary Plugin Installation",
+"vendor": "amans2k"
+},
 "CVE-2025-1661": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -2806,6 +2864,21 @@
 "state": "PUBLISHED",
 "title": "An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability [CWE-89] vulnerability in Fortinet FortiWeb 7.6.0 through 7.6.3, FortiWeb 7.4.0 through 7.4.7, \u2026",
 "vendor": "Fortinet"
+},
+"CVE-2025-25570": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "n/a",
+"published": "2025-02-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vue Vben Admin 2.10.1 allows unauthorized login to the backend due to an issue with hardcoded credentials.",
+"vendor": "n/a"
 },
 "CVE-2025-27038": {
 "assigner": "qualcomm",
@@ -3725,6 +3798,21 @@
 "state": "PUBLISHED",
 "title": "Incorrect boundary conditions in the Graphics: Text component",
 "vendor": "Mozilla"
+},
+"CVE-2026-107493": {
+"assigner": "openssl",
+"cvss": 7.7,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "OpenSSL",
+"published": "2026-11-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Use-After-Free in PEM_X509_INFO_read_bio_ex() when appending to a caller-supplied stack fails",
+"vendor": "OpenSSL"
 },
 "CVE-2026-107654": {
 "assigner": "Wordfence",
@@ -11730,6 +11818,21 @@
 "title": "Umami through 3.5.0 SQL Injection via Reports API Filter Prefix",
 "vendor": "umami-software"
 },
+"CVE-2026-138480": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Booknetic",
+"published": "2026-12-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Booknetic plugin < 6.2.0 - SQL Injection vulnerability",
+"vendor": "Booknetic"
+},
 "CVE-2026-139281": {
 "assigner": "Linux",
 "cvss": 9.1,
@@ -11949,6 +12052,21 @@
 "title": "changedetection.io before 0.71.1 Missing Authentication via static_content Handler under SALTED_PASS",
 "vendor": "dgtlmoon"
 },
+"CVE-2026-140229": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "node-tar",
+"published": "2026-12-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+"vendor": "isaacs"
+},
 "CVE-2026-140235": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -12094,6 +12212,21 @@
 "state": "PUBLISHED",
 "title": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
 "vendor": "isaacs"
+},
+"CVE-2026-141047": {
+"assigner": "Patchstack",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Newsletters",
+"published": "2026-12-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Newsletters plugin < 4.18.3 - PHP Object Injection vulnerability",
+"vendor": "Tribulant Software"
 },
 "CVE-2026-141380": {
 "fetched": "2026-12-04",
@@ -12268,6 +12401,51 @@
 "state": "PUBLISHED",
 "title": "Agenta: SQL injection in tracing full-text content filter",
 "vendor": "Agenta-AI"
+},
+"CVE-2026-142698": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "ModStartCMS",
+"published": "2026-12-03",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ModStartCMS before 10.2.0 Unauthenticated SSRF via UEditor Guest Catch Action",
+"vendor": "ModStart"
+},
+"CVE-2026-142699": {
+"assigner": "VulnCheck",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "ModStartCMS",
+"published": "2026-12-03",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ModStartCMS before 10.2.0 Unauthenticated Stored XSS via member_data/ueditor_guest SVG Upload",
+"vendor": "ModStart"
+},
+"CVE-2026-142700": {
+"assigner": "VulnCheck",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "ModStartCMS",
+"published": "2026-12-03",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ModStartCMS before 10.2.0 Unauthenticated Open Redirect via admin/util/switch_lang",
+"vendor": "ModStart"
 },
 "CVE-2026-143961": {
 "assigner": "VulnCheck",
@@ -12633,6 +12811,21 @@
 "state": "PUBLISHED",
 "title": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful \u2026",
 "vendor": "SonicWall"
+},
+"CVE-2026-19900": {
+"assigner": "VulDB",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "X-PRO",
+"published": "2026-08-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "LB-LINK X-PRO shadow hard-coded credentials",
+"vendor": "LB-LINK"
 },
 "CVE-2026-20320": {
 "assigner": "cisco",
@@ -13757,6 +13950,16 @@
 "severity": "HIGH",
 "state": "PUBLISHED",
 "title": "exec: Cleanup POSIX timers right after de_thread()",
+"vendor": "Linux"
+},
+"CVE-2026-99490": {
+"assigner": "Linux",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Linux",
+"published": "2026-11-19",
+"state": "PUBLISHED",
+"title": "HID: wacom: Fix Use-After-Free in wacom_bamboo_pad",
 "vendor": "Linux"
 },
 "CVE-2026-99491": {

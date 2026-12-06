@@ -1,0 +1,32 @@
+id: osaka-gas-2026
+name: Osaka Gas unauthorized system access forcing suspension of nine customer services (incl. My Osaka Gas)
+category: breach
+status: ongoing
+activity: 2026-12 (unauthorized access announced 4 Dec 2026)
+disclosed: 2026-12-04
+updated: 2026-12-04   # headlines/snippets only (Kyodo via Chunichi Shimbun, cybersecurity-jp.com) read 2026-12-06; Osaka Gas press release not read directly
+victims: >
+  Osaka Gas Co. (major Japanese city-gas utility): nine household and business online services suspended, including the
+  "My Osaka Gas" customer / usage-check site; possible exposure of customer information under investigation.
+sectors: [Energy, Critical infrastructure]
+countries: [Japan]
+watch: true
+keywords: [Osaka Gas, My Osaka Gas, 大阪ガス]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Kyodo News (carried by Chunichi Shimbun and other regional papers, 4 Dec 2026) and an Osaka Gas press release titled
+  "当社システムへの不正アクセスについて" (unauthorized access to our systems): Osaka Gas detected unauthorized access to its
+  systems and suspended nine household and business services, including the My Osaka Gas usage-check site; whether customer
+  information leaked is under investigation. No group has claimed responsibility in the reporting seen; initial access not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html", reporter: "Osaka Gas press release (not read)", date: 2026-12-04}
+  - {url: "https://www.chunichi.co.jp/article/1349057", reporter: "Kyodo News via Chunichi Shimbun (headline only)", date: 2026-12-04}
+  - {url: "https://cybersecurity-jp.com/news/119410", reporter: "cybersecurity-jp.com (headline only)", date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: >
+  Captured from headlines and search snippets only; page fetches were unavailable in this run. Verify details (number of
+  affected customers, data types, attack type) against the Osaka Gas press release on the next refresh. No IOCs published.

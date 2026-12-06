@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-11-30 to 2026-12-06)
 
-Built 2026-12-06 00:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-06 06:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 9 / 0 |
-| Incidents — new / updated | 38 / 7 |
+| Incidents — new / updated | 39 / 7 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 88 |
@@ -13,7 +13,7 @@ Built 2026-12-06 00:49 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **33** |
-| Other critical CVEs with new PoCs/exploits | 168 |
+| Other critical CVEs with new PoCs/exploits | 171 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -65,6 +65,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-06` **Osaka Gas unauthorized system access forcing suspension of nine customer services (incl. My Osaka Gas)** (`osaka-gas-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [osakagas.co.jp](https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html)
 - `2026-12-06` **Texas Commission on Environmental Quality (TCEQ) cyberattack causing statewide agency outages** (`tceq-texas-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [therecord.media](https://therecord.media/texas-cyberattack-environmental-outage)
 - `2026-12-05` **Acquia cloud platform breach exposing customer configuration data and credentials** (`acquia-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 - `2026-12-05` **Azure API Management Classic flaw (CVE-2026-139934) exploited to steal customer secrets, hitting Norwegian energy firms** (`azure-apim-classic-cve-2026-139934`) — UNATTRIBUTED, unknown threat actor (NSM (via BleepingComputer): an unknown threat actor); exploitation, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/)
@@ -143,6 +144,9 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-06` **[CVE-2026-19900](https://www.cve.org/CVERecord?id=CVE-2026-19900)** LB-LINK X-PRO — LB-LINK X-PRO shadow hard-coded credentials · CVSS 9.2 · EPSS 0.0243 — [GitHub](https://github.com/K3ysTr0K3R/CVE-2026-19900)
+- `2026-12-06` **[CVE-2026-141047](https://www.cve.org/CVERecord?id=CVE-2026-141047)** Tribulant Software Newsletters — WordPress Newsletters plugin < 4.18.3 - PHP Object Injection vulnerability · CVSS 9.8 — [GitHub](https://github.com/rxsklife/CVE-2026-141047)
+- `2026-12-06` **[CVE-2026-138480](https://www.cve.org/CVERecord?id=CVE-2026-138480)** Booknetic Booknetic — WordPress Booknetic plugin < 6.2.0 - SQL Injection vulnerability · CVSS 9.3 — [GitHub](https://github.com/rxsklife/CVE-2026-138480)
 - `2026-12-06` **[CVE-2026-125615](https://www.cve.org/CVERecord?id=CVE-2026-125615)** Six Apart Ltd. Movable Type — Movable Type contains an OS command injection vulnerability. Arbitrary OS … · CVSS 9.8 · EPSS 0.0512 — [GitHub](https://github.com/Augmaster/POC-CVE-2026-125615) · [GitHub](https://github.com/foxcornlab/movabletype-scanner)
 - `2026-12-06` **[CVE-2025-67494](https://www.cve.org/CVERecord?id=CVE-2025-67494)** zitadel zitadel — ZITADEL Vulnerable to Unauthenticated Full-Read SSRF via V2 Login · CVSS 9.3 · EPSS 0.0048 — [GitHub](https://github.com/Augmaster/POC-CVE-2025-67494)
 - `2026-12-05` **[CVE-2026-77647](https://www.cve.org/CVERecord?id=CVE-2026-77647)** SPIP SPIP — SPIP before 4.4.20 allows unauthenticated remote attackers to execute arbitrary … · CVSS 9.8 · EPSS 0.0335 — [GitHub](https://github.com/SangSenimanWartefak/CVE-2026-77647)
@@ -200,10 +204,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-136412](https://www.cve.org/CVERecord?id=CVE-2026-136412)** openresty stream-lua-nginx-module — OpenResty stream-lua-nginx-module before 0.0.20rc4 Use-After-Free via cosocket … · CVSS 9.2 · EPSS 0.0095 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136412)
 - `2026-12-02` **[CVE-2026-136411](https://www.cve.org/CVERecord?id=CVE-2026-136411)** busybox busybox — BusyBox through 1.38.0 tftpd Absolute Path Traversal via networking/tftp.c · CVSS 9.8 · EPSS 0.0151 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136411)
 - `2026-12-02` **[CVE-2026-136404](https://www.cve.org/CVERecord?id=CVE-2026-136404)** ntop n2n — ntop n2n 3.0 through 3.1.1 Stack Buffer Overflow via REGISTER_SUPER_NAK … · CVSS 9.8 · EPSS 0.0200 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136404)
-- `2026-12-02` **[CVE-2026-136126](https://www.cve.org/CVERecord?id=CVE-2026-136126)** c-icap c-icap-server — c-icap-server through 0.5.15 and 0.6.5 Double Free via process_encapsulated() · CVSS 9.2 · EPSS 0.0082 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-136126)
-- `2026-12-02` **[CVE-2026-135797](https://www.cve.org/CVERecord?id=CVE-2026-135797)** Volans NGFW Next-Generation Firewall — Volans NGFW Next-Generation Firewall SSLVPN Client sslvpn_client.php exec os … · CVSS 10.0 · EPSS 0.0234 — [GitHub](https://github.com/D3crypT0r/CVE-2026-135797)
-- `2026-12-02` **[CVE-2026-135743](https://www.cve.org/CVERecord?id=CVE-2026-135743)** FFmpeg FFmpeg — FFmpeg 4.3 before 9.1 Heap Out-of-Bounds Read/Write via dynaudnorm Filter · CVSS 9.2 · EPSS 0.0078 · _bulk-generated PoC only_ — [GitHub](https://github.com/cveForge/CVE-2026-135743)
-- …and 108 more (see `vulnerabilities.xlsx`)
+- …and 111 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._
