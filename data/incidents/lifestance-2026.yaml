@@ -1,0 +1,32 @@
+id: lifestance-2026
+name: LifeStance Health patient-data breach via third-party marketing vendor (Redwire extortion, ~2.1 million claimed)
+category: extortion
+status: ongoing
+activity: 2026-11 to 2026-12 (patients emailed by the hackers overnight 1-2 Dec 2026)
+disclosed: 2026-12-02
+updated: 2026-12-02
+victims: >
+  LifeStance Health (US outpatient mental-health / telehealth provider): group claims data on 2.1 million people - patient
+  names, emails, phone numbers, referral sources, insurance carriers, appointment dates, some provider names, thousands of
+  patient reviews and support tickets.
+sectors: [Healthcare]
+countries: [United States]
+watch: true
+keywords: [LifeStance, Redwire]
+attribution: CRIMINAL
+actors:
+  - name: Redwire
+    attribution: "TechCrunch: a hacking group called Redwire claimed the breach and mass-emailed patients"
+summary: >
+  TechCrunch (2 Dec 2026): an extortion group called Redwire claimed a breach of LifeStance Health affecting 2.1 million people
+  and emailed patients overnight from hacked email accounts with a link to leaked data after LifeStance refused to pay.
+  LifeStance confirmed "a third party gained unauthorized access to certain LifeStance data via a third-party site" (an unnamed
+  third-party marketing vendor). TechCrunch verified part of the data; how it was obtained is unclear.
+cves: []
+techniques: []
+sources:
+  - {url: "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/", reporter: TechCrunch, date: 2026-12-02}
+  - {url: "https://lifestance.com/patient-update/", reporter: "LifeStance patient update (not read)", date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Record count is the group's claim; LifeStance has not confirmed a number in the reporting read."

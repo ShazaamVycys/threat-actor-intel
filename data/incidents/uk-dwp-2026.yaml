@@ -4,12 +4,12 @@ category: breach
 status: ongoing
 activity: 2026-11-26 (detected Thursday night, per dpa)
 disclosed: 2026-11-27
-updated: 2026-11-29   # City AM 11-27 and dpa via Yahoo 11-29 read 2026-11-29; gov.uk DWP notice linked by City AM not read directly
+updated: 2026-12-01   # City AM 11-27 and dpa via Yahoo 11-29 read 2026-11-29; The Record 12-01 read 2026-12-06; gov.uk DWP notice not read directly
 victims: UK Department for Work and Pensions (DWP); state pension, Universal Credit and PIP online portals taken offline; no evidence of personal data compromised (officials)
 sectors: [Government]
 countries: [United Kingdom]
 watch: true
-keywords: [DWP, Department for Work and Pensions, Universal Credit]
+keywords: [DWP, Department for Work and Pensions, Universal Credit, AI-enabled attack]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -20,12 +20,18 @@ summary: >
   unauthorised access to our systems". Officials said there was no evidence of personal details being compromised and payments
   continue as normal; a government source said investigations into who was behind it are ongoing, and Downing Street said there was
   no evidence other departments were targeted. The ICO is in contact with DWP.
+  The Record (1 Dec): before the Commons Liaison Committee on 30 Nov, PM Andy Burnham said "we are confirming that it was an
+  AI-enabled attack"; Downing Street said "the speed and nature of the attack suggested it was enabled by AI tools", and Work and
+  Pensions Secretary Pat McFadden called it "deliberate, malicious and enabled by AI tools". No suspect named; online services
+  still down with no return date, payments continuing; DWP: so far "no evidence of customer data loss". Downing Street
+  commissioned a rapid cross-government review of departments' cyber defences.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services", reporter: DWP (gov.uk), date: 2026-11-27}
   - {url: "https://www.cityam.com/dwp-takes-services-offline-after-cyber-incident/", reporter: City AM, date: 2026-11-27}
   - {url: "https://www.yahoo.com/news/world/articles/uks-pensions-benefits-services-remain-010334407.html", reporter: dpa (via Yahoo News), date: 2026-11-29}
+  - {url: "https://therecord.media/cyberattack-on-dwp-was-ai-enabled-says-pm", reporter: The Record, date: 2026-12-01}
 ioc_feeds: []
 iocs: []
 notes: No IOCs, attack vector or attribution published. The gov.uk notice was not read directly (DWP quotes taken from City AM and dpa).

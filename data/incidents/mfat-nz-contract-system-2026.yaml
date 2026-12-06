@@ -1,0 +1,29 @@
+id: mfat-nz-contract-system-2026
+name: New Zealand MFAT development-cooperation contract management system breach (externally operated)
+category: breach
+status: contained
+activity: 2026-11 (unauthorised access identified 22 Nov 2026)
+disclosed: 2026-12-02
+updated: 2026-12-02
+victims: >
+  New Zealand Ministry of Foreign Affairs and Trade: contract management system for International Development Cooperation
+  delivery partners, run by an external company - supplier/partner contact details, contract information and in some cases
+  bank account details.
+sectors: [Government]
+countries: [New Zealand]
+watch: true
+keywords: [MFAT, Ministry of Foreign Affairs and Trade, International Development Cooperation]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  MFAT statement (2 Dec 2026): during upgrade testing, a cyber security attack involving unauthorised access to the externally
+  operated contract management system for IDC programme partners was identified on 22 Nov 2026. MFAT stopped further access,
+  says the incident was isolated and did not affect other ministry systems, and notified affected partners. Exposed data includes
+  partner contact details, contract information and some bank account details. No attacker named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.mfat.govt.nz/en/media-and-resources/contract-management-system-cyber-incident", reporter: NZ MFAT, date: 2026-12-02}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published; number of affected partners not given."

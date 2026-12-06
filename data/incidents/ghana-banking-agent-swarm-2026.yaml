@@ -1,0 +1,37 @@
+id: ghana-banking-agent-swarm-2026
+name: Ghana banking and mobile-money cyberattacks ("agent swarm") forcing Bank of Ghana withdrawal limits
+category: other
+status: ongoing
+activity: 2026-11 (disruptions intensified in the week to 28 Nov 2026)
+disclosed: 2026-11-29
+updated: 2026-11-30
+victims: >
+  Ghana's financial sector: dozens of banks (reported names include Fidelity Bank, First Atlantic Bank, GCB Bank, Access Bank,
+  Stanbic Bank) and mobile-money services hit by outages; apps, internet banking and USSD services disrupted. Bank of Ghana
+  imposed temporary daily limits on bank and mobile-money withdrawals; says nothing suggests deposits were compromised.
+sectors: [Financial services, Government]
+countries: [Ghana]
+watch: true
+keywords: [Bank of Ghana, agent swarm, GhIPSS, mobile money Ghana, GCB Bank, Fidelity Bank Ghana]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (30 Nov 2026) and Graphic Online (29-30 Nov 2026): the Bank of Ghana warned of "multiple cybersecurity incidents"
+  affecting dozens of banks and, in a 29 Nov statement, cited "recent cyber attacks targeting various sectors of the economy".
+  Week-long outages hit banking apps, internet banking, USSD and mobile money; the central bank cut daily digital transaction
+  limits, set up a 24-hour cyber emergency response team, and the government formed a task force chaired by the Cyber Security
+  Authority. Governor Johnson Asiama blamed "agent swarm cyberattacks that have intensified this week" (BankInfoSecurity).
+  No attacker named; whether funds were stolen was not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/ghana-cyberattack-financial-system", reporter: The Record, date: 2026-11-30}
+  - {url: "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html", reporter: Graphic Online, date: 2026-11-29}
+  - {url: "https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html", reporter: Graphic Online, date: 2026-11-30}
+  - {url: "https://www.bankinfosecurity.com/ghana-caps-payments-after-agent-swarm-cyberattacks-a-33548", reporter: BankInfoSecurity, date: 2026-11-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  Bank of Ghana statement and Governor's keynote not read directly. No IOCs published. BankInfoSecurity also covers an
+  unconfirmed ByteToBreach claim against Kenya's eCitizen portal (claimed ~740 GB, records of ~32 million people); not
+  recorded as an incident yet - unconfirmed claim read only via a summary.

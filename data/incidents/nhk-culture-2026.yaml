@@ -1,0 +1,30 @@
+id: nhk-culture-2026
+name: NHK Culture Center website breach exposing about 1.21 million course applicants
+category: breach
+status: ongoing
+activity: 2026-11-28 (attack reported by maintenance vendor)
+disclosed: 2026-11-29
+updated: 2026-12-01
+victims: >
+  NHK Culture Center (Japan): about 1.21 million course applicants/participants from the past five years - membership number,
+  name, address, phone number, date of birth, gender, email address; no bank or card data per the center.
+sectors: [Media, Education]
+countries: [Japan]
+watch: true
+keywords: [NHK Culture, NHKカルチャー, NHK Culture Center]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  NHK Culture Center first report (29 Nov 2026), as summarized by SmartScope (1 Dec 2026): a maintenance vendor reported a
+  cyberattack on the center's website around 20:30 on 28 Nov; the site was taken down and on 29 Nov the center confirmed that
+  stored personal information of about 1.21 million people had been downloaded externally. Attack method not disclosed. The FT
+  (via This Week in Security, 6 Dec 2026) grouped it with AI-powered hacks forcing Japanese apps and sites offline.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.nhk-cul.co.jp/", reporter: "NHK Culture Center notice, first report (not read directly)", date: 2026-11-29}
+  - {url: "https://smartscope.blog/en/blog/nhk-culture-center-personal-information-about-1-21-2026/", reporter: SmartScope (secondary), date: 2026-12-01}
+  - {url: "https://this.weekinsecurity.com/this-week-in-security-december-6-2026-edition/", reporter: This Week in Security, date: 2026-12-06}
+ioc_feeds: []
+iocs: []
+notes: "Primary notice not read directly (site was under maintenance). Verify against the center's notice or Japanese press. No IOCs."

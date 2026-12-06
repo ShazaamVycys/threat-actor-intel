@@ -1,0 +1,29 @@
+id: principal-financial-2026
+name: Principal Financial Group cyberattack forcing all systems offline
+category: breach
+status: ongoing
+activity: 2026-12 (suspicious activity identified late on 2 Dec 2026)
+disclosed: 2026-12-06
+updated: 2026-12-06
+victims: >
+  Principal Financial Group (US retirement, insurance and asset-management firm): website, customer portals, mobile app and
+  call centers taken offline; company says no impact to customer data or accounts found so far.
+sectors: [Financial services, Insurance]
+countries: [United States]
+watch: true
+keywords: [Principal Financial Group, Principal Financial]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (6 Dec 2026), citing a Principal statement: Principal "identified suspicious activity within our technology
+  environment" late on 2 December and "proactively took all systems offline as a protective measure", disrupting its website,
+  online customer portals, mobile app and call centers. An initial generic outage notice was later updated to disclose the
+  incident. The investigation "has not found any impact to customer data or customer accounts". Type of attack, initial access
+  and any data theft not disclosed; no group has claimed it.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/", reporter: BleepingComputer, date: 2026-12-06}
+ioc_feeds: []
+iocs: []
+notes: "Company statement was given to BleepingComputer; no SEC 8-K or public advisory found in this run. No IOCs published."

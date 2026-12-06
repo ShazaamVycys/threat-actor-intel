@@ -21,6 +21,16 @@
 "title": "TIFF library (libtiff) before 3.8.2 allows context-dependent attackers to pass numeric range checks and possibly execute code, and trigger assert errors, via large offset values in a TIFF directory \u2026",
 "vendor": "n/a"
 },
+"CVE-2006-3738": {
+"assigner": "redhat",
+"fetched": "2026-12-06",
+"found": true,
+"product": "n/a",
+"published": "2006-09-28",
+"state": "PUBLISHED",
+"title": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, and earlier versions has unspecified impact and remote attack vectors involving a long list \u2026",
+"vendor": "n/a"
+},
 "CVE-2007-6483": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -2436,7 +2446,7 @@
 "assigner": "Arm",
 "cvss": 9.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "C1-Ultra",
 "published": "2026-06-09",
@@ -3550,7 +3560,7 @@
 "assigner": "BT",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Remote Support",
 "published": "2026-10-15",
@@ -3561,11 +3571,26 @@
 "title": "Improper Origin Validation in Internal Messaging Components of BeyondTrust Remote Support",
 "vendor": "BeyondTrust"
 },
+"CVE-2026-102782": {
+"assigner": "Joomla",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "OrdaSoft Simple Membership extension for Joomla",
+"published": "2026-10-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Joomla Extension - ordasoft.com - Unauthenticated SQL injection in OrdaSoft Simple Membership < 7.4.0",
+"vendor": "ordasoft.com"
+},
 "CVE-2026-102895": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "gpustack",
 "published": "2026-11-04",
@@ -3666,6 +3691,21 @@
 "title": "Apache Camel: camel-spring-ws does not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to clients",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-103956": {
+"assigner": "AMZN",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "loom",
+"published": "2026-10-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Missing authentication for critical function in Loom for AWS",
+"vendor": "AWS"
+},
 "CVE-2026-104099": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -3711,6 +3751,36 @@
 "title": "pREST _groupby function-expression SQL injection (incomplete fix of CVE-2025-58450)",
 "vendor": "prest"
 },
+"CVE-2026-104736": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "LearnPress \u2013 WordPress LMS Plugin for Create and Sell Online Courses",
+"published": "2026-10-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "LearnPress <= 4.4.10 - Unauthenticated PHP Object Injection via 'checkout-email' Parameter",
+"vendor": "thimpress"
+},
+"CVE-2026-104935": {
+"assigner": "ivanti",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Connect Secure",
+"published": "2026-10-13",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Authentication bypass by spoofing in ICS before version 25.1.3.0 allows a remote unauthenticated attacker to execute arbitrary commands. This does not impact ICS version 22.7R2.14 or prior.",
+"vendor": "Ivanti"
+},
 "CVE-2026-105134": {
 "assigner": "VulDB",
 "cvss": 10.0,
@@ -3726,6 +3796,21 @@
 "title": "Ahsay AhsayCBS Replication Receiver UpdateReceivers.do os command injection",
 "vendor": "Ahsay"
 },
+"CVE-2026-10520": {
+"assigner": "ivanti",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Sentry",
+"published": "2026-06-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "An OS Command Injection vulnerability in Ivanti Sentry before the R10.5.2, R10.6.2 and R10.7.1 versions allows a remote unauthenticated user to achieve root-level remote code execution",
+"vendor": "ivanti"
+},
 "CVE-2026-105777": {
 "assigner": "GitLab",
 "cvss": 4.3,
@@ -3740,6 +3825,21 @@
 "state": "PUBLISHED",
 "title": "Insertion of Sensitive Information Into Sent Data in GitLab",
 "vendor": "GitLab"
+},
+"CVE-2026-10580": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Hippoo Mobile App for WooCommerce",
+"published": "2026-06-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Hippoo Mobile App for WooCommerce <= 1.9.4 - Unauthenticated Authentication Bypass to Administrator Account Takeover via REST API",
+"vendor": "hippooo"
 },
 "CVE-2026-105966": {
 "assigner": "apache",
@@ -3955,7 +4055,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-03",
+"fetched": "2026-12-06",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -3970,7 +4070,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -4041,6 +4141,25 @@
 "title": "Integer Overflow or Wraparound in GitLab",
 "vendor": "GitLab"
 },
+"CVE-2026-110355": {
+"fetched": "2026-12-06",
+"found": false
+},
+"CVE-2026-110447": {
+"assigner": "mitre",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Collabora Online - Built-in CODE Server",
+"published": "2026-10-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Collabora Online Built-in CODE Server before 26.4.303 (richdocumentscode), a Nextcloud app, allows remote code execution, as exploited in the wild in September and October 2026, a different \u2026",
+"vendor": "Collabora"
+},
 "CVE-2026-110513": {
 "assigner": "apache",
 "cvss": 9.8,
@@ -4100,6 +4219,21 @@
 "state": "PUBLISHED",
 "title": "Auth Armor <= 1.0.3 - Unauthenticated Account Takeover",
 "vendor": "Unknown"
+},
+"CVE-2026-111057": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "mercury",
+"published": "2026-10-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Mercury: Unauthenticated Remote Code Execution in /api/terminals - access control bypass",
+"vendor": "mljar"
 },
 "CVE-2026-111183": {
 "assigner": "zdi",
@@ -4281,6 +4415,21 @@
 "title": "Improper certificate validation in the HTTPS listener in LXD",
 "vendor": "Canonical"
 },
+"CVE-2026-112866": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Product Filter by WBW",
+"published": "2026-10-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Product Filter by WBW plugin <= 3.4.6 - SQL Injection vulnerability",
+"vendor": "WPFactory"
+},
 "CVE-2026-113408": {
 "assigner": "GitLab",
 "cvss": 3.3,
@@ -4325,6 +4474,21 @@
 "state": "PUBLISHED",
 "title": "Microsoft Clarity Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-11387": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "SMS Alert \u2013 SMS & OTP for WooCommerce, Order Notifications & Abandoned Cart \u2026",
+"published": "2026-07-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SMS Alert <= 3.9.5 - Unauthenticated Privilege Escalation via Arbitrary Password Reset",
+"vendor": "cozyvision1"
 },
 "CVE-2026-113910": {
 "assigner": "apple",
@@ -4465,7 +4629,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "framework",
 "published": "2026-10-21",
@@ -4480,7 +4644,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "etherpad",
 "published": "2026-11-19",
@@ -4656,6 +4820,21 @@
 "title": "Low privilege condition filter escapes Twig sandbox, recovers \"securityKey\" and reaches RCE",
 "vendor": "craftcms"
 },
+"CVE-2026-116006": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "ruoyi-vue-pro",
+"published": "2026-10-25",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "YunaiV/zhijiantianya ruoyi-vue-pro SMS Code Verification AuthController.java improper authentication",
+"vendor": "YunaiV"
+},
 "CVE-2026-116069": {
 "assigner": "VulnCheck",
 "cvss": 6.9,
@@ -4700,6 +4879,21 @@
 "state": "PUBLISHED",
 "title": "PostgreSQL min/max aggregate type confusion executes arbitrary code",
 "vendor": "n/a"
+},
+"CVE-2026-116366": {
+"assigner": "ClickHouse",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "ClickHouse",
+"published": "2026-10-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated RCE vulnerability against ClickHouse Server",
+"vendor": "ClickHouse"
 },
 "CVE-2026-116442": {
 "assigner": "dell",
@@ -4780,7 +4974,7 @@
 "assigner": "Mandiant",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Barracuda Email Security Gateway (ESG)",
 "published": "2026-11-02",
@@ -4795,7 +4989,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "mlflow",
 "published": "2026-10-27",
@@ -4865,6 +5059,21 @@
 "state": "PUBLISHED",
 "title": "Tutor LMS <= 4.2.0 - Missing Authorization to Authenticated (Subscriber+) Arbitrary Content Deletion via 'question_id' Parameter",
 "vendor": "themeum"
+},
+"CVE-2026-118066": {
+"assigner": "Wordfence",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Appointment Booking Plugin \u2013 LatePoint | Calendar & Scheduling for WordPress",
+"published": "2026-11-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Appointment Booking Plugin <= 5.7.6 - Unauthenticated Authentication Bypass via Account Takeover via 'IS NOT NULL' Sentinel in 'password_reset_token' Parameter",
+"vendor": "latepoint"
 },
 "CVE-2026-118148": {
 "assigner": "microsoft",
@@ -4970,6 +5179,21 @@
 "state": "PUBLISHED",
 "title": "Use of predictable filenames in Ivanti Connect Secure before versions 25.1.1.3 and 22.8R2.6 allows a remote authenticated attacker to upload files with attacker-controlled content to a known location \u2026",
 "vendor": "Ivanti"
+},
+"CVE-2026-118539": {
+"assigner": "drupal",
+"cvss": 6.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Commerce Core",
+"published": "2026-10-30",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Commerce Core - Highly critical - Access bypass - SA-CONTRIB-2026-254",
+"vendor": "Drupal"
 },
 "CVE-2026-118547": {
 "assigner": "drupal",
@@ -5200,6 +5424,21 @@
 "state": "PUBLISHED",
 "title": "Visual Studio Code Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-120201": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Jpom",
+"published": "2026-10-31",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Jpom 2.10.0 through 2.11.12 Authentication Bypass via JPOM-USER-TOKEN Header",
+"vendor": "dromara"
 },
 "CVE-2026-120213": {
 "assigner": "openjs",
@@ -5859,6 +6098,21 @@
 "title": "Budibase: Unauthenticated global-admin & database creation via tenant-confusion bypass of the one-time init guard (`POST /api/global/users/init`)",
 "vendor": "Budibase"
 },
+"CVE-2026-12227": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Visual Composer Website Builder",
+"published": "2026-09-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Visual Composer Website Builder <= 45.16.0 - Unauthenticated Local File Inclusion via 'vcv-template' Parameter",
+"vendor": "visualcomposer"
+},
 "CVE-2026-123007": {
 "assigner": "f5",
 "cvss": 9.2,
@@ -5934,6 +6188,36 @@
 "title": "Joomla! Core - [20261111] - Core - Missing authentication in web installer in Joomla 4.0.0-5.4.10, 6.0.0-6.2.0",
 "vendor": "Joomla! Project"
 },
+"CVE-2026-123270": {
+"assigner": "certcc",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Connect",
+"published": "2026-11-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CVE-2026-123270",
+"vendor": "Redpanda Data"
+},
+"CVE-2026-123488": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "cms",
+"published": "2026-11-06",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Craft CMS 4.0.0 before 4.18.9 SQL Injection via Element Search Endpoint",
+"vendor": "craftcms"
+},
 "CVE-2026-123528": {
 "assigner": "VulnCheck",
 "cvss": 7.6,
@@ -5994,6 +6278,36 @@
 "title": "NGINX ngx_stream_ssl_preread_module vulnerability",
 "vendor": "F5"
 },
+"CVE-2026-123751": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "WP Duplicate",
+"published": "2026-11-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WP Duplicate <= 1.1.11 - Unauthenticated Arbitrary File Upload via Authentication Bypass",
+"vendor": "Unknown"
+},
+"CVE-2026-123807": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "signalk-server",
+"published": "2026-11-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Signal K Server: Unauthenticated path traversal in resources-provider v2 API leads to JWT secret disclosure, admin impersonation and remote code execution",
+"vendor": "SignalK"
+},
 "CVE-2026-123886": {
 "assigner": "vmware",
 "cvss": 8.8,
@@ -6049,6 +6363,21 @@
 "state": "PUBLISHED",
 "title": "VMware Tools VGAuth denial-of-service vulnerability",
 "vendor": "VMware"
+},
+"CVE-2026-12394": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "MemberGlut",
+"published": "2026-07-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "MemberGlut < 1.1.5 - Unauthenticated Privilege Escalation to Administrator",
+"vendor": "Unknown"
 },
 "CVE-2026-124020": {
 "assigner": "VulnCheck",
@@ -6109,6 +6438,81 @@
 "state": "PUBLISHED",
 "title": "Code execution and SQL injection via struct-wrapped values in a forged keyset pagination cursor in Ash",
 "vendor": "ash-project"
+},
+"CVE-2026-124446": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.3.0 Arbitrary File Read and Write via FaxSMS disposeDocument",
+"vendor": "openemr"
+},
+"CVE-2026-124450": {
+"assigner": "VulnCheck",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.3.0 Arbitrary File Read/Write via disposeDocument",
+"vendor": "openemr"
+},
+"CVE-2026-124469": {
+"assigner": "VulnCheck",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.3.0 SQL Injection via Fee Sheet warehouse parameter",
+"vendor": "openemr"
+},
+"CVE-2026-124488": {
+"assigner": "VulnCheck",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.3.0 Authorization Bypass via load_form.php High-Sensitivity Encounters",
+"vendor": "openemr"
+},
+"CVE-2026-124490": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.3.0 Arbitrary File Read/Write via oe-module-faxsms disposeDocument",
+"vendor": "openemr"
 },
 "CVE-2026-124559": {
 "assigner": "redhat",
@@ -6332,6 +6736,21 @@
 "state": "PUBLISHED",
 "title": "React: Unauthenticated Remote Code Execution in React Server Components",
 "vendor": "react"
+},
+"CVE-2026-126443": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-11-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.5.0 Missing Authorization via dynamic_finder_ajax.php Patient Finder",
+"vendor": "openemr"
 },
 "CVE-2026-126542": {
 "assigner": "VulnCheck",
@@ -6776,7 +7195,7 @@
 "assigner": "ivanti",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Endpoint Manager Mobile",
 "published": "2026-01-29",
@@ -7100,7 +7519,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Apache Roller",
 "published": "2026-11-17",
@@ -7145,7 +7564,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "PHP",
 "published": "2026-11-19",
@@ -8300,7 +8719,7 @@
 "assigner": "mitre",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "MONAI Label",
 "published": "2026-11-20",
@@ -8340,6 +8759,21 @@
 "state": "PUBLISHED",
 "title": "D-Link DIR-600L GENA Subscription gena.cgi FUN_0040efb0 stack-based overflow",
 "vendor": "D-Link"
+},
+"CVE-2026-1340": {
+"assigner": "ivanti",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Endpoint Manager Mobile",
+"published": "2026-01-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code execution.",
+"vendor": "Ivanti"
 },
 "CVE-2026-134019": {
 "assigner": "GitHub_M",
@@ -11281,7 +11715,7 @@
 "assigner": "Docker",
 "cvss": 5.6,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-04",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Docker Sandboxes",
 "published": "2026-12-01",
@@ -12245,6 +12679,21 @@
 "title": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
 "vendor": "isaacs"
 },
+"CVE-2026-1405": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Slider Future",
+"published": "2026-02-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Slider Future <= 1.0.5 - Unauthenticated Arbitrary File Upload",
+"vendor": "franchidesign"
+},
 "CVE-2026-141047": {
 "assigner": "Patchstack",
 "cvss": 9.8,
@@ -12679,6 +13128,21 @@
 "title": "RCE in TEGSOFT Management's Tegsoft Contact Center",
 "vendor": "Tegsoft Y\u00f6netim ve Bili\u015fim Hizmetleri Tic. Ltd. \u015eti."
 },
+"CVE-2026-1492": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "User Registration & Membership \u2013 Free & Paid Memberships, Subscriptions, \u2026",
+"published": "2026-03-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "User Registration & Membership <= 5.1.2 - Unauthenticated Privilege Escalation via Membership Registration",
+"vendor": "wpeverest"
+},
 "CVE-2026-15090": {
 "assigner": "Wordfence",
 "cvss": 7.5,
@@ -12798,6 +13262,21 @@
 "state": "PUBLISHED",
 "title": "Langflow OSS is affected by arbitrary code execution in component generation, validation, and custom component handling",
 "vendor": "IBM"
+},
+"CVE-2026-18143": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Request a Quote for WooCommerce",
+"published": "2026-09-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Request a Quote for WooCommerce <= 2.9.2 - Unauthenticated Arbitrary File Upload via AJAX Popup Handler",
+"vendor": "Addify"
 },
 "CVE-2026-18322": {
 "assigner": "Wordfence",
@@ -13066,6 +13545,21 @@
 "title": "NVIDIA NeMo Speech for all platforms contains a vulnerability where malicious data created by an attacker could cause remote code execution. A successful exploit of this vulnerability might lead to \u2026",
 "vendor": "NVIDIA"
 },
+"CVE-2026-24849": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-02-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR Arbitrary File Read Vulnerability",
+"vendor": "openemr"
+},
 "CVE-2026-24858": {
 "assigner": "fortinet",
 "cvss": 9.4,
@@ -13208,6 +13702,21 @@
 "state": "PUBLISHED",
 "title": "crypto: algif_aead - Revert to operating out-of-place",
 "vendor": "Linux"
+},
+"CVE-2026-32238": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "openemr",
+"published": "2026-03-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR has Remote Code Execution in backup functionality",
+"vendor": "openemr"
 },
 "CVE-2026-33017": {
 "assigner": "GitHub_M",
