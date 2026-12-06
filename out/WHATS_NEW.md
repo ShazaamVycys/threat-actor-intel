@@ -1,23 +1,24 @@
 # What's new — last 7 days (2026-11-30 to 2026-12-06)
 
-Built 2026-12-06 06:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-06 12:21 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 9 / 0 |
-| Incidents — new / updated | 39 / 7 |
+| Incidents — new / updated | 40 / 7 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 88 |
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **33** |
-| Other critical CVEs with new PoCs/exploits | 171 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **34** |
+| Other critical CVEs with new PoCs/exploits | 172 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-06` **[CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858)** JetBrains TeamCity — In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration … · CVSS 9.1 · EPSS 0.0166 · _incident: teamcity-cve-2026-136858_ · _bulk-generated PoC only_ — [GitHub](https://github.com/foxcornlab/teamcity-scanner)
 - `2026-12-06` **[CVE-2026-105134](https://www.cve.org/CVERecord?id=CVE-2026-105134)** Ahsay AhsayCBS — Ahsay AhsayCBS Replication Receiver UpdateReceivers.do os command injection · CVSS 10.0 · EPSS 0.8744 · _CISA KEV 2026-10-14; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-105134)
 - `2026-12-05` **[CVE-2026-94127](https://www.cve.org/CVERecord?id=CVE-2026-94127)** F5 BIG-IP — BIG-IP APM OAuth vulnerability · CVSS 9.8 · EPSS 0.2805 · _CISA KEV 2026-09-22; CISA ADP: exploitation active_ — [GitHub](https://github.com/joomo-enterprises/f5-bigip-cve-2026-94127)
 - `2026-12-05` **[CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436)** Apache Software Foundation Apache Axis 1.x (EOL) — Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName · CVSS 9.8 · EPSS 0.6663 · _CISA KEV 2026-11-18; CISA ADP: exploitation active_ — [GitHub](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)
@@ -67,6 +68,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 **New**
 - `2026-12-06` **Osaka Gas unauthorized system access forcing suspension of nine customer services (incl. My Osaka Gas)** (`osaka-gas-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [osakagas.co.jp](https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html)
 - `2026-12-06` **Texas Commission on Environmental Quality (TCEQ) cyberattack causing statewide agency outages** (`tceq-texas-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [therecord.media](https://therecord.media/texas-cyberattack-environmental-outage)
+- `2026-12-06` **KmeX operation - Mexican Social Security Institute (IMSS) and other Mexican systems breached, 280M+ records claimed** (`kmex-imss-mexico-2026`) — UNATTRIBUTED, KmeX (SOCRadar STRU: likely Spanish-speaking operator; indicators "insufficient to establish geographical attribution or a state nexus"); data-theft, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-03 — [socradar.io](https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/)
 - `2026-12-05` **Acquia cloud platform breach exposing customer configuration data and credentials** (`acquia-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 - `2026-12-05` **Azure API Management Classic flaw (CVE-2026-139934) exploited to steal customer secrets, hitting Norwegian energy firms** (`azure-apim-classic-cve-2026-139934`) — UNATTRIBUTED, unknown threat actor (NSM (via BleepingComputer): an unknown threat actor); exploitation, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-12-04 — [securityweek.com](https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/)
 - `2026-12-05` **G.SKILL website compromise serving backdoored RGB-lighting software downloads** (`gskill-website-2026`) — UNATTRIBUTED; supply-chain, ongoing; 5 IOCs (sha256 2, ipv4 1, domain 2); reported 2026-12-04, updated 2026-12-04 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
@@ -144,6 +146,7 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-06` **[CVE-2026-64883](https://www.cve.org/CVERecord?id=CVE-2026-64883)** dotCMS dotCMS — RCE via WebDAV path traversal by any authenticated user · CVSS 9.4 · EPSS 0.0115 — [GitHub](https://github.com/Oramkz/CVE-2026-64883)
 - `2026-12-06` **[CVE-2026-19900](https://www.cve.org/CVERecord?id=CVE-2026-19900)** LB-LINK X-PRO — LB-LINK X-PRO shadow hard-coded credentials · CVSS 9.2 · EPSS 0.0243 — [GitHub](https://github.com/K3ysTr0K3R/CVE-2026-19900)
 - `2026-12-06` **[CVE-2026-141047](https://www.cve.org/CVERecord?id=CVE-2026-141047)** Tribulant Software Newsletters — WordPress Newsletters plugin < 4.18.3 - PHP Object Injection vulnerability · CVSS 9.8 — [GitHub](https://github.com/rxsklife/CVE-2026-141047)
 - `2026-12-06` **[CVE-2026-138480](https://www.cve.org/CVERecord?id=CVE-2026-138480)** Booknetic Booknetic — WordPress Booknetic plugin < 6.2.0 - SQL Injection vulnerability · CVSS 9.3 — [GitHub](https://github.com/rxsklife/CVE-2026-138480)
@@ -203,8 +206,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-02` **[CVE-2026-137043](https://www.cve.org/CVERecord?id=CVE-2026-137043)** TOTOLINK N350RT — TOTOLINK N350RT cstecgi.cgi setLanguageCfg authorization · CVSS 10.0 · EPSS 0.0101 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-137043)
 - `2026-12-02` **[CVE-2026-136412](https://www.cve.org/CVERecord?id=CVE-2026-136412)** openresty stream-lua-nginx-module — OpenResty stream-lua-nginx-module before 0.0.20rc4 Use-After-Free via cosocket … · CVSS 9.2 · EPSS 0.0095 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136412)
 - `2026-12-02` **[CVE-2026-136411](https://www.cve.org/CVERecord?id=CVE-2026-136411)** busybox busybox — BusyBox through 1.38.0 tftpd Absolute Path Traversal via networking/tftp.c · CVSS 9.8 · EPSS 0.0151 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136411)
-- `2026-12-02` **[CVE-2026-136404](https://www.cve.org/CVERecord?id=CVE-2026-136404)** ntop n2n — ntop n2n 3.0 through 3.1.1 Stack Buffer Overflow via REGISTER_SUPER_NAK … · CVSS 9.8 · EPSS 0.0200 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-136404)
-- …and 111 more (see `vulnerabilities.xlsx`)
+- …and 112 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

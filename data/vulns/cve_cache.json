@@ -1051,6 +1051,21 @@
 "title": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: Web Services). Supported versions that are affected are 10.3.6.0.0 and 12.1.3.0.0. Easily exploitable \u2026",
 "vendor": "Oracle Corporation"
 },
+"CVE-2019-2729": {
+"assigner": "oracle",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "WebLogic Server",
+"published": "2019-06-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: Web Services). Supported versions that are affected are 10.3.6.0.0, 12.1.3.0.0 and 12.2.1.3.0. Easily \u2026",
+"vendor": "Oracle Corporation"
+},
 "CVE-2019-3396": {
 "assigner": "atlassian",
 "cvss": 9.8,
@@ -1679,6 +1694,19 @@
 "title": "Unauthenticated Command Injection",
 "vendor": "Cacti"
 },
+"CVE-2023-1679": {
+"assigner": "VulDB",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "DriverGenius",
+"published": "2023-03-28",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "DriverGenius IOCTL mydrivers64.sys 0x9C40A108 memory corruption",
+"vendor": "n/a"
+},
 "CVE-2023-20198": {
 "assigner": "cisco",
 "cvss": 10.0,
@@ -1882,6 +1910,10 @@
 "state": "PUBLISHED",
 "title": "In build_read_multi_rsp of gatt_sr.cc, there is a possible out of bounds write due to a heap buffer overflow. This could lead to remote (proximal/adjacent) code execution with no additional execution \u2026",
 "vendor": "Google"
+},
+"CVE-2023-40949": {
+"fetched": "2026-12-06",
+"found": false
 },
 "CVE-2023-44487": {
 "assigner": "mitre",
@@ -2794,7 +2826,7 @@
 "assigner": "apache",
 "cvss": 10.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Apache Tomcat",
 "published": "2025-03-10",
@@ -11189,7 +11221,7 @@
 "assigner": "JetBrains",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-06",
 "found": true,
 "product": "TeamCity",
 "published": "2026-12-02",
@@ -13301,7 +13333,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -13511,6 +13543,21 @@
 "title": "NATS Server: Pre-auth server crash via double INFO in leafnode handshake",
 "vendor": "nats-io"
 },
+"CVE-2026-58882": {
+"assigner": "google_android",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Android",
+"published": "2026-11-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In decodeWapPdu of WapPushOverSms.java, there is a possible out of bounds read due to an integer overflow. This could lead to a remote denial of service with no additional execution privileges \u2026",
+"vendor": "Google"
+},
 "CVE-2026-61500": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -13600,6 +13647,19 @@
 "state": "PUBLISHED",
 "title": "Bahmni-Core: Path traversal may lead to arbitrary file write in the admin CSV import",
 "vendor": "Bahmni"
+},
+"CVE-2026-64883": {
+"assigner": "dotCMS",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "dotCMS",
+"published": "2026-12-04",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "RCE via WebDAV path traversal by any authenticated user",
+"vendor": "dotCMS"
 },
 "CVE-2026-65840": {
 "assigner": "GitHub_M",
@@ -13952,6 +14012,19 @@
 "title": "exec: Cleanup POSIX timers right after de_thread()",
 "vendor": "Linux"
 },
+"CVE-2026-99235": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "Linux",
+"published": "2026-11-02",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "tracing: Save the event file instead of the compatible histogram",
+"vendor": "Linux"
+},
 "CVE-2026-99490": {
 "assigner": "Linux",
 "fetched": "2026-12-06",
@@ -13964,7 +14037,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-05",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

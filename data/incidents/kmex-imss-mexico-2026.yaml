@@ -1,0 +1,38 @@
+id: kmex-imss-mexico-2026
+name: KmeX operation - Mexican Social Security Institute (IMSS) and other Mexican systems breached, 280M+ records claimed
+category: data-theft
+status: ongoing
+activity: 2026-05 to 2026-10 (campaigns from September 2026; second campaign September to October 2026)
+disclosed: 2026-12-03
+updated: 2026-12-03   # SOCRadar STRU blog (12-03) read 2026-12-06
+victims: >
+  SOCRadar: at least 14 organizations reached or compromised, including the Mexican Social Security Institute (IMSS); "more than
+  280 million records" from IMSS-linked social security, population registry and tax systems plus electoral mapping documents, and a
+  corporate customer database exfiltrated from an enterprise communications provider. IMSS has not confirmed (no IMSS statement in
+  the report).
+sectors: [Government, Healthcare, Insurance, Telecommunications]
+countries: [Mexico]
+watch: true
+keywords: [KmeX, IMSS, SIPARE, RENAPO, Azazel, Lilith, CVE-2019-2729]
+attribution: UNATTRIBUTED
+actors:
+  - name: KmeX
+    attribution: "SOCRadar STRU: likely Spanish-speaking operator; indicators \"insufficient to establish geographical attribution or a state nexus\""
+summary: >
+  SOCRadar Threat Research Unit (3 Dec 2026), from logs and contents of the actor's exposed servers: an actor tracked as KmeX ran
+  campaigns from September 2026 against at least 14 Mexican organizations using a custom "kx" C2 framework with "Azazel" and "Lilith"
+  panels (up to 25 simultaneous beacons). Initial access included exploitation of Oracle WebLogic CVE-2019-2729 at an insurance company
+  and VPN credentials possibly taken from the January 2025 Belsen Group leak; a first campaign targeted a messaging provider's
+  customer database. SOCRadar reports more than 280 million records from IMSS-linked social security (SIPARE), population registry
+  (RENAPO) and tax (RFC/SAT) systems and INE electoral mapping documents. SOCRadar assesses with low confidence that AI helped write the
+  tools. The breach is SOCRadar's finding; no IMSS confirmation was found.
+cves: [CVE-2019-2729]
+techniques: []
+sources:
+  - {url: "https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/", reporter: SOCRadar Threat Research Unit, date: 2026-12-03}
+ioc_feeds: []
+iocs: []
+notes: >
+  The SOCRadar report has an IOC section (IPs, MD5 hashes) that was not read verbatim in this run, so no IOCs were keyed in; add them
+  from the report's table when read directly. Per-system record counts (SIPARE ~260.6M, RENAPO ~9.7M, RFC/SAT ~11.8M) come from a
+  summary of the report and should be checked against it.
