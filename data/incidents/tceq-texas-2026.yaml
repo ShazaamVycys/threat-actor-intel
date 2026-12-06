@@ -1,0 +1,34 @@
+id: tceq-texas-2026
+name: Texas Commission on Environmental Quality (TCEQ) cyberattack causing statewide agency outages
+category: other
+status: ongoing
+activity: 2026-12-02 onward
+disclosed: 2026-12-03
+updated: 2026-12-04
+victims: >
+  Texas Commission on Environmental Quality (state environmental agency, Austin HQ and 16 regional offices); website, phone
+  lines and some internal systems and services unavailable
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: [TCEQ, Texas Commission on Environmental Quality, Texas Cyber Command]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (4 Dec): the agency's website went down and its phone lines stopped working on Wednesday morning (2 Dec); TCEQ
+  confirmed a cyberattack on Thursday (3 Dec) and is working with Texas Cyber Command and the governor's office. Some systems
+  and services are unavailable while environmental investigations and permit work continue; employees were reportedly told
+  not to connect to WiFi or Ethernet. Texas Cyber Command declined to say whether it is ransomware. Fox 7 Austin reports the
+  IT outage left Texas air-quality data unreported across the state. No data theft, attribution or CVE reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/texas-cyberattack-environmental-outage", reporter: The Record, date: 2026-12-04}
+  - {url: "https://x.com/TCEQ/status/2128550885227712666", reporter: TCEQ (agency statement on X), date: 2026-12-03}
+  - {url: "https://www.fox7austin.com/news/texas-air-quality-data-down-tceq-cyber-incident", reporter: FOX 7 Austin, date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs, malware family, ransomware claim or data-theft details published as of 2026-12-06. The TCEQ X post and the Fox 7
+  article were not read directly (cited via The Record and search results). Watch for a ransomware leak-site claim or a
+  Texas Cyber Command / DIR statement.

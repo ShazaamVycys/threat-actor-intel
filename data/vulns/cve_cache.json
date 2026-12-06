@@ -2252,6 +2252,21 @@
 "title": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 \u2026",
 "vendor": "Fortinet"
 },
+"CVE-2024-6387": {
+"assigner": "redhat",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "",
+"published": "2024-07-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Openssh: regresshion - race condition in ssh allows rce/dos",
+"vendor": ""
+},
 "CVE-2024-8517": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -3126,6 +3141,36 @@
 "title": "Dataease H2 data source JDBC URL validation bypass leads to remote code execution",
 "vendor": "dataease"
 },
+"CVE-2025-64512": {
+"assigner": "GitHub_M",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "pdfminer.six",
+"published": "2025-11-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "pdfminer.six vulnerable to Arbitrary Code Execution via Crafted PDF Input",
+"vendor": "pdfminer"
+},
+"CVE-2025-67494": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "zitadel",
+"published": "2025-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ZITADEL Vulnerable to Unauthenticated Full-Read SSRF via V2 Login",
+"vendor": "zitadel"
+},
 "CVE-2025-68155": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -3560,6 +3605,21 @@
 "state": "PUBLISHED",
 "title": "pREST _groupby function-expression SQL injection (incomplete fix of CVE-2025-58450)",
 "vendor": "prest"
+},
+"CVE-2026-105134": {
+"assigner": "VulDB",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-06",
+"found": true,
+"product": "AhsayCBS",
+"published": "2026-10-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Ahsay AhsayCBS Replication Receiver UpdateReceivers.do os command injection",
+"vendor": "Ahsay"
 },
 "CVE-2026-105777": {
 "assigner": "GitLab",
@@ -6069,7 +6129,7 @@
 "assigner": "jpcert",
 "cvss": 9.8,
 "cvss_src": "CNA v3.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-06",
 "found": true,
 "product": "Movable Type",
 "published": "2026-12-01",
@@ -12265,6 +12325,19 @@
 "title": "Vue I18n: Prototype Pollution via the `locale` argument of `mergeLocaleMessage`, `mergeDateTimeFormat` and `mergeNumberFormat`",
 "vendor": "intlify"
 },
+"CVE-2026-144419": {
+"assigner": "GitHub_M",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "istio",
+"published": "2026-12-04",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
+"vendor": "istio"
+},
 "CVE-2026-144437": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -12350,6 +12423,21 @@
 "state": "PUBLISHED",
 "title": "Fickling MLAllowlist analysis pass rendered inoperative by shared mutable state in AnalysisContext.shorten_code()",
 "vendor": "trailofbits"
+},
+"CVE-2026-145364": {
+"assigner": "GitHub_M",
+"cvss": 8.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-06",
+"found": true,
+"product": "istio",
+"published": "2026-12-04",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
+"vendor": "istio"
 },
 "CVE-2026-14662": {
 "assigner": "PostgreSQL",

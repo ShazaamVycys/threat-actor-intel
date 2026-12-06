@@ -1207,10 +1207,10 @@
 "updated": "2026-11-22"
 },
 "artex-2026": {
-"changed": "2026-12-05",
+"changed": "2026-12-06",
 "first": "2026-11-20",
-"hash": "09aa6b203d085c7d",
-"updated": "2026-12-04"
+"hash": "bbae27e472f80674",
+"updated": "2026-12-05"
 },
 "austria-foreign-ministry-2026": {
 "changed": "2026-11-22",
@@ -1255,10 +1255,10 @@
 "updated": "2026-12-03"
 },
 "canada-government-ai-intrusion-2026": {
-"changed": "2026-12-04",
+"changed": "2026-12-06",
 "first": "2026-12-01",
-"hash": "17e3770874d7e41d",
-"updated": "2026-12-03"
+"hash": "e1216eccfeddb9d9",
+"updated": "2026-12-05"
 },
 "chainalysis-2026": {
 "changed": "2026-11-24",
@@ -1595,6 +1595,12 @@
 "first": "2026-11-25",
 "hash": "4a2a7732dbe3606b",
 "updated": "2026-11-24"
+},
+"tceq-texas-2026": {
+"changed": "2026-12-06",
+"first": "2026-12-06",
+"hash": "ff2512f711b49702",
+"updated": "2026-12-04"
 },
 "teamcity-cve-2026-136858": {
 "changed": "2026-12-04",

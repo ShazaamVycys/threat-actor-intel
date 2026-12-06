@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-11 (detected "over the past several weeks"; export-permit system breach discovered 25 Nov)
 disclosed: 2026-11-30
-updated: 2026-12-03   # Canadian Press via Kelowna Daily Courier (12-03) read 2026-12-04; AP via SecurityWeek (12-02) read 2026-12-02; Canadian Press via BNN Bloomberg read 2026-12-02; TBS statement 11-30 not read directly
+updated: 2026-12-05   # Canadian Press/CTV via CP24 (12-05) read 2026-12-06; Canadian Press via Kelowna Daily Courier (12-03) read 2026-12-04; AP via SecurityWeek (12-02) read 2026-12-02; Canadian Press via BNN Bloomberg read 2026-12-02; TBS statement 11-30 not read directly
 victims: >
   Government of Canada networks; Canada's foreign ministry online system used to issue export permits (shut down, restored
   Saturday 28 Nov). Some public websites and services may go offline as a precaution while patches are installed. Prime Minister
@@ -41,6 +41,7 @@ summary: >
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/", reporter: The Canadian Press / CTV (via CP24), date: 2026-12-05}
   - {url: "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/", reporter: Associated Press (via SecurityWeek), date: 2026-12-02}
   - {url: "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/", reporter: The Canadian Press (via BNN Bloomberg), date: 2026-12-01}
   - {url: "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html", reporter: Treasury Board of Canada Secretariat (not read directly), date: 2026-11-30}
@@ -51,6 +52,10 @@ sources:
 ioc_feeds: []
 iocs: []
 notes: >
+  2026-12-05 (Canadian Press/CTV): GAC says all ~4,600 affected individuals and organizations in NEXCOL were notified (one company
+  CEO said his firm had not received a notice); CSE said further analysis of the CAF recruitment portal "determined that 'no data
+  breach occurred'" and that NEXCOL is running as usual. Carney said the government could "narrow the field of state and non-state
+  actors" and brief NSICOP confidentially; McGuinty said CSE may not be able to name the party publicly. Still no attribution.
   2026-12-03 (Canadian Press): the Cyber Centre says no other incidents compromised information beyond the export-control data breach; the Canadian Armed Forces recruitment portal was taken offline as a precaution and "no data was lost". Carney said Canada has offensive cyber capabilities and would use them "if appropriate"; AI Minister Solomon said the attack is "not a one-time thing". No actor named.
   No IOCs, CVEs or tool names published as of 2026-12-02. The AI tool used was not named; not linked to ARTEX by any source read.
   Government of Canada / Global Affairs Canada statements and any Canadian Centre for Cyber Security advisory not read directly.
