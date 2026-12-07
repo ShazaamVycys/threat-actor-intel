@@ -1,23 +1,24 @@
 # What's new — last 7 days (2026-12-01 to 2026-12-07)
 
-Built 2026-12-07 00:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-07 06:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 8 / 0 |
-| Incidents — new / updated | 42 / 7 |
+| Incidents — new / updated | 44 / 7 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 106 |
 | CISA KEV additions | 4 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **39** |
-| Other critical CVEs with new PoCs/exploits | 191 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **40** |
+| Other critical CVEs with new PoCs/exploits | 192 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-07` **[CVE-2026-72529](https://www.cve.org/CVERecord?id=CVE-2026-72529)** TrueConf TrueConf Server — A remote unauthorized attacker with network access via port 4307/TCP to the TrueConf server versions 5.3.X to … · CVSS 9.8 · EPSS 0.0142 · _CISA KEV 2026-08-20; CISA ADP: exploitation active_ — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-72529.yaml)
 - `2026-12-06` **[CVE-2026-136858](https://www.cve.org/CVERecord?id=CVE-2026-136858)** JetBrains TeamCity — In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration … · CVSS 9.1 · EPSS 0.0166 · _incident: teamcity-cve-2026-136858_ · _bulk-generated PoC only_ — [GitHub](https://github.com/foxcornlab/teamcity-scanner)
 - `2026-12-06` **[CVE-2026-1340](https://www.cve.org/CVERecord?id=CVE-2026-1340)** Ivanti Endpoint Manager Mobile — A code injection in Ivanti Endpoint Manager Mobile allowing attackers to achieve unauthenticated remote code … · CVSS 9.8 · EPSS 0.9864 · _CISA KEV 2026-04-08; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-1340)
 - `2026-12-06` **[CVE-2026-133968](https://www.cve.org/CVERecord?id=CVE-2026-133968)** Project-MONIA MONAI Label — monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, … · CVSS 9.8 · EPSS 0.6287 · _CISA KEV 2026-11-23; CISA ADP: exploitation active_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-133968) · [GitHub](https://github.com/cveForge/CVE-2026-133968) · [GitHub](https://github.com/foxcornlab/monai-label-scanner) +2
@@ -70,14 +71,16 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-07` **LG CNS cloud PC (VDI) intrusion affecting LG affiliates** (`lg-cns-cloud-pc-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-06, updated 2026-12-07 — [digitaltoday.co.kr](https://www.digitaltoday.co.kr/en/view/135935/lg-cns-nhn-cloud-hack-cloud-pc-container-breaches)
+- `2026-12-07` **NHN Cloud Gwangju region (National AI Data Center) intrusion via Nvidia GPU driver flaw** (`nhn-cloud-gwangju-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-06, updated 2026-12-07 — [digitaltoday.co.kr](https://www.digitaltoday.co.kr/en/view/135935/lg-cns-nhn-cloud-hack-cloud-pc-container-breaches)
 - `2026-12-07` **Monash IVF patient health and financial data theft (ASX trading halt)** (`monash-ivf-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [cyberdaily.au](https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access)
 - `2026-12-07` **UltraMob Italian commercial spyware on Apple App Store ("MySupport") and Android phishing sites** (`ultramob-robco-spyware-2026`) — UNATTRIBUTED, Robco SpA (Osservatorio Nessuno (via Security Affairs/Gizmodo): infrastructure linked to Robco SpA, 'a previously unknown Italian spyware vendor', and related Makrovision Srl / MKV Srls; government customer not named); espionage, contained; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [osservatorionessuno.org](https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/)
+- `2026-12-06` **LifeStance Health patient-data breach via third-party marketing vendor (Redwire extortion, ~2.1 million claimed)** (`lifestance-2026`) — CRIMINAL, Redwire (TechCrunch: a hacking group called Redwire claimed the breach and mass-emailed patients); extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-07 — [techcrunch.com](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
 - `2026-12-06` **Principal Financial Group cyberattack forcing all systems offline** (`principal-financial-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-06, updated 2026-12-06 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 - `2026-12-06` **OpenEMR mass exploitation within a day of disclosure (credential theft, webshells, SSH-backdoor implant)** (`openemr-exploitation-2026`) — UNATTRIBUTED; exploitation, ongoing; 18 IOCs (sha256 1, ipv4 13, domain 4); reported 2026-12-04, updated 2026-12-04 — [vulncheck.com](https://www.vulncheck.com/blog/openemr-under-siege)
 - `2026-12-06` **Osaka Gas unauthorized system access forcing suspension of nine customer services (incl. My Osaka Gas)** (`osaka-gas-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [osakagas.co.jp](https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html)
 - `2026-12-06` **Texas Commission on Environmental Quality (TCEQ) cyberattack causing statewide agency outages** (`tceq-texas-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [therecord.media](https://therecord.media/texas-cyberattack-environmental-outage)
 - `2026-12-06` **KmeX operation - Mexican Social Security Institute (IMSS) and other Mexican systems breached, 280M+ records claimed** (`kmex-imss-mexico-2026`) — UNATTRIBUTED, KmeX (SOCRadar STRU: likely Spanish-speaking operator; indicators "insufficient to establish geographical attribution or a state nexus"); data-theft, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-03 — [socradar.io](https://socradar.io/blog/kmex-operation-imss-breach-280m-mexican-record/)
-- `2026-12-06` **LifeStance Health patient-data breach via third-party marketing vendor (Redwire extortion, ~2.1 million claimed)** (`lifestance-2026`) — CRIMINAL, Redwire (TechCrunch: a hacking group called Redwire claimed the breach and mass-emailed patients); extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [techcrunch.com](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
 - `2026-12-06` **New Zealand MFAT development-cooperation contract management system breach (externally operated)** (`mfat-nz-contract-system-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-02, updated 2026-12-02 — [mfat.govt.nz](https://www.mfat.govt.nz/en/media-and-resources/contract-management-system-cyber-incident)
 - `2026-12-06` **NHK Culture Center website breach exposing about 1.21 million course applicants** (`nhk-culture-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-12-01 — [nhk-cul.co.jp](https://www.nhk-cul.co.jp/)
 - `2026-12-06` **Ghana banking and mobile-money cyberattacks ("agent swarm") forcing Bank of Ghana withdrawal limits** (`ghana-banking-agent-swarm-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [therecord.media](https://therecord.media/ghana-cyberattack-financial-system)
@@ -151,6 +154,7 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-07` **[CVE-2026-140348](https://www.cve.org/CVERecord?id=CVE-2026-140348)** MervinPraison PraisonAI — PraisonAI before 0.3.155 Authentication Bypass via Unprefixed API Routes · CVSS 9.3 · EPSS 0.0090 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-140348.yaml)
 - `2026-12-06` **[CVE-2026-64883](https://www.cve.org/CVERecord?id=CVE-2026-64883)** dotCMS dotCMS — RCE via WebDAV path traversal by any authenticated user · CVSS 9.4 · EPSS 0.0115 — [GitHub](https://github.com/Oramkz/CVE-2026-64883)
 - `2026-12-06` **[CVE-2026-19900](https://www.cve.org/CVERecord?id=CVE-2026-19900)** LB-LINK X-PRO — LB-LINK X-PRO shadow hard-coded credentials · CVSS 9.2 · EPSS 0.0243 — [GitHub](https://github.com/K3ysTr0K3R/CVE-2026-19900)
 - `2026-12-06` **[CVE-2026-18143](https://www.cve.org/CVERecord?id=CVE-2026-18143)** Addify Request a Quote for WooCommerce — Request a Quote for WooCommerce <= 2.9.2 - Unauthenticated Arbitrary File … · CVSS 9.8 · EPSS 0.0214 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-18143)
@@ -210,8 +214,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-03` **[CVE-2026-46364](https://www.cve.org/CVERecord?id=CVE-2026-46364)** thorsten phpmyfaq — phpMyFAQ - SQL Injection via User-Agent Header in BuiltinCaptcha · CVSS 9.8 · EPSS 0.0171 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-46364)
 - `2026-12-03` **[CVE-2026-45083](https://www.cve.org/CVERecord?id=CVE-2026-45083)** intranda goobi-viewer-core — Goobi viewer: Unauthenticated Solr Streaming Expression Proxy · CVSS 9.8 · EPSS 0.0041 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-45083)
 - `2026-12-03` **[CVE-2026-135389](https://www.cve.org/CVERecord?id=CVE-2026-135389)** pion dtls — Pion DTLS: Client authentication bypass through premature DTLS 1.2 session … · CVSS 9.1 · EPSS 0.0073 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-135389)
-- `2026-12-03` **[CVE-2026-115252](https://www.cve.org/CVERecord?id=CVE-2026-115252)** Unknown Confection WordPress Cable — Confection 0.4.0 - 0.4.7 - Unauthenticated RCE via Write Key Option · CVSS 10.0 · EPSS 0.0049 — [GitHub](https://github.com/SangSenimanWartefak/CVE-2026-115252)
-- …and 131 more (see `vulnerabilities.xlsx`)
+- …and 132 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

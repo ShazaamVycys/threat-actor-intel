@@ -1111,6 +1111,16 @@
 "title": "An issue was discovered in CMS Made Simple 2.2.8. It is possible with the News module, through a crafted URL, to achieve unauthenticated blind time-based SQL injection via the m1_idlist parameter.",
 "vendor": "n/a"
 },
+"CVE-2020-0452": {
+"assigner": "google_android",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Android",
+"published": "2020-11-10",
+"state": "PUBLISHED",
+"title": "In exif_entry_get_value of exif-entry.c, there is a possible out of bounds write due to an integer overflow. This could lead to remote code execution if a third party app used this library to process \u2026",
+"vendor": "n/a"
+},
 "CVE-2020-0601": {
 "assigner": "microsoft",
 "cvss": 8.1,
@@ -1458,6 +1468,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "A local privilege escalation vulnerability was found on polkit's pkexec utility. The pkexec application is a setuid tool designed to allow unprivileged users to run commands as privileged users \u2026",
+"vendor": "n/a"
+},
+"CVE-2021-40346": {
+"assigner": "mitre",
+"fetched": "2026-12-07",
+"found": true,
+"product": "n/a",
+"published": "2021-09-08",
+"state": "PUBLISHED",
+"title": "An integer overflow exists in HAProxy 2.0 through 2.5 in htx_add_header that can be exploited to perform an HTTP request smuggling attack, allowing an attacker to bypass all configured http-request \u2026",
 "vendor": "n/a"
 },
 "CVE-2021-41773": {
@@ -3142,6 +3162,21 @@
 "title": "Authentication Bypass",
 "vendor": "Ivanti"
 },
+"CVE-2025-48957": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "AstrBot",
+"published": "2025-06-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "AstrBot Has Path Traversal Vulnerability in /api/chat/get_file",
+"vendor": "AstrBotDevs"
+},
 "CVE-2025-53607": {
 "fetched": "2026-12-02",
 "found": false
@@ -3655,6 +3690,21 @@
 "state": "PUBLISHED",
 "title": "TeamPass folder re-parenting authorization bypass",
 "vendor": "nilsteampassnet"
+},
+"CVE-2026-103085": {
+"assigner": "Patchstack",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "WP User Manager",
+"published": "2026-10-05",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress WP User Manager plugin <= 2.9.20 - Privilege Escalation vulnerability",
+"vendor": "WP User Manager"
 },
 "CVE-2026-103383": {
 "assigner": "eclipse",
@@ -12704,6 +12754,21 @@
 "title": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
 "vendor": "isaacs"
 },
+"CVE-2026-140348": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-07",
+"found": true,
+"product": "PraisonAI",
+"published": "2026-12-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "PraisonAI before 0.3.155 Authentication Bypass via Unprefixed API Routes",
+"vendor": "MervinPraison"
+},
 "CVE-2026-1405": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -13691,6 +13756,21 @@
 "title": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] vulnerability in Fortinet FortiAnalyzer 7.6.0 through 7.6.5, FortiAnalyzer 7.4.0 through 7.4.9, FortiAnalyzer 7.2.0 \u2026",
 "vendor": "Fortinet"
 },
+"CVE-2026-26048": {
+"assigner": "icscert",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "USR-W610",
+"published": "2026-02-20",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Jinan USR IOT Technology Limited (PUSR) USR-W610 Missing Authentication for Critical Function",
+"vendor": "Jinan USR IOT Technology Limited (PUSR)"
+},
 "CVE-2026-27119": {
 "assigner": "GitHub_M",
 "cvss": 5.1,
@@ -14374,6 +14454,21 @@
 "title": "crypto-js: Insufficient Entropy in Cryptographic Secret Generation via Vulnerable CryptoJS Dependency Chain",
 "vendor": "brix"
 },
+"CVE-2026-72529": {
+"assigner": "Kaspersky",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "TrueConf Server",
+"published": "2026-08-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A remote unauthorized attacker with network access via port 4307/TCP to the TrueConf server versions 5.3.X to 5.3.9, 5.4.X to 5.4.9, 5.5.X to 5.5.5, and earlier could execute an arbitrary script by \u2026",
+"vendor": "TrueConf"
+},
 "CVE-2026-72920": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -14478,6 +14573,21 @@
 "state": "PUBLISHED",
 "title": "GitPython before 3.1.59 Remote Code Execution via Config Injection",
 "vendor": "gitpython-developers"
+},
+"CVE-2026-82270": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-07",
+"found": true,
+"product": "gateway",
+"published": "2026-08-28",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Portkey AI Gateway Server-Side Request Forgery via /v1/proxy/*",
+"vendor": "Portkey-AI"
 },
 "CVE-2026-83603": {
 "assigner": "GitHub_M",
@@ -14662,7 +14772,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-06",
+"fetched": "2026-12-07",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

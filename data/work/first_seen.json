@@ -1470,11 +1470,17 @@
 "hash": "3de12bc005663351",
 "updated": "2026-11-29"
 },
+"lg-cns-cloud-pc-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "63b0b77a240e9af1",
+"updated": "2026-12-07"
+},
 "lifestance-2026": {
-"changed": "2026-12-06",
+"changed": "2026-12-07",
 "first": "2026-12-06",
-"hash": "77c1c4cd9ef486af",
-"updated": "2026-12-02"
+"hash": "5ac999131efce3c1",
+"updated": "2026-12-07"
 },
 "mfat-nz-contract-system-2026": {
 "changed": "2026-12-06",
@@ -1529,6 +1535,12 @@
 "first": "2026-12-06",
 "hash": "890517914e0c5401",
 "updated": "2026-12-01"
+},
+"nhn-cloud-gwangju-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "f0e8814ec7946795",
+"updated": "2026-12-07"
 },
 "openemr-exploitation-2026": {
 "changed": "2026-12-06",

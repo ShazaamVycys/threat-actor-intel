@@ -1,0 +1,29 @@
+id: lg-cns-cloud-pc-2026
+name: LG CNS cloud PC (VDI) intrusion affecting LG affiliates
+category: breach
+status: ongoing
+activity: 2026-12 (suspected intrusion found; notice posted 6 Dec 2026)
+disclosed: 2026-12-06
+updated: 2026-12-07
+victims: >
+  LG CNS (South Korean IT services provider): suspected intrusion in cloud PC (VDI) environments it operates for some LG
+  affiliates; affiliate employees' cloud PC access temporarily suspended. No personal or customer data leak confirmed.
+sectors: [Technology, IT Services]
+countries: [South Korea]
+watch: true
+keywords: [LG CNS, cloud PC, VDI]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Digital Today (7 Dec 2026): LG CNS posted a notice on 6 Dec and said on 7 Dec that suspected signs of a cyber intrusion were found
+  in some cloud PC (VDI) environments at certain LG affiliates it operates. It blocked the system as a precaution, suspended
+  affiliate employees' access to cloud PCs, reported to KISA and is investigating cause and scope; it says no leakage of personal
+  or customer information has been confirmed and some affiliates' systems have been restored. Reported alongside the NHN Cloud
+  Gwangju intrusion ([[nhn-cloud-gwangju-2026]]); no link between them reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.digitaltoday.co.kr/en/view/135935/lg-cns-nhn-cloud-hack-cloud-pc-container-breaches", reporter: Digital Today, date: 2026-12-07}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or attribution published. Only one source read; affected affiliates not named."
