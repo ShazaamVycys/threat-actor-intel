@@ -1,0 +1,39 @@
+id: operation-shadowcloud-2026
+name: Operation ShadowCloud (GitDoor / GraphDoor) government espionage
+category: espionage
+status: ongoing
+activity: end of 2024 (repository preparation; earliest commands Nov 2024) to 2026-11 (activity continued after disclosure)
+disclosed: 2026-11-17
+updated: 2026-12-04
+victims: >
+  Government organizations in Southeast Asia, Africa and Central Asia (Kaspersky); Apiiro's analysis of the GitHub C2
+  history lists victims in 23 countries including government and diplomatic bodies (e.g. Argentina's foreign ministry,
+  Philippine government entities and Coast Guard), Taiwan's three main political parties, and US organizations.
+sectors: [Government, Diplomacy, Defense, Political parties]
+countries: [Philippines, Taiwan, Argentina, United States, Pakistan, India, Vietnam, Malaysia, Thailand, Uganda, Zambia, Kyrgyzstan]
+watch: true
+keywords: [ShadowCloud, GitDoor, GraphDoor, Bronze Sandcastle, Ably, CVE-2026-42980]
+attribution: UNATTRIBUTED
+actors:
+  - name: Bronze Sandcastle
+    attribution: "Kaspersky: not attributed to a specific group; 'possible links to Chinese-speaking threat groups, including FamousSparrow and CopperTurtle'; some overlap with activity Sophos tracks as Bronze Sandcastle. Apiiro: command timing places operators in mainland China."
+summary: >
+  Kaspersky (17 Nov 2026): campaign found in early 2026 against government organizations in Southeast Asia, Africa and Central
+  Asia, possibly reusing an existing infection for access. A MeshCentral agent fetches a legitimate binary, a side-loaded loader
+  DLL and an encrypted payload; payloads are GitDoor (GitHub repositories for commands and results, 26 commands, keylogging,
+  Mimikatz, CookieKatz) and GraphDoor (Microsoft SharePoint/Graph API C2 via a malicious app, plugins incl. a SOCKS5 proxy over
+  Ably); a modified Erfrp client is also used. Apiiro (2 Dec 2026) recovered about two years of tasking (80,409 commands, 92 of
+  104 repositories tied to victim machines) from public GitHub commit history; activity continued after disclosure, including
+  an upload of a rebuilt public PoC for Windows kernel flaw CVE-2026-42980 to an Exchange 2010 server on 17 Nov 2026 (no confirmed
+  successful exploitation) and attacks on Philippine government entities on 20 and 23 Nov 2026.
+cves: [CVE-2026-42980]
+techniques: []
+sources:
+  - {url: "https://kaspersky.com/about/press-releases/kaspersky-operation-shadowcloud-targets-government-networks-across-asia-and-africa", reporter: Kaspersky, date: 2026-11-17}
+  - {url: "https://securelist.com/operation-shadowcloud-gitdoor/122004/", reporter: Kaspersky GReAT, date: 2026-11-17}
+  - {url: "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html", reporter: The Hacker News, date: 2026-11-17}
+  - {url: "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html", reporter: The Hacker News (Apiiro research), date: 2026-12-04}
+  - {url: "https://securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders", reporter: SecurityWeek, date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: "Securelist and Apiiro primary reports could not be read in this run (fetch refused); facts from Kaspersky's press release and news coverage of both. No IOC table keyed in; check the Securelist report for an IOC section."

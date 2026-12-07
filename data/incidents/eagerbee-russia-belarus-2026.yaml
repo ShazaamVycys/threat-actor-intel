@@ -1,0 +1,34 @@
+id: eagerbee-russia-belarus-2026
+name: EAGERBEE / ShadowRelay / PhantomNet espionage against Russia and Belarus (HiveMind plugin)
+category: espionage
+status: ongoing
+activity: since at least 2022-04 (EAGERBEE in Russia); HiveMind plugin since at least 2024-07; ShadowRelay 2026-01 to 2026-05; HelloNet incident late May to July 2026
+disclosed: 2026-12-04
+updated: 2026-12-04
+victims: >
+  Dozens of organizations in Russia and Belarus: government agencies, scientific and educational institutions, large companies
+  and SMBs (EAGERBEE/ShadowRelay); fewer than 10 Russian government and science/education organizations (new PhantomNet version).
+sectors: [Government, Education, Research, Enterprise]
+countries: [Russia, Belarus]
+watch: true
+keywords: [EAGERBEE, HiveMind, ShadowRelay, PhantomNet, HelloNet, ViPNet, CoughingDown]
+attribution: UNATTRIBUTED
+actors:
+  - name: CoughingDown
+    attribution: "Kaspersky (via The Record/THN): EagerBee, ShadowRelay and PhantomNet use attributed to the Chinese-speaking group CoughingDown; several Chinese-speaking groups may have collaborated; overlaps with HelloNet only for certain episodes, 'insufficient to extend this attribution to the entire campaign'."
+summary: >
+  Kaspersky (Dec 2026): EAGERBEE backdoor used against Russian organizations since at least April 2022, with a new DLL plugin
+  HiveMind implementing a 52-command backdoor (file theft, lateral movement, SOCKS proxy, certificate-store collection, slow
+  exfiltration); ShadowRelay modular implant (packet injection, process injection, relaying to air-gapped hosts) launched by a
+  custom loader with renamed plink and ProcDump; an updated in-memory PhantomNet with a 22-command RemoteShell plugin seen in the
+  HelloNet campaign, which hijacked the ViPNet update mechanism to deliver HelloInjector/HelloProxy by DLL side-loading. Initial
+  access for EAGERBEE unknown. No CVEs reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/", reporter: Kaspersky, date: 2026-12-03}
+  - {url: "https://therecord.media/china-hackers-russia-belarus", reporter: The Record, date: 2026-12-04}
+  - {url: "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html", reporter: The Hacker News, date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: "Securelist report could not be read in this run (fetch refused); facts from The Record and THN coverage of it. ShadowRelay C2 5.39.253[.]206 reported by THN but not keyed (not read from the report's IOC table)."

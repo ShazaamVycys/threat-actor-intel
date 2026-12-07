@@ -770,6 +770,11 @@
 "first": "baseline",
 "hash": "03909b628349e5c5"
 },
+"QUILTED TIGER|https://www.group-ib.com/blog/patchwork-exposed/|1": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "22b3a96df0b74403"
+},
 "RADIO PANDA||1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1332,6 +1337,12 @@
 "hash": "42bff1a1a11318c0",
 "updated": "2026-11-27"
 },
+"eagerbee-russia-belarus-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "19a2bbddf84097eb",
+"updated": "2026-12-04"
+},
 "easydns-2026": {
 "changed": "2026-12-02",
 "first": "2026-12-02",
@@ -1546,6 +1557,12 @@
 "changed": "2026-12-06",
 "first": "2026-12-06",
 "hash": "4fdf86475728615d",
+"updated": "2026-12-04"
+},
+"operation-shadowcloud-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "6f3cc4ddc7eddaed",
 "updated": "2026-12-04"
 },
 "operation-snowball-broadworks-2026": {
