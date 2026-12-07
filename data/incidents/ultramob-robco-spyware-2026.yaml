@@ -1,0 +1,34 @@
+id: ultramob-robco-spyware-2026
+name: UltraMob Italian commercial spyware on Apple App Store ("MySupport") and Android phishing sites
+category: espionage
+status: contained
+activity: 2026-04 to 2026-10 (iOS app "MySupport" on the App Store from April 2026, removed by Apple early October 2026)
+disclosed: 2026-11-30
+updated: 2026-12-01
+victims: >
+  Italian mobile users targeted; no victims identified publicly. iOS app "MySupport" (developer listed as Mkv Srls)
+  had fewer than 5,000 estimated downloads (Sensor Tower). Android version sideloaded from phishing pages impersonating
+  Italian mobile operators, a Bologna health clinic and a lottery.
+sectors: [Telecommunications, Healthcare]
+countries: [Italy]
+watch: true
+keywords: [UltraMob, Robco, Makrovision, MySupport, "Mkv Srls", bad_query]
+attribution: UNATTRIBUTED
+actors:
+  - name: Robco SpA
+    attribution: "Osservatorio Nessuno (via Security Affairs/Gizmodo): infrastructure linked to Robco SpA, 'a previously unknown Italian spyware vendor', and related Makrovision Srl / MKV Srls; government customer not named"
+summary: >
+  Osservatorio Nessuno (report ~30 Nov 2026) found UltraMob, an Android and iOS spyware framework it links to Italian vendor
+  Robco SpA. The iOS component was hidden in an App Store app posing as a phone-support / network utility ("MySupport") from
+  April to about early October 2026 and used a public, already patched iOS sandbox escape ("bad_query", iOS 26.0-26.6.1).
+  Amnesty International's Security Lab helped report it to Apple and reviewed the findings; Citizen Lab confirmed the analysis
+  for 404 Media. Robco and Makrovision did not respond.
+cves: []
+techniques: []
+sources:
+  - {url: "https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/", reporter: "Osservatorio Nessuno (primary; not read - fetch blocked)", date: 2026-11-30}
+  - {url: "https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html", reporter: Security Affairs, date: 2026-12-01}
+  - {url: "https://gizmodo.com/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months-2000847468", reporter: Gizmodo, date: 2026-12-01}
+ioc_feeds: []
+iocs: []
+notes: "Primary Osservatorio Nessuno report could not be fetched this run, so its IOC section (domains/hashes/bundle IDs) was not captured; next run should read it and copy IOCs verbatim. No CVE ID given for the 'bad_query' sandbox escape in the coverage read."

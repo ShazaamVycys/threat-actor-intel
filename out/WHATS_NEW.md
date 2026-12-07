@@ -1,15 +1,15 @@
-# What's new — last 7 days (2026-11-30 to 2026-12-06)
+# What's new — last 7 days (2026-12-01 to 2026-12-07)
 
-Built 2026-12-06 18:54 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-07 00:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) — new / updated | 9 / 0 |
-| Incidents — new / updated | 46 / 8 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 8 / 0 |
+| Incidents — new / updated | 42 / 7 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 106 |
-| CISA KEV additions | 6 |
+| CISA KEV additions | 4 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **39** |
@@ -67,10 +67,11 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-02` **Kimsuky** (North Korea) · _2026-08 (reported 2026-10-12)_ — Genians Security Center (via The Record; "North Korean hackers", Kimsuky): Operation GitPower spear-phishing against Ukrainian experts in diplomacy, security and policy, possibly for intelligence on Russia's war, with Japanese-language lures suggesting Japanese targets; fake conference invitations deliver malicious … [genians.co.kr](https://www.genians.co.kr/en/blog/threat_intelligence/operation-gitpower) · [therecord.media](https://therecord.media/north-korea-hackers-russia-ukraine)
 - `2026-12-02` **Cyber Av3ngers** (Iran) — reported as CyberAv3ngers · _2025-02 to 2026-08 (reported 2026-11-30)_ — Palo Alto Networks Unit 42 with Siemens ProductCERT (TGR-STA-1128, aka CyberAv3ngers / Storm-0784; Unit 42 refers to "the actor's geopolitical associations" per CISA AA23-335A, IRGC-affiliated): 18-month study of attacks on internet-exposed PLCs at US water and wastewater utilities and in the UK energy sector, using … [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/)
 - `2026-12-01` **WageMole** (North Korea) — reported as Operation Contagious Interview · _2025-02 to 2026-11 (reported 2026-11-26/29)_ — Apiiro (via The Hacker News) and SafeDep, summarised by Cloud Security Alliance (PolinRider, "assessed to be a sub-cluster operating in parallel with Contagious Interview"; North Korea link rests on shared code, keys and infrastructure): GitHub repository-poisoning campaign infecting at least 7,609 repositories owned … [thehackernews.com](https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html) · [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
-- `2026-11-30` **MuddyWater** (Iran) · _late Aug/Sep 2025 to 2026-11 (reported 2026-11-24)_ — Check Point Research (new cluster Volant Manticore, assessed "with high confidence" as Iran nexus and "with medium confidence" at least historically linked to MOIS; assessed with medium confidence to consist of former MuddyWater operators running as a separate spin-off, recorded here under MuddyWater as the closest … [blog.checkpoint.com](https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east) · [thehackernews.com](https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html)
 
 ## Major incidents
 **New**
+- `2026-12-07` **Monash IVF patient health and financial data theft (ASX trading halt)** (`monash-ivf-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-12-03, updated 2026-12-04 — [cyberdaily.au](https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access)
+- `2026-12-07` **UltraMob Italian commercial spyware on Apple App Store ("MySupport") and Android phishing sites** (`ultramob-robco-spyware-2026`) — UNATTRIBUTED, Robco SpA (Osservatorio Nessuno (via Security Affairs/Gizmodo): infrastructure linked to Robco SpA, 'a previously unknown Italian spyware vendor', and related Makrovision Srl / MKV Srls; government customer not named); espionage, contained; no IOCs yet; reported 2026-11-30, updated 2026-12-01 — [osservatorionessuno.org](https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/)
 - `2026-12-06` **Principal Financial Group cyberattack forcing all systems offline** (`principal-financial-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-06, updated 2026-12-06 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 - `2026-12-06` **OpenEMR mass exploitation within a day of disclosure (credential theft, webshells, SSH-backdoor implant)** (`openemr-exploitation-2026`) — UNATTRIBUTED; exploitation, ongoing; 18 IOCs (sha256 1, ipv4 13, domain 4); reported 2026-12-04, updated 2026-12-04 — [vulncheck.com](https://www.vulncheck.com/blog/openemr-under-siege)
 - `2026-12-06` **Osaka Gas unauthorized system access forcing suspension of nine customer services (incl. My Osaka Gas)** (`osaka-gas-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-04 — [osakagas.co.jp](https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html)
@@ -111,12 +112,6 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-01` **Wolters Kluwer cybersecurity incident under investigation (Direwolf leak-site claim, unverified)** (`wolters-kluwer-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [welingelichtekringen.nl](https://welingelichtekringen.nl/economie/wolters-kluwer-onderzoekt-incident-met-cyberveiligheid)
 - `2026-12-01` **Trojanized 2FA authenticator and AI upscaler apps in the Microsoft Store** (`microsoft-store-trojanized-authenticators-2026`) — UNATTRIBUTED; malware-campaign, contained; 47 IOCs (sha256 21, ipv4 1, domain 7, url 18); reported 2026-11-29, updated 2026-11-29 — [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt)
 - `2026-12-01` **PolinRider GitHub repository-poisoning supply-chain campaign (North Korea-linked)** (`polinrider-2026`) — STATE, WageMole; supply-chain, ongoing; no IOCs yet; reported 2026-03, updated 2026-11-29 — [labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/)
-- `2026-11-30` **CHU de Bordeaux hospital data theft (~30 GB, including ~2 GB from the computerised patient record)** (`chu-bordeaux-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-11-29, updated 2026-11-30 — [chu-bordeaux.fr](https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/INFORMATION-CYBERINCIDENT-POINT-DE-SITUATION-DU-29-NOVEMBRE-2026-20h00/)
-- `2026-11-30` **Hong Kong URBTIX government ticketing system breach exposing about 1.3 million users' personal data** (`hk-urbtix-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-30 — [dimsumdaily.hk](https://www.dimsumdaily.hk/hackers-breach-urbtix-ticketing-system-exposing-personal-data-of-1-3-million-users/)
-- `2026-11-30` **Jagex (RuneScape) login-system breach possibly exposing emails, password hashes and authenticator token data** (`jagex-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-11-28, updated 2026-11-30 — [secure.runescape.com](https://secure.runescape.com/m=news/november-28-downtime)
-- `2026-11-30` **Drupal core installer "Fail2Install" RCE (CVE-2026-132165) and follow-on CVE-2026-136716 exploited for site takeover** (`drupal-fail2install-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-11-18, updated 2026-11-27 — [drupal.org](https://www.drupal.org/sa-core-2026-017)
-- `2026-11-30` **Q-Dir and DesktopOK (SoftwareOK) official installers and updates trojanized with a Python RAT** (`softwareok-qdir-desktopok-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-11-27 — [thehackernews.com](https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html)
-- `2026-11-30` **Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)** (`mitel-micollab-zero-days-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-11-25, updated 2026-11-26 — [securityweek.com](https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/)
 
 **Updated**
 - `2026-12-06` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-12-05 — [ic3.gov](https://www.ic3.gov/PSA/2026/PSA261205)
@@ -126,7 +121,6 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-05` **US Department of Agriculture security incident forcing multi-day system outages** (`usda-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-19, updated 2026-12-04 — [nextgov.com](https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/)
 - `2026-12-05` **Equinor IT systems cyberattack** (`equinor-2026`) — UNATTRIBUTED, unknown threat actor (NSM (via BleepingComputer): an unknown threat actor); exploitation, contained; no IOCs yet; reported 2026-11-18, updated 2026-11-23 — [therecord.media](https://therecord.media/norway-equinor-cyberattack-energy)
 - `2026-12-01` **GT13 intrusion campaign against Check Point Security Management servers (24 servers, 22 organizations)** (`checkpoint-sms-gt13-2026`) — UNATTRIBUTED, GT13 (GreyNoise: 'We do not attribute GT13 to any known or publicly tracked threat group at this time. We do not currently have enough information to make assessments relating to the motivation of the actor or alignment to a nation-of-origin.'); exploitation, ongoing; 8 IOCs (domain 4, file-name 1, user-agent 2, other 1); reported 2026-11-23, updated 2026-11-30 — [greynoise.io](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign)
-- `2026-11-30` **Binance $6.3 billion cryptocurrency theft** (`binance-theft-2026`) — STATE, Lazarus Group; TraderTraitor; crypto-theft, contained; no IOCs yet; reported 2026-11-01, updated 2026-11-27 — [coindesk.com](https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack)
 
 ## Actor IOCs from vendor reports
 _Nothing new._
@@ -146,8 +140,6 @@ _No new malware hashes._
 - `2026-12-04` [CVE-2026-80325](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability
 - `2026-12-04` [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) — Microsoft Azure API Management Incorrect Authorization Vulnerability
 - `2026-12-03` [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) — Acronis Acronis Backup Incorrect Authorization Vulnerability
-- `2026-11-30` [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability
-- `2026-11-30` [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) — TYPO3 CMS Information Disclosure Vulnerability
 
 ## New vendor IOC reports (radar)
 - `2026-12-04` Unit 42 — 2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt

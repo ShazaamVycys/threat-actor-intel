@@ -1,0 +1,30 @@
+id: monash-ivf-2026
+name: Monash IVF patient health and financial data theft (ASX trading halt)
+category: data-theft
+status: ongoing
+activity: 2026-12-01 to 2026-12-02
+disclosed: 2026-12-03
+updated: 2026-12-04
+victims: >
+  Monash IVF Group (ASX-listed Australian fertility provider): patient health and treatment information copied; may include
+  names, contact details, dates of birth, Medicare numbers and other government identifiers, and bank/financial details for
+  some people. Number affected not yet stated.
+sectors: [Healthcare]
+countries: [Australia]
+watch: true
+keywords: [Monash IVF]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Monash IVF requested an ASX trading halt on 3 Dec 2026 after "material unauthorised access" on 1-2 Dec 2026. The company said
+  access came via a successful social-engineering attempt against its IT environment and, separately, a website vulnerability,
+  and that health and treatment data was copied. OAIC and the ACSC were notified; clinics kept operating; no group has claimed
+  it and Monash IVF found no evidence of publication. Trading halt runs until an announcement or 7 Dec 2026.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access", reporter: Cyber Daily, date: 2026-12-03}
+  - {url: "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868", reporter: iTnews, date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. ASX announcement (linked from iTnews via a third-party host) not read directly."

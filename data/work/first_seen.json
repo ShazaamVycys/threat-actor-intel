@@ -1506,6 +1506,12 @@
 "hash": "9972d8cea9816686",
 "updated": "2026-11-26"
 },
+"monash-ivf-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "95e127e44b94ab5d",
+"updated": "2026-12-04"
+},
 "mycolorado-2026": {
 "changed": "2026-11-26",
 "first": "2026-11-26",
@@ -1678,6 +1684,12 @@
 "changed": "2026-12-06",
 "first": "2026-11-29",
 "hash": "a60b7e54186f660a",
+"updated": "2026-12-01"
+},
+"ultramob-robco-spyware-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "fe106522ef3c4778",
 "updated": "2026-12-01"
 },
 "usaf-cloud-one-2026": {
