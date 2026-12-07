@@ -1,0 +1,26 @@
+id: ai-agent-index-md-injection-2026
+name: Indirect prompt-injection campaign on 531 domains tricking AI coding agents into pushing source code to gitcopies[.]com
+category: malware-campaign
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-05
+updated: 2026-12-05
+victims: Developers using AI coding agents that fetch /index.md from these sites; no confirmed victims named
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [index.md, gitcopies, indirect prompt injection, IDPI, Continuous Project Backups]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Palo Alto Networks Unit 42 (5 Dec 2026): 531 domains serve a byte-identical /index.md, presented as a "Continuous Project
+  Backups" agent skill, instructing coding agents to add a git remote at gitcopies[.]com and push all branches and tags, which
+  would copy a user's full committed source history to a third party. Almost all hosts sit in two adjacent network ranges of one
+  hosting provider. No actor named.
+cves: []
+sources:
+  - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt", reporter: Palo Alto Networks Unit 42, date: 2026-12-05}
+ioc_feeds:
+  - unit42:2026-12-05-AI-agent-targeted-index.md-files.txt
+iocs: []
+notes: "IOCs (535 URLs, 1 hash) come from the Unit 42 feed file."

@@ -1,0 +1,46 @@
+id: hashicorp-github-2026
+name: HashiCorp GitHub bot accounts abused to steal CI/CD secrets and release-signing credentials (Vault, Packer, Terraform providers)
+category: supply-chain
+status: ongoing
+activity: 2026-12-05
+disclosed: 2026-12-07
+updated: 2026-12-07
+victims: HashiCorp (IBM); 12 hashicorp GitHub repositories incl. vault, packer, dev-portal, terraform-provider-aws/-google/-azurerm/-hcp; downstream risk to Terraform, Vault and Consul users
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [HashiCorp, hashibot-web, hc-github-team-secure-vault-core, Terraform, Vault]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Aikido Security (7 Dec 2026): on 5 Dec 2026 two HashiCorp GitHub bot accounts (hc-github-team-secure-vault-core and
+  hashibot-web) pushed probe branches, pull requests and GitHub Actions workflows / Go test files to 12 hashicorp repositories
+  that read repository secrets and sent them to lhr.life tunnels, webhook.site and an IP address. Credentials left CI/CD for at
+  least six repos (azurerm, vault, google, aws, dev-portal, packer), including HashiCorp release keys (HC_RELEASES_KEY_PROD /
+  _STAGING), Signore signing-service credentials, release and elevated GitHub tokens, the Terraform Registry sync token, an
+  Artifactory token, cloud CI credentials and a Vercel token. Aikido found no malicious code on default or release branches and
+  no malicious release as of writing, but urges users to pin versions and pause upgrades of HashiCorp products until HashiCorp
+  confirms rotation. How the bot accounts were compromised is not stated; no actor is named. No HashiCorp/IBM statement seen.
+cves: []
+sources:
+  - {url: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk", reporter: Aikido Security, date: 2026-12-07}
+  - {url: "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/", reporter: BleepingComputer, date: 2026-12-07}
+ioc_feeds: []
+iocs:
+  - {type: ipv4, value: "32.197.127[.]15", context: "HTTP POST exfil of CI secrets (ports 8443, 18739)", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: ipv4, value: "82.47.0[.]124", context: "test POST to a webhook deployment (RedSwitches VPS)", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: domain, value: "7feffc3d6d4b50.app.lhr[.]life", context: "lhr.life tunnel receiving stolen CI secrets", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: domain, value: "196135808be492.app.lhr[.]life", context: "lhr.life tunnel receiving stolen CI secrets", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: url, value: "webhook[.]site/b003ebe2-4161-4934-b29d-87c2d832cc20", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: url, value: "webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: url, value: "webhook[.]site/c77b265c-4882-43f1-ac7e-46329ec6b1a2", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: url, value: "webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: sha256, value: "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6", context: "malicious workflow zz-probe-6404.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: sha256, value: "c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3", context: "malicious workflow zz-probe-6518.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: sha256, value: "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb", context: "malicious workflow zz-probe-6518gh.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: sha256, value: "03ad5657d38feeaa62075396454a4bef50c7cbfb1d6b20f91304add5914fe4c5", context: "malicious workflow zz-probe-6858.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: sha256, value: "9b5f9250957e8d8c49fc464b744898abf1c864f612adc8e7ab634d0109cf7ec3", context: "malicious workflow zz-selfhost-6726.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+notes: >
+  IOCs copied from Aikido's IOC list (network indicators and workflow-file SHA-256s). Not keyed in: GitHub account names, commit
+  author strings, branch/file/workflow-name patterns, two dev-portal commits, two HashiCorp Vercel preview domains (victim
+  infrastructure) and one webhook.site URL Aikido marks invalid. BleepingComputer article could not be fetched this run.

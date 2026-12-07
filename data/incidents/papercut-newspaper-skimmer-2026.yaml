@@ -1,0 +1,38 @@
+id: papercut-newspaper-skimmer-2026
+name: '"PaperCut" card skimmer injected into Payway hosted card form used by ~80 US newspaper checkouts (Naviga platform)'
+category: supply-chain
+status: contained
+activity: 2026-11-13 to 2026-11-19
+disclosed: 2026-11-22
+updated: 2026-11-22
+victims: About 80 US newspaper subscription checkouts (incl. Boston Herald, Denver Post, New York Daily News, Orange County Register, Mercury News, Sacramento Bee, Newsday, Orlando Sentinel) and their paying readers
+sectors: [Media, Financial Services]
+countries: [United States]
+watch: true
+keywords: [PaperCut, Payway, Naviga, paywayws, fs82g9omml, WebRTC skimmer]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Guardio Labs (22 Nov 2026): from 13 Nov 2026 one line added to the card form hosted by payment processor Payway
+  (paywayws.net / paywayws.com), embedded in a shared Naviga-based newspaper checkout, loaded a loader disguised as jQuery from
+  jsDelivr/GitHub. The loader opened a WebRTC connection to an attacker server that sent a card skimmer stealing card numbers
+  plus email, phone and address. jsDelivr recorded 102,749 downloads of the loader from 13 to 19 Nov, when the line was removed
+  after Guardio's report. Guardio found no link to earlier WebRTC skimming campaigns and names no actor.
+cves: []
+sources:
+  - {url: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer", reporter: Guardio Labs, date: 2026-11-22}
+  - {url: "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html", reporter: The Hacker News, date: 2026-12-07}
+ioc_feeds: []
+iocs:
+  - {type: url, value: "cdn.jsdelivr[.]net/gh/fs82g9omml/alianet@main/jQuery.1.3.1.js", context: "loader disguised as jQuery, injected into Payway hosted card form", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: url, value: "github[.]com/fs82g9omml/alianet", context: "GitHub repository hosting the loader", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: email, value: "zcmtb@proton[.]me", context: "loader repository commit author", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: sha256, value: "6eb26be78a5dbf7c9d9e37009bdf1d6d599896c0ec76c5bc42bc23af34cbc1ed", context: "loader jQuery.1.3.1.js", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: sha256, value: "bea71e248fc90b54bbd4db74570d1497a519b9323bbe6020332f533238f22e2d", context: "earlier loader build", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: sha256, value: "c6ec5da078e07a4895282a2a792caf1fe5f793a97894c64c43428b243a626a2b", context: "skimmer sent over WebRTC", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: ipv4, value: "89.116.171[.]109", context: "WebRTC skimmer server (UDP 40000)", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+  - {type: ipv4, value: "89.117.134[.]66", context: "WebRTC server for earlier build", source: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer"}
+notes: >
+  IOCs copied from Guardio's Indicators section. Not keyed in: DTLS certificate fingerprints, JavaScript global names, and the
+  tampered-form path on Payway's legitimate domains (paywayws[.]net/.com /PaywayWSHosted/HostedFormLoad.jsp containing
+  fs82g9omml), which is victim infrastructure. Guardio's appendix lists all 80 affected checkout hostnames.

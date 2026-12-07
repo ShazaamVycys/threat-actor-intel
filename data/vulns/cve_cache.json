@@ -1066,6 +1066,21 @@
 "title": "In binder_transaction of binder.c in the Android kernel, there is a possible out of bounds write due to an integer overflow. This could lead to local escalation of privilege with no additional \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-2215": {
+"assigner": "google_android",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Android",
+"published": "2019-10-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A use-after-free in binder.c allows an elevation of privilege from an application to the Linux Kernel. No user interaction is required to exploit this vulnerability, however exploitation does require \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-2725": {
 "assigner": "oracle",
 "cvss": 7.5,
@@ -1382,6 +1397,16 @@
 "state": "PUBLISHED",
 "title": "On BIG-IP versions 16.0.x before 16.0.1.1, 15.1.x before 15.1.2.1, 14.1.x before 14.1.4, 13.1.x before 13.1.3.6, and 12.1.x before 12.1.5.3 amd BIG-IQ 7.1.0.x before 7.1.0.3 and 7.0.0.x before \u2026",
 "vendor": "n/a"
+},
+"CVE-2021-24774": {
+"assigner": "WPScan",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Check & Log Email",
+"published": "2021-10-25",
+"state": "PUBLISHED",
+"title": "Check & Log Email < 1.0.3 - Admin+ SQL Injections",
+"vendor": "Unknown"
 },
 "CVE-2021-26855": {
 "assigner": "microsoft",
@@ -2034,6 +2059,19 @@
 "title": "Drag and Drop Multiple File Upload - Contact Form 7 <= 1.3.7.3 - Unauthenticated Arbitrary File Upload",
 "vendor": "glenwpcoder"
 },
+"CVE-2023-6018": {
+"assigner": "@huntr_ai",
+"cvss": 10.0,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-07",
+"found": true,
+"product": "mlflow/mlflow",
+"published": "2023-11-16",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "MLflow Arbitrary File Write",
+"vendor": "mlflow"
+},
 "CVE-2023-6931": {
 "assigner": "Google",
 "cvss": 7.8,
@@ -2257,6 +2295,21 @@
 "title": "In multiple functions of ZygoteProcess.java, there is a possible way to achieve code execution as any app via WRITE_SECURE_SETTINGS due to unsafe deserialization. This could lead to local escalation \u2026",
 "vendor": "Google"
 },
+"CVE-2024-32005": {
+"assigner": "GitHub_M",
+"cvss": 8.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "nicegui",
+"published": "2024-04-12",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Local File Inclusion in NiceGUI leaflet component",
+"vendor": "zauberzeug"
+},
 "CVE-2024-3400": {
 "assigner": "palo_alto",
 "cvss": 10.0,
@@ -2375,6 +2428,21 @@
 "ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "A SQL injection vulnerability has been identified in Siyuan 3.1.11 via the notebook parameter in /searchHistory.",
+"vendor": "n/a"
+},
+"CVE-2024-53507": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "n/a",
+"published": "2024-11-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "A SQL injection vulnerability was discovered in Siyuan 3.1.11 in /getHistoryItems.",
 "vendor": "n/a"
 },
 "CVE-2024-55591": {
@@ -2996,7 +3064,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-07",
 "found": true,
 "product": "next.js",
 "published": "2025-03-21",
@@ -4135,6 +4203,21 @@
 "state": "PUBLISHED",
 "title": "Authentication Methods Portal Extension Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-109586": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "WP STAGING \u2013 Backups & Restore, Migration & Clone Plugin \u2013 Cloud Backups, \u2026",
+"published": "2026-11-26",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WP STAGING <= 4.17.0 - Unauthenticated Authorization Bypass via 'rest_route' Query Parameter",
+"vendor": "renehermi"
 },
 "CVE-2026-109618": {
 "assigner": "php",
@@ -5689,6 +5772,21 @@
 "state": "PUBLISHED",
 "title": "QuickJS-NG before 0.16.0 Heap Buffer Overflow via TypedArray.prototype.sort",
 "vendor": "quickjs-ng"
+},
+"CVE-2026-120442": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "ape-volo-admin",
+"published": "2026-11-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ape-volo-admin before 3.6.1 Hardcoded JWT Signing Key Authentication Bypass",
+"vendor": "xianhc"
 },
 "CVE-2026-120539": {
 "assigner": "Wordfence",
@@ -13284,6 +13382,10 @@
 "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
 "vendor": "istio"
 },
+"CVE-2026-145693": {
+"fetched": "2026-12-07",
+"found": false
+},
 "CVE-2026-145800": {
 "assigner": "VulnCheck",
 "cvss": 8.2,
@@ -13543,6 +13645,21 @@
 "state": "PUBLISHED",
 "title": "Smart Popup by Supsystic <= 1.12.0 - Unauthenticated Privilege Escalation to Administrator",
 "vendor": "supsysticcom"
+},
+"CVE-2026-19264": {
+"assigner": "postiz",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "postiz-app",
+"published": "2026-08-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated arbitrary file read via /uploads path traversal (URL-encoded separators) leading to instance takeover",
+"vendor": "gitroomhq"
 },
 "CVE-2026-19630": {
 "assigner": "isc",
@@ -14044,6 +14161,21 @@
 "title": "Chamilo LMS Affected by Authenticated Arbitrary File Write via BigUpload endpoint",
 "vendor": "chamilo"
 },
+"CVE-2026-35418": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Windows 10 Version 1809",
+"published": "2026-05-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-3854": {
 "assigner": "GitHub_P",
 "cvss": 8.7,
@@ -14103,6 +14235,21 @@
 "state": "PUBLISHED",
 "title": "Server-Side Request Forgery (SSRF) in PlantUML Macro via 'server' parameter",
 "vendor": "xwiki-contrib"
+},
+"CVE-2026-42897": {
+"assigner": "microsoft",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Microsoft Exchange Server 2016 Cumulative Update 23",
+"published": "2026-05-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Microsoft Exchange Server Spoofing Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-42980": {
 "assigner": "microsoft",
@@ -14734,6 +14881,21 @@
 "title": "Netdata: Local Root via ndsudo Arbitrary socket_path \u2192 fail2ban-client Pickle RCE",
 "vendor": "netdata"
 },
+"CVE-2026-85046": {
+"assigner": "Chrome",
+"cvss": 8.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Chrome",
+"published": "2026-09-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Type confusion in V8 in Google Chrome prior to 152.0.7977.82 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"vendor": "Google"
+},
 "CVE-2026-85259": {
 "assigner": "GoogleCloud",
 "cvss": 10.0,
@@ -14763,6 +14925,21 @@
 "state": "PUBLISHED",
 "title": "TYPO3 CMS - Missing Authorization in lowlevel commands",
 "vendor": "TYPO3"
+},
+"CVE-2026-86974": {
+"assigner": "apple",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Safari",
+"published": "2026-10-26",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. \u2026",
+"vendor": "Apple"
 },
 "CVE-2026-88771": {
 "assigner": "NetScaler",
@@ -14890,6 +15067,19 @@
 "severity": "HIGH",
 "state": "PUBLISHED",
 "title": "exec: Cleanup POSIX timers right after de_thread()",
+"vendor": "Linux"
+},
+"CVE-2026-98432": {
+"assigner": "Linux",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-07",
+"found": true,
+"product": "Linux",
+"published": "2026-10-15",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "ipv4: free inet_opt and ireq_opt after an RCU grace period",
 "vendor": "Linux"
 },
 "CVE-2026-99235": {

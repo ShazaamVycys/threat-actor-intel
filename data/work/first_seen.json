@@ -1205,6 +1205,12 @@
 "hash": "ea8a03ddc660d7c7",
 "updated": "2026-12-04"
 },
+"ai-agent-index-md-injection-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "f100cec13332cc48",
+"updated": "2026-12-05"
+},
 "ai-inference-providers-prompt-theft-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
@@ -1326,10 +1332,10 @@
 "updated": "2026-10-01"
 },
 "doordash-2026": {
-"changed": "2026-12-04",
+"changed": "2026-12-07",
 "first": "2026-12-04",
-"hash": "237731d67bc8fac5",
-"updated": "2026-12-03"
+"hash": "ae58a2ed981ec7d9",
+"updated": "2026-12-07"
 },
 "drupal-fail2install-2026": {
 "changed": "2026-11-30",
@@ -1366,6 +1372,12 @@
 "first": "2026-11-20",
 "hash": "343c1cd182a97b8d",
 "updated": "2026-11-23"
+},
+"exchange-cve-2026-145693": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "f75241c115790099",
+"updated": "2026-12-07"
 },
 "fbi-ncic-2026": {
 "changed": "2026-12-05",
@@ -1432,6 +1444,12 @@
 "first": "2026-12-05",
 "hash": "f9332057d66766df",
 "updated": "2026-12-04"
+},
+"hashicorp-github-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "38486d781c1ad0c3",
+"updated": "2026-12-07"
 },
 "hexpm-2026": {
 "changed": "2026-11-25",
@@ -1589,6 +1607,12 @@
 "hash": "6b33a1bde47e4f05",
 "updated": "2026-12-04"
 },
+"papercut-newspaper-skimmer-2026": {
+"changed": "2026-12-07",
+"first": "2026-12-07",
+"hash": "b8aecf57537045cf",
+"updated": "2026-11-22"
+},
 "pcloud-pass-2026": {
 "changed": "2026-12-04",
 "first": "2026-12-01",
@@ -1710,7 +1734,7 @@
 "updated": "2026-11-24"
 },
 "uk-dwp-2026": {
-"changed": "2026-12-06",
+"changed": "2026-12-07",
 "first": "2026-11-29",
 "hash": "a60b7e54186f660a",
 "updated": "2026-12-01"

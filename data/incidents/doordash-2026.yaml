@@ -4,14 +4,16 @@ category: breach
 status: contained
 activity: 2026-10-22 to 2026-11-25
 disclosed: 2026-12-03
-updated: 2026-12-03   # Global News 12-03 read 2026-12-04; Bloomberg/CBC 12-04 headlines only (not read)
-victims: DoorDash customers (number not disclosed); Bloomberg headline says customers in the US, Canada and Australia
+updated: 2026-12-07   # HIBP entry and DoorDash notice read 2026-12-07
+victims: DoorDash customers; HIBP lists 273.9M affected email addresses (DoorDash has not confirmed a count); US, Canada, Australia (THN adds New Zealand)
 sectors: [Retail, Technology]
 countries: [United States, Canada, Australia]
 watch: true
-keywords: [DoorDash]
-attribution: UNATTRIBUTED
-actors: []
+keywords: [DoorDash, The Cabal]
+attribution: CRIMINAL
+actors:
+  - name: The Cabal
+    attribution: "HIBP: a group calling themselves 'The Cabal' later claimed responsibility (claim, not verified)"
 summary: >
   DoorDash notified customers on 3 Dec 2026 that names, phone numbers, email addresses and delivery addresses were accessed and
   taken from its systems between 22 Oct and 25 Nov 2026 (Global News); government ID, driver's licence, payment card data and
@@ -20,9 +22,17 @@ summary: >
   Customers in US, Canada, Australia") and CBC ("AI-assisted cybersecurity breach") report that DoorDash described the attack as
   AI-assisted; those articles were not read, and Global News does not attribute AI use to the attackers. Some outlets say
   Dasher and merchant data were also taken (not confirmed from a read source). Not the same as DoorDash's October 2025 breach.
+  Update 7 Dec 2026: DoorDash's notice says "unauthorized actors used automated AI tools to gain access" and that it "closed the
+  vulnerability"; data was mostly names, emails, phone numbers and delivery addresses or drop-off locations. Have I Been Pwned
+  (added 7 Dec) says a group calling themselves "The Cabal" claimed the breach and published a 6.9M-row consumer sample from a
+  claimed "300M+ row corpus"; HIBP loaded 274M unique email addresses (273.9M affected addresses, breach occurred October 2026).
+  TechCrunch notes DoorDash did not respond on whether it disputes the HIBP figure.
 cves: []
 sources:
+  - {url: "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident", reporter: DoorDash, date: 2026-12-03}
+  - {url: "https://haveibeenpwned.com/Breach/DoorDash2026", reporter: Have I Been Pwned, date: 2026-12-07}
+  - {url: "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/", reporter: TechCrunch, date: 2026-12-07}
   - {url: "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/", reporter: Global News, date: 2026-12-03}
   - {url: "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia", reporter: Bloomberg, date: 2026-12-04}
   - {url: "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175", reporter: CBC, date: 2026-12-04}
-notes: "No IOCs published. Initial access method, AI-use details and victim count not yet reported in a read source; check DoorDash's own notice and Bloomberg/CBC."
+notes: "No IOCs published. The exploited vulnerability is unspecified; DoorDash has not confirmed a victim count. Notice date taken as 2026-12-03 (first reports)."

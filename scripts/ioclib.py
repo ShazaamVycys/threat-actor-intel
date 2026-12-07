@@ -43,6 +43,7 @@ def classify(t,v):
         v=CTRL.sub('',v).strip()
         return (t,v) if 0<len(v)<=300 else (None,'empty or too long')
     v=refang(v); low=v.lower()
+    if re.search(r'\{[A-Za-z_]\w*\}',v): return None,'template placeholder, not a literal indicator'   # e.g. .../team/{projectname}.git
     if t=='url' and not re.match(r'(?i)^(https?|ftp)://',v): t=''          # vendor 'url' rows that are bare hosts or IPs
     if re.fullmatch(r'\d{1,3}(\.\d{1,3}){3}:\d{1,5}',v): v=v.rsplit(':',1)[0]; low=v
     if t in('sha256','sha1','md5','hash',''):
