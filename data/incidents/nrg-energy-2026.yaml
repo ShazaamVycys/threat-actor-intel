@@ -1,0 +1,33 @@
+id: nrg-energy-2026
+name: NRG Energy customer-data theft (SEC 8-K; LockBit claims subsidiary Direct Energy)
+category: data-theft
+status: ongoing
+activity: 2026-11 (exact dates not disclosed)
+disclosed: 2026-12-04
+updated: 2026-12-07
+victims: >
+  NRG Energy (US power company, ~8 million customers in North America; brands Reliant, Direct Energy, Green Mountain Energy,
+  Vivint). Personal information of customers and prospective customers - names, addresses, dates of birth; NRG says no evidence
+  financial or other highly sensitive data was stolen. Number affected not disclosed. Power generation and service not affected.
+sectors: [Energy, Utilities]
+countries: [United States]
+watch: true
+keywords: [NRG Energy, NRG, Direct Energy, Reliant, Green Mountain Energy, Vivint, LockBit]
+attribution: UNATTRIBUTED
+actors:
+  - name: LockBit
+    attribution: "SecurityWeek: LockBit listed subsidiary Direct Energy on its leak site on 30 Nov (no proof posted); unclear whether connected to NRG's disclosure"
+summary: >
+  NRG Energy told the SEC (Form 8-K, 4 Dec 2026) that hackers stole company data including personal information of customers and
+  prospective customers (names, addresses, dates of birth). NRG informed law enforcement and regulators and does not expect a
+  material impact. Access vector not disclosed. LockBit listed NRG subsidiary Direct Energy on its leak site on 30 Nov, threatening
+  to publish data on 15 Dec, without samples; NRG's filing does not mention ransomware or Direct Energy (SecurityWeek, 7 Dec).
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm", reporter: "NRG Energy SEC Form 8-K (not read directly)", date: 2026-12-04}
+  - {url: "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/", reporter: SecurityWeek, date: 2026-12-07}
+  - {url: "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-07}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Watch for LockBit's 15 Dec publication threat and any count of affected people."

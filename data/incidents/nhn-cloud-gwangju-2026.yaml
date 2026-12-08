@@ -12,7 +12,7 @@ victims: >
 sectors: [Technology, Cloud, Government]
 countries: [South Korea]
 watch: true
-keywords: [NHN Cloud, NHN클라우드, Gwangju, National AI Data Center, Nvidia GPU driver]
+keywords: [NHN Cloud, NHN클라우드, Gwangju, National AI Data Center, Nvidia GPU driver, NVIDIA GPU Display Driver]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -22,13 +22,19 @@ summary: >
   First intrusion attempt around 05:25 on 29 Nov; NHN Cloud confirmed the breach on 5 Dec. Response: blocked the attacker's
   external IP, suspended the API of a compromised operations-management tool, powered off and isolated the relay node, deleted
   presumed-leaked privileges, reported to KISA, and notified affected customers individually. No CVE, driver version, malware
-  name or attribution given. LG CNS reported a separate cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link reported.
+  name or attribution given. BleepingComputer (7 Dec): NHN Cloud has 7,200+ customers including the Bank of Korea, Coupang and
+  HYBE; it is sending separate data-leak notifications to affected customers; the NVIDIA driver flaws actually used remain unknown
+  (BleepingComputer notes five NVIDIA GPU Display Driver CVEs disclosed 30 Sep - CVE-2026-47503, -47496, -47597, -47591, -47501 -
+  but does not tie them to the attack). A DDoS on the Pyeongchon (KR2) region was announced 4 Dec; API access restored in all
+  regions 7 Dec 09:00 KST. LG CNS reported a separate cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link reported.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.digitaltoday.co.kr/en/view/135935/lg-cns-nhn-cloud-hack-cloud-pc-container-breaches", reporter: Digital Today, date: 2026-12-07}
   - {url: "https://www.etoday.co.kr/news/view/2657569", reporter: Etoday, date: 2026-12-07}
   - {url: "https://www.blockmedia.co.kr/archives/1175569", reporter: Blockmedia, date: 2026-12-07}
+  - {url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/", reporter: BleepingComputer, date: 2026-12-07}
+  - {url: "https://www.nhncloud.com/kr/support/notice/10363", reporter: "NHN Cloud breach notice (not read - fetch not permitted this run)", date: 2026-12-06}
 ioc_feeds: []
 iocs: []
-notes: "No IOCs published; the attacker IP blocked by NHN Cloud was not disclosed. Nvidia driver CVE not identified - watch for an Nvidia bulletin or KISA advisory."
+notes: "BleepingComputer lists two IPs customers are advised to check for (84.32.70[.]155, 66.165.226[.]43), apparently from NHN Cloud's notice 10363, which could not be read this run - not captured as IOCs until confirmed from the notice. Exploited Nvidia driver CVE not identified - watch for an Nvidia bulletin or KISA advisory."

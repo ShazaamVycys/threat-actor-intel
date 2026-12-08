@@ -1217,6 +1217,12 @@
 "hash": "16b6fb986f4912f7",
 "updated": "2026-11-22"
 },
+"apereo-cas-llm-campaign-2026": {
+"changed": "2026-12-08",
+"first": "2026-12-08",
+"hash": "0c794599f3f116db",
+"updated": "2026-12-07"
+},
 "artex-2026": {
 "changed": "2026-12-06",
 "first": "2026-11-20",
@@ -1566,9 +1572,15 @@
 "updated": "2026-12-01"
 },
 "nhn-cloud-gwangju-2026": {
-"changed": "2026-12-07",
+"changed": "2026-12-08",
 "first": "2026-12-07",
-"hash": "f0e8814ec7946795",
+"hash": "7bd132e04a767bf5",
+"updated": "2026-12-07"
+},
+"nrg-energy-2026": {
+"changed": "2026-12-08",
+"first": "2026-12-08",
+"hash": "d197faf5b3cf40e8",
 "updated": "2026-12-07"
 },
 "openemr-exploitation-2026": {

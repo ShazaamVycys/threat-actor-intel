@@ -1816,7 +1816,7 @@
 "CVE-2026-96951": "2026-10-13",
 "CVE-2026-97229": "2026-10-29"
 },
-"last_run": "2026-12-07T18:51Z",
+"last_run": "2026-12-08T00:49Z",
 "vendor_reports": {
 "Cisco Talos|2022/04/hasker-zingostealer": "2026-11-20",
 "Cisco Talos|2022/04/haskers-gang-zingostealer": "2026-11-20",
@@ -2588,6 +2588,7 @@
 "Unit 42|2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt": "2026-12-03",
 "Unit 42|2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt": "2026-12-04",
 "Unit 42|2026-12-05-AI-agent-targeted-index.md-files.txt": "2026-12-07",
+"Unit 42|2026-12-07-Rust-LLM-Agent-Stealer-with-Telegram-Exfiltration.txt": "2026-12-08",
 "Volexity|2014/2014-10-09 - Democracy in Hong Kong Under Attack": "2026-11-20",
 "Volexity|2015/2015-04-09 - A New Shellshock Worm on the Loose": "2026-11-20",
 "Volexity|2015/2015-06-12 - Afghan Government Compromise Browser Beware": "2026-11-20",

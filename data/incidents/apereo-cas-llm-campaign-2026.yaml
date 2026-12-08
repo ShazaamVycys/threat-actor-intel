@@ -1,0 +1,39 @@
+id: apereo-cas-llm-campaign-2026
+name: LLM-assisted intrusions into Apereo CAS single sign-on servers stealing ~9,000 MFA (TOTP) seeds (CrowdStrike)
+category: exploitation
+status: contained
+activity: 2026-10-04 to 2026-10-09
+disclosed: 2026-12-07
+updated: 2026-12-07
+victims: >
+  Three organizations running Apereo CAS (open-source SSO): a U.S. logistics company, a multinational insurance company and a
+  U.S. insurance company (not named). About 9,000 TOTP seeds stolen from the Oracle MFA database, plus Kerberos keytabs, SAML
+  signing keys and OAuth/JWT signing material.
+sectors: [Logistics, Insurance]
+countries: [United States]
+watch: true
+keywords: [Apereo CAS, Apereo, SpEL injection, root@blackfyre, blackfyre, TOTP seeds, CVE-2026-52910]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  CrowdStrike (via The Hacker News, 7 Dec 2026): a "human guided agentic attack", LLM-assisted, against Apereo CAS servers between
+  4 and 9 Oct 2026. Initial access not directly observed; evidence points to a Spring Expression Language (SpEL) injection in
+  Apereo CAS patched in September 2026 (no CVE assigned) that allows unauthenticated command execution via a crafted theme header
+  sent to the public login endpoint. Post-exploitation: reverse shell, custom Java credential-harvesting toolkit, Python scripts,
+  an unsuccessful Linux kernel LPE (CVE-2026-52910) and container-escape attempt, theft of ~9,000 TOTP seeds and signing keys,
+  an implanted SSH key named "root@blackfyre", an SSH reverse tunnel, LDAP/AD reconnaissance, credential hunting on NFS, a vCenter
+  REST API login attempt, then cleanup. "The activity has not been attributed to any known threat actor or group"; a few language
+  artifacts suggest a Turkish-speaking operator, and the attacker is suspected of using models such as
+  dealignai/MiMo-V2.6-Flash-RL-UNCENSORED or Zhipu AI's GLM-5.3.
+cves: [CVE-2026-52910]
+techniques: []
+sources:
+  - {url: "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html", reporter: The Hacker News (reporting CrowdStrike CAO analysis), date: 2026-12-07}
+  - {url: "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/", reporter: "CrowdStrike (primary report; not read - fetch not permitted this run; check for IOC table)", date: 2026-12-07}
+  - {url: "https://apereo.github.io/2026/09/08/vuln/", reporter: "Apereo CAS security advisory (SpEL injection fix; not read)", date: 2026-09-08}
+ioc_feeds: []
+iocs: []
+notes: >
+  IOCs not captured: The Hacker News lists IP 84.75.40[.]95 (SSH reverse tunnel / Python TLS proxy destination) and the SSH key
+  name "root@blackfyre", but the CrowdStrike report's own IOC table could not be read this run - add from the primary report.
+  The SpEL injection has no CVE; patch Apereo CAS to the September 2026 release.
