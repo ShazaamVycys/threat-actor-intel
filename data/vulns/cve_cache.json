@@ -279,7 +279,7 @@
 "assigner": "debian",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-08",
 "found": true,
 "product": "n/a",
 "published": "2014-09-24",
@@ -787,6 +787,16 @@
 "title": "The Jakarta Multipart parser in Apache Struts 2 2.3.x before 2.3.32 and 2.5.x before 2.5.10.1 has incorrect exception handling and error-message generation during file-upload attempts, which allows \u2026",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2017-5941": {
+"assigner": "mitre",
+"fetched": "2026-12-08",
+"found": true,
+"product": "n/a",
+"published": "2017-02-09",
+"state": "PUBLISHED",
+"title": "An issue was discovered in the node-serialize package 0.0.4 for Node.js. Untrusted data passed into the unserialize() function can be exploited to achieve arbitrary code execution by passing a \u2026",
+"vendor": "n/a"
+},
 "CVE-2017-7494": {
 "assigner": "redhat",
 "cvss": 9.8,
@@ -883,6 +893,16 @@
 "state": "PUBLISHED",
 "title": "An improper handing of overflow in the UTF-8 decoder with supplementary characters can lead to an infinite loop in the decoder causing a Denial of Service. Versions Affected: Apache Tomcat 9.0.0.M9 \u2026",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2018-17057": {
+"assigner": "mitre",
+"fetched": "2026-12-08",
+"found": true,
+"product": "n/a",
+"published": "2018-09-14",
+"state": "PUBLISHED",
+"title": "An issue was discovered in TCPDF before 6.2.22. Attackers can trigger deserialization of arbitrary data via the phar:// wrapper.",
+"vendor": "n/a"
 },
 "CVE-2019-0193": {
 "assigner": "apache",
@@ -1550,6 +1570,21 @@
 "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2021-42013": {
+"assigner": "apache",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2021-10-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2021-42235": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -1705,6 +1740,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires the application to run on Tomcat as a WAR \u2026",
+"vendor": "n/a"
+},
+"CVE-2022-23940": {
+"assigner": "mitre",
+"fetched": "2026-12-08",
+"found": true,
+"product": "n/a",
+"published": "2022-03-07",
+"state": "PUBLISHED",
+"title": "SuiteCRM through 7.12.1 and 8.x through 8.0.1 allows Remote Code Execution. Authenticated users with access to the Scheduled Reports module can achieve this by leveraging PHP deserialization in the \u2026",
 "vendor": "n/a"
 },
 "CVE-2022-24905": {
@@ -1921,6 +1966,21 @@
 "state": "PUBLISHED",
 "title": "IBM Db2 code execution",
 "vendor": "IBM"
+},
+"CVE-2023-28252": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Windows 10 Version 1809",
+"published": "2023-04-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Windows Common Log File System Driver Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2023-33107": {
 "assigner": "qualcomm",
@@ -2915,6 +2975,21 @@
 "title": "Cisco ISE API Unauthenticated Remote Code Execution Vulnerability",
 "vendor": "Cisco"
 },
+"CVE-2025-21298": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Windows 10 Version 1507",
+"published": "2025-01-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Windows OLE Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2025-22214": {
 "assigner": "mitre",
 "cvss": 4.3,
@@ -3364,6 +3439,21 @@
 "state": "PUBLISHED",
 "title": "AstrBot Has Path Traversal Vulnerability in /api/chat/get_file",
 "vendor": "AstrBotDevs"
+},
+"CVE-2025-52876": {
+"assigner": "JetBrains",
+"cvss": 5.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "TeamCity",
+"published": "2025-06-23",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In JetBrains TeamCity before 2025.03.3 reflected XSS on the favoriteIcon page was possible",
+"vendor": "JetBrains"
 },
 "CVE-2025-53607": {
 "fetched": "2026-12-02",
@@ -5142,6 +5232,21 @@
 "state": "PUBLISHED",
 "title": "Code injection in Cribl Stream REST Collector pagination",
 "vendor": "Cribl"
+},
+"CVE-2026-115905": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "zip2",
+"published": "2026-10-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "zip: Critical Parser Differential & Security Control Bypass via Dual-Header Inconsistencies (Zip Cloaking) Leading to Arbitrary File Overwrite & RCE",
+"vendor": "zip-rs"
 },
 "CVE-2026-115935": {
 "assigner": "Hackrate",
@@ -11286,6 +11391,21 @@
 "title": "Lookyloo Inconsistent Authorization Enforcement for Private Captures Allows Unauthorized Data Access",
 "vendor": "Lookyloo"
 },
+"CVE-2026-135626": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Simple Membership",
+"published": "2026-11-27",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Simple Membership <= 4.9.0 - Authenticated (Contributor+) Privilege Escalation to Administrator via 'role' Parameter",
+"vendor": "wpinsider-1"
+},
 "CVE-2026-135686": {
 "assigner": "VulnCheck",
 "cvss": 9.1,
@@ -12696,11 +12816,13 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-08",
 "found": true,
 "product": "vBulletin",
 "published": "2026-12-02",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 Unauthenticated RCE via PHP Object Injection (vBulletin2Shell)",
 "vendor": "vBulletin"
@@ -13816,6 +13938,19 @@
 "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
 "vendor": "istio"
 },
+"CVE-2026-145535": {
+"assigner": "Ribose",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "RNP",
+"published": "2026-12-08",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "RNP: heap buffer overflow in ElGamal padding with the OpenSSL backend",
+"vendor": "Ribose"
+},
 "CVE-2026-145650": {
 "assigner": "VulnCheck",
 "cvss": 10.0,
@@ -13981,6 +14116,21 @@
 "state": "PUBLISHED",
 "title": "GNU libcdio 0.93 through 2.4.0 NULL Pointer Dereference via udf_ff_traverse()",
 "vendor": "GNU"
+},
+"CVE-2026-147017": {
+"assigner": "CIRCL",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "MISP",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "MISP Feed Update Could Bypass Protected Event Signature Validation",
+"vendor": "MISP"
 },
 "CVE-2026-14914": {
 "assigner": "TR-CERT",
@@ -14801,7 +14951,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-08",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -14842,11 +14992,41 @@
 "title": "Goobi viewer: Unauthenticated Solr Streaming Expression Proxy",
 "vendor": "intranda"
 },
+"CVE-2026-45695": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "kopia",
+"published": "2026-07-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Kopia: Unauthenticated RCE via SSH ProxyCommand Injection when --insecure --without-password is used",
+"vendor": "kopia"
+},
+"CVE-2026-46339": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "9router",
+"published": "2026-07-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "9Router: Unauthenticated Remote Code Execution via unprotected MCP custom plugin routes",
+"vendor": "decolua"
+},
 "CVE-2026-46364": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-08",
 "found": true,
 "product": "phpmyfaq",
 "published": "2026-05-15",
@@ -14856,6 +15036,21 @@
 "state": "PUBLISHED",
 "title": "phpMyFAQ - SQL Injection via User-Agent Header in BuiltinCaptcha",
 "vendor": "thorsten"
+},
+"CVE-2026-46442": {
+"assigner": "GitHub_M",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Flowise",
+"published": "2026-06-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Flowise: Authenticated Host RCE via POST /api/v1/node-custom-function and NodeVM Sandbox Escape",
+"vendor": "FlowiseAI"
 },
 "CVE-2026-46495": {
 "assigner": "GitHub_M",
@@ -14871,6 +15066,36 @@
 "state": "PUBLISHED",
 "title": "OpenDJ Pre-Auth RCE via Java Deserialization in JMX RMI",
 "vendor": "OpenIdentityPlatform"
+},
+"CVE-2026-46670": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "yeswiki",
+"published": "2026-08-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "YesWiki: Unauthenticated SQL Injection",
+"vendor": "YesWiki"
+},
+"CVE-2026-46725": {
+"assigner": "TYPO3",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Extension \"Content Element Selector\"",
+"published": "2026-05-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Remote Code Execution in extension \"Content Element Selector\" (ceselector)",
+"vendor": "TYPO3"
 },
 "CVE-2026-46728": {
 "assigner": "mitre",
@@ -14902,13 +15127,148 @@
 "title": "NVIDIA GPU Display Driver for Linux contains a vulnerability in the Virtual GPU Manager (vGPU plugin), where a guest VM user may cause an out-of-bounds write by sending a crafted RPC message with \u2026",
 "vendor": "NVIDIA"
 },
+"CVE-2026-47668": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "dbgate",
+"published": "2026-07-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "DbGate: Unauthenticated Remote Code Execution via JSON Script Runner",
+"vendor": "dbgate"
+},
+"CVE-2026-47670": {
+"assigner": "GitHub_M",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "dbgate",
+"published": "2026-07-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "DbGate Vulnerable to Authenticated Remote Code Execution via loadReader functionName code injection",
+"vendor": "dbgate"
+},
+"CVE-2026-48030": {
+"assigner": "GitHub_M",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "pheditor",
+"published": "2026-07-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Pheditor: OS Command Injection in terminal handler via unsanitized 'dir' parameter (CWE-78)",
+"vendor": "pheditor"
+},
+"CVE-2026-48282": {
+"assigner": "adobe",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "ColdFusion 2025",
+"published": "2026-06-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "ColdFusion | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') (CWE-22)",
+"vendor": "Adobe"
+},
+"CVE-2026-48356": {
+"assigner": "adobe",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Adobe Commerce",
+"published": "2026-07-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Adobe Commerce | Unrestricted Upload of File with Dangerous Type (CWE-434)",
+"vendor": "Adobe"
+},
 "CVE-2026-48739": {
 "fetched": "2026-12-03",
 "found": false
 },
+"CVE-2026-48908": {
+"assigner": "Joomla",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "SP Page Builder extension for Joomla",
+"published": "2026-06-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Joomla Extension - joomshaper.com - Remote Code Execution in SP Pagebuilder extension for Joomla < 6.6.2",
+"vendor": "joomshaper.net"
+},
+"CVE-2026-48909": {
+"assigner": "Joomla",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "SP LMS extension for Joomla",
+"published": "2026-06-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Joomla Extension - joomshaper.com - PHP Object injection in SP LMS extension for Joomla < 4.1.4",
+"vendor": "joomshaper.net"
+},
+"CVE-2026-48939": {
+"assigner": "Joomla",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "iCagenda extension for Joomla",
+"published": "2026-06-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla < 4.0.8/3.9.15",
+"vendor": "icagenda.com"
+},
 "CVE-2026-490949": {
 "fetched": "2026-12-08",
 "found": false
+},
+"CVE-2026-49352": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "9router",
+"published": "2026-07-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "9Router: Hardcoded Default fallback JWT Secret Allows Authentication Bypass",
+"vendor": "decolua"
 },
 "CVE-2026-49777": {
 "assigner": "Patchstack",
@@ -15809,6 +16169,21 @@
 "state": "PUBLISHED",
 "title": "Bahmni-Core: Path traversal may lead to arbitrary file write in the admin CSV import",
 "vendor": "Bahmni"
+},
+"CVE-2026-64853": {
+"assigner": "GitHub_M",
+"cvss": 7.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "versitygw",
+"published": "2026-12-07",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal: a low-privileged user reads arbitrary files on the gateway host (POSIX/ScoutFS backend)",
+"vendor": "versity"
 },
 "CVE-2026-64854": {
 "assigner": "GitHub_M",

@@ -4,12 +4,12 @@ category: supply-chain
 status: ongoing
 activity: 2026-12-05
 disclosed: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 victims: HashiCorp (IBM); 12 hashicorp GitHub repositories incl. vault, packer, dev-portal, terraform-provider-aws/-google/-azurerm/-hcp; downstream risk to Terraform, Vault and Consul users
 sectors: [Technology]
 countries: [United States]
 watch: true
-keywords: [HashiCorp, hashibot-web, hc-github-team-secure-vault-core, Terraform, Vault]
+keywords: [HashiCorp, hashibot-web, hc-github-team-secure-vault-core, Terraform, Vault, HCSEC-2026-64]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -20,11 +20,22 @@ summary: >
   _STAGING), Signore signing-service credentials, release and elevated GitHub tokens, the Terraform Registry sync token, an
   Artifactory token, cloud CI credentials and a Vercel token. Aikido found no malicious code on default or release branches and
   no malicious release as of writing, but urges users to pin versions and pause upgrades of HashiCorp products until HashiCorp
-  confirms rotation. How the bot accounts were compromised is not stated; no actor is named. No HashiCorp/IBM statement seen.
+  confirms rotation. No actor is named.
+  HashiCorp (advisory HCSEC-2026-64, 7 Dec 2026, as reported by SecurityWeek 8 Dec): it "detected potentially malicious activity"
+  in its CI systems on 5 Dec, took containment steps, restricted new software releases and is "working to rotate affected
+  credentials"; "we have not identified evidence that published community or enterprise releases of HashiCorp products have
+  been compromised." It advises avoiding automated upgrades, pinning Terraform dependencies and reviewing activity logs.
+  SecurityWeek, citing Aikido and StepSecurity: researchers could not determine how the first bot account was compromised; one
+  bot could change Vault's main codebase and publish Vault plugin releases (access to private Vault Enterprise repo
+  unconfirmed); the attackers repeatedly adapted to GitHub's security mechanisms; StepSecurity saw no new releases from
+  affected projects as of 8 Dec.
 cves: []
 sources:
   - {url: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk", reporter: Aikido Security, date: 2026-12-07}
   - {url: "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/", reporter: BleepingComputer, date: 2026-12-07}
+  - {url: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844", reporter: HashiCorp (HCSEC-2026-64), date: 2026-12-07}
+  - {url: "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline", reporter: StepSecurity, date: 2026-12-08}
+  - {url: "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/", reporter: SecurityWeek, date: 2026-12-08}
 ioc_feeds: []
 iocs:
   - {type: ipv4, value: "32.197.127[.]15", context: "HTTP POST exfil of CI secrets (ports 8443, 18739)", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
@@ -43,4 +54,6 @@ iocs:
 notes: >
   IOCs copied from Aikido's IOC list (network indicators and workflow-file SHA-256s). Not keyed in: GitHub account names, commit
   author strings, branch/file/workflow-name patterns, two dev-portal commits, two HashiCorp Vercel preview domains (victim
-  infrastructure) and one webhook.site URL Aikido marks invalid. BleepingComputer article could not be fetched this run.
+  infrastructure) and one webhook.site URL Aikido marks invalid. BleepingComputer article could not be fetched this run. HashiCorp HCSEC-2026-64 and the
+  StepSecurity timeline were not read directly (fetch not permitted 2026-12-08); their content is via SecurityWeek, and any
+  IOCs they publish are not yet captured.
