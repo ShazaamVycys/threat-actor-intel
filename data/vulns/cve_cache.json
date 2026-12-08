@@ -11,6 +11,16 @@
 "title": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQueryInformationPolicy policy function via a null session and using the SID to list the users.",
 "vendor": "n/a"
 },
+"CVE-2005-1921": {
+"assigner": "redhat",
+"fetched": "2026-12-08",
+"found": true,
+"product": "n/a",
+"published": "2005-07-01",
+"state": "PUBLISHED",
+"title": "Eval injection vulnerability in PEAR XML_RPC 1.3.0 and earlier (aka XML-RPC or xmlrpc) and PHPXMLRPC (aka XML-RPC For PHP or php-xmlrpc) 1.1 and earlier, as used in products such as (1) WordPress, \u2026",
+"vendor": "n/a"
+},
 "CVE-2006-3464": {
 "assigner": "redhat",
 "fetched": "2026-12-02",
@@ -1423,6 +1433,16 @@
 "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2021-28139": {
+"assigner": "mitre",
+"fetched": "2026-12-08",
+"found": true,
+"product": "n/a",
+"published": "2021-09-07",
+"state": "PUBLISHED",
+"title": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly restrict the Feature Page upon reception of an LMP Feature Response Extended packet, allowing attackers in \u2026",
+"vendor": "n/a"
+},
 "CVE-2021-3156": {
 "assigner": "mitre",
 "cvss": 7.8,
@@ -2760,6 +2780,21 @@
 "title": "Sangfor Operation and Maintenance Management System common.jsp unrestricted upload",
 "vendor": "Sangfor"
 },
+"CVE-2025-15521": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Academy LMS \u2013 WordPress LMS Plugin for Complete eLearning Solution",
+"published": "2026-01-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Academy LMS \u2013 WordPress LMS Plugin for Complete eLearning Solution <= 3.5.0 - Unauthenticated Privilege Escalation via Account Takeover",
+"vendor": "kodezen"
+},
 "CVE-2025-1562": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -3903,6 +3938,21 @@
 "state": "PUBLISHED",
 "title": "Missing authentication for critical function in Loom for AWS",
 "vendor": "AWS"
+},
+"CVE-2026-104088": {
+"assigner": "GitHub_M",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "openbao",
+"published": "2026-12-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+"vendor": "openbao"
 },
 "CVE-2026-104099": {
 "assigner": "GitHub_M",
@@ -6834,6 +6884,21 @@
 "title": "Code execution and SQL injection via struct-wrapped values in a forged keyset pagination cursor in Ash",
 "vendor": "ash-project"
 },
+"CVE-2026-124286": {
+"assigner": "EEF",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-08",
+"found": true,
+"product": "OTP",
+"published": "2026-11-24",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "TLS 1.2 Client Completes Handshake Without a Server Certificate",
+"vendor": "Erlang"
+},
 "CVE-2026-124446": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -7071,6 +7136,19 @@
 "state": "PUBLISHED",
 "title": "Qemu-kvm: client-triggered assertion failure in nbd_negotiate_options via nbd_opt_set_meta_context with over-long option length",
 "vendor": "Red Hat"
+},
+"CVE-2026-125690": {
+"assigner": "TV",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Full Client",
+"published": "2026-12-07",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Critical RCE Vulnerability in Teamviewer Clients",
+"vendor": "TeamViewer"
 },
 "CVE-2026-125742": {
 "assigner": "VulnCheck",
@@ -13241,6 +13319,34 @@
 "title": "CyberPanel 2.4.2 before 3.0.12 OS Command Injection via AI Scanner File API",
 "vendor": "usmannasir"
 },
+"CVE-2026-142118": {
+"assigner": "airbus",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "OnlyOffice Workspace",
+"published": "2026-12-07",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Authentication Token Forgery Due to a Shared Default Signing Key",
+"vendor": "OnlyOffice"
+},
+"CVE-2026-142119": {
+"assigner": "airbus",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "OnlyOffice Workspace",
+"published": "2026-12-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Remote Code Execution Through ASP.NET ViewState",
+"vendor": "OnlyOffice"
+},
 "CVE-2026-142505": {
 "assigner": "VulnCheck",
 "cvss": 7.1,
@@ -13413,6 +13519,19 @@
 "title": "ModStartCMS before 10.2.0 Unauthenticated Open Redirect via admin/util/switch_lang",
 "vendor": "ModStart"
 },
+"CVE-2026-143532": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Linux",
+"published": "2026-12-07",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket",
+"vendor": "Linux"
+},
 "CVE-2026-143961": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -13509,6 +13628,19 @@
 "state": "PUBLISHED",
 "title": "PAPPL 1.2.0 through 1.4.13 Integer Overflow via papplJobFilterImage",
 "vendor": "michaelrsweet"
+},
+"CVE-2026-144503": {
+"assigner": "GitLab",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Jirafeau",
+"published": "2026-12-03",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Improper Limitation of a Pathname to a Restricted Directory in Jirafeau",
+"vendor": "Jirafeau project"
 },
 "CVE-2026-14491": {
 "assigner": "Wordfence",
@@ -13653,8 +13785,19 @@
 "vendor": "BerriAI"
 },
 "CVE-2026-145693": {
-"fetched": "2026-12-07",
-"found": false
+"assigner": "microsoft",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Microsoft Exchange Server Subscription Edition RTM",
+"published": "2026-12-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Microsoft Exchange Server Spoofing Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-145800": {
 "assigner": "VulnCheck",
@@ -13840,6 +13983,21 @@
 "state": "PUBLISHED",
 "title": "Authentication Bypass in the SmartConsole Login Process Using an Application Token",
 "vendor": "checkpoint"
+},
+"CVE-2026-16262": {
+"assigner": "WPScan",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Estatik Real Estate Plugin",
+"published": "2026-08-07",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Estatik < 4.3.3 - Login CSRF",
+"vendor": "Unknown"
 },
 "CVE-2026-16663": {
 "assigner": "zephyr",
@@ -14739,6 +14897,21 @@
 "title": "ipv6: account for fraggap on the paged allocation path",
 "vendor": "Linux"
 },
+"CVE-2026-53519": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "nezha",
+"published": "2026-06-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Nezha Monitoring: Pre-auth path traversal via /dashboard.. prefix confusion leaks jwt_secret_key",
+"vendor": "nezhahq"
+},
 "CVE-2026-53552": {
 "assigner": "GitHub_M",
 "cvss": 9.6,
@@ -14754,6 +14927,156 @@
 "title": "Goploy: Cross-namespace IDOR and RCE via body-supplied row id in project and project_file handlers",
 "vendor": "zhenorzz"
 },
+"CVE-2026-53576": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "kestra",
+"published": "2026-06-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Kestra: Unauthenticated RCE via /configs path-suffix auth-filter bypass",
+"vendor": "kestra-io"
+},
+"CVE-2026-53753": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "crawl4ai",
+"published": "2026-06-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Crawl4AI: AST Sandbox Escape via gi_frame.f_back Chain - Pre-Auth RCE in Docker API",
+"vendor": "unclecode"
+},
+"CVE-2026-53787": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Order Attributes for Magento 2",
+"published": "2026-06-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Amasty Order Attributes for Magento 2 < 4.0.0 Unauthenticated Arbitrary File Upload",
+"vendor": "Amasty"
+},
+"CVE-2026-53998": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "phoenix",
+"published": "2026-11-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Phoenix: Format String Injection in applyChatTemplate",
+"vendor": "Arize-ai"
+},
+"CVE-2026-54419": {
+"assigner": "TuranSec",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "PIAF-HMS",
+"published": "2026-06-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "PIAF-HMS multiple unauthenticated SQL injection vulnerabilities via mysql_query",
+"vendor": "claudiopizzillo"
+},
+"CVE-2026-54617": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Launcher",
+"published": "2026-09-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GravitLauncher: Unauthenticated path traversal in LaunchServer FileServerHandler",
+"vendor": "GravitLauncher"
+},
+"CVE-2026-54836": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "YMC Filter",
+"published": "2026-06-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Filter & Grids plugin <= 3.11.5 - SQL Injection vulnerability",
+"vendor": "YMC"
+},
+"CVE-2026-55040": {
+"assigner": "microsoft",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Microsoft SharePoint Enterprise Server 2016",
+"published": "2026-07-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability",
+"vendor": "Microsoft"
+},
+"CVE-2026-56062": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Quotes llama",
+"published": "2026-06-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Quotes llama plugin <= 3.1.5 - SQL Injection vulnerability",
+"vendor": "oooorgle"
+},
+"CVE-2026-56070": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Advance Product Search",
+"published": "2026-06-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Advance Product Search plugin <= 1.4.4 - SQL Injection vulnerability",
+"vendor": "ThemeHunk"
+},
 "CVE-2026-56081": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -14768,6 +15091,36 @@
 "state": "PUBLISHED",
 "title": "Cap-go - Account Lockout via 2FA Misconfiguration on Unverified Email",
 "vendor": "Cap-go"
+},
+"CVE-2026-56164": {
+"assigner": "microsoft",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Microsoft SharePoint Enterprise Server 2016",
+"published": "2026-07-14",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Microsoft SharePoint Server Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
+"CVE-2026-56265": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "Crawl4AI",
+"published": "2026-06-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Crawl4AI - Authentication Bypass via Hardcoded JWT Signing Key",
+"vendor": "Crawl4AI"
 },
 "CVE-2026-56290": {
 "assigner": "Joomla",
@@ -15709,6 +16062,21 @@
 "state": "PUBLISHED",
 "title": "SPIP before 4.4.21 allows unauthenticated remote attackers to execute arbitrary code, as exploited in the wild in August 2026. This is related to code injection via an X-Spip-Filtre HTTP request \u2026",
 "vendor": "SPIP"
+},
+"CVE-2026-78006": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-08",
+"found": true,
+"product": "The Events Calendar",
+"published": "2026-09-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execution",
+"vendor": "stellarwp"
 },
 "CVE-2026-78659": {
 "assigner": "Go",

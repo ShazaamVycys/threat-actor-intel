@@ -1,18 +1,19 @@
 id: nhn-cloud-gwangju-2026
-name: NHN Cloud Gwangju region (National AI Data Center) intrusion via Nvidia GPU driver flaw
+name: NHN Cloud Gwangju region (National AI Data Center) intrusion via Nvidia GPU driver flaw; NHN Payco data of ~5.7M users leaked
 category: breach
 status: ongoing
 activity: 2026-11-29 to 2026-12-05 (first intrusion attempt ~05:25 KST 29 Nov; breach confirmed 5 Dec)
 disclosed: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-08   # Yonhap (K-VIBE), SBS, Seoul Economic Daily on NHN Payco read 2026-12-08
 victims: >
   NHN Cloud (South Korean cloud provider), Gwangju region - reported by Blockmedia as the Gwangju National AI Data Center run
   for the AI industry convergence cluster project. Containers and a hypervisor compromised; some customer instances on that
-  hypervisor showed communication with external IPs. Number of affected customers not disclosed; no personal-data leak confirmed.
-sectors: [Technology, Cloud, Government]
+  hypervisor showed communication with external IPs. Number of affected customers not disclosed. Downstream: NHN Payco (digital
+  payment service) says personal data of ~5.7 million individual members and ~360,000 merchants leaked (8 Dec 2026).
+sectors: [Technology, Cloud, Government, Financial]
 countries: [South Korea]
 watch: true
-keywords: [NHN Cloud, NHN클라우드, Gwangju, National AI Data Center, Nvidia GPU driver, NVIDIA GPU Display Driver]
+keywords: [NHN Cloud, NHN클라우드, NHN Payco, PAYCO, 페이코, Gwangju, National AI Data Center, Nvidia GPU driver, NVIDIA GPU Display Driver]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -26,7 +27,15 @@ summary: >
   HYBE; it is sending separate data-leak notifications to affected customers; the NVIDIA driver flaws actually used remain unknown
   (BleepingComputer notes five NVIDIA GPU Display Driver CVEs disclosed 30 Sep - CVE-2026-47503, -47496, -47597, -47591, -47501 -
   but does not tie them to the attack). A DDoS on the Pyeongchon (KR2) region was announced 4 Dec; API access restored in all
-  regions 7 Dec 09:00 KST. LG CNS reported a separate cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link reported.
+  regions 7 Dec 09:00 KST. Update 8 Dec 2026: NHN Payco said an outsider "exploited a software vulnerability in an
+  infrastructure service used by NHN Payco" (Seoul Economic Daily, which ties this to NHN Cloud's disclosure a day earlier)
+  between 29 Nov and 5 Dec, gained unauthorized access and installed malicious programs; the leak was confirmed 6 Dec. Personal
+  data of ~5.7 million individual members and ~360,000 merchant members leaked: names, addresses, mobile numbers, bank account
+  numbers, nationality, and for some members resident registration numbers and ID-card images (these key fields stored
+  encrypted; Payco says the keys were not leaked), plus unencrypted CI, dates of birth and gender, and for some members workplace,
+  source-of-funds and transaction-purpose details. Login IDs, passwords, payment passwords and card data were not affected. Payco
+  isolated the server, removed the malware, patched, and reported to the Financial Supervisory Service and the Personal
+  Information Protection Commission (Yonhap, SBS, Seoul Economic Daily). No attacker named. LG CNS reported a separate cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link reported.
 cves: []
 techniques: []
 sources:
@@ -34,6 +43,9 @@ sources:
   - {url: "https://www.etoday.co.kr/news/view/2657569", reporter: Etoday, date: 2026-12-07}
   - {url: "https://www.blockmedia.co.kr/archives/1175569", reporter: Blockmedia, date: 2026-12-07}
   - {url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/", reporter: BleepingComputer, date: 2026-12-07}
+  - {url: "https://korean-vibe.com/article/179561245894389", reporter: Yonhap (via K-VIBE), date: 2026-12-08}
+  - {url: "https://news.sbs.co.kr/english/article.do?news_id=N1008882862", reporter: SBS, date: 2026-12-08}
+  - {url: "https://en.sedaily.com/business/2026/12/08/nhn-payco-says-hacking-leaked-data-of-606-million-members", reporter: Seoul Economic Daily, date: 2026-12-08}
   - {url: "https://www.nhncloud.com/kr/support/notice/10363", reporter: "NHN Cloud breach notice (not read - fetch not permitted this run)", date: 2026-12-06}
 ioc_feeds: []
 iocs: []
