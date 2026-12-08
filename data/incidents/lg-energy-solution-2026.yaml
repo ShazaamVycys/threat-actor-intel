@@ -1,0 +1,34 @@
+id: lg-energy-solution-2026
+name: LG Energy Solution cyberattack halts battery production at 15 plants worldwide
+category: ransomware
+status: ongoing
+activity: 2026-12-06 (external attack detected early Sunday 6 Dec; plants restarting 7-9 Dec)
+disclosed: 2026-12-07
+updated: 2026-12-08
+victims: >
+  LG Energy Solution (South Korean battery maker): global network systems preemptively shut down and production halted at its
+  15 production facilities (Ochang in Korea, the US, Canada, China, Indonesia, Poland). 7 of 15 plants resumed on 7 Dec and 13 of
+  15 by 8 Dec 08:00 KST; plants in China and Indonesia expected to restart as early as 9 Dec. Company says the likelihood of a data
+  breach is low; what data may have been exposed was not stated.
+sectors: [Manufacturing, Energy, Automotive]
+countries: [South Korea, United States, Canada, China, Indonesia, Poland]
+watch: true
+keywords: [LG Energy Solution, LGES, LG에너지솔루션, Ochang]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  LG Energy Solution detected an external attack on its network early on Sunday 6 Dec 2026, preemptively shut down its global
+  network systems and halted production at factories worldwide; it reported the attack to authorities, ran a 24-hour emergency
+  response and said it had "secured a solution to address the cyber incident and completed its deployment across our systems"
+  (Al Jazeera, 7 Dec). Korea Times/Yonhap (8 Dec): 13 of 15 plants had completed system checks and resumed operations; LGES
+  "reportedly notified the Korea Internet & Security Agency (KISA) after suspecting a ransomware attack, but declined to confirm
+  the reports". No attacker, ransomware family, access vector or CVE disclosed. LG Group IT affiliate LG CNS reported a separate
+  suspected cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link has been reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know", reporter: Al Jazeera, date: 2026-12-07}
+  - {url: "https://www.koreatimes.co.kr/business/companies/20261208/lg-energy-resumes-operations-at-13-plants-after-cyberattack", reporter: Korea Times (Yonhap), date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: "Ransomware suspected per reports (unconfirmed by the company); category set to ransomware on that basis - revise if the company or KISA says otherwise. No IOCs published."

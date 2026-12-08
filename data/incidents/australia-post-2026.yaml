@@ -1,0 +1,34 @@
+id: australia-post-2026
+name: Australia Post breach exposes data of ~5 million customers and 335,000 staff
+category: breach
+status: contained
+activity: 2026-12 (breach identified Friday 4 Dec 2026)
+disclosed: 2026-12-08
+updated: 2026-12-08
+victims: >
+  Australia Post (government-owned postal service): personal information of approximately five million customers and 335,000
+  current and former team members. Customers: names, addresses, email addresses (Reuters adds phone numbers and dates of birth);
+  staff: contact details, dates of birth and employment information, in some cases salaries and superannuation fund names. No
+  banking or card details and no identity documents (tax file numbers, passports, driver's licences).
+sectors: [Government, Logistics, Postal]
+countries: [Australia]
+watch: true
+keywords: [Australia Post, AusPost]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Australia Post statement (8 Dec 2026): a cyber security incident "involving unauthorised access to some customer and team member
+  data"; it started advising about five million customers and 335,000 current and former team members on 8 Dec. "The incident has
+  been contained and there is no impact to Australia Post's operations or products and services." The Next Web: the breach was
+  identified on Friday 4 Dec; the Office of the Australian Information Commissioner and other authorities were notified and the
+  investigation continues with external cyber security experts; affected people are referred to IDCARE. No attacker, access
+  vector or CVE disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.nationaltribune.com.au/australia-post-statement-regarding-cyber-security-incident/", reporter: Australia Post statement (via National Tribune), date: 2026-12-08}
+  - {url: "https://thenextweb.com/news/australia-post-data-breach-5-million-customers", reporter: The Next Web, date: 2026-12-08}
+  - {url: "https://srnnews.com/australia-post-says-hack-exposes-data-of-5-million-customers/", reporter: Reuters (via SRN News), date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published."
