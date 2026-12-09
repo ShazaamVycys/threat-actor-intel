@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-03 to 2026-12-09)
 
-Built 2026-12-09 06:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-09 12:16 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 5 / 0 |
-| Incidents — new / updated | 46 / 10 |
+| Incidents — new / updated | 47 / 10 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 609 |
@@ -13,7 +13,7 @@ Built 2026-12-09 06:49 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 7 |
 | Leads waiting in the incident queue | 0 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **54** |
-| Other critical CVEs with new PoCs/exploits | 171 |
+| Other critical CVEs with new PoCs/exploits | 172 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -82,6 +82,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-09` **EPAL (Lisbon water utility, Águas de Portugal group) cyberattack affecting part of its IT systems** (`epal-lisbon-water-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-08, updated 2026-12-09 — [dn.pt](https://www.dn.pt/sociedade/epal-alvo-de-ciberataque-parte-dos-sistemas-de-informao-afetada-sem-pr-em-causa-abastecimento-e-qualidade-de-gua)
 - `2026-12-09` **Fortra "AI-driven cybersecurity event" forces revocation of all Cobalt Strike license keys** (`fortra-cobalt-strike-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-08, updated 2026-12-09 — [helpnetsecurity.com](https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/)
 - `2026-12-09` **Bangkok Dusit Medical Services (BDMS) affiliated hospitals hit by cyberattacks; patient contact data offered for sale** (`bdms-hospitals-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-12-06, updated 2026-12-08 — [nationthailand.com](https://www.nationthailand.com/news/general/40074344)
 - `2026-12-09` **US State Department SHIFTS embassy payment system breached and taken offline** (`state-department-shifts-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-07, updated 2026-12-08 — [therecord.media](https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system)
@@ -176,6 +177,7 @@ _No new malware hashes._
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
 - `2026-12-09` **[CVE-2026-89324](https://www.cve.org/CVERecord?id=CVE-2026-89324)** XTemos Basel Post Types — Basel Post Types <= 1.18 - Unauthenticated Authentication Bypass via Forged … · CVSS 9.8 · EPSS 0.0084 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-89324.yaml)
 - `2026-12-09` **[CVE-2026-22778](https://www.cve.org/CVERecord?id=CVE-2026-22778)** vllm-project vllm — vLLM leaks a heap address when PIL throws an error · CVSS 9.8 · EPSS 0.1829 — [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb)
+- `2026-12-09` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-142748.yaml)
 - `2026-12-08` **[CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362)** Linux Linux — nfsd: preflight SEQUENCE replies before accepting a slot · CVSS 9.8 · EPSS 0.0482 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-99362)
 - `2026-12-08` **[CVE-2026-97359](https://www.cve.org/CVERecord?id=CVE-2026-97359)** rejetto hfs2 — HFS2 2.4.0 RCE via Multipart Upload Filename Template Injection · CVSS 10.0 · EPSS 0.0660 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-97359)
 - `2026-12-08` **[CVE-2026-94169](https://www.cve.org/CVERecord?id=CVE-2026-94169)** Theme-one The Grid — WordPress The Grid plugin <= 2.8.1 - Remote Code Execution (RCE) vulnerability · CVSS 10.0 · EPSS 0.0442 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-94169)
@@ -233,8 +235,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-08` **[CVE-2026-53576](https://www.cve.org/CVERecord?id=CVE-2026-53576)** kestra-io kestra — Kestra: Unauthenticated RCE via /configs path-suffix auth-filter bypass · CVSS 10.0 · EPSS 0.0319 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-53576)
 - `2026-12-08` **[CVE-2026-53519](https://www.cve.org/CVERecord?id=CVE-2026-53519)** nezhahq nezha — Nezha Monitoring: Pre-auth path traversal via /dashboard.. prefix confusion … · CVSS 9.1 · EPSS 0.0193 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-53519)
 - `2026-12-08` **[CVE-2026-52824](https://www.cve.org/CVERecord?id=CVE-2026-52824)** kimai kimai — Kimai: Default APP_SECRET in Docker Image Enables Cookie Forgery and Account … · CVSS 9.1 · EPSS 0.0206 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-52824)
-- `2026-12-08` **[CVE-2026-52806](https://www.cve.org/CVERecord?id=CVE-2026-52806)** gogs gogs — Gogs: RCE via git rebase --exec argument injection in pull request merge · CVSS 9.9 · EPSS 0.0791 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-52806)
-- …and 111 more (see `vulnerabilities.xlsx`)
+- …and 112 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

@@ -13733,6 +13733,21 @@
 "title": "ModStartCMS before 10.2.0 Unauthenticated Open Redirect via admin/util/switch_lang",
 "vendor": "ModStart"
 },
+"CVE-2026-142748": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-09",
+"found": true,
+"product": "Microsoft .NET Framework 3.5",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": ".NET Framework Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-143147": {
 "assigner": "Linux",
 "cvss": 7.8,

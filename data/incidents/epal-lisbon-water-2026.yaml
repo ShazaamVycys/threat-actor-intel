@@ -1,0 +1,34 @@
+id: epal-lisbon-water-2026
+name: EPAL (Lisbon water utility, Águas de Portugal group) cyberattack affecting part of its IT systems
+category: breach
+status: ongoing
+activity: 2026-12 (confirmed by EPAL on 8 Dec 2026; intrusion and detection dates not published)
+disclosed: 2026-12-08
+updated: 2026-12-09   # DN/Lusa 12-08, RTP 12-09, Tek Notícias 12-09 and Postal 12-09 read 2026-12-09; EPAL statement not read directly
+victims: EPAL - Empresa Portuguesa das Águas Livres (Lisbon water utility, Grupo Águas de Portugal); part of its information systems; public website taken offline
+sectors: [Water, Critical infrastructure]
+countries: [Portugal]
+watch: true
+keywords: [EPAL, Águas de Portugal, Aguas de Portugal, Islanders New Generation Cartel]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  EPAL / Grupo Águas de Portugal communiqué of 8 Dec 2026 (reported by Lusa/DN and RTP): a cyberattack "afetou parte dos
+  sistemas de informação da empresa" (affected part of the company's information systems) without putting "o abastecimento e a
+  qualidade da água" (water supply and quality) at risk. Response procedures were triggered immediately with the competent
+  entities, including the Centro Nacional de Cibersegurança (CNCS); recovery and gradual restoration of the affected IT systems
+  under way. The official website was deactivated and still down on 9 Dec; the MyAqua app, epalnet digital counter and phone
+  centre kept working. A self-named group "Islanders New Generation Cartel" claimed on an underground forum (relayed on X) to have
+  compromised email servers, backups and SCADA telemetry and threatened a leak within seven days; EPAL and the authorities have
+  not confirmed the claim and the proof was not independently authenticated (Postal, citing Cibersegurança.PT). Came a day after
+  the defacement of Portugal's Ministry of Justice portal (signature "Gothic Panda Enterprises"); no evidence links the two.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.dn.pt/sociedade/epal-alvo-de-ciberataque-parte-dos-sistemas-de-informao-afetada-sem-pr-em-causa-abastecimento-e-qualidade-de-gua", reporter: Diário de Notícias / Lusa, date: 2026-12-08}
+  - {url: "https://www.rtp.pt/noticias/pais/depois-da-justica-a-epal-empresa-do-grupo-aguas-de-portugal-debate-se-com-ataque-informatico_n1784206", reporter: RTP, date: 2026-12-09}
+  - {url: "https://tek.sapo.pt/noticias/internet/artigos/portal-da-justica-e-epal-alvo-de-ciberataques-no-arranque-da-semana/", reporter: Tek Notícias, date: 2026-12-09}
+  - {url: "https://postal.pt/nacional/primeiro-o-ministerio-da-justica-agora-a-epal-quem-sao-os-grupos-que-reivindicaram-os-ataques-aos-sistemas-informaticos/", reporter: Postal, date: 2026-12-09}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, root cause, ransomware family or data-theft confirmation published. The group claim (incl. SCADA telemetry access) is unverified; EPAL's statement mentions only information systems. Watch for the 7-day leak deadline (~15 Dec)."
