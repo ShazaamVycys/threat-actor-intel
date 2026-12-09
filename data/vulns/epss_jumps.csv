@@ -1,1 +1,2 @@
 First Added,CVE,Priority,EPSS,EPSS Percentile,CVSS,Severity,CISA Exploitation,Vendor,Product,Title,PoCs,Tracked Actors,Tracked Incidents,CVE Record
+2026-12-09,CVE-2026-125812,HIGHLIGHT,0.5044,0.990,9.8,CRITICAL,none,WP Media,WP Rocket,WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability,"GitHub 6, Nuclei 1",,wp-rocket-cve-2026-125812,https://www.cve.org/CVERecord?id=CVE-2026-125812

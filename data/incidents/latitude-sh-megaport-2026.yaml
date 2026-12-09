@@ -1,0 +1,31 @@
+id: latitude-sh-megaport-2026
+name: Latitude.sh (Megaport) bare-metal cloud host breach; 20 servers accessed, VM service suspended, Solana validators exposed
+category: breach
+status: ongoing
+activity: 2026-12 (first identified 2026-12-07)
+disclosed: 2026-12-09
+updated: 2026-12-09   # DailyCoin 12-09 (citing Megaport ASX disclosure) read 2026-12-09; ASX PDF not read
+victims: >
+  Latitude.sh (bare-metal/cloud hosting subsidiary of Australia's Megaport): attackers accessed 20 servers, five physical servers
+  compromised; signs of access to a back-office database with "limited customer information". ~100 Solana validators host there
+  (third-party estimate ~15% of voting stake). Megaport core network unaffected.
+sectors: [Technology, Cloud Hosting, Cryptocurrency]
+countries: [Australia, United States]
+watch: true
+keywords: [Latitude.sh, Megaport]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Megaport (ASX disclosure, 9 Dec 2026, via DailyCoin): a breach at Latitude.sh was "first identified on December 7"; attackers
+  accessed 20 servers and compromised five physical servers; logs of ~13,000 of 16,000+ active customer servers checked so far;
+  back-office database with limited customer information accessed. Virtual-machine services suspended; bare-metal stays online;
+  ASX trading halt requested. Customers told to reset root passwords, inspect SSH keys and rotate credentials. No confirmed
+  losses or stolen funds disclosed. No attribution.
+cves: []
+techniques: []
+sources:
+  - {url: "https://company-announcements.afr.com/asx/mp1/746bef88-f358-11f1-8a57-224fb64a3c2f.pdf", reporter: "Megaport ASX disclosure (not read; cited by DailyCoin)", date: 2026-12-09}
+  - {url: "https://dailycoin.com/solana-validator-host-latitude-sh-breach-megaport/", reporter: DailyCoin, date: 2026-12-09}
+ioc_feeds: []
+iocs: []
+notes: "Only crypto-trade press read so far; confirm against the ASX filing or established security news. No IOCs published."

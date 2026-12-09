@@ -1438,6 +1438,16 @@
 "title": "Check & Log Email < 1.0.3 - Admin+ SQL Injections",
 "vendor": "Unknown"
 },
+"CVE-2021-26120": {
+"assigner": "mitre",
+"fetched": "2026-12-09",
+"found": true,
+"product": "n/a",
+"published": "2021-02-22",
+"state": "PUBLISHED",
+"title": "Smarty before 3.1.39 allows code injection via an unexpected function name after a {function name= substring.",
+"vendor": "n/a"
+},
 "CVE-2021-26855": {
 "assigner": "microsoft",
 "cvss": 9.1,
@@ -6767,6 +6777,21 @@
 "state": "PUBLISHED",
 "title": "ContentPen < 1.1.1 - Unauthenticated Stored XSS via API Key Disclosure",
 "vendor": "Unknown"
+},
+"CVE-2026-123135": {
+"assigner": "VulDB",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-09",
+"found": true,
+"product": "dify",
+"published": "2026-11-05",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "langgenius dify Sandbox Run __init__.py hard-coded credentials",
+"vendor": "langgenius"
 },
 "CVE-2026-123158": {
 "assigner": "mitre",

@@ -4,16 +4,18 @@ category: extortion
 status: ongoing
 activity: 2026-12 (claim posted 6 Dec 2026; sample log timestamps from 8 Oct 2026 per Cyberpress)
 disclosed: 2026-12-07
-updated: 2026-12-08   # National Herald (IANS inputs) and Cyberpress read 2026-12-08
+updated: 2026-12-09   # Help Net Security 12-09 (The Cabal claim) read 2026-12-09; National Herald (IANS inputs) and Cyberpress read 2026-12-08
 victims: Nestlé (Swiss food and beverage company); claimed ~360,000 files / 51 GB (leak-site listing shows 17 GB); not confirmed by Nestlé
 sectors: [Food and Beverage, Manufacturing]
 countries: [Switzerland]
 watch: true
-keywords: [Nestlé, Nestle, Emperador]
-attribution: CRIMINAL
+keywords: [Nestlé, Nestle, Emperador, The Cabal]
+attribution: MIXED
 actors:
   - name: Emperador
     attribution: "Self-claimed on its leak site (6 Dec 2026); claim unverified per National Herald / Cyberpress"
+  - name: The Cabal
+    attribution: "Help Net Security: a group calling itself The Cabal separately claimed a breach (unverified); 'no confirmed link between Emperador and The Cabal'"
 summary: >
   Nestlé said on 7 Dec 2026 (statement to AFP) "We are currently investigating indications of a cybersecurity incident", had
   brought in external cybersecurity specialists, had detected no disruption and business was continuing normally; it did not
@@ -22,13 +24,16 @@ summary: >
   files (~51 GB; the listing shows 17 GB), and per Cyberpress also 987,909 employee records, 138,421 ID photographs and 24.4
   million payment-related log messages. Cyberpress describes it as data-theft extortion without confirmed encryption; its look at
   four released files found Entra ID-style identity exports and an application log timestamped 8 Oct 2026 with partial card
-  information but no full card numbers. Initial access not reported.
+  information but no full card numbers. Initial access not reported. Help Net Security (9 Dec): a day after Emperador's post, a
+  group calling itself The Cabal (which also claimed the DoorDash breach) claimed a breach and leaked a 369 MB set of 987,400 Entra
+  directory user records; unverified, no confirmed link between the two groups.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.nationalheraldindia.com/international/nestle-probes-suspected-cyberattack-after-hackers-demand-80-million-ransom", reporter: National Herald (IANS inputs), date: 2026-12-08}
   - {url: "https://cyberpress.org/nestle-investigates-cyberattack/", reporter: Cyberpress, date: 2026-12-08}
   - {url: "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/", reporter: "BNN Bloomberg (not read - fetch not permitted this run)", date: 2026-12-07}
+  - {url: "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/", reporter: Help Net Security, date: 2026-12-09}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs published. AFP statement quoted via secondary outlets; BNN Bloomberg and Quartz pages could not be read. Watch for Nestlé confirmation and any vendor reporting on Emperador."

@@ -1,0 +1,27 @@
+id: hargreaves-lansdown-2026
+name: Hargreaves Lansdown investment platform breach exposing client National Insurance numbers and holdings balances
+category: breach
+status: contained
+activity: 2026-12 (dates not disclosed)
+disclosed: 2026-12-09
+updated: 2026-12-09   # Sky News via Yahoo Finance UK 12-09 read 2026-12-09
+victims: Hargreaves Lansdown (UK investment platform, ~2.2 million clients, ~£205bn under administration); number of affected clients not given
+sectors: [Financial Services]
+countries: [United Kingdom]
+watch: true
+keywords: [Hargreaves Lansdown]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Hargreaves Lansdown (client email and spokesperson, 9 Dec 2026, via Sky News): an "unauthorised third party obtained some client
+  data" — "name, date of birth and National Insurance Number, contact information, and HL account information such as balances of
+  holdings". No evidence that bank details, ID document copies or passwords/Secure Numbers were taken; "The incident has been
+  contained and resolved"; client money and investments safe. The FCA is "engaging with the firm". Sky: not known whether it is
+  linked to a separate NCSC warning about a critical Microsoft vulnerability. No group named; access route not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://uk.finance.yahoo.com/news/hargreaves-lansdown-cyber-attack-sees-160500883.html", reporter: Sky News (via Yahoo Finance UK), date: 2026-12-09}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or attribution published. Check for an affected-client count, an extortion claim and whether the NCSC-flagged Microsoft flaw (possibly Exchange CVE-2026-145693) was involved."

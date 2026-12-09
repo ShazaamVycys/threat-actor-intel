@@ -1475,6 +1475,12 @@
 "hash": "f9332057d66766df",
 "updated": "2026-12-04"
 },
+"hargreaves-lansdown-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "e0a1357cdd929f0b",
+"updated": "2026-12-09"
+},
 "hashicorp-github-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-07",
@@ -1528,6 +1534,12 @@
 "first": "2026-11-29",
 "hash": "3de12bc005663351",
 "updated": "2026-11-29"
+},
+"latitude-sh-megaport-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "7682f782ac76d9a9",
+"updated": "2026-12-09"
 },
 "lg-cns-cloud-pc-2026": {
 "changed": "2026-12-07",
@@ -1596,10 +1608,10 @@
 "updated": "2026-11-23"
 },
 "nestle-emperador-2026": {
-"changed": "2026-12-08",
+"changed": "2026-12-09",
 "first": "2026-12-08",
-"hash": "661d45e24d49b006",
-"updated": "2026-12-08"
+"hash": "c865e81b6970dd3a",
+"updated": "2026-12-09"
 },
 "nhk-culture-2026": {
 "changed": "2026-12-06",
@@ -1838,8 +1850,8 @@
 "woolworths-2026": {
 "changed": "2026-12-09",
 "first": "2026-12-04",
-"hash": "1bbf4e6e011cb94f",
-"updated": "2026-12-08"
+"hash": "69890c0cb4302de9",
+"updated": "2026-12-09"
 },
 "wp-rocket-cve-2026-125812": {
 "changed": "2026-12-02",

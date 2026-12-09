@@ -4,16 +4,18 @@ category: breach
 status: ongoing
 activity: 2026-12 (breach and detection dates not disclosed)
 disclosed: 2026-12-04
-updated: 2026-12-08   # GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
+updated: 2026-12-09   # Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
 victims: >
   Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
   "the number of impacted members and customers is being assessed". New Zealand customers not affected.
 sectors: [Retail]
 countries: [Australia, New Zealand]
 watch: true
-keywords: [Woolworths, Everyday Rewards, BIG W, Milkrun]
+keywords: [Woolworths, Everyday Rewards, KrimCo, BIG W, Milkrun]
 attribution: CRIMINAL
-actors: []
+actors:
+  - name: KrimCo
+    attribution: "Help Net Security citing the Guardian: a purported hacker using the name KrimCo is offering the data for sale (claim)"
 summary: >
   Woolworths Group (ASX disclosure and press conference, 4 Dec 2026): "We have identified unauthorised access by cyber criminals to
   Woolworths Group's customer database." Data exposed: first and last name, date of birth, address, email, phone number and
@@ -25,7 +27,9 @@ summary: >
   criminals" and "as a precaution has isolated the impacted systems"; online shopping and Everyday Rewards services for Woolworths
   Supermarkets (Australia and New Zealand), BIG W and Milkrun were temporarily shut down, while stores stayed open. ASD and the
   National Office of Cyber Security are involved. Not known whether the same actors were behind both incidents; no ransomware
-  named and no restoration timetable given.
+  named and no restoration timetable given. Help Net Security (9 Dec, citing the Guardian): a seller using the name "KrimCo" offers
+  93 GB "for sale on the dark web" for $100,000-200,000, claiming 10.3 million records with both email and phone; Woolworths found a
+  sample "said to belong to its customers" online but "had not verified it".
 cves: []
 techniques: []
 sources:
@@ -33,6 +37,7 @@ sources:
   - {url: "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted", reporter: Cyber Daily, date: 2026-12-04}
   - {url: "https://gbhackers.com/woolworths-shuts-down-online-shopping/", reporter: GBHackers (citing Woolworths ASX announcement), date: 2026-12-08}
   - {url: "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4", reporter: SBS News, date: 2026-12-09}
+  - {url: "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/", reporter: Help Net Security, date: 2026-12-09}
   - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
 ioc_feeds: []
 iocs: []
