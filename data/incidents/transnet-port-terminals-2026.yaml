@@ -1,0 +1,27 @@
+id: transnet-port-terminals-2026
+name: Transnet Port Terminals (South Africa) cyberattack takes NAVIS terminal system offline; force majeure declared
+category: malware-campaign
+status: ongoing
+activity: 2026-12 (malicious software discovered 4 Dec 2026)
+disclosed: 2026-12-06
+updated: 2026-12-08   # The Record 12-08 read 2026-12-09; TPT statement on X not read directly
+victims: Transnet Port Terminals (state-owned South African port operator); operations at five terminals disrupted
+sectors: [Transportation]
+countries: [South Africa]
+watch: true
+keywords: [Transnet, TPT, NAVIS]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (8 Dec 2026), citing Transnet Port Terminals statements: malicious software was discovered on Friday 4 Dec, the NAVIS
+  terminal operating system was taken offline, and TPT invoked force majeure on Sunday 6 Dec, citing "the nature and impact of the
+  cyber threat, the extended system downtime". Five terminals were affected; the threat is described as contained, recovery is
+  under way with refrigerated containers prioritised, and TPT did not believe data was stolen as of 7 Dec. No actor named; The
+  Record calls it the third port cyberattack in recent weeks.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack", reporter: The Record (Recorded Future News), date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, malware name or attribution published. Category is malware-campaign only because the victim reported malicious software; revise if ransomware is confirmed."

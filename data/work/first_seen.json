@@ -1727,6 +1727,12 @@
 "hash": "a7685d461b50141d",
 "updated": "2026-11-27"
 },
+"state-department-shifts-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "ac41a04affb86d87",
+"updated": "2026-12-08"
+},
 "tanker-cyberattacks-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-25",
@@ -1750,6 +1756,12 @@
 "first": "2026-11-26",
 "hash": "ead6e6be12797572",
 "updated": "2026-11-25"
+},
+"transnet-port-terminals-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "b79899dc94ab5014",
+"updated": "2026-12-08"
 },
 "tsmc-employee-data-2026": {
 "changed": "2026-11-27",
@@ -1806,10 +1818,10 @@
 "updated": "2026-11-30"
 },
 "woolworths-2026": {
-"changed": "2026-12-04",
+"changed": "2026-12-09",
 "first": "2026-12-04",
-"hash": "677912c1bfcb4483",
-"updated": "2026-12-04"
+"hash": "1bbf4e6e011cb94f",
+"updated": "2026-12-08"
 },
 "wp-rocket-cve-2026-125812": {
 "changed": "2026-12-02",

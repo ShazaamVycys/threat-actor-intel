@@ -1,17 +1,17 @@
 id: woolworths-2026
-name: Woolworths Group (Australia) customer database breach, ~14 million records
+name: Woolworths Group (Australia) customer database breach (~14 million records) and follow-on intrusion forcing online shopping offline
 category: breach
-status: contained
+status: ongoing
 activity: 2026-12 (breach and detection dates not disclosed)
 disclosed: 2026-12-04
-updated: 2026-12-04   # ABC News (upd. 2026-12-04 17:10 AEDT) and Cyber Daily 12-04 read 2026-12-04; ASX announcement and BleepingComputer not read
+updated: 2026-12-08   # GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
 victims: >
   Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
   "the number of impacted members and customers is being assessed". New Zealand customers not affected.
 sectors: [Retail]
-countries: [Australia]
+countries: [Australia, New Zealand]
 watch: true
-keywords: [Woolworths, Everyday Rewards]
+keywords: [Woolworths, Everyday Rewards, BIG W, Milkrun]
 attribution: CRIMINAL
 actors: []
 summary: >
@@ -20,15 +20,22 @@ summary: >
   Everyday Rewards card number; credit card details, bank details and passwords not affected per Woolworths. The database was
   contained and taken offline, and access to the Everyday Rewards app and website was restricted. CEO Amanda Bardwell said no
   ransom demand had been received and the company does not pay. ACSC and OAIC notified. ABC: potentially the largest data breach
-  in Australian history. No group named; initial access not disclosed.
+  in Australian history. No group named; initial access not disclosed. A sample of the data appeared online on 7 Dec (GBHackers).
+  Second incident, 8 Dec 2026 (ASX statement as quoted by SBS News): Woolworths "identified potential unauthorised activity by cyber
+  criminals" and "as a precaution has isolated the impacted systems"; online shopping and Everyday Rewards services for Woolworths
+  Supermarkets (Australia and New Zealand), BIG W and Milkrun were temporarily shut down, while stores stayed open. ASD and the
+  National Office of Cyber Security are involved. Not known whether the same actors were behind both incidents; no ransomware
+  named and no restoration timetable given.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078", reporter: ABC News, date: 2026-12-04}
   - {url: "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted", reporter: Cyber Daily, date: 2026-12-04}
+  - {url: "https://gbhackers.com/woolworths-shuts-down-online-shopping/", reporter: GBHackers (citing Woolworths ASX announcement), date: 2026-12-08}
+  - {url: "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4", reporter: SBS News, date: 2026-12-09}
   - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
 ioc_feeds: []
 iocs: []
 notes: >
   14 million is the size of the database, not a confirmed count of affected people. No IOCs or attribution published; check for an
-  extortion claim, the ASX announcement and an affected-customer count.
+  extortion claim, the 8 Dec ASX announcement text, the cause of the 8 Dec intrusion and an affected-customer count.

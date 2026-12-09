@@ -1,0 +1,35 @@
+id: state-department-shifts-2026
+name: US State Department SHIFTS embassy payment system breached and taken offline
+category: breach
+status: ongoing
+activity: 2026-11 (about two weeks before 7 Dec 2026 per NBC News)
+disclosed: 2026-12-07
+updated: 2026-12-08   # The Record 12-08, US News (Reuters) 12-07 headline and OpenClassActions 12-08 (NBC/Fox/Nextgov summary) read 2026-12-09; NBC News, Reuters and CNBC pages not read directly
+victims: >
+  US Department of State: SHIFTS (Secure HTTP Internet File Transfer System), the unclassified system US embassies use to
+  distribute funds for housing, transportation and pay; reportedly also handles transactions for other federal agencies
+  (Nextgov/FCW, via OpenClassActions). Number of people affected and data exposed not disclosed.
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: [SHIFTS, Secure HTTP Internet File Transfer System, State Department]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  NBC News (7 Dec 2026, two people familiar with the incident; carried by Reuters) reported that the State Department's SHIFTS
+  payment tool was taken offline about two weeks earlier after a cyberattack. A State Department spokesperson told Recorded Future
+  News that "potentially inappropriate activity was identified associated with this unclassified system, the Department
+  proactively protected sensitive information"; an official said the vulnerability "has been discovered and patched" and a
+  workaround keeps payments moving while the platform is restored. No attacker named; The Record notes only that other recent
+  federal breaches were reported (NYT) as China-linked, without tying SHIFTS to them.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system", reporter: The Record (Recorded Future News), date: 2026-12-08}
+  - {url: "https://www.usnews.com/news/top-news/articles/2026-12-07/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports", reporter: Reuters (via US News) citing NBC News, date: 2026-12-07}
+  - {url: "https://openclassactions.com/news/data-breaches/state-department-shifts-payment-system-breach-2026.php", reporter: OpenClassActions (summary of NBC, Fox News, Nextgov/FCW), date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs, CVE or attribution published. The exploited vulnerability is unnamed. Check for an official State Department notice,
+  the affected-data scope and any link to the China-attributed federal intrusions (cia-osint-system-2026, fbi-ncic-2026, usda-2026).

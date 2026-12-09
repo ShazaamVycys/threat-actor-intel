@@ -4504,7 +4504,7 @@
 "CVE-2026-97229",
 "CVE-2026-98432"
 ],
-"last_run": "2026-12-08T18:48Z",
+"last_run": "2026-12-09T00:49Z",
 "msf": [
 "auxiliary/admin/2wire/xslt_password_reset",
 "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
@@ -4605,6 +4605,7 @@
 "auxiliary/admin/http/wp_wplms_privilege_escalation",
 "auxiliary/admin/http/zimbra_email_impersonation",
 "auxiliary/admin/kerberos/ms14_068_kerberos_checksum",
+"auxiliary/admin/ldap/kerberloss",
 "auxiliary/admin/ldap/vmware_vcenter_vmdir_auth_bypass",
 "auxiliary/admin/maxdb/maxdb_cons_exec",
 "auxiliary/admin/misc/brother_default_admin_auth_bypass_cve_2024_51978",
@@ -4774,6 +4775,7 @@
 "auxiliary/gather/crushftp_fileread_cve_2024_4040",
 "auxiliary/gather/cve_2021_27850_apache_tapestry_hmac_key",
 "auxiliary/gather/d20pass",
+"auxiliary/gather/docmost_fileread_cve_2025_57231",
 "auxiliary/gather/dolibarr_creds_sqli",
 "auxiliary/gather/drupal_openid_xxe",
 "auxiliary/gather/emc_cta_xxe",
@@ -5026,6 +5028,7 @@
 "auxiliary/scanner/http/tvt_nvms_traversal",
 "auxiliary/scanner/http/vicidial_multiple_sqli",
 "auxiliary/scanner/http/vicidial_sql_enum_users_pass",
+"auxiliary/scanner/http/vllm_anthropic_info_leak",
 "auxiliary/scanner/http/vllm_multimodal_info_leak",
 "auxiliary/scanner/http/wangkongbao_traversal",
 "auxiliary/scanner/http/webdav_internal_ip",
@@ -14115,5 +14118,5 @@
 "1488526683": "2026-12-08",
 "1488536431": "2026-12-08"
 },
-"poc_watermark": "2026-12-08T18:48Z"
+"poc_watermark": "2026-12-09T00:49Z"
 }
