@@ -1,0 +1,33 @@
+id: fortra-cobalt-strike-2026
+name: Fortra "AI-driven cybersecurity event" forces revocation of all Cobalt Strike license keys
+category: breach
+status: ongoing
+activity: 2026-11 (detected 30 Nov 2026)
+disclosed: 2026-12-08
+updated: 2026-12-09   # Help Net Security 12-08, The Hacker News 12-08 and Risky Bulletin 12-09 read 2026-12-09; Fortra status page and cobaltstrike.com blog not read (fetch blocked); BleepingComputer 12-08 not read (fetch failed)
+victims: Fortra (US security software vendor); Cobalt Strike download server and externally facing services of Cobalt Strike, Brand Protection, Suspicious Email Analysis and Cloud Email Protection taken offline; all Cobalt Strike customers' license keys revoked
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [Fortra, Cobalt Strike, "4.13.1"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Help Net Security and The Hacker News (8 Dec 2026), citing Fortra's status page: Fortra detected "an AI-driven cybersecurity
+  event" and on 30 Nov 2026 took the Cobalt Strike download server offline and temporarily disabled externally facing services
+  for Cobalt Strike, Brand Protection, Suspicious Email Analysis and Cloud Email Protection. An external incident response firm
+  is investigating. Fortra "believes" Cobalt Strike customer information and download packages were not affected, but revoked
+  all current license keys and is reissuing them with Cobalt Strike 4.13.1, which rejects 4.13 licenses. Fortra has not said
+  what role AI played; no actor named. Risky Bulletin (9 Dec) calls it a "mysterious cybersecurity breach".
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/", reporter: Help Net Security, date: 2026-12-08}
+  - {url: "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html", reporter: The Hacker News, date: 2026-12-08}
+  - {url: "https://news.risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack", reporter: Risky Business (Risky Bulletin), date: 2026-12-09}
+  - {url: "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974", reporter: "Fortra status page (not read)", date: 2026-12-08}
+  - {url: "https://www.cobaltstrike.com/blog/cobalt-strike-4131-and-license-reissuance", reporter: "Fortra / Cobalt Strike blog (not read)", date: 2026-12-08}
+  - {url: "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/", reporter: "BleepingComputer (not read)", date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, CVEs or attribution published. Watch for leaked 4.13 licenses/watermarks or cracked builds attributed to this incident, and for any link to agentic offensive frameworks (see artex-2026); none reported so far."

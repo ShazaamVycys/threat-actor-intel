@@ -3594,6 +3594,21 @@
 "title": "Dataease H2 data source JDBC URL validation bypass leads to remote code execution",
 "vendor": "dataease"
 },
+"CVE-2025-64163": {
+"assigner": "GitHub_M",
+"cvss": 8.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-09",
+"found": true,
+"product": "dataease",
+"published": "2025-11-05",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "DataEase's DB2 is vulnerable to SSRF",
+"vendor": "dataease"
+},
 "CVE-2025-64512": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -4782,6 +4797,21 @@
 "state": "PUBLISHED",
 "title": "Openwave Webtop Media Transcoder does not enforce administrator-defined file type restrictions to restrict the file-types to be converted. This may allow an authenticated user to process and convert \u2026",
 "vendor": "Openwave Messaging (Ireland) Limited"
+},
+"CVE-2026-111925": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-09",
+"found": true,
+"product": "Mopidy",
+"published": "2026-10-19",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Mopidy before 4.0.5 Path Traversal via File Backend library.lookup",
+"vendor": "Mopidy"
 },
 "CVE-2026-112212": {
 "assigner": "GitLab",
@@ -16466,6 +16496,21 @@
 "title": "A remote unauthorized attacker with network access via port 4307/TCP to the TrueConf server versions 5.3.X to 5.3.9, 5.4.X to 5.4.9, 5.5.X to 5.5.5, and earlier could execute an arbitrary script by \u2026",
 "vendor": "TrueConf"
 },
+"CVE-2026-72530": {
+"assigner": "Kaspersky",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-09",
+"found": true,
+"product": "TrueConf Server",
+"published": "2026-08-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A remote unauthorized attacker with network access via port 4307/TCP to the TrueConf server versions 5.3.X to 5.3.9, 5.4.X to 5.4.9, 5.5.X to 5.5.5, and earlier could use a specially crafted script \u2026",
+"vendor": "TrueConf"
+},
 "CVE-2026-72867": {
 "assigner": "GitHub_M",
 "cvss": 9.9,
@@ -17185,6 +17230,21 @@
 "state": "PUBLISHED",
 "title": "Issabel Framework Hard-coded JWT Key RCE via pbxapi/manager/originate",
 "vendor": "Issabel Foundation"
+},
+"CVE-2026-89324": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-09",
+"found": true,
+"product": "Basel Post Types",
+"published": "2026-11-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Basel Post Types <= 1.18 - Unauthenticated Authentication Bypass via Forged Opauth Callback Signature with Hardcoded Fallback Salt",
+"vendor": "XTemos"
 },
 "CVE-2026-90436": {
 "assigner": "apache",

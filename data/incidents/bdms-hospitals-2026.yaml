@@ -1,0 +1,28 @@
+id: bdms-hospitals-2026
+name: Bangkok Dusit Medical Services (BDMS) affiliated hospitals hit by cyberattacks; patient contact data offered for sale
+category: data-theft
+status: ongoing
+activity: 2026-11 to 2026-12 ("recent weeks" before 6 Dec 2026)
+disclosed: 2026-12-06
+updated: 2026-12-08   # The Nation (Thailand) 12-06 (mod. 12-08) and Daily Beirut 12-07 read 2026-12-09; BDMS statement not read directly
+victims: Bangkok Dusit Medical Services (Thailand's largest private hospital group); several affiliated hospitals; patients' full names, phone numbers, email and postal addresses
+sectors: [Healthcare]
+countries: [Thailand]
+watch: true
+keywords: [BDMS, Bangkok Dusit, Bangkok Hospital]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Nation (6 Dec 2026), reporting a BDMS statement of 6 Dec: several BDMS-affiliated hospitals were hit by cyberattacks in
+  recent weeks, after posts on several online platforms offered for sale what sellers claimed was personal data of people who
+  used group hospitals. Preliminary findings: unauthorized access to full names, phone numbers, email addresses and postal
+  addresses; BDMS says health records, credit card numbers and other financial data were not compromised. Reported to the
+  Personal Data Protection Committee and cybercrime police. No actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.nationthailand.com/news/general/40074344", reporter: The Nation (Thailand), date: 2026-12-06}
+  - {url: "https://dailybeirut.com/en/technology-and-science/bdms-confirms-cyberattack-on-thai-hospital-network/", reporter: Daily Beirut, date: 2026-12-07}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, attribution, root cause or record count published. Number of affected hospitals not stated."

@@ -1253,6 +1253,12 @@
 "hash": "d40bf95d1de79d49",
 "updated": "2026-11-30"
 },
+"bdms-hospitals-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "cdf98508bc9d8193",
+"updated": "2026-12-08"
+},
 "beget-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
@@ -1420,6 +1426,12 @@
 "first": "2026-11-27",
 "hash": "dfd45ae6cfba04de",
 "updated": "2026-11-26"
+},
+"fortra-cobalt-strike-2026": {
+"changed": "2026-12-09",
+"first": "2026-12-09",
+"hash": "31719a97996d8aa6",
+"updated": "2026-12-09"
 },
 "foxconn-whitearmor-2026": {
 "changed": "2026-12-03",
