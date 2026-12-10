@@ -1,0 +1,33 @@
+id: greece-gsis-myaade-2026
+name: Cyberattack on Greek state IT infrastructure (GSIS) takes myAADE tax portal offline; Taxisnet password reset advised
+category: other
+status: ongoing
+activity: 2026-12 (detected on a Friday, reported 2026-12-07; ongoing at the weekend)
+disclosed: 2026-12-07
+updated: 2026-12-07   # The Record 12-07 read 2026-12-10
+victims: >
+  Greek government IT infrastructure (General Secretariat of Information Systems) supporting online tax services and hundreds of
+  other government applications; myAADE tax portal offline for nearly three hours
+sectors: [Government]
+countries: [Greece]
+watch: true
+keywords: [GSIS, myAADE, Taxisnet, AADE]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (7 Dec 2026): Greece's Ministry of Digital Governance said it was working with the National Cybersecurity Authority on
+  a cyberattack detected on Friday against state IT infrastructure that supports online tax services and hundreds of other
+  government applications; the myAADE tax portal was offline for nearly three hours on Saturday and security measures were applied
+  across government systems. Officials found "no evidence that citizens' personal data was leaked" but advised citizens to change
+  their Taxisnet passwords. A GSIS statement attributed the outage to "infrastructure upgrades". No attacker identified; Greek
+  authorities had separately linked a "Chinese group" to the earlier foreign and justice ministry breaches
+  (incident greece-ministries-2026), with no link confirmed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/greece-tax-portal-myaade-disruption", reporter: The Record, date: 2026-12-07}
+  - {url: "https://www.gsis.gr/anabathmisi-ypodomon-genikis-grammateias-pliroforiakon-systimaton-kai-psifiakis-diakybernisis", reporter: GSIS, date: 2026-12-05}
+ioc_feeds: []
+iocs: []
+notes: >
+  GSIS statement linked by The Record, not read directly (its date is approximate: "Saturday"). No IOCs or attribution published.

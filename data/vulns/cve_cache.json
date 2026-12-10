@@ -2545,6 +2545,36 @@
 "title": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary code via a crafted HTTP request.",
 "vendor": "n/a"
 },
+"CVE-2024-4367": {
+"assigner": "mozilla",
+"cvss": 5.6,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Firefox",
+"published": "2024-05-14",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "A type check was missing when handling fonts in PDF.js, which would allow arbitrary JavaScript execution in the PDF.js context. This vulnerability affects Firefox < 126, Firefox ESR < 115.11, and \u2026",
+"vendor": "Mozilla"
+},
+"CVE-2024-45506": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "n/a",
+"published": "2024-09-04",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "HAProxy 2.9.x before 2.9.10, 3.0.x before 3.0.4, and 3.1.x through 3.1-dev6 allows a remote denial of service for HTTP/2 zero-copy forwarding (h2_send loop) under a certain set of conditions, as \u2026",
+"vendor": "n/a"
+},
 "CVE-2024-4577": {
 "assigner": "php",
 "cvss": 9.8,
@@ -3354,6 +3384,21 @@
 "state": "PUBLISHED",
 "title": "tj-actions changed-files before 46 allows remote attackers to discover secrets by reading actions logs. (The tags v1 through v45.0.7 were affected on 2025-03-14 and 2025-03-15 because they were \u2026",
 "vendor": "tj-actions"
+},
+"CVE-2025-30156": {
+"assigner": "GitHub_M",
+"cvss": 8.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "ceph",
+"published": "2026-08-27",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ceph: AES-CBC misuse in CephX and RADOSGW enables authentication bypass and credential forgery",
+"vendor": "ceph"
 },
 "CVE-2025-31133": {
 "assigner": "GitHub_M",
@@ -15105,6 +15150,21 @@
 "title": "HTTP.sys Information Disclosure Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-145717": {
+"assigner": "f5",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "BIG-IP",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "BIG-IP APM vulnerability",
+"vendor": "F5"
+},
 "CVE-2026-145800": {
 "assigner": "VulnCheck",
 "cvss": 8.2,
@@ -15258,6 +15318,34 @@
 "title": "Super Forms <= 6.3.313 - Unauthenticated Arbitrary File Upload via 'data' Parameter (datauristring / value)",
 "vendor": "WebRehab"
 },
+"CVE-2026-149073": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "shairport-sync",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Shairport Sync before 5.8 Use-After-Free via Repeated AirPlay 2 Stream SETUP",
+"vendor": "mikebrady"
+},
+"CVE-2026-149074": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "shairport-sync",
+"published": "2026-12-09",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Shairport Sync before 5.8 Denial of Service via Uninitialized Pointer Free in GET /info",
+"vendor": "mikebrady"
+},
 "CVE-2026-14914": {
 "assigner": "TR-CERT",
 "cvss": 10.0,
@@ -15287,6 +15375,19 @@
 "state": "PUBLISHED",
 "title": "User Registration & Membership <= 5.1.2 - Unauthenticated Privilege Escalation via Membership Registration",
 "vendor": "wpeverest"
+},
+"CVE-2026-149213": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "webmin",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Webmin before 2.680 and Usermin before 2.580 Authentication Bypass via miniserv External Authentication Newline Injection",
+"vendor": "webmin"
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -15828,6 +15929,21 @@
 "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-2113": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "tpadmin",
+"published": "2026-02-07",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "yuan1994 tpadmin WebUploader preview.php deserialization",
+"vendor": "yuan1994"
+},
 "CVE-2026-21509": {
 "assigner": "microsoft",
 "cvss": 7.8,
@@ -16320,6 +16436,21 @@
 "title": "Crawl4AI < 0.8.0 Docker API Unauthenticated Remote Code Execution via Hooks Parameter",
 "vendor": "unclecode"
 },
+"CVE-2026-2699": {
+"assigner": "ProgressSoftware",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "ShareFile Storage Zones Controller",
+"published": "2026-04-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "EAR vulnerability in Progress ShareFile Storage Zones Controller (SZC)",
+"vendor": "Progress"
+},
 "CVE-2026-27119": {
 "assigner": "GitHub_M",
 "cvss": 5.1,
@@ -16594,6 +16725,21 @@
 "fetched": "2026-12-02",
 "found": false
 },
+"CVE-2026-3055": {
+"assigner": "NetScaler",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "ADC",
+"published": "2026-03-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Insufficient input validation leading to memory overread",
+"vendor": "NetScaler"
+},
 "CVE-2026-30772": {
 "fetched": "2026-12-05",
 "found": false
@@ -16717,6 +16863,36 @@
 "state": "PUBLISHED",
 "title": "WordPress Elementor Pro plugin <= 4.2.1 - Arbitrary File Upload vulnerability",
 "vendor": "Elementor"
+},
+"CVE-2026-3296": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Everest Forms \u2013 Contact Form, Payment Form, Quiz, Survey & Custom Form Builder",
+"published": "2026-04-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Everest Forms <= 3.4.3 - Unauthenticated PHP Object Injection via Form Entry Metadata",
+"vendor": "wpeverest"
+},
+"CVE-2026-3300": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Everest Forms Pro",
+"published": "2026-03-31",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Everest Forms Pro <= 1.9.12 - Unauthenticated Remote Code Execution via Calculation Field",
+"vendor": "WPEverest"
 },
 "CVE-2026-33017": {
 "assigner": "GitHub_M",
@@ -17033,6 +17209,21 @@
 "title": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-3584": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Kali Forms \u2014 Contact Form & Drag-and-Drop Builder",
+"published": "2026-03-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Kali Forms <= 2.4.9 - Unauthenticated Remote Code Execution via form_process",
+"vendor": "wpchill"
+},
 "CVE-2026-37004": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -17063,6 +17254,21 @@
 "title": "Directory Traversal vulnerability in fohrloop dash-uploader v.0.1.0 through v.0.7.0a2 allows a remote attacker to execute arbitrary code via the dash_uploader/httprequesthandler.py, \u2026",
 "vendor": "n/a"
 },
+"CVE-2026-3844": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Breeze Cache",
+"published": "2026-04-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Breeze Cache <= 2.4.4 - Unauthenticated Arbitrary File Upload via fetch_gravatar_from_remote",
+"vendor": "cloudways"
+},
 "CVE-2026-3854": {
 "assigner": "GitHub_P",
 "cvss": 8.7,
@@ -17077,6 +17283,21 @@
 "state": "PUBLISHED",
 "title": "Remote code execution via git push option injection in GitHub Enterprise Server",
 "vendor": "GitHub"
+},
+"CVE-2026-3891": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Pix for WooCommerce",
+"published": "2026-03-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Pix for WooCommerce <= 1.5.0 - Unauthenticated Arbitrary File Upload",
+"vendor": "linknacional"
 },
 "CVE-2026-3910": {
 "assigner": "Chrome",
@@ -17423,6 +17644,21 @@
 "title": "MagicMirror\u00b2: Unauthenticated SSRF via /cors endpoint",
 "vendor": "MagicMirrorOrg"
 },
+"CVE-2026-4257": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Contact Form by Supsystic",
+"published": "2026-03-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Contact Form by Supsystic <= 1.7.36 - Unauthenticated Server-Side Template Injection via Prefill Functionality",
+"vendor": "supsysticcom"
+},
 "CVE-2026-42589": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -17603,6 +17839,21 @@
 "title": "Kopia: Unauthenticated RCE via SSH ProxyCommand Injection when --insecure --without-password is used",
 "vendor": "kopia"
 },
+"CVE-2026-4631": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "",
+"published": "2026-04-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cockpit: cockpit: unauthenticated remote code execution due to ssh command-line argument injection",
+"vendor": ""
+},
 "CVE-2026-46339": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -17768,6 +18019,21 @@
 "title": "Pheditor: OS Command Injection in terminal handler via unsanitized 'dir' parameter (CWE-78)",
 "vendor": "pheditor"
 },
+"CVE-2026-4810": {
+"assigner": "GoogleCloud",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Agent Development Kit (ADK)",
+"published": "2026-04-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Remote Code Execution in Google Agent Development Kit (ADK)",
+"vendor": "Google Cloud"
+},
 "CVE-2026-48282": {
 "assigner": "adobe",
 "cvss": 10.0,
@@ -17801,6 +18067,21 @@
 "CVE-2026-48739": {
 "fetched": "2026-12-03",
 "found": false
+},
+"CVE-2026-4883": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Piotnet Forms",
+"published": "2026-05-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Piotnet Forms <= 2.1.40 - Unauthenticated Arbitrary File Upload via Form File Upload",
+"vendor": "Piotnet"
 },
 "CVE-2026-48908": {
 "assigner": "Joomla",

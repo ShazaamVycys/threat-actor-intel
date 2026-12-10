@@ -1,0 +1,29 @@
+id: agco-ptx-2026
+name: AGCO cyberattack disrupts business and manufacturing systems of its PTx precision-agriculture unit (material impact, SEC 8-K)
+category: other
+status: ongoing
+activity: 2026-11-15 onward
+disclosed: 2026-12-07
+updated: 2026-12-08   # The Record 12-08 read 2026-12-10
+victims: AGCO Corporation (US agricultural equipment maker); PTx smart-farming / autonomy business and manufacturing systems
+sectors: [Manufacturing, Agriculture]
+countries: [United States]
+watch: true
+keywords: [AGCO, PTx, PTx Trimble]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AGCO SEC Form 8-K (reported by The Record, 8 Dec 2026): a cyberattack on 15 Nov 2026 affected "business and manufacturing systems
+  of PTx", its precision-agriculture/autonomy unit; operations at certain PTx facilities are temporarily unavailable and the ability
+  to fulfil PTx orders is impacted, with a "material impact" expected on Q4 and full-year 2026 results. AGCO says the incident is
+  contained to PTx and it "has not identified evidence of a broader compromise of AGCO's corporate environment." Law enforcement was
+  contacted; no group had claimed the attack as of 8 Dec. Restoration timing unclear.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.sec.gov/ix?doc=/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm", reporter: AGCO (SEC 8-K), date: 2026-12-07}
+  - {url: "https://therecord.media/agco-agriculture-company-ptx-hacked", reporter: The Record, date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: >
+  8-K linked by The Record, not read directly. No IOCs, attack type or claim published; watch for a ransomware claim.

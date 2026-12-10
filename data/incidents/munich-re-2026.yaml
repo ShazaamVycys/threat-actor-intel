@@ -1,0 +1,30 @@
+id: munich-re-2026
+name: Munich Re takes all internet-facing systems offline worldwide after cyberattacks on several group entities
+category: other
+status: ongoing
+activity: 2026-12 (attacks detected and managed the week before 7 Dec 2026)
+disclosed: 2026-12-07
+updated: 2026-12-08   # The Record 12-08 read 2026-12-10
+victims: Munich Re (world's largest reinsurer, Germany); several group entities; internet-facing systems taken offline worldwide
+sectors: [Insurance, Financial services]
+countries: [Germany]
+watch: true
+keywords: [Munich Re, Munich Reinsurance, Munich Re Group]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Munich Re statement (7 Dec 2026, reported by The Record 8 Dec): the company detected and managed cyberattacks on "several group
+  entities" the previous week and took all internet-facing systems offline as a precaution; a controlled, business-prioritised
+  restart began 8 Dec, and "it may take considerable time until all systems are up and running again." Munich Re told DPA it was
+  still investigating whether data was stolen. Bavarian cybercrime prosecutors and state criminal police are investigating. The
+  nature of the attacks has not been disclosed and no group has claimed them.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html", reporter: Munich Re, date: 2026-12-07}
+  - {url: "https://therecord.media/munich-re-cyber-insurance-offline", reporter: The Record, date: 2026-12-08}
+ioc_feeds: []
+iocs: []
+notes: >
+  Munich Re statement linked by The Record, not read directly. No IOCs, claim or attack type published; watch for a ransomware
+  or extortion claim and confirmation of data theft.

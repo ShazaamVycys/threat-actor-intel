@@ -505,6 +505,11 @@
 "first": "baseline",
 "hash": "4a24f4223e14e2ab"
 },
+"Kimsuky|https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html|1": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "c3c37c83886cbe25"
+},
 "Kimsuky|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1000,6 +1005,11 @@
 "first": "baseline",
 "hash": "f515b171c40383ac"
 },
+"UAT-7810|https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html|1": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "cdddcba97bb58a7b"
+},
 "UNC1088||1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1205,6 +1215,12 @@
 "hash": "ea8a03ddc660d7c7",
 "updated": "2026-12-04"
 },
+"agco-ptx-2026": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "6cfe516c057c9853",
+"updated": "2026-12-08"
+},
 "ai-agent-index-md-injection-2026": {
 "changed": "2026-12-07",
 "first": "2026-12-07",
@@ -1398,9 +1414,9 @@
 "updated": "2026-11-23"
 },
 "exchange-cve-2026-145693": {
-"changed": "2026-12-08",
+"changed": "2026-12-10",
 "first": "2026-12-07",
-"hash": "9b04268583758426",
+"hash": "5091ae0a52a515ad",
 "updated": "2026-12-08"
 },
 "extendthemes-wordpress-supply-chain-2026": {
@@ -1468,6 +1484,12 @@
 "first": "2026-11-24",
 "hash": "ef68dbd7a45c615c",
 "updated": "2026-11-23"
+},
+"greece-gsis-myaade-2026": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "970243df3f4397f2",
+"updated": "2026-12-07"
 },
 "greece-ministries-2026": {
 "changed": "2026-12-04",
@@ -1600,6 +1622,12 @@
 "first": "2026-12-07",
 "hash": "95e127e44b94ab5d",
 "updated": "2026-12-04"
+},
+"munich-re-2026": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "a2ddd3f6873182b7",
+"updated": "2026-12-08"
 },
 "mycolorado-2026": {
 "changed": "2026-11-26",
