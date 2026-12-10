@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12 (breach and detection dates not disclosed)
 disclosed: 2026-12-04
-updated: 2026-12-09   # Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
+updated: 2026-12-10   # ABC News live blog 12-10 read 2026-12-10; Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
 victims: >
   Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
   "the number of impacted members and customers is being assessed". New Zealand customers not affected.
@@ -30,6 +30,12 @@ summary: >
   named and no restoration timetable given. Help Net Security (9 Dec, citing the Guardian): a seller using the name "KrimCo" offers
   93 GB "for sale on the dark web" for $100,000-200,000, claiming 10.3 million records with both email and phone; Woolworths found a
   sample "said to belong to its customers" online but "had not verified it".
+  ABC News live blog (10 Dec 2026): Woolworths is "still investigating the two cyber attacks"; CEO Amanda Bardwell said "I took
+  the difficult but necessary decision to shut down our online business" after security teams found "potential unauthorised
+  activity involving additional systems", detected "in real time". No restoration timeframe; investigation in its "early stages".
+  Distribution centres reverted to manual processing (Transport Workers' Union); fresh-stock transfers from customer fulfilment
+  centres resumed on 10 Dec while many digital systems stayed offline. Part of a wave of Australian incidents the same week (NAB
+  DDoS, Australia Post); the Prime Minister said there was "no indication at this stage" of foreign state coordination.
 cves: []
 techniques: []
 sources:
@@ -38,6 +44,7 @@ sources:
   - {url: "https://gbhackers.com/woolworths-shuts-down-online-shopping/", reporter: GBHackers (citing Woolworths ASX announcement), date: 2026-12-08}
   - {url: "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4", reporter: SBS News, date: 2026-12-09}
   - {url: "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/", reporter: Help Net Security, date: 2026-12-09}
+  - {url: "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302", reporter: ABC News, date: 2026-12-10}
   - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
 ioc_feeds: []
 iocs: []

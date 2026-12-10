@@ -1,0 +1,32 @@
+id: nab-ddos-2026
+name: National Australia Bank online and app banking knocked offline by DDoS attack; two other big-four banks fend off DDoS
+category: ddos
+status: ongoing
+activity: 2026-12-09
+disclosed: 2026-12-09
+updated: 2026-12-10   # ABC News 12-09 and ABC live blog 12-10 read 2026-12-10
+victims: >
+  National Australia Bank (NAB): internet and app banking unavailable from about 4:45pm AEDT on 9 Dec 2026; two other (unnamed)
+  big-four Australian banks headed off DDoS attacks earlier the same day without apparent disruption.
+sectors: [Financial services]
+countries: [Australia]
+watch: true
+keywords: [NAB, National Australia Bank, DDoS]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  NAB statement (ABC News, 9 Dec 2026): "The disruption was caused by a Distributed Denial of Service (DDoS) attack." NAB said
+  "This is not a cyber hack to steal data or information" and there was "no evidence that customer accounts or data were
+  compromised"; services were progressively restored that evening. The ABC understands two other big-four banks headed off DDoS
+  attacks earlier on 9 Dec. No group has claimed the attacks. ABC live blog (10 Dec): ASIC and APRA called hundreds of financial
+  entities to an emergency roundtable supported by ASD; the Prime Minister said agencies could not rule out coordination but there
+  was "no indication at this stage" of foreign state actors. Occurred the same week as the Woolworths and Australia Post incidents.
+cves: []
+techniques: [T1498]
+sources:
+  - {url: "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196", reporter: ABC News, date: 2026-12-09}
+  - {url: "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302", reporter: ABC News, date: 2026-12-10}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs, claim or attribution published. Watch for a hacktivist claim, the names of the other two banks and any ASD/ACSC advisory.

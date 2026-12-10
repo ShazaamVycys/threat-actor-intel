@@ -1403,6 +1403,12 @@
 "hash": "9b04268583758426",
 "updated": "2026-12-08"
 },
+"extendthemes-wordpress-supply-chain-2026": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "0cdf5e9cf3496e58",
+"updated": "2026-12-10"
+},
 "fbi-ncic-2026": {
 "changed": "2026-12-05",
 "first": "2026-11-21",
@@ -1606,6 +1612,12 @@
 "first": "2026-11-24",
 "hash": "bad62f3338b2b7ec",
 "updated": "2026-11-23"
+},
+"nab-ddos-2026": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "ffa2f6e4ff778f2a",
+"updated": "2026-12-10"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-09",
@@ -1848,10 +1860,10 @@
 "updated": "2026-11-30"
 },
 "woolworths-2026": {
-"changed": "2026-12-09",
+"changed": "2026-12-10",
 "first": "2026-12-04",
-"hash": "69890c0cb4302de9",
-"updated": "2026-12-09"
+"hash": "0a319d7016911d51",
+"updated": "2026-12-10"
 },
 "wp-rocket-cve-2026-125812": {
 "changed": "2026-12-02",
