@@ -1488,10 +1488,10 @@
 "updated": "2026-12-09"
 },
 "hashicorp-github-2026": {
-"changed": "2026-12-08",
+"changed": "2026-12-10",
 "first": "2026-12-07",
-"hash": "57fa9499fa575ad8",
-"updated": "2026-12-08"
+"hash": "74aa306262c1e1a7",
+"updated": "2026-12-10"
 },
 "hexpm-2026": {
 "changed": "2026-11-25",
@@ -1617,6 +1617,12 @@
 "changed": "2026-12-10",
 "first": "2026-12-10",
 "hash": "ffa2f6e4ff778f2a",
+"updated": "2026-12-10"
+},
+"nemesiis-cve-2026-142748": {
+"changed": "2026-12-10",
+"first": "2026-12-10",
+"hash": "e26af38ecd682464",
 "updated": "2026-12-10"
 },
 "nestle-emperador-2026": {

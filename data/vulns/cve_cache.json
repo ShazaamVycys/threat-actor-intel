@@ -4996,6 +4996,36 @@
 "title": "nodejs-whisper through 0.3.1 OS Command Injection via convertToWavType",
 "vendor": "ChetanXpro"
 },
+"CVE-2026-110796": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "zitadel",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+"vendor": "zitadel"
+},
+"CVE-2026-110801": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "zitadel",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+"vendor": "zitadel"
+},
 "CVE-2026-110858": {
 "assigner": "VulnCheck",
 "cvss": 9.2,
@@ -9213,6 +9243,21 @@
 "state": "PUBLISHED",
 "title": "k8s-mcp-server: Missing authentication on default SSE/HTTP transport allows unauthenticated Kubernetes tool execution",
 "vendor": "reza-gholizade"
+},
+"CVE-2026-13001": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Podlove Podcast Publisher",
+"published": "2026-07-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Podlove Podcast Publisher <= 4.5.1 - Unauthenticated Arbitrary File Upload via podlove_image_cache_url Parameter",
+"vendor": "eteubert"
 },
 "CVE-2026-130178": {
 "assigner": "GitHub_M",
@@ -14862,6 +14907,21 @@
 "title": "Improper Limitation of a Pathname to a Restricted Directory in Jirafeau",
 "vendor": "Jirafeau project"
 },
+"CVE-2026-14483": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Realtyna Organic IDX plugin + WPL Real Estate",
+"published": "2026-07-31",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Realtyna Organic IDX plugin + WPL Real Estate <= 5.2.0 - Unauthenticated Arbitrary File Upload via 'files[file]' Parameter via Public I/O 'set_property' Command",
+"vendor": "realtyna"
+},
 "CVE-2026-14491": {
 "assigner": "Wordfence",
 "cvss": 7.5,
@@ -15183,6 +15243,21 @@
 "title": "MISP Feed Update Could Bypass Protected Event Signature Validation",
 "vendor": "MISP"
 },
+"CVE-2026-14894": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Super Forms \u2013 Drag & Drop Form Builder",
+"published": "2026-07-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Super Forms <= 6.3.313 - Unauthenticated Arbitrary File Upload via 'data' Parameter (datauristring / value)",
+"vendor": "WebRehab"
+},
 "CVE-2026-14914": {
 "assigner": "TR-CERT",
 "cvss": 10.0,
@@ -15228,6 +15303,21 @@
 "title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter",
 "vendor": "jackdewey"
 },
+"CVE-2026-15409": {
+"assigner": "sonicwall",
+"cvss": 10.0,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "SMA1000",
+"published": "2026-07-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place interface. A remote unauthenticated attacker could potentially cause the appliance to make \u2026",
+"vendor": "SonicWall"
+},
 "CVE-2026-15723": {
 "assigner": "GitLab",
 "cvss": 8.2,
@@ -15243,11 +15333,41 @@
 "title": "Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection') in GitLab",
 "vendor": "GitLab"
 },
+"CVE-2026-15733": {
+"assigner": "certcc",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "WGDashboard",
+"published": "2026-08-06",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "WGDashboard Remote Code Execution vulnerability",
+"vendor": "WGDashboard"
+},
+"CVE-2026-15826": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "User Profile Builder \u2013 Beautiful User Registration Forms, User Profiles & User \u2026",
+"published": "2026-08-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "User Profile Builder <= 3.16.4 - Unauthenticated Authentication Bypass via Type Confusion to Administrator Account Takeover via 'username' Parameter",
+"vendor": "cozmoslabs"
+},
 "CVE-2026-16232": {
 "assigner": "checkpoint",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-09",
+"fetched": "2026-12-10",
 "found": true,
 "product": "Quantum Security Management",
 "published": "2026-07-22",
@@ -17851,6 +17971,21 @@
 "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-5073": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "ARMember Premium \u2013 Membership Plugin, Content Restriction, Member Levels, User \u2026",
+"published": "2026-06-02",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ARMember Premium <= 7.3.1 - Unauthenticated SQL Injection via 'order' Parameter",
+"vendor": "armember"
+},
 "CVE-2026-50751": {
 "assigner": "checkpoint",
 "cvss": 9.3,
@@ -18121,6 +18256,36 @@
 "title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-5524": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Divi Form Builder",
+"published": "2026-07-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Divi Form Builder <= 5.1.8 - Unauthenticated Arbitrary File Upload Leading to Remote Code Execution via 'acceptFileTypes' Parameter",
+"vendor": "Divi Engine"
+},
+"CVE-2026-5562": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "kafka-ui",
+"published": "2026-04-05",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "provectus kafka-ui Endpoint testexecutions validateAccess code injection",
+"vendor": "provectus"
+},
 "CVE-2026-56062": {
 "assigner": "Patchstack",
 "cvss": 9.3,
@@ -18225,6 +18390,21 @@
 "state": "PUBLISHED",
 "title": "Joomla Extension - balbooa.com - Unauthenticated file upload in Balbooa Forms extension < 2.4.1",
 "vendor": "balbooa.com"
+},
+"CVE-2026-5718": {
+"assigner": "Wordfence",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Drag and Drop Multiple File Upload for Contact Form 7",
+"published": "2026-04-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Drag and Drop Multiple File Upload for Contact Form 7 <= 1.3.9.7 - Unauthenticated Arbitrary File Upload via Non-ASCII Filename Blacklist Bypass",
+"vendor": "glenwpcoder"
 },
 "CVE-2026-57227": {
 "assigner": "GitHub_M",
@@ -18616,6 +18796,21 @@
 "title": "WordPress DirectoryPress plugin <= 3.6.27 - Local File Inclusion vulnerability",
 "vendor": "Designinvento"
 },
+"CVE-2026-6279": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Avada (Fusion) Builder",
+"published": "2026-05-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Avada (Fusion) Builder <= 3.15.2 - Unauthenticated Remote Code Execution via PHP Function Injection via 'render_logics' Shortcode Attribute via Widget AJAX Handler",
+"vendor": "themefusion"
+},
 "CVE-2026-62970": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -18688,6 +18883,21 @@
 "state": "PUBLISHED",
 "title": "Bahmni-Core: Path traversal may lead to arbitrary file write in the admin CSV import",
 "vendor": "Bahmni"
+},
+"CVE-2026-6433": {
+"assigner": "WPScan",
+"cvss": 7.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Custom css-js-php",
+"published": "2026-05-11",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Custom CSS JS PHP <= 2.0.7 - Unauthenticated SQL Injection to RCE",
+"vendor": "Unknown"
 },
 "CVE-2026-64853": {
 "assigner": "GitHub_M",
@@ -18821,6 +19031,21 @@
 "state": "PUBLISHED",
 "title": "Algernon: Case-insensitive filesystem lets unauthenticated requests bypass /admin,/repo,/data permission-prefix gate",
 "vendor": "xyproto"
+},
+"CVE-2026-6875": {
+"assigner": "SN",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "ServiceNow AI Platform",
+"published": "2026-07-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Sandbox Escape in ServiceNow AI Platform",
+"vendor": "ServiceNow"
 },
 "CVE-2026-69083": {
 "assigner": "VulnCheck",
@@ -19270,6 +19495,21 @@
 "title": "GitPython before 3.1.59 Remote Code Execution via Config Injection",
 "vendor": "gitpython-developers"
 },
+"CVE-2026-7873": {
+"assigner": "ibm",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Langflow OSS",
+"published": "2026-06-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Code Injection Vulnerability in Code Validation Endpoint",
+"vendor": "IBM"
+},
 "CVE-2026-80325": {
 "assigner": "Ping Identity",
 "cvss": 9.3,
@@ -19284,6 +19524,21 @@
 "state": "PUBLISHED",
 "title": "Incorrect Permission Assignment for Policy Objects",
 "vendor": "Ping Identity"
+},
+"CVE-2026-8037": {
+"assigner": "ProgressSoftware",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "LoadMaster",
+"published": "2026-06-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "OS Command Injection Remote Code Execution Vulnerability in Progress LoadMaster, ECS Connection Manager, Object Scale Connection Manager & MOVEit WAF",
+"vendor": "Progress Software"
 },
 "CVE-2026-80462": {
 "assigner": "ProgressSoftware",
@@ -19300,6 +19555,21 @@
 "title": "Privilege Escalation in Progress Chef Automate",
 "vendor": "Progress Software"
 },
+"CVE-2026-8054": {
+"assigner": "dotCMS",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "dotCMS Core",
+"published": "2026-05-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated SQL Injection in dotCMS Publish Audit API",
+"vendor": "dotCMS"
+},
 "CVE-2026-81578": {
 "assigner": "PaperCut",
 "cvss": 8.8,
@@ -19314,6 +19584,21 @@
 "state": "PUBLISHED",
 "title": "PaperCut MF/NG: Authentication Bypass",
 "vendor": "PaperCut"
+},
+"CVE-2026-8181": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Burst Statistics \u2013 Privacy-Friendly WordPress Analytics (Google Analytics \u2026",
+"published": "2026-05-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account Takeover",
+"vendor": "burstbv"
 },
 "CVE-2026-82067": {
 "assigner": "mongodb",
@@ -19675,6 +19960,21 @@
 "title": "A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. \u2026",
 "vendor": "Apple"
 },
+"CVE-2026-8713": {
+"assigner": "Wordfence",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Avada (Fusion) Builder",
+"published": "2026-06-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Avada (Fusion) Builder <= 3.15.3 - Unauthenticated Arbitrary File Deletion via Form Entry Value",
+"vendor": "themefusion"
+},
 "CVE-2026-87902": {
 "assigner": "hackerone",
 "cvss": 8.1,
@@ -19765,6 +20065,21 @@
 "title": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-9082": {
+"assigner": "drupal",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Drupal core",
+"published": "2026-05-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Drupal core - Highly critical - SQL injection - SA-CORE-2026-004",
+"vendor": "Drupal"
+},
 "CVE-2026-90898": {
 "assigner": "JFROG",
 "cvss": 9.8,
@@ -19779,6 +20094,36 @@
 "state": "PUBLISHED",
 "title": "Bifrost unauthenticated remote code execution via MCP stdio client registration",
 "vendor": "maximhq"
+},
+"CVE-2026-9103": {
+"assigner": "ibm",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Langflow OSS",
+"published": "2026-07-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Superuser Token Issuance via Auto-Login Endpoint",
+"vendor": "IBM"
+},
+"CVE-2026-9198": {
+"assigner": "ibm",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Langflow OSS",
+"published": "2026-07-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Unauthenticated Remote Code Execution via Auto-Login Bypass and Code Validation",
+"vendor": "IBM"
 },
 "CVE-2026-93616": {
 "assigner": "checkpoint",
@@ -19884,6 +20229,34 @@
 "state": "PUBLISHED",
 "title": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
 "vendor": "nukeviet"
+},
+"CVE-2026-95856": {
+"assigner": "GitHub_M",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "mcp-server-circleci",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+"vendor": "CircleCI-Public"
+},
+"CVE-2026-9586": {
+"assigner": "SRA",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-10",
+"found": true,
+"product": "Switchvox SMB Edition",
+"published": "2026-07-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Unauthenticated SQL Injection Leading to Remote Code Execution in Switchvox SMB",
+"vendor": "Sangoma"
 },
 "CVE-2026-97229": {
 "assigner": "GitLab",

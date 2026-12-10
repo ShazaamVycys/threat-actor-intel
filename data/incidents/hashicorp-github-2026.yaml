@@ -1,15 +1,15 @@
 id: hashicorp-github-2026
-name: HashiCorp GitHub bot accounts abused to steal CI/CD secrets and release-signing credentials (Vault, Packer, Terraform providers)
+name: HashiCorp GitHub bot accounts abused to steal CI/CD secrets and release-signing credentials; HCP Terraform suspended after unauthorized access
 category: supply-chain
 status: ongoing
-activity: 2026-12-05
+activity: 2026-12-05 to 2026-12-09
 disclosed: 2026-12-07
-updated: 2026-12-08
-victims: HashiCorp (IBM); 12 hashicorp GitHub repositories incl. vault, packer, dev-portal, terraform-provider-aws/-google/-azurerm/-hcp; downstream risk to Terraform, Vault and Consul users
+updated: 2026-12-10   # Aikido 12-09 (HCP Terraform) read 2026-12-10; Cyber Press 12-10 read 2026-12-10; BleepingComputer 12-09 and HashiCorp bulletin update not read (fetch failed/blocked)
+victims: HashiCorp (IBM); HCP Terraform hosted service (customers not yet told of impact); 12 hashicorp GitHub repositories incl. vault, packer, dev-portal, terraform-provider-aws/-google/-azurerm/-hcp; downstream risk to Terraform, Vault and Consul users
 sectors: [Technology]
 countries: [United States]
 watch: true
-keywords: [HashiCorp, hashibot-web, hc-github-team-secure-vault-core, Terraform, Vault, HCSEC-2026-64]
+keywords: [HashiCorp, HCP Terraform, euploading, hashibot-web, hc-github-team-secure-vault-core, Terraform, Vault, HCSEC-2026-64]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -29,6 +29,14 @@ summary: >
   bot could change Vault's main codebase and publish Vault plugin releases (access to private Vault Enterprise repo
   unconfirmed); the attackers repeatedly adapted to GitHub's security mechanisms; StepSecurity saw no new releases from
   affected projects as of 8 Dec.
+  HCP Terraform (Aikido 9 Dec; Cyber Press 10 Dec): on 9 Dec (bulletin update ~16:13 UTC) HashiCorp reported "unauthorized access
+  within HCP Terraform" and suspended the hosted service (status page: full outage, no restoration time). HashiCorp has not said how
+  the attacker got in or whether customer secrets and state were accessed, and "will notify customers if it finds an impact to them
+  or their data"; self-hosted Terraform and Vault are outside that intrusion. Both incidents are in the same bulletin
+  (HCSEC-2026-64) but HashiCorp "hasn't said whether they're connected". Per Cyber Press, HashiCorp found no evidence the Signore
+  signing key was compromised or that published releases were tampered with. Aikido advises HCP Terraform users to inventory
+  credentials in workspace variables, variable sets and state, review cloud audit logs for Terraform-credential actions not matching
+  their own runs, and rotate cloud credentials first if secrets are confirmed stolen.
 cves: []
 sources:
   - {url: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk", reporter: Aikido Security, date: 2026-12-07}
@@ -36,6 +44,10 @@ sources:
   - {url: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844", reporter: HashiCorp (HCSEC-2026-64), date: 2026-12-07}
   - {url: "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline", reporter: StepSecurity, date: 2026-12-08}
   - {url: "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/", reporter: SecurityWeek, date: 2026-12-08}
+  - {url: "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access", reporter: Aikido Security, date: 2026-12-09}
+  - {url: "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W", reporter: HashiCorp status page (not read), date: 2026-12-09}
+  - {url: "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-09}
+  - {url: "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach", reporter: Cyber Press, date: 2026-12-10}
 ioc_feeds: []
 iocs:
   - {type: ipv4, value: "32.197.127[.]15", context: "HTTP POST exfil of CI secrets (ports 8443, 18739)", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
@@ -46,6 +58,9 @@ iocs:
   - {type: url, value: "webhook[.]site/88fb5a7f-e8b2-4ed6-8a06-7697880de032", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
   - {type: url, value: "webhook[.]site/c77b265c-4882-43f1-ac7e-46329ec6b1a2", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
   - {type: url, value: "webhook[.]site/2468c25b-f7a5-4e50-bd26-cd0bae4e44e8", context: "webhook.site exfil endpoint", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
+  - {type: ipv4, value: "154.192.25[.]245", context: "indicator in HashiCorp bulletin HCSEC-2026-64 (via Aikido)", source: "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"}
+  - {type: ipv4, value: "84.75.40[.]249", context: "indicator in HashiCorp bulletin HCSEC-2026-64 (via Aikido)", source: "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"}
+  - {type: domain, value: "euploading[.]com", context: "indicator in HashiCorp bulletin HCSEC-2026-64 (via Aikido)", source: "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access"}
   - {type: sha256, value: "b591500bf67c50c3699c9cb840693777bb212fcd77bca7f5278d29459978c9e6", context: "malicious workflow zz-probe-6404.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
   - {type: sha256, value: "c2948afbe9ea1037ee61fbef22095a2a5d98b1bfde2cf826261db8b599df35a3", context: "malicious workflow zz-probe-6518.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
   - {type: sha256, value: "3cf8fcbb7b6c5dbe56d8a34915cc402506cb28a7823a8dd265c753edbe07c5fb", context: "malicious workflow zz-probe-6518gh.yml", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}
@@ -56,4 +71,6 @@ notes: >
   author strings, branch/file/workflow-name patterns, two dev-portal commits, two HashiCorp Vercel preview domains (victim
   infrastructure) and one webhook.site URL Aikido marks invalid. BleepingComputer article could not be fetched this run. HashiCorp HCSEC-2026-64 and the
   StepSecurity timeline were not read directly (fetch not permitted 2026-12-08); their content is via SecurityWeek, and any
-  IOCs they publish are not yet captured.
+  IOCs they publish are not yet captured. 2026-12-10: added the three new indicators HashiCorp's bulletin lists (as printed by
+  Aikido's 9 Dec post; Cyber Press says they were published for the CI investigation and not identified as the HCP Terraform entry
+  point); bare app.lhr[.]life (a public tunnelling service) left out. No HCP Terraform-specific IOCs published yet.
