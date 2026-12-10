@@ -1,19 +1,19 @@
 # What's new — last 7 days (2026-12-04 to 2026-12-10)
 
-Built 2026-12-10 12:21 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-10 18:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 4 / 0 |
-| Incidents — new / updated | 48 / 10 |
-| Actor IOCs (vendor reports) | 0 |
-| Malware hashes (named custom malware) | 0 |
+| Incidents — new / updated | 49 / 10 |
+| Actor IOCs (vendor reports) | 73 |
+| Malware hashes (named custom malware) | 5 |
 | Incident IOCs | 634 |
 | CISA KEV additions | 10 |
-| New vendor IOC reports (radar) | 6 |
+| New vendor IOC reports (radar) | 8 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **82** |
-| Other critical CVEs with new PoCs/exploits | 258 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **84** |
+| Other critical CVEs with new PoCs/exploits | 263 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -43,11 +43,14 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-10` **[CVE-2026-20253](https://www.cve.org/CVERecord?id=CVE-2026-20253)** Splunk Splunk Enterprise — Unauthenticated Arbitrary File Creation and Truncation in a PostgreSQL Sidecar Service Endpoint in Splunk … · CVSS 9.8 · EPSS 0.9694 · _CISA KEV 2026-06-18; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-20253)
 - `2026-12-10` **[CVE-2026-20131](https://www.cve.org/CVERecord?id=CVE-2026-20131)** Cisco Cisco Secure Firewall Management Center (FMC) — Cisco Secure Firewall Management Center Software Remote Code Execution Vulnerability · CVSS 10.0 · EPSS 0.9454 · _CISA KEV 2026-03-19 (ransomware); CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-20131)
 - `2026-12-10` **[CVE-2026-20079](https://www.cve.org/CVERecord?id=CVE-2026-20079)** Cisco Cisco Secure Firewall Management Center (FMC) — Cisco Secure Firewall Management Center Authentication Bypass Remote Code Execution Vulnerability · CVSS 10.0 · EPSS 0.8866 · _CISA KEV 2026-09-09; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-20079)
+- `2026-12-10` **[CVE-2026-1731](https://www.cve.org/CVERecord?id=CVE-2026-1731)** BeyondTrust Remote Support(RS) & Privileged Remote Access(PRA) — Remote code execution vulnerability in BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) · CVSS 9.9 · EPSS 0.9385 · _CISA KEV 2026-02-13 (ransomware); CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-1731)
 - `2026-12-10` **[CVE-2026-16232](https://www.cve.org/CVERecord?id=CVE-2026-16232)** checkpoint Quantum Security Management — Authentication Bypass in the SmartConsole Login Process Using an Application Token · CVSS 9.3 · EPSS 0.7955 · _incident: checkpoint-sms-gt13-2026; CISA KEV 2026-07-22; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-16232)
 - `2026-12-10` **[CVE-2026-15409](https://www.cve.org/CVERecord?id=CVE-2026-15409)** SonicWall SMA1000 — A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place … · CVSS 10.0 · EPSS 0.9149 · _CISA KEV 2026-07-14 (ransomware); CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-15409)
+- `2026-12-10` **[CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577)** Fortinet FortiAnalyzer — An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, … · CVSS 9.6 · EPSS 0.0099 · _CISA ADP: exploitation active, not on KEV_ — [GitHub](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
 - `2026-12-10` **[CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717)** F5 BIG-IP — BIG-IP APM vulnerability · CVSS 9.8 · _CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/Sable-Research/CVE-2026-145717)
-- `2026-12-10` **[CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693)** Microsoft Microsoft Exchange Server Subscription Edition RTM — Microsoft Exchange Server Spoofing Vulnerability · CVSS 9.3 · EPSS 0.0306 · _incident: exchange-cve-2026-145693; CISA KEV 2026-12-07; CISA ADP: exploitation active_ — [GitHub](https://github.com/CVEs-Labs/CVE-2026-145693) · [GitHub](https://github.com/slabbdev/exchange-owa-cve-2026-145693) · [GitHub](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch)
-- `2026-12-10` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.0918 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/dinosn/CVE-2026-142748-htb-lab) · [GitHub](https://github.com/painoob/NemesIIS-CVE-2026-142748) · [GitHub](https://github.com/q99266/nemesiis-poc) +77
+- `2026-12-10` **[CVE-2026-145693](https://www.cve.org/CVERecord?id=CVE-2026-145693)** Microsoft Microsoft Exchange Server Subscription Edition RTM — Microsoft Exchange Server Spoofing Vulnerability · CVSS 9.3 · EPSS 0.0306 · _incident: exchange-cve-2026-145693; CISA KEV 2026-12-07; CISA ADP: exploitation active_ — [GitHub](https://github.com/ucanml/CVE-2026-145693-poc) · [GitHub](https://github.com/CVEs-Labs/CVE-2026-145693) · [GitHub](https://github.com/slabbdev/exchange-owa-cve-2026-145693) +1
+- `2026-12-10` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9906 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/bhideki/NemesIIS-CVE-2026-142748) · [GitHub](https://github.com/Pretera/nemesiis-toolkit) · [GitHub](https://github.com/Jonathan1010/CVE-2026-142748) +98
+- `2026-12-10` **[CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618)** PHP Group PHP — RCE via OOM corruption · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/idris0001/php2shell-ml-defense) · [GitHub](https://github.com/Jonathan1010/CVE-2026-109618)
 - `2026-12-10` **[CVE-2025-55182](https://www.cve.org/CVERecord?id=CVE-2025-55182)** Meta react-server-dom-webpack — A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, … · CVSS 10.0 · EPSS 0.9973 · _incident: react2keys-2026; CISA KEV 2025-12-05 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/zuwasi/rsc-demo-storefront) · [GitHub](https://github.com/zuwasi/rsc-demo-dashboard) · [GitHub](https://github.com/zuwasi/rsc-demo-admin)
 - `2026-12-10` **[CVE-2024-36401](https://www.cve.org/CVERecord?id=CVE-2024-36401)** geoserver geoserver — Remote Code Execution (RCE) vulnerability in evaluating property name expressions in Geoserver · CVSS 9.8 · EPSS 0.9981 · _incident: weavelotus-redops-2026; CISA KEV 2024-07-15; CISA ADP: exploitation active_ — [GitHub](https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE)
 - `2026-12-10` **[CVE-2023-25914](https://www.cve.org/CVERecord?id=CVE-2023-25914)** Danfoss AK-SM800A — Authneticated Path Traversal in Danfoss AK-SM800A · CVSS 8.8 · EPSS 0.0220 · _incident: france-supermarket-refrigeration-2026; CISA KEV 2026-11-25; CISA ADP: exploitation active_ — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-25914.yaml)
@@ -92,7 +95,6 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-06` **[CVE-2026-116606](https://www.cve.org/CVERecord?id=CVE-2026-116606)** Barracuda Networks Barracuda Email Security Gateway (ESG) — Authentication Bypass Allows Global Configuration Restore in Barracuda Email Security Gateway · CVSS 9.3 · EPSS 0.7709 · _CISA KEV 2026-11-10; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-116606)
 - `2026-12-06` **[CVE-2026-110447](https://www.cve.org/CVERecord?id=CVE-2026-110447)** Collabora Collabora Online - Built-in CODE Server — Collabora Online Built-in CODE Server before 26.4.303 (richdocumentscode), a Nextcloud app, allows remote … · CVSS 9.2 · EPSS 0.7683 · _CISA KEV 2026-10-23; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-110447)
 - `2026-12-06` **[CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619)** PHP Group PHP — RCE via stale global state · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-109619)
-- `2026-12-06` **[CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618)** PHP Group PHP — RCE via OOM corruption · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-109618)
 - `2026-12-06` **[CVE-2026-10520](https://www.cve.org/CVERecord?id=CVE-2026-10520)** ivanti Sentry — An OS Command Injection vulnerability in Ivanti Sentry before the R10.5.2, R10.6.2 and R10.7.1 versions … · CVSS 10.0 · EPSS 0.9992 · _CISA KEV 2026-06-11; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-10520)
 - `2026-12-06` **[CVE-2026-105134](https://www.cve.org/CVERecord?id=CVE-2026-105134)** Ahsay AhsayCBS — Ahsay AhsayCBS Replication Receiver UpdateReceivers.do os command injection · CVSS 10.0 · EPSS 0.8744 · _CISA KEV 2026-10-14; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-105134)
 - `2026-12-06` **[CVE-2026-102895](https://www.cve.org/CVERecord?id=CVE-2026-102895)** gpustack gpustack — GPUStack: Authentication bypass via trusted loopback source (reverse-proxy TCP peer or X-GPUStack-Real-IP … · CVSS 9.8 · EPSS 0.2014 · _CISA KEV 2026-11-09; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-102895)
@@ -115,6 +117,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-10` **ExtendThemes WordPress plugin notification feeds poisoned to plant hidden admin accounts (Kubio, Colibri and six more)** (`extendthemes-wordpress-supply-chain-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [thehackernews.com](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
 - `2026-12-10` **National Australia Bank online and app banking knocked offline by DDoS attack; two other big-four banks fend off DDoS** (`nab-ddos-2026`) — UNATTRIBUTED; ddos, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [abc.net.au](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)
 - `2026-12-10` **NemesIIS (CVE-2026-142748) unauthenticated RCE in ASP.NET on .NET Framework mass-exploited against IIS servers within hours of patch** (`nemesiis-cve-2026-142748`) — UNATTRIBUTED; exploitation, ongoing; 22 IOCs (sha256 1, ipv4 7, domain 3, file-name 8, http-header 3); reported 2026-12-08, updated 2026-12-10 — [msrc.microsoft.com](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)
+- `2026-12-10` **Foreign adversary hacks two internal US Cyber Command networks (NBC News)** (`us-cyber-command-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-10, updated 2026-12-10 — [nbcnews.com](https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881)
 - `2026-12-10` **AGCO cyberattack disrupts business and manufacturing systems of its PTx precision-agriculture unit (material impact, SEC 8-K)** (`agco-ptx-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-07, updated 2026-12-08 — [sec.gov](https://www.sec.gov/ix?doc=/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm)
 - `2026-12-10` **Munich Re takes all internet-facing systems offline worldwide after cyberattacks on several group entities** (`munich-re-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-07, updated 2026-12-08 — [munichre.com](https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html)
 - `2026-12-10` **Cyberattack on Greek state IT infrastructure (GSIS) takes myAADE tax portal offline; Taxisnet password reset advised** (`greece-gsis-myaade-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-07, updated 2026-12-07 — [therecord.media](https://therecord.media/greece-tax-portal-myaade-disruption)
@@ -174,10 +177,10 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-04` **Veeam Service Provider Console critical flaws (CVE-2026-58072, CVE-2026-58073) exploited in the wild** (`veeam-vspc-cve-2026-58072`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-03 — [cyber.gc.ca](https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777)
 
 ## Actor IOCs from vendor reports
-_Nothing new._
+- `2026-12-10` **BRONZE HIGHLAND** — Volexity: [StormBamboo](https://github.com/volexity/threat-intel/tree/main/2026/2026-12-10%20StormBamboo/iocs.csv) — domain 16, ipv4 6, sha256 31, url 20
 
 ## Malware hashes (named custom malware)
-_No new malware hashes._
+- `2026-12-10` **BRONZE HIGHLAND** — Nightdoor (5) — [Volexity](https://github.com/volexity/threat-intel/tree/main/2026/2026-12-10 StormBamboo/iocs.csv)
 
 ## Incident IOCs
 - `2026-12-10` **NemesIIS (CVE-2026-142748) unauthenticated RCE in ASP.NET on .NET Framework mass-exploited against IIS servers within hours of patch** (`nemesiis-cve-2026-142748`) — domain 3, file-name 8, http-header 3, ipv4 7, sha256 1
@@ -203,6 +206,8 @@ _No new malware hashes._
 - `2026-12-04` [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) — Microsoft Azure API Management Incorrect Authorization Vulnerability
 
 ## New vendor IOC reports (radar)
+- `2026-12-10` Volexity — 2026/2026-12-10 StormBamboo
+- `2026-12-10` Unit 42 — 2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt
 - `2026-12-09` Unit 42 — 2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt
 - `2026-12-09` Unit 42 — 2026-12-08-malicious-IDPI-for-GEO-Promoting-Casino-Websites.txt
 - `2026-12-09` Unit 42 — 2026-12-08-Farfli-RAT.txt
@@ -213,10 +218,10 @@ _No new malware hashes._
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
 - `2026-12-10` **[CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362)** Linux Linux — nfsd: preflight SEQUENCE replies before accepting a slot · CVSS 9.8 · EPSS 0.0482 — [GitHub](https://github.com/hasan-Adibara/nfs2root-cve-2026-99362) · [GitHub](https://github.com/Jonathan1010/CVE-2026-99362)
-- `2026-12-10` **[CVE-2026-95856](https://www.cve.org/CVERecord?id=CVE-2026-95856)** CircleCI-Public mcp-server-circleci — CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests … · CVSS 9.5 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-95856)
+- `2026-12-10` **[CVE-2026-95856](https://www.cve.org/CVERecord?id=CVE-2026-95856)** CircleCI-Public mcp-server-circleci — CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests … · CVSS 9.5 · EPSS 0.0117 — [GitHub](https://github.com/afterexam/vuln-repro) · [GitHub](https://github.com/googlesky/CVE-2026-95856)
 - `2026-12-10` **[CVE-2026-9103](https://www.cve.org/CVERecord?id=CVE-2026-9103)** IBM Langflow OSS — Unauthenticated Superuser Token Issuance via Auto-Login Endpoint · CVSS 9.8 · EPSS 0.0269 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-9103)
 - `2026-12-10` **[CVE-2026-8713](https://www.cve.org/CVERecord?id=CVE-2026-8713)** themefusion Avada (Fusion) Builder — Avada (Fusion) Builder <= 3.15.3 - Unauthenticated Arbitrary File Deletion via … · CVSS 9.1 · EPSS 0.2826 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-8713)
-- `2026-12-10` **[CVE-2026-8505](https://www.cve.org/CVERecord?id=CVE-2026-8505)** IBM Langflow OSS — Authentication Bypass in Webhook Endpoints Allowed Unauthorized Flow Execution · CVSS 9.8 · EPSS 0.0095 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-8505.yaml)
+- `2026-12-10` **[CVE-2026-8505](https://www.cve.org/CVERecord?id=CVE-2026-8505)** IBM Langflow OSS — Authentication Bypass in Webhook Endpoints Allowed Unauthorized Flow Execution · CVSS 9.8 · EPSS 0.0346 — [GitHub](https://github.com/Jonathan1010/CVE-2026-8505) · [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-8505.yaml)
 - `2026-12-10` **[CVE-2026-82401](https://www.cve.org/CVERecord?id=CVE-2026-82401)** gogs gogs — Gogs: Arbitrary file write via git diff --output argument injection in … · CVSS 9.6 · EPSS 0.0080 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-82401)
 - `2026-12-10` **[CVE-2026-82067](https://www.cve.org/CVERecord?id=CVE-2026-82067)** MongoDB MongoDB Server — Improper Case Sensitivity Handling in MongoDB Server Configuration Validation … · CVSS 9.2 · EPSS 0.0031 — [GitHub](https://github.com/marcosRMH/POC_VULNERABILIDAD_CVE-2026-82067)
 - `2026-12-10` **[CVE-2026-8181](https://www.cve.org/CVERecord?id=CVE-2026-8181)** burstbv Burst Statistics – Privacy-Friendly WordPress Analytics (Google Analytics … — Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account … · CVSS 9.8 · EPSS 0.1461 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-8181)
@@ -272,7 +277,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-10` **[CVE-2026-28516](https://www.cve.org/CVERecord?id=CVE-2026-28516)** openDCIM openDCIM — openDCIM <= 23.04 SQL Injection in Config::UpdateParameter · CVSS 9.3 · EPSS 0.0215 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-28516)
 - `2026-12-10` **[CVE-2026-28496](https://www.cve.org/CVERecord?id=CVE-2026-28496)** FOSSBilling FOSSBilling — FOSSBilling: Server-side template injection in Twig template rendering enables … · CVSS 9.4 · EPSS 0.1641 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-28496)
 - `2026-12-10` **[CVE-2026-28411](https://www.cve.org/CVERecord?id=CVE-2026-28411)** LabRedesCefetRJ WeGIA — WeGIA Vulnerable to Authentication Bypass via `extract($_REQUEST)` · CVSS 9.8 · EPSS 0.0266 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-28411)
-- …and 198 more (see `vulnerabilities.xlsx`)
+- …and 203 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

@@ -1,0 +1,41 @@
+id: us-cyber-command-2026
+name: Foreign adversary hacks two internal US Cyber Command networks (NBC News)
+category: breach
+status: ongoing
+activity: 2026 (reported as "recently"; dates not reported)
+disclosed: 2026-12-10   # NBC News, relayed by Reuters
+updated: 2026-12-10     # Reuters wire via KELO 12-10 and Jerusalem Post 12-10 read 2026-12-10; NBC original not read (fetch refused)
+victims: >
+  US Cyber Command (US military cyber force): two networks used for internal purposes. Degree of disruption and whether data was
+  stolen unknown.
+sectors: [Government, Defense]
+countries: [United States]
+watch: true
+keywords: [US Cyber Command, USCYBERCOM, Cyber Command, Pentagon, ARTEX]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Reuters (10 Dec 2026), citing NBC News and its "two sources familiar with the matter": "A foreign adversary recently hacked US
+  Cyber Command networks." "The hack affected two networks that are used for internal purposes by Cyber Command"; "It's unclear the
+  degree of the disruption that the hack caused." Cyber Command did not immediately respond. The Jerusalem Post (10 Dec, relaying
+  NBC): the report "did not identify the country behind the intrusion", and NBC "did not establish whether the suspected
+  China-linked hackers" behind the earlier wave of federal breaches (CIA/ODNI unclassified network, FBI NCIC, USDA farmer payments
+  platform; ARTEX AI tool reportedly used) were involved. A Defense Department spokesperson said "The department and all of our
+  functions remain mission-capable and fully operational." Separately per NBC (via Jerusalem Post): a commercial software supplier
+  told the Pentagon that unauthorized modifications had been made to its source code, and DoD reportedly ordered an immediate
+  shutdown and isolation of its software development operations "last Friday" (about 4 Dec), with restrictions expected to last
+  until updated cybersecurity requirements are issued. Supplier not named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881", reporter: NBC News (first report; not read), date: 2026-12-10}
+  - {url: "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/", reporter: Reuters (relaying NBC; read via KELO syndication), date: 2026-12-10}
+  - {url: "https://kelo.com/2026/12/10/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports/", reporter: Reuters syndication (KELO), date: 2026-12-10}
+  - {url: "https://www.jpost.com/international/article-917816", reporter: Jerusalem Post (relaying NBC; DoD statement, supplier source-code item), date: 2026-12-10}
+ioc_feeds: []
+iocs: []
+notes: >
+  Anonymous-source press reporting only; no official confirmation, intrusion dates, CVE, attribution or IOCs published as of
+  2026-12-10. Lead not yet confirmed: a Reuters exclusive headline seen 2026-12-10, "US Air Force restricts software delivery
+  platform after discovering Chinese code" (not read; may relate to the supplier source-code item). Related: [[usaf-cloud-one-2026]],
+  [[cia-osint-system-2026]], [[fbi-ncic-2026]], [[artex-2026]].
