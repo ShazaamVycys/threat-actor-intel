@@ -1,0 +1,31 @@
+id: changi-airport-2026
+name: Changi Airport Group cloud-environment breach exposing passport and flight-booking data of ~1.7 million passengers
+category: breach
+status: ongoing
+activity: "2026-12 (detected 2026-12-06; intrusion start not disclosed)"
+disclosed: 2026-12-10
+updated: 2026-12-11   # Reuters via Business Insurance 12-10 and Nation Thailand 12-11 read 2026-12-11; CAG statement not read (no URL given)
+victims: >
+  Changi Airport Group (Singapore): personal data tied to flight bookings, including passport information, of about 1.7 million
+  passengers. No credit card or banking details compromised; critical airport systems not affected and flights normal.
+sectors: [Transportation, Aviation]
+countries: [Singapore]
+watch: true
+keywords: [Changi Airport, Changi Airport Group, CAG]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Changi Airport Group disclosed on 10 Dec 2026 "unauthorized access to one of its cloud-based computing environments that hosts
+  support systems" (Reuters), exposing flight-booking personal data including passport details of ~1.7 million passengers. Detected
+  6 Dec; CAG "immediately isolated the affected systems" and brought in external specialists. Singapore's PDPC is investigating, CSA
+  is assisting, and CAAS told aviation organisations to strengthen monitoring. CAG has not said how access was gained or who was
+  responsible, and "has not indicated whether AI played any role" (Nation Thailand). Reported by the BBC as unrelated to the
+  Amadeus-linked disruption in Japan.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.businessinsurance.com/singapores-changi-airport-investigates-breach-of-1-7-million-passengers-data/", reporter: Reuters (via Business Insurance), date: 2026-12-10}
+  - {url: "https://www.nationthailand.com/news/world/40074508", reporter: Nation Thailand, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. CAG's own statement not read."

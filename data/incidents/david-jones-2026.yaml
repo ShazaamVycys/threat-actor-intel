@@ -1,0 +1,30 @@
+id: david-jones-2026
+name: David Jones (Australian department store) customer information system breach
+category: breach
+status: ongoing
+activity: "2026-12 (breach date not disclosed)"
+disclosed: 2026-12-11
+updated: 2026-12-11   # iTnews 12-11 read 2026-12-11; David Jones press release PDF not read
+victims: >
+  David Jones (Australian department store chain, in voluntary administration): customer names, email and postal addresses, phone
+  numbers, dates of birth and historical purchase details; David Jones Rewards loyalty data also accessed. Number affected not stated.
+sectors: [Retail]
+countries: [Australia]
+watch: true
+keywords: [David Jones, David Jones Rewards]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  David Jones "disclosed late on Friday [11 Dec 2026] that a customer information system had been breached" (iTnews, citing the
+  company's press release). Exposed data: "names, email addresses, postal addresses, phone numbers, dates of birth and historical
+  purchase details". Rewards data was accessed; in-store redemption of emailed Rewards vouchers was suspended and customers must
+  reset passwords "as a temporary precaution". Containment steps taken and external investigators engaged. No attacker named.
+  Part of a wave of Australian incidents the same week (Woolworths, Bunnings, Attorney-General's Department and others), with no
+  link between them reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063", reporter: iTnews, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Related: [[woolworths-2026]] (no link reported)."

@@ -1,0 +1,42 @@
+id: github-nx-console-2026
+name: GitHub internal-repository breach (~4,300 repos) via trojanized Nx Console VS Code extension; enterprise customer data exposed
+category: supply-chain
+status: contained
+activity: 2026-05-11 to 2026-05-23
+disclosed: 2026-05
+updated: 2026-12-11   # The Hacker News 12-11 and TNW 12-11 read 2026-12-11; GitHub blog update not read
+victims: >
+  GitHub (Microsoft): about 4,300 private internal repositories copied (up from ~3,800 reported in May), holding customer-provided
+  operational and administrative data (account setup, support, platform administration and configuration; some names and business
+  contact details) and the private key that signs GitHub Enterprise Server update packages (replaced in May). GitHub says "No data
+  hosted within customer enterprises, organizations, or repositories was impacted"; affected customers notified 10 Dec 2026.
+  Upstream: 42 @tanstack/* npm packages and the Nx Console extension.
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [GitHub, Nx Console, TanStack, TeamPCP, CVE-2026-48027, GitHub Enterprise Server]
+attribution: CRIMINAL
+actors:
+  - name: TeamPCP
+    attribution: "The Hacker News citing OX Security: a group calling itself TeamPCP claimed responsibility; GitHub has not named the attacker"
+summary: >
+  On 11 May 2026 malicious versions of 42 @tanstack/* npm packages carried a credential stealer; one stolen token belonged to an Nx
+  Console contributor and was used on 18 May to publish malicious Nx Console VS Code extension 18.95.0 (CVE-2026-48027, CVSS 9.3,
+  on CISA KEV since 27 May). It auto-updated onto a GitHub employee's laptop and stole their GitHub CLI OAuth token; with it and
+  compromised bot credentials the attacker ran workflows in 11 internal repos that printed their secrets, then copied private
+  repositories (TNW: 3,566 downloaded 16:48-17:47 UTC on 18 May; GitHub's systems flagged the attack at 16:45 UTC). Contained
+  23 May; GHES signing key rotated (instructions 26 May); SHA-pinning of third-party Actions enforced 10 June. GitHub's completed
+  review (10 Dec 2026) raised the count to ~4,300 repos and confirmed enterprise customer data exposure. TeamPCP claimed the breach.
+cves: [CVE-2026-48027]
+techniques: [T1195.002]
+sources:
+  - {url: "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/", reporter: GitHub, date: 2026-12-10}
+  - {url: "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html", reporter: The Hacker News, date: 2026-12-11}
+  - {url: "https://thenextweb.com/news/github-breach-enterprise-customer-data-4300-repositories", reporter: The Next Web, date: 2026-12-11}
+  - {url: "https://www.ox.security/blog/teampcp-strikes-again-how-a-trojan-vs-code-extension-brought-down-github/", reporter: OX Security, date: 2026-05}
+ioc_feeds: []
+iocs: []
+notes: >
+  Added 2026-12-11 on GitHub's updated review. Malicious artifact named in reporting: Nx Console 18.95.0 (first clean release
+  18.100.0) and 42 @tanstack/* npm package versions (not listed). No hashes, domains or IPs captured; GitHub blog, Nx and TanStack
+  postmortems and the OX Security analysis not read. Disclosure month (May 2026) from reporting; exact day not captured.

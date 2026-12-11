@@ -1,0 +1,30 @@
+id: gumtree-2026
+name: Gumtree (UK online marketplace) breach exposing user names, emails, hashed passwords and some phone numbers
+category: breach
+status: ongoing
+activity: "2026-12 (dates not disclosed)"
+disclosed: 2026-12-11
+updated: 2026-12-11   # Neowin 12-11 read 2026-12-11; Gumtree incident page not read
+victims: >
+  Gumtree users: name, email address and account password (hashed) for basic accounts; phone numbers for a subset. Payment card,
+  bank account and financial information "not copied or affected". Number affected not stated.
+sectors: [Retail, Technology]
+countries: [United Kingdom]
+watch: true
+keywords: [Gumtree]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Gumtree emailed affected users on 11 Dec 2026 about "a recent cybersecurity incident where attackers gained temporary
+  unauthorized access to part of Gumtree's systems" (Neowin). Taken: names, emails and passwords "stored in a protected, hashed
+  format", plus phone numbers for some users. Gumtree says the incident was "quickly identified and stopped", engaged independent
+  specialists and notified UK authorities including the ICO. Users told to change their Gumtree password and any reused password.
+  No attacker named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.neowin.net/news/gumtree-urges-affected-users-to-act-after-data-breach/", reporter: Neowin, date: 2026-12-11}
+  - {url: "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/", reporter: Gumtree, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Gumtree's incident page listed as cited by Neowin, not read."

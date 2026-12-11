@@ -41,6 +41,16 @@
 "title": "Buffer overflow in the SSL_get_shared_ciphers function in OpenSSL 0.9.7 before 0.9.7l, 0.9.8 before 0.9.8d, and earlier versions has unspecified impact and remote attack vectors involving a long list \u2026",
 "vendor": "n/a"
 },
+"CVE-2006-5051": {
+"assigner": "redhat",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2006-09-27",
+"state": "PUBLISHED",
+"title": "Signal handler race condition in OpenSSH before 4.4 allows remote attackers to cause a denial of service (crash), and possibly execute arbitrary code if GSSAPI authentication is enabled, via \u2026",
+"vendor": "n/a"
+},
 "CVE-2007-2447": {
 "assigner": "redhat",
 "fetched": "2026-12-10",
@@ -338,6 +348,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers to execute arbitrary code via crafted HTTP \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-2294": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2015-04-01",
+"state": "PUBLISHED",
+"title": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attackers to inject arbitrary web script or HTML via the (1) zone parameter to \u2026",
 "vendor": "n/a"
 },
 "CVE-2015-3306": {
@@ -844,6 +864,16 @@
 "title": "Nginx versions since 0.5.6 up to and including 1.13.2 are vulnerable to integer overflow vulnerability in nginx range filter module resulting into leak of potentially sensitive information triggered \u2026",
 "vendor": "nginx"
 },
+"CVE-2017-9757": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2017-06-19",
+"state": "PUBLISHED",
+"title": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is mishandled by a shell. This can be exploited directly by authenticated users, or through CSRF.",
+"vendor": "n/a"
+},
 "CVE-2017-9805": {
 "assigner": "apache",
 "cvss": 8.1,
@@ -872,6 +902,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "A code execution vulnerability exists in the Stapler web framework used by Jenkins 2.153 and earlier, LTS 2.138.3 and earlier in stapler/core/src/main/java/org/kohsuke/stapler/MetaClass.java that \u2026",
+"vendor": "n/a"
+},
+"CVE-2018-11236": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2018-05-18",
+"state": "PUBLISHED",
+"title": "stdlib/canonicalize.c in the GNU C Library (aka glibc or libc6) 2.27 and earlier, when processing very long pathname arguments to the realpath function, could encounter an integer overflow on 32-bit \u2026",
 "vendor": "n/a"
 },
 "CVE-2018-11776": {
@@ -924,6 +964,16 @@
 "published": "2018-09-14",
 "state": "PUBLISHED",
 "title": "An issue was discovered in TCPDF before 6.2.22. Attackers can trigger deserialization of arbitrary data via the phar:// wrapper.",
+"vendor": "n/a"
+},
+"CVE-2018-20841": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2019-06-11",
+"state": "PUBLISHED",
+"title": "HooToo TripMate Titan HT-TM05 and HT-05 routers with firmware 2.000.022 and 2.000.082 allow remote command execution via shell metacharacters in the mac parameter of a \u2026",
 "vendor": "n/a"
 },
 "CVE-2018-25032": {
@@ -1098,6 +1148,31 @@
 "title": "Included in Log4j 1.2 is a SocketServer class that is vulnerable to deserialization of untrusted data which can be exploited to remotely execute arbitrary code when combined with a deserialization \u2026",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2019-18952": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2019-11-13",
+"state": "PUBLISHED",
+"title": "SibSoft Xfilesharing through 2.5.1 allows cgi-bin/up.cgi arbitrary file upload. This can be combined with CVE-2019-18951 to achieve remote code execution via a .html file, containing short codes, \u2026",
+"vendor": "n/a"
+},
+"CVE-2019-1936": {
+"assigner": "cisco",
+"cvss": 7.2,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Cisco Unified Computing System Director",
+"published": "2019-08-21",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Director Express for Big Data Command Injection Vulnerability",
+"vendor": "Cisco"
+},
 "CVE-2019-19781": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -1202,6 +1277,16 @@
 "state": "PUBLISHED",
 "title": "An issue was discovered in CMS Made Simple 2.2.8. It is possible with the News module, through a crafted URL, to achieve unauthenticated blind time-based SQL injection via the m1_idlist parameter.",
 "vendor": "n/a"
+},
+"CVE-2019-9848": {
+"assigner": "Document Fdn.",
+"fetched": "2026-12-11",
+"found": true,
+"product": "LibreOffice",
+"published": "2019-07-17",
+"state": "PUBLISHED",
+"title": "LibreOffice has a feature where documents can specify that pre-installed scripts can be executed on various document events such as mouse-over, etc. LibreOffice is typically also bundled with \u2026",
+"vendor": "Document Foundation"
 },
 "CVE-2020-0452": {
 "assigner": "google_android",
@@ -1546,6 +1631,19 @@
 "state": "PUBLISHED",
 "title": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly restrict the Feature Page upon reception of an LMP Feature Response Extended packet, allowing attackers in \u2026",
 "vendor": "n/a"
+},
+"CVE-2021-30327": {
+"assigner": "qualcomm",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Snapdragon Mobile, Snapdragon Compute, Snapdragon Auto, Snapdragon IOT, \u2026",
+"published": "2022-06-14",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Buffer overflow in sahara protocol while processing commands leads to overwrite of secure configuration data in Snapdragon Mobile, Snapdragon Compute, Snapdragon Auto, Snapdragon IOT, Snapdragon \u2026",
+"vendor": "Qualcomm, Inc."
 },
 "CVE-2021-3156": {
 "assigner": "mitre",
@@ -2183,7 +2281,7 @@
 "assigner": "mitre",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-11",
 "found": true,
 "product": "n/a",
 "published": "2023-10-10",
@@ -5003,6 +5101,21 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: Camel-Chunk expands untrusted message data as template code, disclosing other headers and variables",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-109379": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "cockpit",
+"published": "2026-10-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cockpit CMS 2.14.1 Account Enumeration via Timing Discrepancy in /auth/check",
+"vendor": "cockpit-hq"
 },
 "CVE-2026-109480": {
 "assigner": "microsoft",
@@ -8353,7 +8466,7 @@
 "assigner": "TV",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Full Client",
 "published": "2026-12-07",
@@ -8383,7 +8496,7 @@
 "assigner": "Patchstack",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-11",
 "found": true,
 "product": "WP Rocket",
 "published": "2026-11-25",
@@ -10358,6 +10471,19 @@
 "state": "PUBLISHED",
 "title": "Apache Tomcat: Cluster TLS-PSK configured to use TLS 1.3 does not validate peer",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-133326": {
+"assigner": "openjs",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "fastify",
+"published": "2026-12-11",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "fastify vulnerable to authentication bypass via an early client disconnect during an async hook",
+"vendor": "fastify"
 },
 "CVE-2026-133335": {
 "assigner": "Joomla",
@@ -14412,7 +14538,7 @@
 "assigner": "Linux",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-11-30",
@@ -14937,6 +15063,21 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated Remote Code Execution Through ASP.NET ViewState",
 "vendor": "OnlyOffice"
+},
+"CVE-2026-142383": {
+"assigner": "fortinet",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "FortiWeb",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, \u2026",
+"vendor": "Fortinet"
 },
 "CVE-2026-142505": {
 "assigner": "VulnCheck",
@@ -15474,7 +15615,7 @@
 "assigner": "microsoft",
 "cvss": 9.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Microsoft Exchange Server Subscription Edition RTM",
 "published": "2026-12-07",
@@ -15681,6 +15822,34 @@
 "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 \u2026",
 "vendor": "Fortinet"
 },
+"CVE-2026-147791": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "OpenL Studio",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OpenL Studio < 7.0.0 Unauthenticated Remote Code Execution via Jakarta EL Injection",
+"vendor": "OpenL Tablets"
+},
+"CVE-2026-147792": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "OpenL Studio",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenL Studio < 7.0.0 Unauthenticated Code Injection via Anonymous Excel Comparison Endpoint",
+"vendor": "OpenL Tablets"
+},
 "CVE-2026-147818": {
 "assigner": "VulnCheck",
 "cvss": 6.0,
@@ -15693,6 +15862,19 @@
 "state": "PUBLISHED",
 "title": "Open-Generative-AI Desktop 2.1.0 DOM XSS via Wan2GP MCP Server",
 "vendor": "Anil-matcha"
+},
+"CVE-2026-148486": {
+"assigner": "twcert",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "CI-T10 Auto-Tracking PTZ Conferencing Camera",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "AREC\uff5cCI-T10 Auto-Tracking PTZ Conferencing Camera - Initialization of a Resource with an Insecure Default",
+"vendor": "AREC"
 },
 "CVE-2026-14894": {
 "assigner": "Wordfence",
@@ -15736,6 +15918,19 @@
 "state": "PUBLISHED",
 "title": "Shairport Sync before 5.8 Denial of Service via Uninitialized Pointer Free in GET /info",
 "vendor": "mikebrady"
+},
+"CVE-2026-149132": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "OmniRoute",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OmniRoute before 3.8.52 Command Injection via Tokenizer Backslash-Folding",
+"vendor": "cheaper-inference"
 },
 "CVE-2026-149136": {
 "assigner": "fortinet",
@@ -15786,11 +15981,13 @@
 "assigner": "VulnCheck",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "webmin",
 "published": "2026-12-10",
 "severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Webmin before 2.680 and Usermin before 2.580 Authentication Bypass via miniserv External Authentication Newline Injection",
 "vendor": "webmin"
@@ -15807,6 +16004,75 @@
 "state": "PUBLISHED",
 "title": "DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.",
 "vendor": "DSpace"
+},
+"CVE-2026-149307": {
+"assigner": "VulDB",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "DIR-868L",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "D-Link DIR-868L E-Mail Settings MYDLINKMAIL.php os command injection",
+"vendor": "D-Link"
+},
+"CVE-2026-149308": {
+"assigner": "VulDB",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "DIR-868L",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "D-Link DIR-868L ssdpcgi cgibin os command injection",
+"vendor": "D-Link"
+},
+"CVE-2026-149309": {
+"assigner": "VulDB",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "DIR-868L",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "D-Link DIR-868L HNAP SetMACFilters2 os command injection",
+"vendor": "D-Link"
+},
+"CVE-2026-149437": {
+"assigner": "VulnCheck",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "siyuan",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "SiYuan before 3.9.0 Stored XSS via Database Field ID in Calendar View",
+"vendor": "siyuan-note"
+},
+"CVE-2026-149438": {
+"assigner": "VulnCheck",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "siyuan",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SiYuan before 3.9.0 Stored XSS via Database View ID in Tab Header",
+"vendor": "siyuan-note"
 },
 "CVE-2026-149483": {
 "assigner": "VulnCheck",
@@ -15837,6 +16103,25 @@
 "state": "PUBLISHED",
 "title": "Transmission 3.00 and 4.0.0 before 4.1.5 Out-of-Bounds Read via Peer or Web Seed Block Data",
 "vendor": "transmission"
+},
+"CVE-2026-149765": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "rallly",
+"published": "2026-12-10",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Rallly before 4.17.0 Participant Email Disclosure via Public Poll Participant List",
+"vendor": "lukevella"
+},
+"CVE-2026-150059": {
+"fetched": "2026-12-11",
+"found": false
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -18573,6 +18858,21 @@
 "title": "DbGate Vulnerable to Authenticated Remote Code Execution via loadReader functionName code injection",
 "vendor": "dbgate"
 },
+"CVE-2026-48027": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "nx-console",
+"published": "2026-05-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Compromised Nx Console version 18.95.0",
+"vendor": "nrwl"
+},
 "CVE-2026-48030": {
 "assigner": "GitHub_M",
 "cvss": 9.9,
@@ -18900,13 +19200,13 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-06-19",
 "severity": "HIGH",
 "ssvc_automatable": "no",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "bpf: Free reuseport cBPF prog after RCU grace period.",
 "vendor": "Linux"
@@ -20615,6 +20915,21 @@
 "title": "Gravity Forms <= 3.1.0.4 - Unauthenticated Arbitrary File Upload via Hidden File Upload Field",
 "vendor": "Gravity Forms"
 },
+"CVE-2026-84612": {
+"assigner": "apple",
+"cvss": 5.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-09-14",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, \u2026",
+"vendor": "Apple"
+},
 "CVE-2026-85046": {
 "assigner": "Chrome",
 "cvss": 8.8,
@@ -21263,7 +21578,7 @@
 },
 "CVE-2026-99490": {
 "assigner": "Linux",
-"fetched": "2026-12-06",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
