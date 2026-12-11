@@ -4,7 +4,7 @@ category: extortion
 status: ongoing
 activity: 2026-11 to 2026-12 (patients emailed by the hackers overnight 1-2 Dec 2026)
 disclosed: 2026-12-02
-updated: 2026-12-07
+updated: 2026-12-07   # BleepingComputer Liberty Mutual article (12-06) read 2026-12-11
 victims: >
   LifeStance Health (US outpatient mental-health / telehealth provider): group claims data on 2.1 million people - patient
   names, emails, phone numbers, referral sources, insurance carriers, appointment dates, some provider names, thousands of
@@ -25,14 +25,20 @@ summary: >
   Later Redwire claims (BreachNews, 3 Dec 2026, unverified): Redwire listed Liberty Mutual (claims ~165,000 insurance claim
   records and ~255,000 home photos, 53 GB), University of Rochester Medical Center and UChicago Medicine (claims millions of
   medical-research survey rows) with a 48-hour deadline; none had confirmed a breach at that time. BleepingComputer then reported
-  that Liberty Mutual is investigating a data breach after hackers emailed customers (article not read in this run).
+  that Liberty Mutual is investigating a data breach after hackers emailed customers.
+  BleepingComputer (6 Dec 2026, read 11 Dec): Liberty Mutual confirmed "a situation affecting a third-party vendor used for photo
+  submission in our mobile app's homeowners claims experience"; "This is limited to customers who submitted photos for homeowners
+  claims through that third-party service in the app." No operational impact; vendor access suspended; vendor not named; count
+  not confirmed. Redwire's emails claimed "165,000 other customer records and 257,000 home photos" (leak site: 165,014 records,
+  257,063 photos, 47 GB). BleepingComputer: "unclear whether the alleged healthcare breaches are linked to the compromise of a
+  common third-party service provider."
 cves: []
 techniques: []
 sources:
   - {url: "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/", reporter: TechCrunch, date: 2026-12-02}
   - {url: "https://breachnews.com/breaches/redwire-urmc-uchicago-medicine-liberty-mutual-data-leak-claim/", reporter: BreachNews, date: 2026-12-03}
-  - {url: "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-06}
+  - {url: "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/", reporter: BleepingComputer, date: 2026-12-06}
   - {url: "https://lifestance.com/patient-update/", reporter: "LifeStance patient update (not read)", date: 2026-12-02}
 ioc_feeds: []
 iocs: []
-notes: "No IOCs published. Liberty Mutual/URMC/UChicago Medicine are Redwire claims; confirm from a primary statement or BleepingComputer article on the next run (BleepingComputer date approximate). Record count is the group's claim; LifeStance has not confirmed a number in the reporting read."
+notes: "No IOCs published. Liberty Mutual/URMC/UChicago Medicine are Redwire claims; Liberty Mutual confirmed a third-party photo-submission vendor incident (BleepingComputer 12-06); URMC/UChicago Medicine still unconfirmed. Record count is the group's claim; LifeStance has not confirmed a number in the reporting read."

@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12 (breach and detection dates not disclosed)
 disclosed: 2026-12-04
-updated: 2026-12-10   # ABC News live blog 12-10 read 2026-12-10; Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
+updated: 2026-12-11   # ABC News live blog 12-11 read 2026-12-11; ABC News live blog 12-10 read 2026-12-10; Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
 victims: >
   Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
   "the number of impacted members and customers is being assessed". New Zealand customers not affected.
@@ -36,6 +36,11 @@ summary: >
   Distribution centres reverted to manual processing (Transport Workers' Union); fresh-stock transfers from customer fulfilment
   centres resumed on 10 Dec while many digital systems stayed offline. Part of a wave of Australian incidents the same week (NAB
   DDoS, Australia Post); the Prime Minister said there was "no indication at this stage" of foreign state coordination.
+  ABC News live blog (11 Dec 2026): the outage stopped Woolworths placing fresh fruit and vegetable orders with growers (Victorian
+  Farmers' Federation); National Cybersecurity Coordinator Lt Gen Michelle McGuinness said stock was still flowing to stores; the PM
+  said Coles had stepped in for some services. ASD chief Abigail Bradshaw asked affected businesses to share indicators of
+  compromise, saying ASD is working with international partners to "verify and track down the networks". No restoration date,
+  attribution or ransom reported. Same day the Attorney-General's Department disclosed a breach ([[australia-agd-fdr-register-2026]]).
 cves: []
 techniques: []
 sources:
@@ -45,6 +50,7 @@ sources:
   - {url: "https://www.sbs.com.au/news/podcast-episode/australia-post-and-woolworths-reeling-from-cyber-hacks-morning-news-bulletin-9-december-2026/500r9ann4", reporter: SBS News, date: 2026-12-09}
   - {url: "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/", reporter: Help Net Security, date: 2026-12-09}
   - {url: "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302", reporter: ABC News, date: 2026-12-10}
+  - {url: "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496", reporter: ABC News, date: 2026-12-11}
   - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
 ioc_feeds: []
 iocs: []

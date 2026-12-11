@@ -1245,6 +1245,12 @@
 "hash": "bbae27e472f80674",
 "updated": "2026-12-05"
 },
+"australia-agd-fdr-register-2026": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "286388aab61cfb3b",
+"updated": "2026-12-11"
+},
 "australia-post-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-08",
@@ -1600,9 +1606,9 @@
 "updated": "2026-12-08"
 },
 "lifestance-2026": {
-"changed": "2026-12-07",
+"changed": "2026-12-11",
 "first": "2026-12-06",
-"hash": "5ac999131efce3c1",
+"hash": "08e5db9865aedf2b",
 "updated": "2026-12-07"
 },
 "mfat-nz-contract-system-2026": {
@@ -1754,6 +1760,12 @@
 "first": "2026-11-29",
 "hash": "e771f2a23dafa7b2",
 "updated": "2026-11-29"
+},
+"plume-castle-netscaler-sharepoint-2026": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "97bc67a20ad9d90d",
+"updated": "2026-12-10"
 },
 "polinrider-2026": {
 "changed": "2026-12-01",
@@ -1918,10 +1930,10 @@
 "updated": "2026-11-30"
 },
 "woolworths-2026": {
-"changed": "2026-12-10",
+"changed": "2026-12-11",
 "first": "2026-12-04",
-"hash": "0a319d7016911d51",
-"updated": "2026-12-10"
+"hash": "a0a1e0e771a22147",
+"updated": "2026-12-11"
 },
 "wp-rocket-cve-2026-125812": {
 "changed": "2026-12-02",

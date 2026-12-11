@@ -1,25 +1,26 @@
 # What's new — last 7 days (2026-12-05 to 2026-12-11)
 
-Built 2026-12-11 00:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-11 06:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 3 / 0 |
-| Incidents — new / updated | 45 / 10 |
+| Incidents — new / updated | 47 / 10 |
 | Actor IOCs (vendor reports) | 73 |
 | Malware hashes (named custom malware) | 5 |
-| Incident IOCs | 598 |
+| Incident IOCs | 616 |
 | CISA KEV additions | 11 |
 | New vendor IOC reports (radar) | 7 |
 | Leads waiting in the incident queue | 0 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **82** |
-| Other critical CVEs with new PoCs/exploits | 259 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **83** |
+| Other critical CVEs with new PoCs/exploits | 261 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
 - `2026-12-11` **[CVE-2026-147577](https://www.cve.org/CVERecord?id=CVE-2026-147577)** Fortinet FortiAnalyzer — An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, … · CVSS 9.6 · EPSS 0.0099 · _CISA KEV 2026-12-10; CISA ADP: exploitation active_ — [GitHub](https://github.com/Sable-Research/CVE-2026-147577-Private-Module) · [GitHub](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)
-- `2026-12-11` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9906 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/techdevfun/iisgate) · [GitHub](https://github.com/NaiLuo003/CVE-2026-142748-NemesIIS-EXP) · [GitHub](https://github.com/adhd-llama/Check-CVE-2026-142748) +121
+- `2026-12-11` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9906 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/orjanj/NemesIIS_threat_hunter) · [GitHub](https://github.com/Dface1221/NemesIIS-sniper) · [GitHub](https://github.com/mrx-arafat/NemesIIS-CVE-2026-142748) +133
+- `2026-12-11` **[CVE-2026-105519](https://www.cve.org/CVERecord?id=CVE-2026-105519)** Microsoft Windows 10 Version 1607 — Microsoft Internet Information Services Remote Code Execution Vulnerability · CVSS 8.1 · _incident: iis-cve-2026-105519; CISA KEV 2026-12-10; CISA ADP: exploitation active_ — [GitHub](https://github.com/leetnooblet/iis-oob-pdq)
 - `2026-12-10` **[CVE-2026-9586](https://www.cve.org/CVERecord?id=CVE-2026-9586)** Sangoma Switchvox SMB Edition — Unauthenticated SQL Injection Leading to Remote Code Execution in Switchvox SMB · CVSS 9.3 · EPSS 0.4361 · _CISA KEV 2026-09-02; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-9586)
 - `2026-12-10` **[CVE-2026-9198](https://www.cve.org/CVERecord?id=CVE-2026-9198)** IBM Langflow OSS — Unauthenticated Remote Code Execution via Auto-Login Bypass and Code Validation · CVSS 9.8 · EPSS 0.7088 · _CISA KEV 2026-08-04; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-9198)
 - `2026-12-10` **[CVE-2026-9082](https://www.cve.org/CVERecord?id=CVE-2026-9082)** Drupal Drupal core — Drupal core - Highly critical - SQL injection - SA-CORE-2026-004 · CVSS 9.8 · EPSS 0.9077 · _CISA KEV 2026-05-22; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-9082)
@@ -111,9 +112,11 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-11` **Australian Attorney-General's Department cyber incident exposing the Family Dispute Resolution practitioner register** (`australia-agd-fdr-register-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-11, updated 2026-12-11 — [abc.net.au](https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496)
 - `2026-12-11` **Cisco Secure Email Gateway Anti-Spam engine zero-day CVE-2026-131530 exploited for unauthenticated root code execution** (`cisco-seg-cve-2026-131530`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [gbhackers.com](https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/)
 - `2026-12-11` **Fortinet FortiManager authentication bypass CVE-2026-147577 exploited in the wild (unauthenticated code execution)** (`fortimanager-cve-2026-147577`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [gbhackers.com](https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/)
 - `2026-12-11` **Microsoft IIS access-restriction bypass CVE-2026-105519 exploited in the wild, emergency out-of-band patch** (`iis-cve-2026-105519`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-10, updated 2026-12-10 — [cyberscoop.com](https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/)
+- `2026-12-11` **PLUME CASTLE (UNC6851) espionage via NetScaler bootkit FLASHHILL and SharePoint zero-day CVE-2026-56164 against telecom and aerospace organizations** (`plume-castle-netscaler-sharepoint-2026`) — STATE_ALIGNED, PLUME CASTLE (GTIG: "a suspected People's Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851)"; assessed with high confidence; overlaps with Microsoft's Storm-2562); espionage, ongoing; 18 IOCs (ipv4 18); reported 2026-12-10, updated 2026-12-10 — [cloud.google.com](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework)
 - `2026-12-10` **ExtendThemes WordPress plugin notification feeds poisoned to plant hidden admin accounts (Kubio, Colibri and six more)** (`extendthemes-wordpress-supply-chain-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [thehackernews.com](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
 - `2026-12-10` **National Australia Bank online and app banking knocked offline by DDoS attack; two other big-four banks fend off DDoS** (`nab-ddos-2026`) — UNATTRIBUTED; ddos, ongoing; no IOCs yet; reported 2026-12-09, updated 2026-12-10 — [abc.net.au](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196)
 - `2026-12-10` **NemesIIS (CVE-2026-142748) unauthenticated RCE in ASP.NET on .NET Framework mass-exploited against IIS servers within hours of patch** (`nemesiis-cve-2026-142748`) — UNATTRIBUTED; exploitation, ongoing; 22 IOCs (sha256 1, ipv4 7, domain 3, file-name 8, http-header 3); reported 2026-12-08, updated 2026-12-10 — [msrc.microsoft.com](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748)
@@ -158,9 +161,9 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-05` **Port of Rotterdam Authority cyberattack exposing employee data** (`port-of-rotterdam-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-30, updated 2026-12-03 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
 
 **Updated**
+- `2026-12-11` **Woolworths Group (Australia) customer database breach (~14 million records) and follow-on intrusion forcing online shopping offline** (`woolworths-2026`) — CRIMINAL, KrimCo (Help Net Security citing the Guardian: a purported hacker using the name KrimCo is offering the data for sale (claim)); breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-11 — [abc.net.au](https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078)
 - `2026-12-11` **FBI National Crime Information Center (NCIC) breach** (`fbi-ncic-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-20, updated 2026-12-10 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/)
 - `2026-12-11` **JetBrains TeamCity On-Premises authentication bypass CVE-2026-136858 exploited a day after disclosure** (`teamcity-cve-2026-136858`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-10 — [securityweek.com](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
-- `2026-12-10` **Woolworths Group (Australia) customer database breach (~14 million records) and follow-on intrusion forcing online shopping offline** (`woolworths-2026`) — CRIMINAL, KrimCo (Help Net Security citing the Guardian: a purported hacker using the name KrimCo is offering the data for sale (claim)); breach, ongoing; no IOCs yet; reported 2026-12-04, updated 2026-12-10 — [abc.net.au](https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078)
 - `2026-12-07` **DoorDash customer-data breach (contact details taken 22 Oct to 25 Nov 2026)** (`doordash-2026`) — CRIMINAL, The Cabal (HIBP: a group calling themselves 'The Cabal' later claimed responsibility (claim, not verified)); breach, contained; no IOCs yet; reported 2026-12-03, updated 2026-12-07 — [help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)
 - `2026-12-07` **UK Department for Work and Pensions cyberattack taking pension and benefits services offline** (`uk-dwp-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-11-27, updated 2026-12-01 — [gov.uk](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)
 - `2026-12-06` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Storm-3358; tool-abuse, ongoing; 2674 IOCs (sha256 1, ipv4 2652, domain 6, user-agent 6, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-12-05 — [ic3.gov](https://www.ic3.gov/PSA/2026/PSA261205)
@@ -176,6 +179,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-10` **BRONZE HIGHLAND** — Nightdoor (5) — [Volexity](https://github.com/volexity/threat-intel/tree/main/2026/2026-12-10 StormBamboo/iocs.csv)
 
 ## Incident IOCs
+- `2026-12-11` **PLUME CASTLE (UNC6851) espionage via NetScaler bootkit FLASHHILL and SharePoint zero-day CVE-2026-56164 against telecom and aerospace organizations** (`plume-castle-netscaler-sharepoint-2026`) — ipv4 18
 - `2026-12-10` **NemesIIS (CVE-2026-142748) unauthenticated RCE in ASP.NET on .NET Framework mass-exploited against IIS servers within hours of patch** (`nemesiis-cve-2026-142748`) — domain 3, file-name 8, http-header 3, ipv4 7, sha256 1
 - `2026-12-10` **HashiCorp GitHub bot accounts abused to steal CI/CD secrets and release-signing credentials; HCP Terraform suspended after unauthorized access** (`hashicorp-github-2026`) — domain 1, ipv4 2
 - `2026-12-07` **"PaperCut" card skimmer injected into Payway hosted card form used by ~80 US newspaper checkouts (Naviga platform)** (`papercut-newspaper-skimmer-2026`) — email 1, ipv4 2, sha256 3
@@ -208,8 +212,10 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-11` **[CVE-2026-149483](https://www.cve.org/CVERecord?id=CVE-2026-149483)** dzikoysk Reposilite — Reposilite from 3.0.0 before 3.6.7 Authentication Bypass via Empty LDAP Password · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-149483)
 - `2026-12-11` **[CVE-2026-137827](https://www.cve.org/CVERecord?id=CVE-2026-137827)** Apache Software Foundation Apache HTTP Server — Apache HTTP Server: mod_http2 RCE via host name lookups · CVSS 9.8 — [GitHub](https://github.com/achrafzaryouh/CVE-2026-137827) · [GitHub](https://github.com/Masriyan/CVE-2026-137827) · [GitHub](https://github.com/GabinFqt/CVE-2026-137827-nuclei) +1
 - `2026-12-11` **[CVE-2026-116625](https://www.cve.org/CVERecord?id=CVE-2026-116625)** dgamoni LocateAndFilter — LocateAndFilter <= 1.7.1 - Unauthenticated Remote Code Execution via … · CVSS 9.8 · EPSS 0.0118 — [GitHub](https://github.com/YongSheng109/CVE-2026-116625)
+- `2026-12-11` **[CVE-2023-54419](https://www.cve.org/CVERecord?id=CVE-2023-54419)** cym1102 nginxWebUI — nginxWebUI 3.0.0 < 3.5.8 Authentication Bypass RCE via runCmd · CVSS 9.8 · EPSS 0.0090 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-54419.yaml)
 - `2026-12-10` **[CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362)** Linux Linux — nfsd: preflight SEQUENCE replies before accepting a slot · CVSS 9.8 · EPSS 0.0482 — [GitHub](https://github.com/hasan-Adibara/nfs2root-cve-2026-99362) · [GitHub](https://github.com/Jonathan1010/CVE-2026-99362)
 - `2026-12-10` **[CVE-2026-95856](https://www.cve.org/CVERecord?id=CVE-2026-95856)** CircleCI-Public mcp-server-circleci — CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests … · CVSS 9.5 · EPSS 0.0117 — [GitHub](https://github.com/afterexam/vuln-repro) · [GitHub](https://github.com/googlesky/CVE-2026-95856)
 - `2026-12-10` **[CVE-2026-9103](https://www.cve.org/CVERecord?id=CVE-2026-9103)** IBM Langflow OSS — Unauthenticated Superuser Token Issuance via Auto-Login Endpoint · CVSS 9.8 · EPSS 0.0269 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-9103)
@@ -266,9 +272,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-10` **[CVE-2026-31816](https://www.cve.org/CVERecord?id=CVE-2026-31816)** Budibase budibase — Budibase Universal Auth Bypass via Webhook Query Param Injection · CVSS 9.1 · EPSS 0.1645 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-31816)
 - `2026-12-10` **[CVE-2026-29058](https://www.cve.org/CVERecord?id=CVE-2026-29058)** WWBN AVideo-Encoder — AVideo: Unauthenticated OS Command Injection via base64Url in … · CVSS 9.8 · EPSS 0.0881 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-29058)
 - `2026-12-10` **[CVE-2026-29014](https://www.cve.org/CVERecord?id=CVE-2026-29014)** MetInfo CMS MetInfo CMS — MetInfo CMS Unauthenticated PHP Code Injection RCE · CVSS 9.8 · EPSS 0.4063 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-29014)
-- `2026-12-10` **[CVE-2026-28517](https://www.cve.org/CVERecord?id=CVE-2026-28517)** openDCIM openDCIM — openDCIM <= 23.04 OS Command Injection via dot Configuration Parameter · CVSS 9.3 · EPSS 0.1113 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-28517)
-- `2026-12-10` **[CVE-2026-28516](https://www.cve.org/CVERecord?id=CVE-2026-28516)** openDCIM openDCIM — openDCIM <= 23.04 SQL Injection in Config::UpdateParameter · CVSS 9.3 · EPSS 0.0215 · _bulk-generated PoC only_ — [GitHub](https://github.com/Jonathan1010/CVE-2026-28516)
-- …and 199 more (see `vulnerabilities.xlsx`)
+- …and 201 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Queue is empty._

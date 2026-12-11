@@ -1,0 +1,36 @@
+id: australia-agd-fdr-register-2026
+name: Australian Attorney-General's Department cyber incident exposing the Family Dispute Resolution practitioner register
+category: breach
+status: contained
+activity: 2026-12 (date of access not disclosed)
+disclosed: 2026-12-11
+updated: 2026-12-11   # ABC News live blog 12-11 read 2026-12-11 (SMH report 11:17am AEDT, department confirmation 11:42am AEDT)
+victims: >
+  Australian Attorney-General's Department (federal government): Family Dispute Resolution (FDR) register, a public-facing register
+  of about 2,500 FDR practitioners.
+sectors: [Government, Justice]
+countries: [Australia]
+watch: true
+keywords: [Attorney-General's Department, Family Dispute Resolution, FDR register]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  ABC News live blog (11 Dec 2026): the Sydney Morning Herald reported the Attorney-General's Department had been hacked, and staff
+  working on family court and domestic violence matters were reportedly told to review safety arrangements. The department then
+  confirmed a "cyber incident" involving unauthorised access to personal information on the Family Dispute Resolution register
+  (about 2,500 practitioners). It says the incident is "contained, with the vulnerability identified and remediated" and the
+  investigation is ongoing. Data believed exposed: full names, gender, email addresses, phone numbers, residential addresses and
+  dates of birth; "no evidence at this stage" that proof-of-identity documents were accessed; financial records and client
+  information are not on the register. No group named. Part of a wave of Australian incidents that week ([[woolworths-2026]],
+  [[australia-post-2026]], [[nab-ddos-2026]]); ASD chief Abigail Bradshaw said "literally hundreds of criminal cyber actors" are
+  involved across the wave and asked businesses to share indicators of compromise.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496", reporter: ABC News (live blog quoting the department), date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs or attribution published. Vulnerability exploited not named. Original SMH report and department statement not read.
+  Same live blog also reports smaller incidents at Bunnings/Wesfarmers (~70,000 customer and supplier records), Regional Australia
+  Bank (9 Dec), OFX, Adina/TFE Hotels (7 Dec) and James Cook University Singapore (24 Nov); not recorded separately.

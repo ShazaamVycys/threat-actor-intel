@@ -1305,6 +1305,18 @@
 "title": "When using the Apache JServ Protocol (AJP), care must be taken when trusting incoming connections to Apache Tomcat. Tomcat treats AJP connections as having higher trust than, for example, a similar \u2026",
 "vendor": "Apache"
 },
+"CVE-2020-22623": {
+"assigner": "mitre",
+"fetched": "2026-12-11",
+"found": true,
+"product": "n/a",
+"published": "2023-07-27",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in Jinfornet Jreport 15.6 allows unauthenticated attackers to gain sensitive information.",
+"vendor": "n/a"
+},
 "CVE-2020-25213": {
 "assigner": "mitre",
 "cvss": 10.0,
@@ -2064,6 +2076,21 @@
 "title": "Windows Common Log File System Driver Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2023-29159": {
+"assigner": "jpcert",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Starlette",
+"published": "2023-06-01",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in Starlette versions 0.13.5 and later and prior to 0.27.0 allows a remote unauthenticated attacker to view files in a web service which was built using Starlette.",
+"vendor": "Encode"
+},
 "CVE-2023-33107": {
 "assigner": "qualcomm",
 "cvss": 8.4,
@@ -2222,6 +2249,21 @@
 "state": "PUBLISHED",
 "title": "WordPress Piotnet Forms Plugin <= 1.0.25 is vulnerable to Arbitrary File Upload",
 "vendor": "Piotnet"
+},
+"CVE-2023-54419": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "nginxWebUI",
+"published": "2026-11-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "nginxWebUI 3.0.0 < 3.5.8 Authentication Bypass RCE via runCmd",
+"vendor": "cym1102"
 },
 "CVE-2023-5822": {
 "assigner": "Wordfence",
@@ -2726,6 +2768,21 @@
 "state": "PUBLISHED",
 "title": "Openssh: regresshion - race condition in ssh allows rce/dos",
 "vendor": ""
+},
+"CVE-2024-6782": {
+"assigner": "STAR_Labs",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Calibre",
+"published": "2024-08-06",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Calibre Remote Code Execution",
+"vendor": "Calibre"
 },
 "CVE-2024-8517": {
 "assigner": "VulnCheck",
@@ -3735,6 +3792,21 @@
 "state": "PUBLISHED",
 "title": "Dataease DB2 Aspectweaver Deserialization Arbitrary File Write Vulnerability",
 "vendor": "dataease"
+},
+"CVE-2025-57801": {
+"assigner": "GitHub_M",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "gnark",
+"published": "2025-08-22",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "gnark is vulnerable to signature malleability in EdDSA and ECDSA due to missing scalar checks",
+"vendor": "Consensys"
 },
 "CVE-2025-57819": {
 "assigner": "GitHub_M",
@@ -4826,6 +4898,21 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: Camel-Telegram webhook accepts unauthenticated updates on a predictable default path",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-109113": {
+"assigner": "GitLab",
+"cvss": 8.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "GitLab",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Incorrect Authorization in GitLab",
+"vendor": "GitLab"
 },
 "CVE-2026-109120": {
 "assigner": "apache",
@@ -15357,11 +15444,13 @@
 "assigner": "microsoft",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Windows 10 Version 1809",
 "published": "2026-12-08",
 "severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "HTTP.sys Information Disclosure Vulnerability",
 "vendor": "Microsoft"
@@ -15590,6 +15679,21 @@
 "title": "Shairport Sync before 5.8 Denial of Service via Uninitialized Pointer Free in GET /info",
 "vendor": "mikebrady"
 },
+"CVE-2026-149136": {
+"assigner": "fortinet",
+"cvss": 8.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "FortiAnalyzer",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager \u2026",
+"vendor": "Fortinet"
+},
 "CVE-2026-14914": {
 "assigner": "TR-CERT",
 "cvss": 10.0,
@@ -15646,6 +15750,21 @@
 "title": "DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.",
 "vendor": "DSpace"
 },
+"CVE-2026-149483": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Reposilite",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Reposilite from 3.0.0 before 3.6.7 Authentication Bypass via Empty LDAP Password",
+"vendor": "dzikoysk"
+},
 "CVE-2026-149681": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -15675,6 +15794,21 @@
 "state": "PUBLISHED",
 "title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter",
 "vendor": "jackdewey"
+},
+"CVE-2026-15347": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Easy Upload Files During Checkout",
+"published": "2026-12-10",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Easy Upload Files During Checkout <= 3.0.3 - Unauthenticated SQL Injection",
+"vendor": "fahadmahmood"
 },
 "CVE-2026-15409": {
 "assigner": "sonicwall",
@@ -19659,6 +19793,21 @@
 "state": "PUBLISHED",
 "title": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)",
 "vendor": "flytohub"
+},
+"CVE-2026-68524": {
+"assigner": "apache",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Apache OFBiz",
+"published": "2026-11-05",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache OFBiz: Pre-Authentication Remote Code Execution via Attacker-Controlled Screen Definition Loading",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-68548": {
 "assigner": "GitHub_M",
