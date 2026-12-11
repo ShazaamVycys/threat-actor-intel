@@ -1,0 +1,34 @@
+id: us-state-unemployment-portals-2026
+name: Suspected AI-assisted cyberattacks on US state unemployment insurance portals (at least 17 states, several taken offline)
+category: other
+status: ongoing
+activity: 2026-12-04 onward
+disclosed: 2026-12-09
+updated: 2026-12-10
+victims: >
+  State workforce agency unemployment insurance (UI) portals in at least 17 US states (AP); at least seven to nine states took
+  portals offline or posted notices, including Kansas, Maryland (BEACON), Missouri, New Jersey, Pennsylvania, South Carolina,
+  South Dakota, Texas and Wisconsin (lists differ between reports)
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: [unemployment insurance, state workforce agency, BEACON, Department of Labor OIG]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AP / CBS News, StateScoop and Route Fifty (Nextgov): suspected AI-assisted cyberattacks against state unemployment insurance
+  web portals began on 4 Dec 2026 and hit at least 17 states over six days, causing at least seven to take their portals offline.
+  States saw spikes in fraudulent claims (including claims in the names of deceased people) and an unusual number of changes to
+  claimants' email and banking information. The US Department of Labor has an open criminal investigation; its Office of Inspector
+  General said it is aware of cybersecurity incidents affecting state workforce agencies. AI involvement is reported as suspected,
+  without technical detail. CBS/AP (10 Dec): it remained unclear who is behind the attacks or whether they are coordinated. No data
+  theft confirmed; Maryland and Wisconsin said portals were taken offline to protect claimant data.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/", reporter: CBS News / AP, date: 2026-12-10}
+  - {url: "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/", reporter: StateScoop, date: 2026-12-10}
+  - {url: "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/", reporter: Nextgov/FCW (Route Fifty), date: 2026-12-10}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or CVEs published. Attack mechanism (credential stuffing, account takeover, bot claims) not stated by any source read."

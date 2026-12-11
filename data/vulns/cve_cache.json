@@ -2638,7 +2638,7 @@
 "assigner": "mozilla",
 "cvss": 5.6,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Firefox",
 "published": "2024-05-14",
@@ -2783,6 +2783,21 @@
 "state": "PUBLISHED",
 "title": "Calibre Remote Code Execution",
 "vendor": "Calibre"
+},
+"CVE-2024-6783": {
+"assigner": "HeroDevs",
+"cvss": 4.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "vue",
+"published": "2024-07-23",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vue client-side XSS via prototype pollution",
+"vendor": "vue"
 },
 "CVE-2024-8517": {
 "assigner": "VulnCheck",
@@ -3563,6 +3578,21 @@
 "state": "PUBLISHED",
 "title": "Internet Shortcut Files Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2025-34152": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "M300 Wi-Fi Repeater",
+"published": "2025-08-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Shenzhen Aitemi M300 Wi-Fi Repeater OS Command Injection via Time Parameter",
+"vendor": "Shenzhen Aitemi E Commerce Co. Ltd."
 },
 "CVE-2025-38616": {
 "assigner": "Linux",
@@ -14569,6 +14599,21 @@
 "title": "python-semver: super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
 "vendor": "python-semver"
 },
+"CVE-2026-140097": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "vite",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+"vendor": "vitejs"
+},
 "CVE-2026-140102": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -15469,6 +15514,19 @@
 "state": "PUBLISHED",
 "title": "BIG-IP APM vulnerability",
 "vendor": "F5"
+},
+"CVE-2026-145783": {
+"assigner": "PostgreSQL",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "pgAdmin 4",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "pgAdmin 4: Kerberos login succeeds without a ticket when the Authorization header uses another scheme",
+"vendor": "pgadmin.org"
 },
 "CVE-2026-145800": {
 "assigner": "VulnCheck",
@@ -18259,6 +18317,21 @@
 "state": "PUBLISHED",
 "title": "Scramble: Remote code execution via evaluation of user-controlled input in validation rules",
 "vendor": "dedoc"
+},
+"CVE-2026-4480": {
+"assigner": "redhat",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-05-26",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: samba: remote code execution in printing subsystem via unescaped job description",
+"vendor": "Red Hat"
 },
 "CVE-2026-45051": {
 "assigner": "GitHub_M",
@@ -21065,6 +21138,21 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated SQL Injection Leading to Remote Code Execution in Switchvox SMB",
 "vendor": "Sangoma"
+},
+"CVE-2026-97034": {
+"assigner": "Go",
+"cvss": 8.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "cmd/go",
+"published": "2026-11-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Arbitrary command execution via GCC spec files in cgo linker search directories in cmd/go",
+"vendor": "Go toolchain"
 },
 "CVE-2026-97229": {
 "assigner": "GitLab",

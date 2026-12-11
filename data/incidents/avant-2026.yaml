@@ -1,0 +1,31 @@
+id: avant-2026
+name: Avant online lending platform breach via vendor credentials exposes data of nearly 11 million people (claimed by N0n)
+category: data-theft
+status: contained
+activity: 2026-04-08 to 2026-10-26
+disclosed: 2026-12-07
+updated: 2026-12-11
+victims: Avant (Chicago-based online lender, personal loans and credit cards via partner banks); 10,986,148 individuals (Oregon filing), about 1.2 million in Texas
+sectors: [Financial services]
+countries: [United States]
+watch: true
+keywords: [Avant, N0n, n0n]
+attribution: CRIMINAL
+actors:
+  - name: n0n
+    attribution: "SecurityWeek: \"the N0n extortion group listed the company on its leak site on December 2\"; Avant's notice names no attacker and has not confirmed N0n's involvement"
+summary: >
+  SecurityWeek and CyberInsider (citing Avant's notices and state filings): an unauthorized party used a third-party vendor's
+  credentials to access data stored by Avant from 8 Apr 2026; Avant detected the activity on 27 Oct, revoked the credentials and
+  determined on 7 Nov that personal information was involved. Exposed data includes names, dates of birth, SSNs, contact details,
+  government-issued IDs, bank account/routing numbers and, for a limited subset, Avant-branded credit card information. The N0n
+  data-extortion group (also behind the Qubole cloud intrusion, see [[qubole-aws-2026]]) named Avant on its leak site on 2 Dec,
+  said the company refused to pay and published data. Filings: Oregon DOJ (10,986,148, dated 7 Dec), Texas AG (~1.2 million).
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/", reporter: SecurityWeek, date: 2026-12-11}
+  - {url: "https://cyberinsider.com/avant-data-breach-11-million-people-personal-financial-information/", reporter: CyberInsider, date: 2026-12-09}
+ioc_feeds: []
+iocs: []
+notes: "Vendor not named. No IOCs published. Avant's own notice (avant.com/consumer-notice) not read in this run."

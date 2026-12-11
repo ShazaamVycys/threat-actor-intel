@@ -160,6 +160,11 @@
 "first": "baseline",
 "hash": "e967e183aa88700e"
 },
+"BRONZE HIGHLAND|https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing|1": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "94e89ff3ca21e6b6"
+},
 "BladedFeline|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1263,6 +1268,12 @@
 "hash": "45cc7fb8e2abb49f",
 "updated": "2026-11-21"
 },
+"avant-2026": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "e19b020acfa02a80",
+"updated": "2026-12-11"
+},
 "azure-apim-classic-cve-2026-139934": {
 "changed": "2026-12-05",
 "first": "2026-12-05",
@@ -1897,6 +1908,12 @@
 "changed": "2026-12-10",
 "first": "2026-12-10",
 "hash": "bb0491d425152d31",
+"updated": "2026-12-10"
+},
+"us-state-unemployment-portals-2026": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "a1ff1a50180c1738",
 "updated": "2026-12-10"
 },
 "usaf-cloud-one-2026": {
