@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-11 (intrusion discovered "in recent days" per BleepingComputer; breach date unknown)
 disclosed: 2026-11-20
-updated: 2026-12-04   # NYT China/ARTEX suspicion report (via TNND, Interesting Engineering) read 2026-12-05
+updated: 2026-12-10   # TechCrunch 12-10 (Raskin letter) read 2026-12-11; NYT China/ARTEX suspicion report (via TNND, Interesting Engineering) read 2026-12-05
 victims: FBI National Crime Information Center (NCIC), the nationwide criminal justice database shared with local, state and federal law enforcement
 sectors: [Government, Law Enforcement]
 countries: [United States]
@@ -25,6 +25,11 @@ summary: >
   Department; "investigators have not confirmed who was behind the activity or what, if anything, was taken". Reuters could not
   independently verify the report; the FBI has not publicly linked ARTEX to the agency breaches; China's embassy rejected the
   allegations as "politically motivated disinformation".
+  Update 10 Dec: TechCrunch reports Rep. Jamie Raskin (ranking Democrat, House Judiciary) says the September ShinyHunters attack on
+  the FBI careers/job-hiring portal stole personal data (names, addresses, job titles, Social Security numbers) of "at least 100,000
+  people", including security clearance files, and accuses the FBI of a "cover up" of the November NCIC breach (which he says was
+  "never formally disclosed"; TechCrunch describes NCIC as holding "more than 18 million records"). The FBI says it notified Congress
+  "ahead of the legally mandated deadline". The NCIC claim is Raskin's; no attribution for NCIC.
 cves: []
 techniques: []
 sources:
@@ -34,6 +39,7 @@ sources:
   - {url: "https://www.cnn.com/2026/11/20/politics/fbi-hacked-again-target-crime-database", reporter: CNN (first report; not read directly), date: 2026-11-20}
   - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
   - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
+  - {url: "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/", reporter: TechCrunch (Rep. Raskin letter), date: 2026-12-10}
 ioc_feeds: []
 iocs: []
 notes: >

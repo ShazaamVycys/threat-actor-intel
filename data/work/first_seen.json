@@ -1335,6 +1335,12 @@
 "hash": "5a1ffc60b5428aa1",
 "updated": "2026-11-23"
 },
+"cisco-seg-cve-2026-131530": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "b1c1c7a8eff5caa5",
+"updated": "2026-12-10"
+},
 "cleverbridge-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-22",
@@ -1426,10 +1432,10 @@
 "updated": "2026-12-10"
 },
 "fbi-ncic-2026": {
-"changed": "2026-12-05",
+"changed": "2026-12-11",
 "first": "2026-11-21",
-"hash": "015ade99abebc643",
-"updated": "2026-12-04"
+"hash": "a5f9c6ecb1b0fb39",
+"updated": "2026-12-10"
 },
 "fifa-2026": {
 "changed": "2026-11-26",
@@ -1454,6 +1460,12 @@
 "first": "2026-11-27",
 "hash": "dfd45ae6cfba04de",
 "updated": "2026-11-26"
+},
+"fortimanager-cve-2026-147577": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "155d7cffdc91bfce",
+"updated": "2026-12-10"
 },
 "fortra-cobalt-strike-2026": {
 "changed": "2026-12-09",
@@ -1526,6 +1538,12 @@
 "first": "2026-11-30",
 "hash": "8b6cb5d7506acd07",
 "updated": "2026-11-30"
+},
+"iis-cve-2026-105519": {
+"changed": "2026-12-11",
+"first": "2026-12-11",
+"hash": "610b9ea8d607e6e1",
+"updated": "2026-12-10"
 },
 "infoblox-2026": {
 "changed": "2026-11-24",
@@ -1822,10 +1840,10 @@
 "updated": "2026-12-04"
 },
 "teamcity-cve-2026-136858": {
-"changed": "2026-12-04",
+"changed": "2026-12-11",
 "first": "2026-12-04",
-"hash": "77fea650fa8da213",
-"updated": "2026-12-04"
+"hash": "6b809bc6ffd8fa5b",
+"updated": "2026-12-10"
 },
 "todoist-2026": {
 "changed": "2026-11-26",

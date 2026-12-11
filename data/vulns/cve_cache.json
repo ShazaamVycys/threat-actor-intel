@@ -1485,6 +1485,21 @@
 "title": "Check & Log Email < 1.0.3 - Admin+ SQL Injections",
 "vendor": "Unknown"
 },
+"CVE-2021-25741": {
+"assigner": "kubernetes",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Kubernetes",
+"published": "2021-09-20",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Symlink Exchange Can Allow Host Filesystem Access",
+"vendor": "Kubernetes"
+},
 "CVE-2021-26120": {
 "assigner": "mitre",
 "fetched": "2026-12-09",
@@ -2431,7 +2446,7 @@
 "assigner": "microsoft",
 "cvss": 7.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Windows 10 Version 1507",
 "published": "2024-06-11",
@@ -3721,6 +3736,21 @@
 "title": "Dataease DB2 Aspectweaver Deserialization Arbitrary File Write Vulnerability",
 "vendor": "dataease"
 },
+"CVE-2025-57819": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "endpoint",
+"published": "2025-08-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "FreePBX Affected by Authentication Bypass Leading to SQL Injection and RCE",
+"vendor": "FreePBX"
+},
 "CVE-2025-58045": {
 "assigner": "GitHub_M",
 "cvss": 7.1,
@@ -3912,6 +3942,21 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface",
+"vendor": "Palo Alto Networks"
+},
+"CVE-2026-0342": {
+"assigner": "palo_alto",
+"cvss": 8.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Cloud NGFW",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "PAN-OS: Improper Signature Validation Vulnerability",
 "vendor": "Palo Alto Networks"
 },
 "CVE-2026-0770": {
@@ -4423,6 +4468,21 @@
 "state": "PUBLISHED",
 "title": "An OS Command Injection vulnerability in Ivanti Sentry before the R10.5.2, R10.6.2 and R10.7.1 versions allows a remote unauthenticated user to achieve root-level remote code execution",
 "vendor": "ivanti"
+},
+"CVE-2026-105519": {
+"assigner": "microsoft",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-12-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-105740": {
 "assigner": "GitHub_M",
@@ -5160,6 +5220,16 @@
 "state": "PUBLISHED",
 "title": "Mercury: Unauthenticated Remote Code Execution in /api/terminals - access control bypass",
 "vendor": "mljar"
+},
+"CVE-2026-111182": {
+"assigner": "OAI",
+"fetched": "2026-12-11",
+"found": true,
+"product": "orjson",
+"published": "2026-12-10",
+"state": "PUBLISHED",
+"title": "JSON Key Substitution Through Hash Collisions",
+"vendor": "ijl"
 },
 "CVE-2026-111183": {
 "assigner": "zdi",
@@ -6180,6 +6250,21 @@
 "state": "PUBLISHED",
 "title": "Authentication Bypass Allows Global Configuration Restore in Barracuda Email Security Gateway",
 "vendor": "Barracuda Networks"
+},
+"CVE-2026-116625": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "LocateAndFilter",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "LocateAndFilter <= 1.7.1 - Unauthenticated Remote Code Execution via 'locate-anything-marker-symbol' Parameter",
+"vendor": "dgamoni"
 },
 "CVE-2026-116628": {
 "assigner": "apache",
@@ -10324,7 +10409,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-11",
 "found": true,
 "product": "xen-orchestra",
 "published": "2026-11-23",
@@ -14032,7 +14117,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2026-12-10",
@@ -14897,7 +14982,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -14934,11 +15019,24 @@
 "title": "tcp: do not coalesce segments after FIN",
 "vendor": "Linux"
 },
+"CVE-2026-143204": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Linux",
+"published": "2026-12-03",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "tcp: Do not allow buggy transitions between ehash and lhash2.",
+"vendor": "Linux"
+},
 "CVE-2026-143466": {
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-12-07",
@@ -15425,7 +15523,7 @@
 "assigner": "fortinet",
 "cvss": 9.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "FortiAnalyzer",
 "published": "2026-12-09",
@@ -15435,6 +15533,19 @@
 "state": "PUBLISHED",
 "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 \u2026",
 "vendor": "Fortinet"
+},
+"CVE-2026-147818": {
+"assigner": "VulnCheck",
+"cvss": 6.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Open-Generative-AI",
+"published": "2026-12-10",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Open-Generative-AI Desktop 2.1.0 DOM XSS via Wan2GP MCP Server",
+"vendor": "Anil-matcha"
 },
 "CVE-2026-14894": {
 "assigner": "Wordfence",
@@ -15521,6 +15632,34 @@
 "state": "PUBLISHED",
 "title": "Webmin before 2.680 and Usermin before 2.580 Authentication Bypass via miniserv External Authentication Newline Injection",
 "vendor": "webmin"
+},
+"CVE-2026-149254": {
+"assigner": "mitre",
+"cvss": 7.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "DSpace",
+"published": "2026-12-10",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.",
+"vendor": "DSpace"
+},
+"CVE-2026-149681": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-11",
+"found": true,
+"product": "transmission",
+"published": "2026-12-10",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Transmission 3.00 and 4.0.0 before 4.1.5 Out-of-Bounds Read via Peer or Web Seed Block Data",
+"vendor": "transmission"
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -16077,6 +16216,21 @@
 "title": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 18.7.7 and iPadOS 18.7.7, iOS 26.3 and iPadOS 26.3, macOS Sequoia 15.7.5, macOS Sonoma 14.8.5, macOS \u2026",
 "vendor": "Apple"
 },
+"CVE-2026-20687": {
+"assigner": "apple",
+"cvss": 7.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-03-25",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 18.7.7 and iPadOS 18.7.7, iOS 26.4 and iPadOS 26.4, macOS Sequoia 15.7.5, macOS Tahoe 26.4, tvOS 26.4, \u2026",
+"vendor": "Apple"
+},
 "CVE-2026-20700": {
 "assigner": "apple",
 "cvss": 7.8,
@@ -16373,6 +16527,21 @@
 "state": "PUBLISHED",
 "title": "SmarterTools SmarterMail < Build 9511 Authentication Bypass via Password Reset API",
 "vendor": "SmarterTools"
+},
+"CVE-2026-23871": {
+"assigner": "Meta",
+"cvss": 3.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "WhatsApp Business for Android",
+"published": "2026-11-20",
+"severity": "LOW",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an \u2026",
+"vendor": "Facebook"
 },
 "CVE-2026-23876": {
 "assigner": "GitHub_M",
@@ -17912,11 +18081,26 @@
 "title": "NT OS Kernel Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-43284": {
+"assigner": "Linux",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-11",
+"found": true,
+"product": "Linux",
+"published": "2026-05-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
+"vendor": "Linux"
+},
 "CVE-2026-43499": {
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -20697,6 +20881,14 @@
 "fetched": "2026-12-10",
 "found": false
 },
+"CVE-2026-94796": {
+"fetched": "2026-12-11",
+"found": false
+},
+"CVE-2026-94798": {
+"fetched": "2026-12-11",
+"found": false
+},
 "CVE-2026-95856": {
 "assigner": "GitHub_M",
 "cvss": 9.5,
@@ -20844,7 +21036,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-10",
+"fetched": "2026-12-11",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
