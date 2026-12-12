@@ -1,0 +1,34 @@
+id: eve-online-fenris-2026
+name: EVE Online player-account data breach at Fenris Creations (formerly CCP Games) exposing players' real names and dates of birth
+category: breach
+status: contained
+activity: 2026-12-05 to 2026-12-09
+disclosed: 2026-12-12
+updated: 2026-12-12   # BleepingComputer 12-12 (quotes the Fenris breach notification) read 2026-12-12
+victims: >
+  Fenris Creations (formerly CCP Games, Iceland), developer of EVE Online: EVE Online players' email addresses, account usernames,
+  character names, full names and dates of birth. Fenris "has not disclosed how many players were affected". Passwords and payment
+  information not exposed.
+sectors: [Gaming, Technology]
+countries: [Iceland]
+watch: true
+keywords: [EVE Online, Fenris Creations, CCP Games]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (12 Dec 2026), quoting Fenris Creations' breach notification: a threat actor obtained an internal credential for
+  Fenris's login service from one of its websites on 5 Dec and used it to collect account information; Fenris discovered the breach
+  on 9 Dec, revoked access and replaced the credential, blocked accounts and network addresses tied to the incident, and is
+  notifying the Icelandic Data Protection Authority. Exposed: email addresses, account usernames, character names, full names and
+  dates of birth, letting someone link in-game characters to a real person. Fenris found no evidence that characters, virtual assets
+  or ISK were accessed. "It is unclear how the threat actor obtained the internal credential" and whether any extortion demand was
+  made; no indication the data has been released.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/", reporter: BleepingComputer, date: 2026-12-12}
+ioc_feeds: []
+iocs: []
+notes: >
+  No actor named and no IOCs published. Fenris's own notification was quoted by BleepingComputer but no URL was given (only a Reddit
+  r/Eve discussion); read the official notice for affected-player count and details when available.

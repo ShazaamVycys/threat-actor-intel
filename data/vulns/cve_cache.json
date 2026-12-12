@@ -364,7 +364,7 @@
 "assigner": "mitre",
 "cvss": 10.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-12",
 "found": true,
 "product": "n/a",
 "published": "2015-05-18",
@@ -906,7 +906,7 @@
 },
 "CVE-2018-11236": {
 "assigner": "mitre",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "n/a",
 "published": "2018-05-18",
@@ -1359,6 +1359,16 @@
 "state": "PUBLISHED",
 "title": "Apache Solr versions 6.6.0 to 6.6.6, 7.0.0 to 7.7.3 and 8.0.0 to 8.6.2 prevents some features considered dangerous (which could be used for remote code execution) to be configured in a ConfigSet \u2026",
 "vendor": "n/a"
+},
+"CVE-2020-14179": {
+"assigner": "atlassian",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Jira Server",
+"published": "2020-09-21",
+"state": "PUBLISHED",
+"title": "Affected versions of Atlassian Jira Server and Data Center allow remote, unauthenticated attackers to view custom field names and custom SLA names via an Information Disclosure vulnerability in the \u2026",
+"vendor": "Atlassian"
 },
 "CVE-2020-1472": {
 "assigner": "microsoft",
@@ -2038,6 +2048,21 @@
 "title": "Unauthenticated Command Injection",
 "vendor": "Cacti"
 },
+"CVE-2022-46689": {
+"assigner": "apple",
+"cvss": 7.0,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "macOS",
+"published": "2022-12-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A race condition was addressed with additional validation. This issue is fixed in tvOS 16.2, macOS Monterey 12.6.2, macOS Ventura 13.1, macOS Big Sur 11.7.2, iOS 15.7.2 and iPadOS 15.7.2, iOS 16.2 \u2026",
+"vendor": "Apple"
+},
 "CVE-2023-1679": {
 "assigner": "VulDB",
 "cvss": 5.3,
@@ -2201,6 +2226,21 @@
 "title": "Windows Common Log File System Driver Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2023-28434": {
+"assigner": "GitHub_M",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "minio",
+"published": "2023-03-22",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "MinIO is vulnerable to privilege escalation on Linux/MacOS",
+"vendor": "minio"
+},
 "CVE-2023-29159": {
 "assigner": "jpcert",
 "cvss": 7.5,
@@ -2215,6 +2255,21 @@
 "state": "PUBLISHED",
 "title": "Directory traversal vulnerability in Starlette versions 0.13.5 and later and prior to 0.27.0 allows a remote unauthenticated attacker to view files in a web service which was built using Starlette.",
 "vendor": "Encode"
+},
+"CVE-2023-29492": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "n/a",
+"published": "2023-04-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Novi Survey before 8.9.43676 allows remote attackers to execute arbitrary code on the server in the context of the service account. This does not provide access to stored survey or response data.",
+"vendor": "n/a"
 },
 "CVE-2023-33107": {
 "assigner": "qualcomm",
@@ -2473,6 +2528,21 @@
 "state": "PUBLISHED",
 "title": "Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, \u2026",
 "vendor": "Synology"
+},
+"CVE-2024-1086": {
+"assigner": "Google",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Kernel",
+"published": "2024-01-31",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Use-after-free in Linux kernel's netfilter: nf_tables component",
+"vendor": "Linux"
 },
 "CVE-2024-13744": {
 "assigner": "Wordfence",
@@ -4681,6 +4751,21 @@
 "title": "LearnPress <= 4.4.10 - Unauthenticated PHP Object Injection via 'checkout-email' Parameter",
 "vendor": "thimpress"
 },
+"CVE-2026-104798": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "My Calendar \u2013 Accessible Event Manager",
+"published": "2026-10-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "My Calendar <= 3.8.7 - Unauthenticated Privilege Escalation to 'mcs' Parameter via Reflected Shortcode Injection into 'above' Attribute",
+"vendor": "joedolson"
+},
 "CVE-2026-104935": {
 "assigner": "ivanti",
 "cvss": 8.6,
@@ -5467,7 +5552,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "zitadel",
 "published": "2026-12-08",
@@ -13909,6 +13994,21 @@
 "title": "Zefan-Cai R-KV FlashInfer weight loader loader.py _shard_files path traversal",
 "vendor": "Zefan-Cai"
 },
+"CVE-2026-136270": {
+"assigner": "glibc",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "glibc",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+"vendor": "The GNU C Library"
+},
 "CVE-2026-136351": {
 "assigner": "Joomla",
 "cvss": 8.7,
@@ -15967,6 +16067,21 @@
 "title": "FreeRDP before 3.34.0 Heap Buffer Overflow via MP3 Audio Decoding",
 "vendor": "FreeRDP"
 },
+"CVE-2026-146603": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "CRMEB",
+"published": "2026-12-07",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CRMEB 4.4.2 through 6.0.0 Authentication Bypass via Customer Service Login",
+"vendor": "crmeb"
+},
 "CVE-2026-14662": {
 "assigner": "PostgreSQL",
 "cvss": 8.8,
@@ -16014,7 +16129,7 @@
 "assigner": "fortinet",
 "cvss": 9.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "FortiAnalyzer",
 "published": "2026-12-09",
@@ -16437,6 +16552,19 @@
 "state": "PUBLISHED",
 "title": "Komodo before 2.4.0 Missing Authorization via Webhook Secret Exposure",
 "vendor": "moghtech"
+},
+"CVE-2026-150603": {
+"assigner": "harborist",
+"cvss": 7.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "nvm",
+"published": "2026-12-12",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "nvm install can use an archive rewritten after its checksum passed, by an earlier install's download",
+"vendor": "nvm-sh"
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -20435,6 +20563,21 @@
 "title": "RCE via WebDAV path traversal by any authenticated user",
 "vendor": "dotCMS"
 },
+"CVE-2026-65014": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "n8n",
+"published": "2026-07-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "n8n before 2.28.0 Authentication Bypass via test-webhook",
+"vendor": "n8n-io"
+},
 "CVE-2026-65761": {
 "assigner": "Joomla",
 "cvss": 9.3,
@@ -21557,6 +21700,21 @@
 "state": "PUBLISHED",
 "title": "OmniRoute ACP Custom-Agent Remote Code Execution (RCE)",
 "vendor": "diegosouzapw"
+},
+"CVE-2026-88235": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-11-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Servicing Stack Updates Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-88771": {
 "assigner": "NetScaler",

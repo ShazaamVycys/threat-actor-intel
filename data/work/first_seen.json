@@ -1454,6 +1454,12 @@
 "hash": "343c1cd182a97b8d",
 "updated": "2026-11-23"
 },
+"eve-online-fenris-2026": {
+"changed": "2026-12-12",
+"first": "2026-12-12",
+"hash": "f84dacc5e36c1221",
+"updated": "2026-12-12"
+},
 "exchange-cve-2026-145693": {
 "changed": "2026-12-10",
 "first": "2026-12-07",
@@ -1725,9 +1731,9 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-11",
+"changed": "2026-12-12",
 "first": "2026-12-10",
-"hash": "7305f0fb246d96db",
+"hash": "9aaa62e611248a0b",
 "updated": "2026-12-11"
 },
 "nestle-emperador-2026": {
