@@ -1,0 +1,31 @@
+id: uk-labour-party-2026
+name: UK Labour Party cyber incident takes digital campaigning and membership tools offline
+category: other
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-09
+updated: 2026-12-10   # The Record 12-10 read 2026-12-12; BBC report (via Yahoo) not read
+victims: >
+  UK Labour Party (governing party): digital campaigning and membership tools taken offline (Labour One, Contact Creator, Labour
+  Hub, Doorstep, Organise, Insight, Polling Day Dash, Scan); Contact Creator reportedly holds member and supporter contact details.
+  Whether personal data was affected was still being established.
+sectors: [Government, Political]
+countries: [United Kingdom]
+watch: true
+keywords: [Labour Party, Contact Creator, Labour One]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (10 Dec 2026, citing the BBC): Labour took its digital campaigning and membership tools offline after an incident it has
+  not described; a spokesperson's statement came on 9 Dec and a follow-up on 10 Dec. The party reported it to the NCSC, which is
+  supporting the response, and is notifying the ICO. Start date and access method not disclosed. "No group has publicly claimed
+  responsibility."
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/uk-labour-party-cyberattack", reporter: The Record, date: 2026-12-10}
+  - {url: "https://www.yahoo.com/news/world/articles/labour-party-investigating-potential-hack-203028511.html", reporter: "BBC via Yahoo (not read)", date: 2026-12-09}
+ioc_feeds: []
+iocs: []
+notes: >
+  Added 2026-12-12 from The Record. No IOCs published. Disclosure date taken from the spokesperson's statement (Wednesday 9 Dec).

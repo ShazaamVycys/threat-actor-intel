@@ -1,0 +1,39 @@
+id: gift-card-platforms-2026
+name: Wave of attacks on European gift card and payout platforms (Runa, Intersolve, Retain24) draining card balances
+category: data-theft
+status: ongoing
+activity: 2026-11 to 2026-12
+disclosed: 2026-11
+updated: 2026-12-11   # The Record 12-11 read 2026-12-12; Runa status page and blog, NL Times not read
+victims: >
+  Runa (UK digital voucher provider for employee benefit, cashback and rewards schemes): suspicious activity detected early
+  November, payouts and other services suspended, "an ongoing critical fraud incident"; resolved 1 Dec. Customers reported gift card
+  balances draining (one reported about £500 lost 24–30 Nov). A Runa supplier incident on 3 Dec affected gift cards in 11 countries
+  (including HEMA and bol products). Intersolve (Dutch gift card processor) offline from 2 Dec after a cyberattack in which
+  unauthorized parties obtained data. Retain24 (Sweden) suspended sales after unauthorized access to gift card information; Jernia
+  and Clas Ohlson (Norway) reportedly suspended online gift card sales. ICO received breach reports from Runa and several business
+  customers.
+sectors: [Financial, Retail]
+countries: [United Kingdom, Netherlands, Sweden, Norway]
+watch: true
+keywords: [Runa, Intersolve, Retain24, gift card]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (11 Dec 2026): Runa restored services from 6 Nov, was >95% operational on 25 Nov and marked the incident resolved 1 Dec;
+  it has not said which cards were affected or whether the incident caused later balance losses. Runa CEO Aron Alexander described a
+  "coordinated wave of attacks" on gift card and payout platforms, with attackers using AI to probe systems and automate attacks
+  ("tens of thousands of probes and thousands of attempted attacks"). The Record says it is unclear whether the Runa, Intersolve,
+  Retain24 and Norwegian incidents are connected. No actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/runa-britain-gift-card-cyberattacks", reporter: The Record, date: 2026-12-11}
+  - {url: "https://status.runa.io/incidents/2hbb1kdn2g63", reporter: "Runa status page (not read)", date: 2026-11}
+  - {url: "https://runa.io/blog/ai-payout-fraud", reporter: "Runa CEO blog (not read)", date: 2026-12}
+  - {url: "https://nltimes.nl/2026/12/05/intersolve-gift-cards-remain-unavailable-cyberattack-customer-funds-safe", reporter: "NL Times (not read)", date: 2026-12-05}
+ioc_feeds: []
+iocs: []
+notes: >
+  Added 2026-12-12 from The Record. Grouped as one entry because reporting treats them as a possible coordinated wave; links between
+  the incidents unconfirmed. No IOCs published. Exact Runa detection date (early November) not captured.

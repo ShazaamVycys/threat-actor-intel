@@ -1,19 +1,21 @@
 id: czech-government-portals-2026
-name: Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattack
+name: Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattacks (Nov 2026; Interior Ministry network disconnected Dec 2026)
 category: other
 status: ongoing
-activity: 2026-11-28 to 2026-11-30
+activity: 2026-11-28 to 2026-12-11
 disclosed: 2026-11-28
-updated: 2026-11-30   # The Record 11-30 read 2026-12-01; Czech DIA statement not read (fetch blocked)
+updated: 2026-12-11   # The Record 12-11 read 2026-12-12; The Record 11-30 read 2026-12-01; Czech DIA statement not read (fetch blocked)
 victims: >
   Czech government: Citizen Portal (Portál občana), Public Administration Portal and the eDoklady digital ID app suspended from
   Saturday 28 Nov to Monday 30 Nov; DIA's initial investigation found "no evidence of a data leak". Same weekend, Andorra's national
   police and several government websites and Diari d'Andorra were hit; earlier in November, Porto's municipal site and Portugal's
-  Public Prosecutor's Office.
+  Public Prosecutor's Office. Second incident: Czech Ministry of the Interior hit by an "aggressive" cyberattack on 10 Dec 2026; whole
+  ministry network disconnected from the internet; passport, ID card and driver's licence issuance, Citizen Portal, Public
+  Administration Portal and eDoklady suspended 11 Dec.
 sectors: [Government]
 countries: [Czech Republic, Andorra, Portugal]
 watch: true
-keywords: [Portál občana, eDoklady, Gothic Panda enterprises, DIA, NÚKIB]
+keywords: [Portál občana, eDoklady, Gothic Panda enterprises, DIA, NÚKIB, Czech Interior Ministry]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -22,9 +24,16 @@ summary: >
   Panda enterprises". Czech authorities "have not attributed the incident to China or any specific hacking group, and there is no
   confirmed evidence linking the attackers to APT3"; it is unclear whether the Czech, Andorran and Portuguese incidents share the
   same attackers. NÚKIB declined further comment for security and operational reasons.
+  The Record (11 Dec 2026): Interior Minister Lubomir Metnar said the ministry detected an "aggressive" cyberattack on the afternoon of
+  Thursday 10 Dec; officials disconnected the entire ministry network from the public internet as a precaution and on 11 Dec
+  suspended passport, ID card and driver's licence issuance plus the Citizen Portal, Public Administration Portal and eDoklady (the
+  outages precautionary; attackers did not directly target those systems). Basic registers were restored overnight and the national
+  eID returned on 11 Dec; most services hoped back by 14 Dec. Ransomware neither confirmed nor ruled out; authorities "have not
+  identified the perpetrators, established their motives or disclosed how they gained access".
 cves: []
 techniques: []
 sources:
+  - {url: "https://therecord.media/cyberattack-hits-czech-interior-ministry", reporter: The Record, date: 2026-12-11}
   - {url: "https://therecord.media/czechia-cyberattack-europe-hackers", reporter: The Record, date: 2026-11-30}
   - {url: "http://dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana", reporter: "Czech DIA statement (not read)", date: 2026-11-28}
 ioc_feeds: []

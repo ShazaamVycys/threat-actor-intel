@@ -1383,10 +1383,10 @@
 "updated": "2026-12-01"
 },
 "czech-government-portals-2026": {
-"changed": "2026-12-01",
+"changed": "2026-12-12",
 "first": "2026-12-01",
-"hash": "dd9136a365d9afaa",
-"updated": "2026-11-30"
+"hash": "8f3c55e063374708",
+"updated": "2026-12-11"
 },
 "david-jones-2026": {
 "changed": "2026-12-11",
@@ -1519,6 +1519,12 @@
 "first": "2026-12-06",
 "hash": "97f89a0bf3f66622",
 "updated": "2026-11-30"
+},
+"gift-card-platforms-2026": {
+"changed": "2026-12-12",
+"first": "2026-12-12",
+"hash": "563a315c567cc03d",
+"updated": "2026-12-11"
 },
 "github-nx-console-2026": {
 "changed": "2026-12-11",
@@ -1921,6 +1927,12 @@
 "first": "2026-11-29",
 "hash": "a60b7e54186f660a",
 "updated": "2026-12-01"
+},
+"uk-labour-party-2026": {
+"changed": "2026-12-12",
+"first": "2026-12-12",
+"hash": "33c75a4aaa073a3b",
+"updated": "2026-12-10"
 },
 "ultramob-robco-spyware-2026": {
 "changed": "2026-12-07",

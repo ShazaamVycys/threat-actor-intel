@@ -53,7 +53,7 @@
 },
 "CVE-2007-2447": {
 "assigner": "redhat",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "n/a",
 "published": "2007-05-14",
@@ -3861,6 +3861,21 @@
 "title": "org.xwiki.rendering:xwiki-rendering-xml has an Eval Injection issue",
 "vendor": "xwiki"
 },
+"CVE-2025-54068": {
+"assigner": "GitHub_M",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "livewire",
+"published": "2025-07-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Livewire vulnerable to remote command execution during property update hydration",
+"vendor": "livewire"
+},
 "CVE-2025-54416": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -4673,9 +4688,9 @@
 "assigner": "microsoft",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
-"product": "Windows 10 Version 1607",
+"product": "Microsoft Visual Studio 2017 version 15.9",
 "published": "2026-12-10",
 "severity": "HIGH",
 "ssvc_automatable": "no",
@@ -4923,6 +4938,21 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: Camel-Thrift: the SSL consumer does not fully apply the configured SSL settings, so the configured trust managers and the required client authentication are not enforced on the consumer",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-107508": {
+"assigner": "WPScan",
+"cvss": 8.6,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Ultimate Multisite",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ultimate Multisite < 2.17.2 - Unauthenticated LFI via 'attributes' Parameter",
+"vendor": "Unknown"
 },
 "CVE-2026-107654": {
 "assigner": "Wordfence",
@@ -5453,7 +5483,7 @@
 },
 "CVE-2026-111182": {
 "assigner": "OAI",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "orjson",
 "published": "2026-12-10",
@@ -7416,6 +7446,21 @@
 "title": "NGINX ngx_stream_ssl_module vulnerability",
 "vendor": "F5"
 },
+"CVE-2026-120972": {
+"assigner": "redhat",
+"cvss": 8.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Samba",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: smb reauthentication can change the user of an existing session",
+"vendor": "Samba"
+},
 "CVE-2026-120993": {
 "assigner": "f5",
 "cvss": 6.9,
@@ -8080,7 +8125,7 @@
 "assigner": "vmware",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-09",
+"fetched": "2026-12-12",
 "found": true,
 "product": "VMware vCenter",
 "published": "2026-11-19",
@@ -8466,7 +8511,7 @@
 "assigner": "TV",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Full Client",
 "published": "2026-12-07",
@@ -10857,6 +10902,19 @@
 "state": "PUBLISHED",
 "title": "D-Link DIR-600L GENA Subscription gena.cgi FUN_0040efb0 stack-based overflow",
 "vendor": "D-Link"
+},
+"CVE-2026-133995": {
+"assigner": "zdi",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "LM Studio",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability",
+"vendor": "LM Studio"
 },
 "CVE-2026-1340": {
 "assigner": "ivanti",
@@ -14360,7 +14418,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2026-12-10",
@@ -14564,7 +14622,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Azure API Management (APIM)",
 "published": "2026-12-03",
@@ -14974,6 +15032,21 @@
 "title": "WordPress Newsletters plugin < 4.18.3 - PHP Object Injection vulnerability",
 "vendor": "Tribulant Software"
 },
+"CVE-2026-141110": {
+"assigner": "NetScaler",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "NetScaler SVM",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance",
+"vendor": "Citrix"
+},
 "CVE-2026-141380": {
 "fetched": "2026-12-04",
 "found": false
@@ -15163,6 +15236,21 @@
 "title": "Laravel: Denial of service via crafted JSON request body",
 "vendor": "laravel"
 },
+"CVE-2026-142640": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart \u2026",
+"published": "2026-12-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "FireBox <= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover",
+"vendor": "fireplugins"
+},
 "CVE-2026-14265": {
 "assigner": "AMZN",
 "cvss": 7.7,
@@ -15205,6 +15293,21 @@
 "state": "PUBLISHED",
 "title": "Agenta: SQL injection in tracing full-text content filter",
 "vendor": "Agenta-AI"
+},
+"CVE-2026-142685": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Essential Widgets",
+"published": "2026-12-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Essential Widgets <= 3.2.1 - Unauthenticated Privilege Escalation via Account Takeover",
+"vendor": "catchthemes"
 },
 "CVE-2026-142698": {
 "assigner": "VulnCheck",
@@ -15255,7 +15358,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -15615,7 +15718,7 @@
 "assigner": "microsoft",
 "cvss": 9.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Microsoft Exchange Server Subscription Edition RTM",
 "published": "2026-12-07",
@@ -15630,7 +15733,7 @@
 "assigner": "microsoft",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Windows 10 Version 1809",
 "published": "2026-12-08",
@@ -15667,6 +15770,21 @@
 "severity": "CRITICAL",
 "state": "PUBLISHED",
 "title": "pgAdmin 4: Kerberos login succeeds without a ticket when the Authorization header uses another scheme",
+"vendor": "pgadmin.org"
+},
+"CVE-2026-145791": {
+"assigner": "PostgreSQL",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "pgAdmin 4",
+"published": "2026-12-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "pgAdmin 4: A plain-format restore can run shell commands with an older psql",
 "vendor": "pgadmin.org"
 },
 "CVE-2026-145800": {
@@ -15862,6 +15980,19 @@
 "state": "PUBLISHED",
 "title": "Open-Generative-AI Desktop 2.1.0 DOM XSS via Wan2GP MCP Server",
 "vendor": "Anil-matcha"
+},
+"CVE-2026-148141": {
+"assigner": "Pydantic",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "pydantic-ai-harness",
+"published": "2026-12-09",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "PlaywrightBrowser and CDPBrowser let a page reach private addresses that the egress policy refuses",
+"vendor": "pydantic"
 },
 "CVE-2026-148486": {
 "assigner": "twcert",
@@ -16119,9 +16250,52 @@
 "title": "Rallly before 4.17.0 Participant Email Disclosure via Public Poll Participant List",
 "vendor": "lukevella"
 },
+"CVE-2026-149920": {
+"assigner": "Hackrate",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "cms",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Unauthenticated SQL injection via GraphQL \"relatedTo*\" arguments",
+"vendor": "craftcms"
+},
 "CVE-2026-150059": {
 "fetched": "2026-12-11",
 "found": false
+},
+"CVE-2026-150136": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "libnetconf2",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "libnetconf2 3.5.1 through 4.6.4 Uninitialized Pointer Access via build_module_info_yl",
+"vendor": "CESNET"
+},
+"CVE-2026-150137": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "libnetconf2",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "CESNET libnetconf2 2.0.1 through 4.6.4 Type Confusion via NETCONF Hello Handling",
+"vendor": "CESNET"
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -18007,7 +18181,7 @@
 "assigner": "oracle",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "PeopleSoft Enterprise PeopleTools",
 "published": "2026-06-11",
@@ -18577,7 +18751,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -19200,7 +19374,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Linux",
 "published": "2026-06-19",
@@ -19436,6 +19610,19 @@
 "title": "provectus kafka-ui Endpoint testexecutions validateAccess code injection",
 "vendor": "provectus"
 },
+"CVE-2026-55756": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "aerospike-server",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Aerospike Database Server: Lua UDF sandbox escape allows remote code execution via unsandboxed standard libraries",
+"vendor": "aerospike"
+},
 "CVE-2026-56062": {
 "assigner": "Patchstack",
 "cvss": 9.3,
@@ -19485,7 +19672,7 @@
 "assigner": "microsoft",
 "cvss": 5.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Microsoft SharePoint Enterprise Server 2016",
 "published": "2026-07-14",
@@ -20585,6 +20772,21 @@
 "title": "Daptin: Unauthenticated SQL Injection via the `sort` query parameter on every entity list endpoint",
 "vendor": "daptin"
 },
+"CVE-2026-77402": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "framework",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+"vendor": "spiral"
+},
 "CVE-2026-77647": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -21365,6 +21567,21 @@
 "title": "WordPress The Grid plugin <= 2.8.1 - Remote Code Execution (RCE) vulnerability",
 "vendor": "Theme-one"
 },
+"CVE-2026-94182": {
+"assigner": "PaperCut",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "PaperCut NG/MF",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+"vendor": "PaperCut"
+},
 "CVE-2026-94561": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -21426,15 +21643,32 @@
 "fetched": "2026-12-11",
 "found": false
 },
+"CVE-2026-95675": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "DAP-1360",
+"published": "2026-09-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "D-Link DAP-1360 6.14 Unauthenticated RCE via Web Management Interface",
+"vendor": "D-LINK"
+},
 "CVE-2026-95856": {
 "assigner": "GitHub_M",
 "cvss": 9.5,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "mcp-server-circleci",
 "published": "2026-12-09",
 "severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
 "vendor": "CircleCI-Public"
@@ -21453,6 +21687,21 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated SQL Injection Leading to Remote Code Execution in Switchvox SMB",
 "vendor": "Sangoma"
+},
+"CVE-2026-96222": {
+"assigner": "microsoft",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Microsoft .NET Framework 3.5",
+"published": "2026-10-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Active Directory Federation Services (AD FS) Spoofing Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-97034": {
 "assigner": "Go",
@@ -21588,7 +21837,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
