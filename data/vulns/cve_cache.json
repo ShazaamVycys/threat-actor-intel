@@ -4699,6 +4699,21 @@
 "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-105697": {
+"assigner": "GitHub_M",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "langflow",
+"published": "2026-10-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Langflow: OS command injection (RCE) via arbitrary command in MCP stdio server configuration",
+"vendor": "langflow-ai"
+},
 "CVE-2026-105740": {
 "assigner": "GitHub_M",
 "cvss": 9.9,
@@ -5196,7 +5211,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -5211,7 +5226,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-06",
+"fetched": "2026-12-12",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -7885,7 +7900,7 @@
 "assigner": "f5",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-05",
+"fetched": "2026-12-12",
 "found": true,
 "product": "NGINX Plus",
 "published": "2026-11-18",
@@ -7960,7 +7975,7 @@
 "assigner": "mitre",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "found": true,
 "product": "OpenSSH",
 "published": "2026-11-05",
@@ -15503,6 +15518,21 @@
 "title": "Istio: AuthorizationPolicy method rules are bypassed over HTTP/2 by changing the method case",
 "vendor": "istio"
 },
+"CVE-2026-144435": {
+"assigner": "f5",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "F5 AI Guardrails and Red Team",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "F5 AI Guardrails and Red Team Vulnerability",
+"vendor": "F5"
+},
 "CVE-2026-144437": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -16296,6 +16326,47 @@
 "state": "PUBLISHED",
 "title": "CESNET libnetconf2 2.0.1 through 4.6.4 Type Confusion via NETCONF Hello Handling",
 "vendor": "CESNET"
+},
+"CVE-2026-150359": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "freeDiameter",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "freeDiameter 1.1.0 before 2.0.1 Stack Buffer Over-read via app_radgw auth_diam_ans()",
+"vendor": "freeDiameter"
+},
+"CVE-2026-150504": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "wizarr",
+"published": "2026-12-12",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Wizarr 2025.7.5 before 2026.12.0 Authentication Bypass via /complete-2fa Passkey",
+"vendor": "wizarrrr"
+},
+"CVE-2026-150509": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Komodo",
+"published": "2026-12-12",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Komodo before 2.4.0 Missing Authorization via Webhook Secret Exposure",
+"vendor": "moghtech"
 },
 "CVE-2026-15090": {
 "assigner": "Wordfence",
@@ -20354,6 +20425,21 @@
 "title": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)",
 "vendor": "flytohub"
 },
+"CVE-2026-67532": {
+"assigner": "GitHub_M",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "frontmcp",
+"published": "2026-12-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+"vendor": "agentfront"
+},
 "CVE-2026-68524": {
 "assigner": "apache",
 "cvss": 7.5,
@@ -21507,6 +21593,36 @@
 "title": "Unauthenticated Remote Code Execution via Auto-Login Bypass and Code Validation",
 "vendor": "IBM"
 },
+"CVE-2026-92153": {
+"assigner": "GitHub_M",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "fprime",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "F\u00b4: Arbitrary File Write in Svc::FileUplink via attacker-controlled StartPacket.destinationPath",
+"vendor": "nasa"
+},
+"CVE-2026-92154": {
+"assigner": "GitHub_M",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "fprime",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "F\u00b4: File size bounds bypass in Svc::FileUplink via unsigned integer overflow in DATA packet validation",
+"vendor": "nasa"
+},
 "CVE-2026-93616": {
 "assigner": "checkpoint",
 "cvss": 9.8,
@@ -21641,6 +21757,10 @@
 },
 "CVE-2026-94798": {
 "fetched": "2026-12-11",
+"found": false
+},
+"CVE-2026-95181": {
+"fetched": "2026-12-12",
 "found": false
 },
 "CVE-2026-95675": {

@@ -1,0 +1,31 @@
+id: ryanair-apexx-2026
+name: Ryanair passenger data exposed in breach of payment provider APEXX (~500,000 passengers)
+category: breach
+status: contained
+activity: 2026-12 (unauthorized access to APEXX's database "on or around December 3, 2026")
+disclosed: 2026-12-11
+updated: 2026-12-11   # BleepingComputer 12-11 read 2026-12-12
+victims: >
+  Ryanair (Irish airline): ~500,000 passengers' names, contact information and flight booking references, held by third-party
+  payment service provider APEXX (APEXX Global). Ryanair says no payment information was compromised and its own IT systems were
+  not affected.
+sectors: [Transportation, Aviation, Financial Services]
+countries: [Ireland]
+watch: true
+keywords: [Ryanair, APEXX, APEXX Global, payment service provider]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Breach notifications seen by BleepingComputer (11 Dec 2026) say an unauthorized third party accessed the database of APEXX,
+  Ryanair's third-party payment service provider, on or around 3 Dec 2026. Ryanair confirmed about 500,000 passengers are affected
+  (names, contact details, booking references; no payment data), reported the incident to Ireland's Data Protection Commission,
+  suspended payment processing through APEXX, disabled online name/date/route changes for affected bookings and warned of
+  targeted phishing. APEXX says independent specialists confirmed the incident is contained and it is investigating scope; other
+  APEXX merchants have not been named. No group has claimed it.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/", reporter: BleepingComputer, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Watch for other APEXX merchants affected and any claim."
