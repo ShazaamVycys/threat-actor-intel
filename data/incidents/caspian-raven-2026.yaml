@@ -1,0 +1,44 @@
+id: caspian-raven-2026
+name: Caspian Raven espionage against energy, defense, government and aviation in the Caucasus and Central Asia (Exchange mailbox theft)
+category: espionage
+status: ongoing
+activity: '2026-04 to 2026-11 (Check Point tracks it "since April 2026"; THN reports targets seen between April and early November 2026)'
+disclosed: 2026-12-09
+updated: 2026-12-09   # Check Point 12-09 and THN 12-09 read 2026-12-12
+victims: >
+  36 entities per The Hacker News (Check Point names countries, not a count): Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia and
+  Azerbaijan, in government, energy (gas and mining), defense and aviation. THN reports two confirmed exfiltration cases (both in
+  Kazakhstan), three infected machines in one Uzbek network and one in Armenia. Reconnaissance against Pakistan, Bangladesh, Bhutan
+  and a Kyiv IP camera.
+sectors: [Government, Energy, Defense, Aviation]
+countries: [Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, Azerbaijan]
+watch: true
+keywords: [Caspian Raven, TAG-110, UAC-0063, regiontoday, Omnispray]
+attribution: STATE_ALIGNED
+actors:
+  - name: Caspian Raven
+    attribution: "Check Point: likely \"state-aligned espionage actor\", \"Russian-speaking operator\", \"a focus consistent with Russian strategic interests\"; Word-template technique \"overlaps with Word templates that Recorded Future attributed to TAG-110\"; \"TAG-110 overlaps with UAC-0063, which CERT-UA links to APT28 with medium confidence\""
+summary: >
+  Check Point Research (9 Dec 2026): Caspian Raven gains access by password spraying internet-facing FortiGate firewalls / SSL-VPN
+  gateways and OWA (Omnispray), and by phishing with a Word document whose VBA macro saves itself as a Word startup template and
+  polls C2 hostnames (e.g. regiontoday[.]com) for a response marker. Post-compromise it uses reverse SSH tunnels via Plink,
+  cloudflared installed as a Windows service, OpenVPN on an OPSEC hop (a Starlink IP was seen), and a custom EWS mailbox downloader
+  (download.py, exchangelib, NTLM pass-the-hash); Check Point assesses the primary objective is collecting Exchange email.
+  Operator assessed Russian-speaking, likely UTC+3. No CVE named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/", reporter: Check Point Research, date: 2026-12-09}
+  - {url: "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html", reporter: The Hacker News, date: 2026-12-09}
+ioc_feeds: []
+iocs:
+  - {type: ipv4, value: "5[.]180.20.229", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: ipv4, value: "45[.]11.181.125", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: ipv4, value: "185[.]32.124.201", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: ipv4, value: "185[.]120.78.88", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: ipv4, value: "143[.]20.97.146", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: ipv4, value: "46[.]30.188.124", context: "Caspian Raven infrastructure (Check Point IOC list)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: domain, value: "regiontoday[.]com", context: "C2", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: md5, value: "5dfa47b84bb4738e7ec7b38c9bf853bb", context: "maldoc", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+  - {type: md5, value: "4cd50ab93b32ec271abf5d7248a31d8f", context: "download.py (EWS mailbox downloader)", source: "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"}
+notes: "IOCs copied verbatim from Check Point's IOC block. Left out the three entries Check Point labels benign: 145[.]224.109.36 (Starlink Bulgaria), the plink.exe hash and the cloudflared MSI hash. Not added to the actor activity log: Check Point links it to TAG-110/UAC-0063 by technique overlap only, so it is not treated as an APT28 alias. The 36-target and exfiltration counts are from THN, not in the Check Point text."

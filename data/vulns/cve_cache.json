@@ -1056,6 +1056,18 @@
 "title": "Windows NTLM Tampering Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2019-11358": {
+"assigner": "mitre",
+"fetched": "2026-12-12",
+"found": true,
+"product": "n/a",
+"published": "2019-04-19",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an unsanitized source object contained an \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-11510": {
 "assigner": "mitre",
 "cvss": 9.9,
@@ -2037,6 +2049,21 @@
 "severity": "MEDIUM",
 "state": "PUBLISHED",
 "title": "DriverGenius IOCTL mydrivers64.sys 0x9C40A108 memory corruption",
+"vendor": "n/a"
+},
+"CVE-2023-2006": {
+"assigner": "redhat",
+"cvss": 7.0,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "Linux kernel's RxRPC network protocol",
+"published": "2023-04-24",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A race condition was found in the Linux kernel's RxRPC network protocol, within the processing of RxRPC bundles. This issue results from the lack of proper locking when performing operations on an \u2026",
 "vendor": "n/a"
 },
 "CVE-2023-20198": {
@@ -3286,6 +3313,21 @@
 "state": "PUBLISHED",
 "title": "Cisco ISE API Unauthenticated Remote Code Execution Vulnerability",
 "vendor": "Cisco"
+},
+"CVE-2025-20730": {
+"assigner": "MediaTek",
+"cvss": 6.7,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "MT2737, MT6739, MT6761, MT6765, MT6768, MT6781, MT6789, MT6833, MT6835, MT6853, \u2026",
+"published": "2025-11-04",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In preloader, there is a possible escalation of privilege due to an insecure default value. This could lead to local escalation of privilege if a malicious actor has already obtained the System \u2026",
+"vendor": "MediaTek, Inc."
 },
 "CVE-2025-21298": {
 "assigner": "microsoft",
@@ -15477,6 +15519,19 @@
 "title": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 Unauthenticated Stored XSS via Email Collaborator Names",
 "vendor": "osTicket"
 },
+"CVE-2026-144346": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "JetAppointment",
+"published": "2026-12-11",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "JetAppointment <= 2.5.3 - Unauthenticated PHP Object Injection via 'meta' Field in Appointment JSON",
+"vendor": "Crocoblock"
+},
 "CVE-2026-144408": {
 "assigner": "GitHub_M",
 "cvss": 7.2,
@@ -16036,6 +16091,21 @@
 "state": "PUBLISHED",
 "title": "AREC\uff5cCI-T10 Auto-Tracking PTZ Conferencing Camera - Initialization of a Resource with an Insecure Default",
 "vendor": "AREC"
+},
+"CVE-2026-148857": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "openemr",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenEMR before 8.6.0 Missing Authorization via multi_patients_finder_ajax.php",
+"vendor": "openemr"
 },
 "CVE-2026-14894": {
 "assigner": "Wordfence",
@@ -18832,6 +18902,21 @@
 "state": "PUBLISHED",
 "title": "rtmutex: Use waiter::task instead of current in remove_waiter()",
 "vendor": "Linux"
+},
+"CVE-2026-43689": {
+"assigner": "apple",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-12",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-09-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, visionOS 27. A malicious app may be able \u2026",
+"vendor": "Apple"
 },
 "CVE-2026-44262": {
 "assigner": "GitHub_M",
@@ -21793,6 +21878,21 @@
 "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
 "vendor": "CircleCI-Public"
 },
+"CVE-2026-95858": {
+"assigner": "GitHub_M",
+"cvss": 9.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-12",
+"found": true,
+"product": "mcp-server-circleci",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+"vendor": "CircleCI-Public"
+},
 "CVE-2026-9586": {
 "assigner": "SRA",
 "cvss": 9.3,
@@ -21910,7 +22010,7 @@
 "assigner": "Linux",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-12",
 "found": true,
 "product": "Linux",
 "published": "2026-10-15",

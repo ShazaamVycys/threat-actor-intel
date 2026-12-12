@@ -1,18 +1,19 @@
 id: ryanair-apexx-2026
-name: Ryanair passenger data exposed in breach of payment provider APEXX (~500,000 passengers)
+name: Ryanair and Jet2 passenger data exposed in breach of payment provider APEXX (~575,000 passengers)
 category: breach
 status: contained
 activity: 2026-12 (unauthorized access to APEXX's database "on or around December 3, 2026")
 disclosed: 2026-12-11
-updated: 2026-12-11   # BleepingComputer 12-11 read 2026-12-12
+updated: 2026-12-12   # BleepingComputer 12-11, TNW 12-12, Malay Mail (PA) 12-12 read 2026-12-12; BBC/FT not read
 victims: >
   Ryanair (Irish airline): ~500,000 passengers' names, contact information and flight booking references, held by third-party
   payment service provider APEXX (APEXX Global). Ryanair says no payment information was compromised and its own IT systems were
-  not affected.
+  not affected. Jet2 (UK airline/holidays): limited personal data of about 75,000 customers; payment details of 23 of them accessed
+  (Jet2 has contacted all 23).
 sectors: [Transportation, Aviation, Financial Services]
-countries: [Ireland]
+countries: [Ireland, United Kingdom]
 watch: true
-keywords: [Ryanair, APEXX, APEXX Global, payment service provider]
+keywords: [Ryanair, Jet2, APEXX, APEXX Global, payment service provider]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -21,11 +22,16 @@ summary: >
   (names, contact details, booking references; no payment data), reported the incident to Ireland's Data Protection Commission,
   suspended payment processing through APEXX, disabled online name/date/route changes for affected bookings and warned of
   targeted phishing. APEXX says independent specialists confirmed the incident is contained and it is investigating scope; other
-  APEXX merchants have not been named. No group has claimed it.
+  APEXX merchants were not named at first. On 12 Dec 2026 Jet2 said it suffered the same APEXX breach ("Both incidents occurred
+  within the systems of third-party payment platform APEXX"): about 75,000 customers, 23 with payment details accessed (BBC, as
+  reported by TNW and PA). Same-week incidents at Wizz Air (account emails and password hashes, found 10 Dec), Premier Inn
+  (booking data; says "no link to Apexx") and Gumtree are reported as separate. No group has claimed it.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/", reporter: BleepingComputer, date: 2026-12-11}
+  - {url: "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit", reporter: The Next Web, date: 2026-12-12}
+  - {url: "https://www.malaymail.com/news/money/2026/12/12/wizz-air-jet2-premier-inn-gumtree-among-latest-companies-hit-by-data-breaches/246978", reporter: PA Media (via Malay Mail), date: 2026-12-12}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs published. Watch for other APEXX merchants affected and any claim."

@@ -1322,6 +1322,12 @@
 "hash": "e1216eccfeddb9d9",
 "updated": "2026-12-05"
 },
+"caspian-raven-2026": {
+"changed": "2026-12-12",
+"first": "2026-12-12",
+"hash": "6c9445b2f26987f6",
+"updated": "2026-12-09"
+},
 "chainalysis-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -1871,8 +1877,8 @@
 "ryanair-apexx-2026": {
 "changed": "2026-12-12",
 "first": "2026-12-12",
-"hash": "cd6b6c6b4c184063",
-"updated": "2026-12-11"
+"hash": "dbe29ed8ad3e60f3",
+"updated": "2026-12-12"
 },
 "sap-github-2026": {
 "changed": "2026-11-27",
