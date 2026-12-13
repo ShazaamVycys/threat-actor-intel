@@ -1473,9 +1473,9 @@
 "updated": "2026-12-10"
 },
 "f5-bigip-apm-cve-2026-145717": {
-"changed": "2026-12-12",
+"changed": "2026-12-13",
 "first": "2026-12-12",
-"hash": "c3ece572b30321d0",
+"hash": "f0934ac142404989",
 "updated": "2026-12-10"
 },
 "fbi-ncic-2026": {
@@ -1731,16 +1731,16 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-12",
+"changed": "2026-12-13",
 "first": "2026-12-10",
-"hash": "9aaa62e611248a0b",
+"hash": "7305f0fb246d96db",
 "updated": "2026-12-11"
 },
 "nestle-emperador-2026": {
-"changed": "2026-12-12",
+"changed": "2026-12-13",
 "first": "2026-12-08",
-"hash": "48205895ad1c82f3",
-"updated": "2026-12-10"
+"hash": "c865e81b6970dd3a",
+"updated": "2026-12-09"
 },
 "nhk-culture-2026": {
 "changed": "2026-12-06",
