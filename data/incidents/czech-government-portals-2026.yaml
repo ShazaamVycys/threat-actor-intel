@@ -2,9 +2,9 @@ id: czech-government-portals-2026
 name: Czech Citizen Portal, Public Administration Portal and eDoklady digital ID taken offline after cyberattacks (Nov 2026; Interior Ministry network disconnected Dec 2026)
 category: other
 status: ongoing
-activity: 2026-11-28 to 2026-12-11
+activity: 2026-11-28 to 2026-12-12
 disclosed: 2026-11-28
-updated: 2026-12-11   # The Record 12-11 read 2026-12-12; The Record 11-30 read 2026-12-01; Czech DIA statement not read (fetch blocked)
+updated: 2026-12-13   # Security Affairs 12-13 and Archynewsy 12-12 (Metnar update) read 2026-12-13; Radio Prague, Reuters, NOVA not read; The Record 12-11 read 2026-12-12; The Record 11-30 read 2026-12-01; Czech DIA statement not read (fetch blocked)
 victims: >
   Czech government: Citizen Portal (Portál občana), Public Administration Portal and the eDoklady digital ID app suspended from
   Saturday 28 Nov to Monday 30 Nov; DIA's initial investigation found "no evidence of a data leak". Same weekend, Andorra's national
@@ -13,7 +13,7 @@ victims: >
   ministry network disconnected from the internet; passport, ID card and driver's licence issuance, Citizen Portal, Public
   Administration Portal and eDoklady suspended 11 Dec.
 sectors: [Government]
-countries: [Czech Republic, Andorra, Portugal]
+countries: [Czech Republic, Andorra, Portugal, Poland]
 watch: true
 keywords: [Portál občana, eDoklady, Gothic Panda enterprises, DIA, NÚKIB, Czech Interior Ministry]
 attribution: UNATTRIBUTED
@@ -30,9 +30,19 @@ summary: >
   outages precautionary; attackers did not directly target those systems). Basic registers were restored overnight and the national
   eID returned on 11 Dec; most services hoped back by 14 Dec. Ransomware neither confirmed nor ruled out; authorities "have not
   identified the perpetrators, established their motives or disclosed how they gained access".
+  Update 12 Dec (Metnar, via Security Affairs 13 Dec and Archynewsy 12 Dec): population register, ID card, passport and driving-licence
+  systems, Czech POINT and judicial systems restored; Citizen Portal, Public Administration Portal and eDoklady still being restored;
+  police and fire service websites had been offline. Metnar said he believed citizens' data was not stolen or compromised, forensics
+  ongoing; perpetrators unidentified. The Czech National Bank restricted access to its website and some systems from abroad as a
+  precaution. Government digitalization commissioner Lukáš Klučka: no evidence linking it to similar attacks elsewhere in Europe.
+  Separately, Poland's Ministry of Development and Technology took the biznes.gov.pl portal offline on 11 Dec after detecting and
+  stopping a cyberattack (TVP Info); no link to the Czech incident reported.
 cves: []
 techniques: []
 sources:
+  - {url: "https://securityaffairs.com/205379/hacking/czech-interior-ministry-shuts-down-systems-after-serious-cyberattack.html", reporter: Security Affairs, date: 2026-12-13}
+  - {url: "https://www.archynewsy.com/minister-metnar-ministry-restored-id-passport-and-license-systems/", reporter: "Archynewsy (citing Interior Ministry, NOVA)", date: 2026-12-12}
+  - {url: "https://www.tvp.info/96994418/cyberatak-na-biznesgovpl-portal-zostal-czasowo-wylaczony-ze-wzgledow-bezpieczenstwa-sluzby-badaja-incydent-i-mozliwy-wplyw-ataku-na-inne-serwisy-rzadowe", reporter: "TVP Info (Poland biznes.gov.pl; headline/metadata only)", date: 2026-12-11}
   - {url: "https://therecord.media/cyberattack-hits-czech-interior-ministry", reporter: The Record, date: 2026-12-11}
   - {url: "https://therecord.media/czechia-cyberattack-europe-hackers", reporter: The Record, date: 2026-11-30}
   - {url: "http://dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana", reporter: "Czech DIA statement (not read)", date: 2026-11-28}

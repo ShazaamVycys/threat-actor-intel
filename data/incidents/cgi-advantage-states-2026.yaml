@@ -1,0 +1,39 @@
+id: cgi-advantage-states-2026
+name: CGI Advantage hosted-environment cyber incident disrupts US state payroll, accounting and payment systems
+category: supply-chain
+status: ongoing
+activity: 2026-12-08 onward
+disclosed: 2026-12-10
+updated: 2026-12-12   # SC Media 12-11 and Axios 12-10 read 2026-12-13; RedState 12-12 (citing ADN and GovTech) read 2026-12-13; ADN, GovTech, Illinois Comptroller and Iowa Governor releases not read
+victims: >
+  US state governments using CGI's hosted CGI Advantage ERP (financial/payroll) platform. SC Media (11 Dec): Arizona, Colorado,
+  Illinois, Iowa, Michigan, Utah and Wyoming temporarily disrupted. RedState (12 Dec, citing ADN and GovTech): Alaska took its IRIS
+  payment system offline as a precaution and Maine was also affected ("One Contractor, Five States"). Arizona: ~40,000 state
+  employees' paychecks disrupted (Fox 10 via Axios), some paid with over/underpayments.
+sectors: [Government, Technology]
+countries: [United States]
+watch: true
+keywords: [CGI Advantage, CGI Inc, IRIS, Statewide Accounting Management System]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SC Media (11 Dec 2026): "suspicious cyber activity was found Dec. 8 on a server supporting CGI Advantage" at CGI's Phoenix data
+  center; CGI reportedly took all hosted Advantage environments offline to contain it. CGI: "We have taken steps to contain the
+  incident and are working to investigate and restore services." Per the Illinois Comptroller's release (quoted by Axios, 10 Dec),
+  CGI detected indications an "unauthorized actor was attempting to gain access to Advantage databases" but found "no evidence
+  client data was taken". Axios: "it is not clear whether the suspicious activity was caused by a malicious cyber actor"; no ransomware
+  or actor named. As of 11 Dec Illinois was restored; Arizona, Iowa, Michigan, Utah and Wyoming still down; Arizona says correcting
+  pay errors will take weeks. Alaska's IRIS was reported back up by 12 Dec (RedState); the state said no financial data was
+  compromised. Reports note it is not clear whether this is related to the concurrent attacks on state unemployment portals
+  ([[us-state-unemployment-portals-2026]]).
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.scworld.com/news/cgi-cybersecurity-incident-disrupts-multiple-state-payroll-systems", reporter: SC Media, date: 2026-12-11}
+  - {url: "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident", reporter: Axios, date: 2026-12-10}
+  - {url: "https://redstate.com/wardclark/2026/12/12/one-contractor-multiple-states-cyberattack-forces-alaska-to-shut-down-payment-system-n2210420", reporter: "RedState (citing ADN and GovTech)", date: 2026-12-12}
+  - {url: "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/", reporter: "Anchorage Daily News (not read)", date: 2026-12-12}
+  - {url: "https://www.govtech.com/security/five-states-facing-payment-services-outage-after-cyber-incident", reporter: "GovTech (not read)", date: 2026-12-12}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, CVEs or access vector published. State lists differ between reports; Alaska and Maine come from a secondary summary of ADN/GovTech."

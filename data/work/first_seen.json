@@ -1328,6 +1328,12 @@
 "hash": "6c9445b2f26987f6",
 "updated": "2026-12-09"
 },
+"cgi-advantage-states-2026": {
+"changed": "2026-12-13",
+"first": "2026-12-13",
+"hash": "6f70d998b42ec052",
+"updated": "2026-12-12"
+},
 "chainalysis-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -1389,10 +1395,10 @@
 "updated": "2026-12-01"
 },
 "czech-government-portals-2026": {
-"changed": "2026-12-12",
+"changed": "2026-12-13",
 "first": "2026-12-01",
-"hash": "8f3c55e063374708",
-"updated": "2026-12-11"
+"hash": "1d92f3149784b8f6",
+"updated": "2026-12-13"
 },
 "david-jones-2026": {
 "changed": "2026-12-11",
@@ -1475,7 +1481,7 @@
 "f5-bigip-apm-cve-2026-145717": {
 "changed": "2026-12-13",
 "first": "2026-12-12",
-"hash": "f0934ac142404989",
+"hash": "c3ece572b30321d0",
 "updated": "2026-12-10"
 },
 "fbi-ncic-2026": {
@@ -1733,14 +1739,14 @@
 "nemesiis-cve-2026-142748": {
 "changed": "2026-12-13",
 "first": "2026-12-10",
-"hash": "7305f0fb246d96db",
+"hash": "9aaa62e611248a0b",
 "updated": "2026-12-11"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",
 "first": "2026-12-08",
-"hash": "c865e81b6970dd3a",
-"updated": "2026-12-09"
+"hash": "48205895ad1c82f3",
+"updated": "2026-12-10"
 },
 "nhk-culture-2026": {
 "changed": "2026-12-06",
