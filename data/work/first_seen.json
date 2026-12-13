@@ -1095,6 +1095,11 @@
 "first": "baseline",
 "hash": "f7ec488c61767e06"
 },
+"Vapor Panda|https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/|1": {
+"changed": "2026-12-13",
+"first": "2026-12-13",
+"hash": "8829b30d9d91f20d"
+},
 "Velvet Ant|https://sygnia.co/blog/china-threat-group-velvet-ant-cisco-zero-day|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1245,10 +1250,10 @@
 "updated": "2026-12-07"
 },
 "artex-2026": {
-"changed": "2026-12-06",
+"changed": "2026-12-13",
 "first": "2026-11-20",
-"hash": "bbae27e472f80674",
-"updated": "2026-12-05"
+"hash": "7dae5b27e5958abd",
+"updated": "2026-12-13"
 },
 "australia-agd-fdr-register-2026": {
 "changed": "2026-12-11",
@@ -1593,10 +1598,10 @@
 "updated": "2026-12-09"
 },
 "hashicorp-github-2026": {
-"changed": "2026-12-10",
+"changed": "2026-12-13",
 "first": "2026-12-07",
-"hash": "74aa306262c1e1a7",
-"updated": "2026-12-10"
+"hash": "a0ba7a523d94c814",
+"updated": "2026-12-13"
 },
 "hexpm-2026": {
 "changed": "2026-11-25",

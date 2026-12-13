@@ -4,7 +4,7 @@ category: supply-chain
 status: ongoing
 activity: 2026-12-05 to 2026-12-09
 disclosed: 2026-12-07
-updated: 2026-12-10   # Aikido 12-09 (HCP Terraform) read 2026-12-10; Cyber Press 12-10 read 2026-12-10; BleepingComputer 12-09 and HashiCorp bulletin update not read (fetch failed/blocked)
+updated: 2026-12-13   # CEO Economy 12-12 (citing CSA CISO briefing 12-12; HashiCorp statement not read) read 2026-12-13; Help Net 12-10 and BleepingComputer 12-09 read 2026-12-13; Aikido 12-09 (HCP Terraform) read 2026-12-10; Cyber Press 12-10 read 2026-12-10; BleepingComputer 12-09 and HashiCorp bulletin update not read (fetch failed/blocked)
 victims: HashiCorp (IBM); HCP Terraform hosted service (customers not yet told of impact); 12 hashicorp GitHub repositories incl. vault, packer, dev-portal, terraform-provider-aws/-google/-azurerm/-hcp; downstream risk to Terraform, Vault and Consul users
 sectors: [Technology]
 countries: [United States]
@@ -37,6 +37,10 @@ summary: >
   signing key was compromised or that published releases were tampered with. Aikido advises HCP Terraform users to inventory
   credentials in workspace variables, variable sets and state, review cloud audit logs for Terraform-credential actions not matching
   their own runs, and rotate cloud credentials first if secrets are confirmed stolen.
+  Update (CEO Economy 12 Dec, citing the Cloud Security Alliance CISO briefing; HashiCorp's own statement not read): on 11 Dec
+  HashiCorp said a "small subset" of customers was affected; HCP Terraform was still offline on 12 Dec. Access vector, timeline and
+  data accessed remain undisclosed; no actor named. Help Net (10 Dec) notes HashiCorp says it published IOCs in the bulletin (not
+  read here; not keyed in).
 cves: []
 sources:
   - {url: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk", reporter: Aikido Security, date: 2026-12-07}
@@ -48,6 +52,8 @@ sources:
   - {url: "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W", reporter: HashiCorp status page (not read), date: 2026-12-09}
   - {url: "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-09}
   - {url: "https://cyberpress.org/hashicorp-confirms-hcp-terraform-breach", reporter: Cyber Press, date: 2026-12-10}
+  - {url: "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/", reporter: Help Net Security, date: 2026-12-10}
+  - {url: "https://ceoeconomy.com/article/hashicorp-confirms-breach-of-cloud-credential-service-keeps-hcp-terraf", reporter: "CEO Economy (secondary, citing CSA CISO briefing)", date: 2026-12-12}
 ioc_feeds: []
 iocs:
   - {type: ipv4, value: "32.197.127[.]15", context: "HTTP POST exfil of CI secrets (ports 8443, 18739)", source: "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"}

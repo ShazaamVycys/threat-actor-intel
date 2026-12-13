@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-05   # FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-13   # CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -68,12 +68,17 @@ summary: >
   On 4 Dec the NYT (via TNND / Interesting Engineering) reported US officials suspect China-linked hackers may have used ARTEX in the
   CIA, FBI (NCIC) and USDA intrusions (see [[cia-osint-system-2026]], [[fbi-ncic-2026]], [[usda-2026]]); unconfirmed, and the FBI
   has not linked ARTEX to them.
+  CrowdStrike (10 Dec 2026, "New Details" update): VAPOR PANDA ("China-nexus adversary"; a single operator "likely directed the
+  campaign") hit about 290 organizations in nearly 60 countries and territories (governments and foreign ministries, pharma,
+  defense, semiconductors, shipping, critical-minerals mining, US think tanks, telecom providers incl. in the US, Belgium and the
+  Philippines), with late-November phishing; tooling: ARTEX, BLOODALCHEMY, Cobalt Strike, Pressgang, Graphode, 100+ bespoke web shells.
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
   - {url: "https://www.ic3.gov/PSA/2026/PSA261205", reporter: "FBI IC3 PSA (not read - fetch permission timed out; via Data Phoenix)", date: 2026-12-05}
   - {url: "https://dataphoenix.info/news/fbi-december-2026-ai-enabled-cyberattack-advisory", reporter: Data Phoenix (on FBI PSA261205), date: 2026-12-05}
   - {url: "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/", reporter: BleepingComputer (CrowdStrike VAPOR PANDA report), date: 2026-11-02}
+  - {url: "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/", reporter: "CrowdStrike (no IOC table)", date: 2026-12-10}
   - {url: "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/", reporter: "CrowdStrike (not read - fetch failed; check for IOC table)", date: 2026-11-02}
   - {url: "https://en.protothema.gr/2026/12/02/cyberattack-on-greek-ministries-what-chinese-hackers-may-have-been-looking-for-and-how-they-gained-access/", reporter: ProtoThema English (Greek ministries), date: 2026-12-02}
   - {url: "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks", reporter: "CISA alert \"Defending Against Malicious Use of Agentic Offensive Frameworks\" (not read - fetch blocked; check for IOCs)", date: 2026-11-30}
