@@ -90,6 +90,7 @@ STIX=re.compile(r"(ipv4-addr|ipv6-addr|domain-name|url|email-addr):value\s*=\s*'
 STYPE={'ipv4-addr':'ipv4','ipv6-addr':'ipv6','domain-name':'domain','url':'url','email-addr':'email','SHA-256':'sha256','SHA-1':'sha1','MD5':'md5'}
 MISPT={'ip-dst':'ip','ip-src':'ip','domain':'domain','hostname':'domain','url':'url','link':None,'md5':'md5','sha1':'sha1','sha256':'sha256','email-src':'email','email-dst':'email','filename':'file-name','user-agent':'user-agent'}
 NOTMAL=re.compile(r'(?i)\b(legitimate|benign|clean file|decoy|signed by microsoft|not malicious)\b')
+NOTHASH=re.compile(r'(?i)\b(ja3s?|ja4s?|jarm|tls (client |server )?fingerprint)\b')   # TLS fingerprints that look like md5 hashes
 KEYCTX=re.compile(r'(?i)\b(key|password|passphrase|token|salt|iv|secret|nonce)\b[^0-9A-Fa-f]{0,12}$')
 NOTIP=re.compile(r'(?i)\b(version|ver|build|v|cis|benchmark|rule|control|section)\.?\s*[:#]?\s*$')
 def from_text(txt):

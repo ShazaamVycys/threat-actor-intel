@@ -81,6 +81,16 @@
 "title": "Directory traversal vulnerability in the Image Browser (com_imagebrowser) 0.1.5 component for Joomla! allows remote attackers to include and execute arbitrary local files via a .. (dot dot) in the \u2026",
 "vendor": "n/a"
 },
+"CVE-2009-1551": {
+"assigner": "mitre",
+"fetched": "2026-12-13",
+"found": true,
+"product": "n/a",
+"published": "2009-05-06",
+"state": "PUBLISHED",
+"title": "Multiple PHP remote file inclusion vulnerabilities in Qt quickteam 2 allow remote attackers to execute arbitrary PHP code via a URL in the (1) qte_web_path parameter to qte_web.php and the (2) \u2026",
+"vendor": "n/a"
+},
 "CVE-2010-0738": {
 "assigner": "redhat",
 "cvss": 3.7,
@@ -2281,6 +2291,16 @@
 "title": "Novi Survey before 8.9.43676 allows remote attackers to execute arbitrary code on the server in the context of the service account. This does not provide access to stored survey or response data.",
 "vendor": "n/a"
 },
+"CVE-2023-31546": {
+"assigner": "mitre",
+"fetched": "2026-12-13",
+"found": true,
+"product": "n/a",
+"published": "2023-12-14",
+"state": "PUBLISHED",
+"title": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the search feature.",
+"vendor": "n/a"
+},
 "CVE-2023-33107": {
 "assigner": "qualcomm",
 "cvss": 8.4,
@@ -3168,6 +3188,21 @@
 "state": "PUBLISHED",
 "title": "Command injection in React Native Community CLI allows remote attackers to perform remote code execution by sending HTTP requests",
 "vendor": ""
+},
+"CVE-2025-12420": {
+"assigner": "SN",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-13",
+"found": true,
+"product": "Now Assist AI Agents",
+"published": "2026-01-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Privilege Escalation in ServiceNow AI Platform",
+"vendor": "ServiceNow"
 },
 "CVE-2025-1302": {
 "assigner": "snyk",
@@ -4222,6 +4257,21 @@
 "state": "PUBLISHED",
 "title": "vitejs/plugin-rsc has Arbitrary File Read via `/__vite_rsc_findSourceMapURL` Endpoint on Development",
 "vendor": "vitejs"
+},
+"CVE-2025-7083": {
+"assigner": "VulDB",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-13",
+"found": true,
+"product": "F9K1122",
+"published": "2025-07-06",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Belkin F9K1122 webs mp os command injection",
+"vendor": "Belkin"
 },
 "CVE-2025-71481": {
 "assigner": "VulnCheck",
@@ -7295,7 +7345,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2026-12-13",
 "found": true,
 "product": "Jpom",
 "published": "2026-10-31",
@@ -15419,7 +15469,7 @@
 "assigner": "fortinet",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "found": true,
 "product": "FortiWeb",
 "published": "2026-12-09",
@@ -16755,6 +16805,19 @@
 "state": "PUBLISHED",
 "title": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 Account Takeover via emailOTP",
 "vendor": "better-auth"
+},
+"CVE-2026-150678": {
+"assigner": "VulnCheck",
+"cvss": 7.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-13",
+"found": true,
+"product": "gitoxide",
+"published": "2026-12-12",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Gitoxide gix before 0.91.0 Trust Bypass via ThreadSafeRepository::open_from_paths",
+"vendor": "GitoxideLabs"
 },
 "CVE-2026-150683": {
 "assigner": "VulnCheck",
@@ -18811,6 +18874,21 @@
 "state": "PUBLISHED",
 "title": "ChurchCRM has an API Authentication Bypass",
 "vendor": "ChurchCRM"
+},
+"CVE-2026-39364": {
+"assigner": "GitHub_M",
+"cvss": 8.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-13",
+"found": true,
+"product": "vite",
+"published": "2026-04-07",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vite has a `server.fs.deny` bypass with queries",
+"vendor": "vitejs"
 },
 "CVE-2026-39808": {
 "assigner": "fortinet",
@@ -22138,6 +22216,21 @@
 "title": "F\u00b4: File size bounds bypass in Svc::FileUplink via unsigned integer overflow in DATA packet validation",
 "vendor": "nasa"
 },
+"CVE-2026-92574": {
+"assigner": "redhat",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-13",
+"found": true,
+"product": "",
+"published": "2026-09-21",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cri-o: cri-o checkpoint restore bypasses destination security context",
+"vendor": ""
+},
 "CVE-2026-93616": {
 "assigner": "checkpoint",
 "cvss": 9.8,
@@ -22202,7 +22295,7 @@
 "assigner": "PaperCut",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "found": true,
 "product": "PaperCut NG/MF",
 "published": "2026-12-10",

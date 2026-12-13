@@ -61,6 +61,7 @@ for p in sorted(glob.glob(INC+'/*.yaml')):
     def add(t,v,ctx,prov,src):
         tt,val=classify(t,v)
         if not tt: excl.append({'Incident ID':iid,'Value':clean(v)[:200],'Why excluded':val,'Context':ctx,'Source':src}); return
+        if tt in('sha256','sha1','md5') and NOTHASH.search(ctx or ''): excl.append({'Incident ID':iid,'Value':val,'Why excluded':'TLS fingerprint, not a file hash','Context':ctx,'Source':src}); return
         if tt in('sha256','sha1','md5') and NOTMAL.search(ctx or ''): excl.append({'Incident ID':iid,'Value':val,'Why excluded':'source says the file is legitimate or a decoy','Context':ctx,'Source':src}); return
         iocs.append({'Incident ID':iid,'Incident':row['Incident'],'Type':tt,'Indicator':defang(tt,val),'Context':clean(ctx)[:240],'Provenance':prov,'Source':src})
     for f in (y.get('ioc_feeds') or []):
