@@ -4303,6 +4303,21 @@
 "title": "PrivateBin's template-switching feature allows arbitrary local file inclusion through path traversal",
 "vendor": "PrivateBin"
 },
+"CVE-2025-65715": {
+"assigner": "mitre",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "n/a",
+"published": "2026-02-16",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An issue in the code-runner.executorMap setting of Visual Studio Code Extensions Code Runner v0.12.2 allows attackers to execute arbitrary code when opening a crafted workspace.",
+"vendor": "n/a"
+},
 "CVE-2025-67494": {
 "assigner": "GitHub_M",
 "cvss": 9.3,
@@ -4840,6 +4855,21 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: camel-spring-ws does not apply the HeaderFilterStrategy to outbound SOAP responses, disclosing Camel-internal headers to clients",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-103934": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "enclave",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+"vendor": "agentfront"
 },
 "CVE-2026-103956": {
 "assigner": "AMZN",
@@ -8050,7 +8080,7 @@
 "assigner": "redhat",
 "cvss": 8.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Samba",
 "published": "2026-12-11",
@@ -16872,6 +16902,21 @@
 "state": "PUBLISHED",
 "title": "AREC\uff5cCI-T10 Auto-Tracking PTZ Conferencing Camera - Initialization of a Resource with an Insecure Default",
 "vendor": "AREC"
+},
+"CVE-2026-148833": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "many-notes",
+"published": "2026-12-09",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Many Notes before 0.19.0 Improper Authorization via Vault Rename",
+"vendor": "brufdev"
 },
 "CVE-2026-148857": {
 "assigner": "VulnCheck",

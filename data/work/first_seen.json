@@ -1416,6 +1416,12 @@
 "hash": "b3457da86a2c5e67",
 "updated": "2026-12-11"
 },
+"deloitte-payroll-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "3761f27bb7098575",
+"updated": "2026-12-14"
+},
 "delta-inception-2026": {
 "changed": "2026-12-14",
 "first": "2026-12-14",
@@ -1692,6 +1698,18 @@
 "hash": "08e5db9865aedf2b",
 "updated": "2026-12-07"
 },
+"m365-softseal-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "000e5b64bb41ff25",
+"updated": "2026-12-14"
+},
+"medcom-solutions-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "29f990cdd1457178",
+"updated": "2026-12-14"
+},
 "mfat-nz-contract-system-2026": {
 "changed": "2026-12-06",
 "first": "2026-12-06",
@@ -1755,8 +1773,8 @@
 "nemesiis-cve-2026-142748": {
 "changed": "2026-12-14",
 "first": "2026-12-10",
-"hash": "b3f3e087e6fb4529",
-"updated": "2026-12-13"
+"hash": "dc5d970e1c3af006",
+"updated": "2026-12-14"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",
@@ -2041,10 +2059,10 @@
 "updated": "2026-12-03"
 },
 "vite-cve-2026-140097": {
-"changed": "2026-12-13",
+"changed": "2026-12-14",
 "first": "2026-12-13",
-"hash": "f29642408f514c52",
-"updated": "2026-12-13"
+"hash": "725d988e469da07b",
+"updated": "2026-12-14"
 },
 "weavelotus-redops-2026": {
 "changed": "2026-11-27",

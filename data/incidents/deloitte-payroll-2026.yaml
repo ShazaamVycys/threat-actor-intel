@@ -1,0 +1,32 @@
+id: deloitte-payroll-2026
+name: Deloitte US employee payroll-data breach (SSNs, bank and corporate card numbers)
+category: breach
+status: contained
+activity: 2026-09 (identified 2026-09-21)
+disclosed: 2026-12-11
+updated: 2026-12-14   # SecurityWeek 12-14 read 2026-12-14 (BleepingComputer 12-14 could not be fetched)
+victims: >
+  Deloitte (US); US employees' payroll records. Number affected not disclosed. Deloitte says no client data or client systems
+  were affected.
+sectors: [Professional Services]
+countries: [United States]
+watch: true
+keywords: [Deloitte, The Gentlemen]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (citing Deloitte's notification to the California Attorney General and Bloomberg): Deloitte identified unauthorized
+  access on 21 Sep 2026 to "internal data relating to personnel payroll records"; on 12 Nov it determined personal and financial
+  information may have been compromised: names, Social Security numbers, dates of birth, financial account and routing numbers,
+  corporate credit card numbers (without expiry or security codes) and compensation information. Employees were emailed 10 Dec;
+  California filing 11 Dec. Access method and perpetrator not disclosed ("It is unclear how the company was hacked, who was behind
+  the attack"). The Gentlemen ransomware group claimed to have hacked Deloitte in October, but SecurityWeek says it is unclear
+  whether that claim is related.
+cves: []
+sources:
+  - {url: "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/", reporter: SecurityWeek, date: 2026-12-14}
+  - {url: "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf", reporter: "Deloitte notice to California AG (not read)", date: 2026-12-11}
+  - {url: "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/", reporter: "BleepingComputer (not read; fetch failed)", date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Attribution to The Gentlemen is unconfirmed."

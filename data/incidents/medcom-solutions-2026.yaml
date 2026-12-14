@@ -1,0 +1,30 @@
+id: medcom-solutions-2026
+name: MedCom Solutions (hospital charge-capture vendor) breach via hosting MSP exposes PHI of ~504,000 patients
+category: supply-chain
+status: contained
+activity: 2025-09-18 to 2025-09-22
+disclosed: 2026-11
+updated: 2026-12-14   # SecurityWeek 12-14 read 2026-12-14
+victims: >
+  MedCom Solutions (Pennsylvania; charge-capture services for hospitals, health systems and ambulatory surgery centers); 503,779
+  individuals per the HHS OCR breach portal, patients of its provider clients (e.g. Spencer Hospital, Iowa; Phoebe Putney Health
+  System, Georgia). Breached servers were hosted by Expedient Data Center (operated by Continental Broadband Pennsylvania).
+sectors: [Healthcare]
+countries: [United States]
+watch: true
+keywords: [MedCom Solutions, Expedient Data Center, Continental Broadband]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek: threat actors exfiltrated files between 18 and 22 Sep 2025 from MedCom servers hosted and managed by a third-party
+  managed services provider (Expedient Data Center); MedCom says its own network was not breached. Data: names, dates of birth,
+  Social Security numbers, health insurance details, patient account and medical record numbers, medical information, and
+  providers' names and locations. File review finished Aug 2026; providers notified from mid-September; public disclosure
+  mid-November; HHS portal lists 503,779 affected. "No known cybercrime group appears to have taken credit for the attack."
+cves: []
+sources:
+  - {url: "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/", reporter: SecurityWeek, date: 2026-12-14}
+  - {url: "https://www.medcomsolutions.com/notice-of-data-privacy-event", reporter: "MedCom Solutions notice (not read)", date: 2026-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published; access vector not disclosed."

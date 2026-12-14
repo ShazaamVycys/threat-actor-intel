@@ -1,0 +1,33 @@
+id: m365-softseal-2026
+name: SoftSeal - Microsoft 365 inbound-connector flaw abused to send authenticated phishing spoofing 100+ brands (ADV260002)
+category: exploitation
+status: contained
+activity: 2026-10 to 2026-12-06
+disclosed: 2026-12-14
+updated: 2026-12-14   # THN 12-14 read 2026-12-14 (Guardio report and BleepingComputer not read)
+victims: >
+  Recipients of tens of millions of phishing emails (Guardio estimate) impersonating more than 100 brands, including GitHub, Cisco,
+  Accenture, Hilton, American Airlines and UBS. Microsoft says there is no evidence of unauthorized access to customer tenants,
+  mailboxes or data.
+sectors: [Technology, Multiple]
+countries: []
+watch: true
+keywords: [SoftSeal, ADV260002, Guardio, Microsoft 365, Defender for Office 365, HybridOnPrem, EchoSpoofing]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Guardio (via THN): an "active malicious campaign" since October 2026 used a malicious Microsoft 365 tenant linked to the
+  attacker's own server through an inbound connector, adding a forged header with an IP copied from the impersonated brand's SPF
+  record; Exchange stamped "FromEntityHeader: HybridOnPrem", Microsoft signed the SPF verdict and relayed the mail, so the
+  messages passed email authentication. Guardio reported it on 9 Nov 2026; Microsoft shipped an out-of-band fix for Defender for
+  Office 365 on 6 Dec 2026 (advisory ADV260002), deployed a worldwide containment rule and acted against the tenants used. Actor
+  not named. Related to Guardio's 2024 EchoSpoofing finding.
+cves: []
+techniques: [T1566, T1656]
+sources:
+  - {url: "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html", reporter: The Hacker News, date: 2026-12-14}
+  - {url: "https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands", reporter: "Guardio Labs (not read)", date: 2026-12-14}
+  - {url: "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002", reporter: "Microsoft MSRC (not read)", date: 2026-12-06}
+ioc_feeds: []
+iocs: []
+notes: "THN lists no IOCs; Guardio's report not read. No CVE assigned (advisory ADV260002)."
