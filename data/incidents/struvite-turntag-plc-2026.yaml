@@ -1,0 +1,36 @@
+id: struvite-turntag-plc-2026
+name: STRUVITE TURNTAG ICS malware overwrote values on internet-exposed Rockwell PLCs at US water utilities and other sectors (July 2026 waves)
+category: destructive
+status: ongoing
+activity: 2026-03 to 2026-07 (STRUVITE threads tracked since March 2026; PLC waves 26-27 Jul and 28-31 Jul 2026)
+disclosed: 2026-12-09
+updated: 2026-12-10   # Dragos blog 12-09 (mod. 12-10) and BleepingComputer 12-10 read 2026-12-14; Dragos whitepaper/STRUVITE profile (customer-gated) not read; NPR 12-09 not read
+victims: >
+  Wave 1 (26-27 Jul 2026): nearly 2,000 Rockwell MicroLogix 1100/1400 controllers at over a hundred US water utilities (Dragos);
+  operators locked out, one utility offline, others lost pressure, switched to manual operation or issued boil-water advisories.
+  Wave 2 (28-31 Jul 2026): about 300 CompactLogix PLCs in water/wastewater, oil and gas and manufacturing. Reported impacts span water,
+  oil and natural gas and electric sectors in more than two dozen countries, predominantly the US (at least 12 states; Minnesota named).
+sectors: [Water, Energy, Oil and Gas, Manufacturing, Critical Infrastructure]
+countries: [United States]
+watch: true
+keywords: [TURNTAG, STRUVITE, MicroLogix, CompactLogix, ControlLogix, Pylogic, EtherNet/IP, "The American Reckoning"]
+attribution: UNATTRIBUTED
+actors:
+  - name: STRUVITE
+    attribution: "Dragos: new threat group unifying activity tracked since March 2026; no state attribution; Dragos has not corroborated reported links to CyberAv3ngers/BAUXITE and tracks STRUVITE separately"
+summary: >
+  Dragos (9 Dec 2026) names TURNTAG the tenth known ICS malware: a low-sophistication Python tool (built on the open-source Pylogic
+  library, per BleepingComputer) that talks EtherNet/IP/CIP directly to internet-reachable Rockwell Automation controllers and
+  overwrites tag values from a hardcoded list, needing no exploit and no credentials. Observed attempts included starting pumps and
+  valves, disabling or extending alarms, false alarms, forced shutdown and moving operating limits outside safe ranges; wave 1 also
+  tried to stop controllers, erase memory, change passwords and IP addresses to lock out operators. Dragos found TURNTAG and the
+  attack logs in November 2026 after a hacktivist calling itself "The American Reckoning" published related artifacts. CISA warned
+  the water sector on 30 Jul 2026. Dragos advises hunting for exposed CompactLogix and ControlLogix controllers.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.dragos.com/blog/turntag-ics-malware-struvite", reporter: Dragos, date: 2026-12-09}
+  - {url: "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/", reporter: BleepingComputer, date: 2026-12-10}
+ioc_feeds: []
+iocs: []
+notes: "No public IOC table; Dragos's full analysis (whitepaper, STRUVITE profile) is customer-gated. Dragos and BleepingComputer disagree on which wave the '97% of controllers altered' figure belongs to."

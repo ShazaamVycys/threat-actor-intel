@@ -1411,6 +1411,12 @@
 "hash": "b3457da86a2c5e67",
 "updated": "2026-12-11"
 },
+"delta-inception-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "b6bd8af825f8912b",
+"updated": "2026-12-09"
+},
 "dod-dmdc-personnel-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1765,6 +1771,12 @@
 "hash": "19ba264000707785",
 "updated": "2026-12-08"
 },
+"nigeria-border-systems-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "4e73b9d30eb26807",
+"updated": "2026-12-11"
+},
 "nrg-energy-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-08",
@@ -1914,6 +1926,12 @@
 "first": "2026-12-09",
 "hash": "ac41a04affb86d87",
 "updated": "2026-12-08"
+},
+"struvite-turntag-plc-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "46ddb8eff0d8645e",
+"updated": "2026-12-10"
 },
 "tanker-cyberattacks-2026": {
 "changed": "2026-11-25",

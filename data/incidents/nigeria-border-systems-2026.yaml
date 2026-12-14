@@ -1,0 +1,35 @@
+id: nigeria-border-systems-2026
+name: Nigeria Immigration Service border-control system breach exposing passport data of world leaders and celebrities (API flaws in six countries' border systems)
+category: breach
+status: contained
+activity: 2025 (Nigeria says the cyberattack happened in 2025 during a system upgrade); flaws reported by researcher, published 2026-12-10
+disclosed: 2026-12-10
+updated: 2026-12-11   # AP (via ITV) 12-11, Reuters (via TimesLIVE) 12-11, ID Tech 12-11 read 2026-12-14; Eaton Zveare blog and NBC not read (fetch not permitted)
+victims: >
+  Nigeria Immigration Service border-control and passport/visa systems (IT provider Newworks Solution, per Reuters): researcher
+  Eaton Zveare says he could reach 830,000+ passports and 400,000+ visa applications, including applications via 54 embassies;
+  partially redacted passport pages of Prince Harry, Meghan, Prince Edward, Narendra Modi, Emmanuel Macron, Sam Altman, Bill Gates and
+  others were posted. He says similar API flaws affected border/immigration systems in Ethiopia, Fiji, Sri Lanka, Zambia and Ghana.
+sectors: [Government]
+countries: [Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, Ghana, United Kingdom]
+watch: true
+keywords: [Nigeria Immigration Service, Newworks Solution, Eaton Zveare, passport, border control, Black Hat Europe]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Researcher Eaton Zveare (presented at Black Hat Europe) published on 10 Dec 2026 partially redacted passport photo pages of public
+  figures obtained through API flaws in border/immigration portals of six countries, and reported evidence that someone else had broken
+  in and defaced a system. The Nigeria Immigration Service confirmed a "cyberattack" in 2025 during system upgrades: "The attack exposed
+  vulnerabilities in the border control system"; Interior Minister Tunji-Ojo says it was identified and fixed in 2025 ("This incident is
+  not new"). Reuters: the Nigerian flaws (IT provider Newworks Solution) could also alter passport fees, suspend embassy visa services
+  and expose passenger manifests and work-permit records; flaws since fixed. The UK government is "urgently investigating a potential
+  breach of British nationals' data from international databases". Other five governments did not comment.
+cves: []
+techniques: []
+sources:
+  - {url: "https://itv.com/news/2026-12-11/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents", reporter: AP (via ITV), date: 2026-12-11}
+  - {url: "https://www.timeslive.co.za/news/world/2026-12-11-uk-probes-passport-data-breach-after-flaws-expose-harry-and-meghans-records/", reporter: Reuters (via TimesLIVE), date: 2026-12-11}
+  - {url: "https://idtechwire.com/nigeria-confirms-2025-immigration-breach-as-uk-investigates-possible-exposure-of-british-passport-data/", reporter: ID Tech, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs. Researcher's primary post (eaton-works.com, 2026-12-10) not read. Watch for confirmations from the other five countries and the UK investigation."

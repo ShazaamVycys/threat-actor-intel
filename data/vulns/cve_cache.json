@@ -1138,6 +1138,21 @@
 "title": "lib/DocumentToText.php in OpenCats before 0.9.4-3 has XXE that allows remote users to read files on the underlying operating system. The attacker must upload a file in the docx or odt format.",
 "vendor": "n/a"
 },
+"CVE-2019-1732": {
+"assigner": "cisco",
+"cvss": 6.4,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Cisco NX-OS Software",
+"published": "2019-05-15",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco NX-OS Software Remote Package Manager Command Injection Vulnerability",
+"vendor": "Cisco"
+},
 "CVE-2019-17558": {
 "assigner": "apache",
 "cvss": 7.5,
@@ -1394,7 +1409,7 @@
 "assigner": "microsoft",
 "cvss": 5.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Windows Server version 2004",
 "published": "2020-08-17",
@@ -2126,6 +2141,21 @@
 "title": "Cisco is providing an update for the ongoing investigation into observed exploitation of the web UI feature in Cisco IOS XE Software. We are updating the list of fixed releases and adding the \u2026",
 "vendor": "Cisco"
 },
+"CVE-2023-22622": {
+"assigner": "mitre",
+"cvss": 5.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "n/a",
+"published": "2023-01-05",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress through 6.1.1 depends on unpredictable client visits to cause wp-cron.php execution and the resulting security updates, and the source code describes \"the scenario where a site may not \u2026",
+"vendor": "n/a"
+},
 "CVE-2023-22894": {
 "assigner": "mitre",
 "cvss": 7.2,
@@ -2330,6 +2360,21 @@
 "state": "PUBLISHED",
 "title": "In Progress MOVEit Transfer before 2021.0.6 (13.0.6), 2021.1.4 (13.1.4), 2022.0.4 (14.0.4), 2022.1.5 (14.1.5), and 2023.0.1 (15.0.1), a SQL injection vulnerability has been found in the MOVEit \u2026",
 "vendor": "n/a"
+},
+"CVE-2023-3452": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Canto",
+"published": "2023-08-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Canto <= 3.0.4 - Unauthenticated Remote File Inclusion",
+"vendor": "flightbycanto"
 },
 "CVE-2023-35042": {
 "assigner": "mitre",
@@ -4228,6 +4273,21 @@
 "title": "pdfminer.six vulnerable to Arbitrary Code Execution via Crafted PDF Input",
 "vendor": "pdfminer"
 },
+"CVE-2025-64714": {
+"assigner": "GitHub_M",
+"cvss": 5.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "PrivateBin",
+"published": "2025-11-13",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "PrivateBin's template-switching feature allows arbitrary local file inclusion through path traversal",
+"vendor": "PrivateBin"
+},
 "CVE-2025-67494": {
 "assigner": "GitHub_M",
 "cvss": 9.3,
@@ -5417,7 +5477,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -14214,7 +14274,7 @@
 "assigner": "drupal",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Drupal core",
 "published": "2026-11-26",
@@ -15686,7 +15746,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -16117,7 +16177,7 @@
 "assigner": "microsoft",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Windows 10 Version 1809",
 "published": "2026-12-08",
@@ -17475,6 +17535,21 @@
 "title": "yuan1994 tpadmin WebUploader preview.php deserialization",
 "vendor": "yuan1994"
 },
+"CVE-2026-21155": {
+"assigner": "SamsungMobile",
+"cvss": 4.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Samsung Mobile Devices",
+"published": "2026-11-16",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Out-of-bounds write in bootloader prior to SMR Nov-2026 Release 1 allows physical attackers to write out-of-bounds memory.",
+"vendor": "Samsung Mobile"
+},
 "CVE-2026-21509": {
 "assigner": "microsoft",
 "cvss": 7.8,
@@ -17771,6 +17846,21 @@
 "state": "PUBLISHED",
 "title": "Blind, read-only SQL injection in Zabbix API via sortfield parameter",
 "vendor": "Zabbix"
+},
+"CVE-2026-24001": {
+"assigner": "GitHub_M",
+"cvss": 2.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "jsdiff",
+"published": "2026-01-22",
+"severity": "LOW",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+"vendor": "kpdecker"
 },
 "CVE-2026-24061": {
 "assigner": "mitre",
@@ -19100,6 +19190,21 @@
 "title": "Paperclip Vulnerable to Unauthenticated Remote Code Execution via Import Authorization Bypass",
 "vendor": "paperclipai"
 },
+"CVE-2026-41680": {
+"assigner": "GitHub_M",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "marked",
+"published": "2026-04-24",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Marked: OOM Denial of Service via Infinite Recursion in marked Tokenizer",
+"vendor": "markedjs"
+},
 "CVE-2026-41709": {
 "assigner": "vmware",
 "cvss": 2.7,
@@ -19284,7 +19389,7 @@
 "assigner": "microsoft",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Windows 10 Version 1607",
 "published": "2026-06-09",
@@ -19314,7 +19419,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -20680,6 +20785,21 @@
 "state": "PUBLISHED",
 "title": "Yayson: Prototype pollution in the Store/LegacyStore deserialization",
 "vendor": "confetti"
+},
+"CVE-2026-61547": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "rabbitmq-c",
+"published": "2026-11-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "rabbitmq-c: Heap Buffer Overflow in amqp_send_frame() When Serializing Oversized AMQP_FRAME_BODY",
+"vendor": "alanxz"
 },
 "CVE-2026-61560": {
 "assigner": "GitHub_M",
@@ -22596,7 +22716,7 @@
 },
 "CVE-2026-99490": {
 "assigner": "Linux",
-"fetched": "2026-12-11",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
