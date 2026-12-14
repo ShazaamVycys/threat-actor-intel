@@ -4,7 +4,7 @@ category: breach
 status: contained
 activity: 2026-12 (breach identified Friday 4 Dec 2026)
 disclosed: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-14   # ABC News markets live blog 12-14 read 2026-12-14
 victims: >
   Australia Post (government-owned postal service): personal information of approximately five million customers and 335,000
   current and former team members. Customers: names, addresses, email addresses (Reuters adds phone numbers and dates of birth);
@@ -14,8 +14,10 @@ sectors: [Government, Logistics, Postal]
 countries: [Australia]
 watch: true
 keywords: [Australia Post, AusPost]
-attribution: UNATTRIBUTED
-actors: []
+attribution: CRIMINAL
+actors:
+  - name: KrimCo
+    attribution: "ABC News: seller handle on a dark-web listing of the data (claim); same handle as the Woolworths data seller"
 summary: >
   Australia Post statement (8 Dec 2026): a cyber security incident "involving unauthorised access to some customer and team member
   data"; it started advising about five million customers and 335,000 current and former team members on 8 Dec. "The incident has
@@ -23,12 +25,16 @@ summary: >
   identified on Friday 4 Dec; the Office of the Australian Information Commissioner and other authorities were notified and the
   investigation continues with external cyber security experts; affected people are referred to IDCARE. No attacker, access
   vector or CVE disclosed.
+  ABC News markets live blog (14 Dec 2026, 10:29am AEDT): an Australia Post database "of more than five million customer records" is
+  advertised "for sale on the dark web for $US15,000", listed under the name "KrimCo", the same name used by the seller of the
+  [[woolworths-2026]] data. Not confirmed by Australia Post.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.nationaltribune.com.au/australia-post-statement-regarding-cyber-security-incident/", reporter: Australia Post statement (via National Tribune), date: 2026-12-08}
   - {url: "https://thenextweb.com/news/australia-post-data-breach-5-million-customers", reporter: The Next Web, date: 2026-12-08}
   - {url: "https://srnnews.com/australia-post-says-hack-exposes-data-of-5-million-customers/", reporter: Reuters (via SRN News), date: 2026-12-08}
+  - {url: "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624", reporter: ABC News, date: 2026-12-14}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs published."

@@ -1,0 +1,38 @@
+id: origin-1bill-2026
+name: Origin Energy subsidiary 1Bill cyber security incident takes bill-management app and customer systems offline
+category: breach
+status: ongoing
+activity: 2026-12 (date of access and detection not disclosed)
+disclosed: 2026-12-14
+updated: 2026-12-14   # Origin ASX release 12-14 read 2026-12-14; ABC News live blog 12-14 and CyberSecurityNews 12-14 read 2026-12-14
+victims: >
+  1Bill (wholly owned subsidiary of Origin Energy; household bill management and utility connection and comparison business with its
+  own standalone customer app and systems). Number of customers and data affected not yet known.
+sectors: [Energy, Utilities]
+countries: [Australia]
+watch: true
+keywords: [Origin Energy, 1Bill]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Origin Energy ASX/media release "1Bill investigating cyber security incident" (14 Dec 2026): "a cyber security incident is being
+  investigated by 1Bill, one of Origin's wholly owned subsidiaries." "Unauthorised access to 1Bill's customer systems was identified
+  through security testing conducted by Origin." "Immediate steps were taken to contain the incident, and 1Bill's systems taken
+  offline as a precaution." Investigations continue "to determine the extent of the access and the scope of data affected." Origin
+  notified the Australian Cyber Security Centre and "will engage with the Office of the Australian Information Commissioner"; it says
+  "there is currently no evidence of any specific threat to Origin systems" and urges 1Bill customers to stay alert to scams. No
+  actor, access vector or CVE disclosed. Separate from Origin's July 2026 breach (about 900,000 current and former customers).
+  Disclosed during a wave of Australian incidents ([[woolworths-2026]], [[australia-post-2026]], [[david-jones-2026]],
+  [[australia-agd-fdr-register-2026]]); no link between them has been reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf", reporter: Origin Energy (ASX release), date: 2026-12-14}
+  - {url: "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624", reporter: ABC News live blog, date: 2026-12-14}
+  - {url: "https://cybersecuritynews.com/origin-energy1bill-cyberattack/", reporter: CyberSecurityNews, date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Same day the ABC live blog (summary only, not verified verbatim) reports Australian Finance Group took its
+  BrokerEngine platform offline after suspicious activity found on 12 Dec, with no evidence of personal data access; not recorded as
+  a separate incident. Check for an affected-customer count and any extortion claim.

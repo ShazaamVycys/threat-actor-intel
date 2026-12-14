@@ -2331,6 +2331,21 @@
 "title": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the search feature.",
 "vendor": "n/a"
 },
+"CVE-2023-32784": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "n/a",
+"published": "2023-05-15",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "In KeePass 2.x before 2.54, it is possible to recover the cleartext master password from a memory dump, even when a workspace is locked or no longer running. The memory dump can be a KeePass process \u2026",
+"vendor": "n/a"
+},
 "CVE-2023-33107": {
 "assigner": "qualcomm",
 "cvss": 8.4,
@@ -4901,6 +4916,21 @@
 "title": "My Calendar <= 3.8.7 - Unauthenticated Privilege Escalation to 'mcs' Parameter via Reflected Shortcode Injection into 'above' Attribute",
 "vendor": "joedolson"
 },
+"CVE-2026-104927": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "King Addons for Elementor \u2013 100+ Elementor Widgets, 4 000+ Elementor Templates, \u2026",
+"published": "2026-11-20",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "King Addons for Elementor <= 51.1.89 - Missing Authorization to Unauthenticated Arbitrary Post Meta Disclosure via 'cpt_actions[*][url_field]' Parameter",
+"vendor": "kingaddons"
+},
 "CVE-2026-104935": {
 "assigner": "ivanti",
 "cvss": 8.6,
@@ -4950,7 +4980,7 @@
 "assigner": "microsoft",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Microsoft Visual Studio 2017 version 15.9",
 "published": "2026-12-10",
@@ -6250,6 +6280,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Contact Form 7 6.2 - 6.2.3 - Unauthenticated Arbitrary File Upload via Invalid UTF-8 Filename",
+"vendor": "Unknown"
+},
+"CVE-2026-114434": {
+"assigner": "WPScan",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Video Conferencing with Zoom",
+"published": "2026-11-21",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Video Conferencing with Zoom 4.6.8 - 4.6.12 - Unauthenticated Zoom SDK Signature Generation via get_auth",
 "vendor": "Unknown"
 },
 "CVE-2026-114466": {
@@ -14289,7 +14334,7 @@
 "assigner": "JetBrains",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "TeamCity",
 "published": "2026-12-02",
@@ -15145,7 +15190,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "vite",
 "published": "2026-11-30",
@@ -15514,7 +15559,7 @@
 "assigner": "airbus",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-14",
 "found": true,
 "product": "OnlyOffice Workspace",
 "published": "2026-12-07",
@@ -15787,7 +15832,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Linux",
 "published": "2026-12-03",
@@ -15813,7 +15858,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Linux",
 "published": "2026-12-07",
@@ -16892,6 +16937,19 @@
 "title": "Incus before 7.7.0 Authentication Bypass via Cluster Forwarded Requestor Headers",
 "vendor": "lxc"
 },
+"CVE-2026-150704": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "gin",
+"published": "2026-12-12",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Gin through 1.12.0 Validation Bypass via BSON Binding",
+"vendor": "gin-gonic"
+},
 "CVE-2026-15090": {
 "assigner": "Wordfence",
 "cvss": 7.5,
@@ -16906,6 +16964,10 @@
 "state": "PUBLISHED",
 "title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter",
 "vendor": "jackdewey"
+},
+"CVE-2026-151114": {
+"fetched": "2026-12-14",
+"found": false
 },
 "CVE-2026-15347": {
 "assigner": "Wordfence",
@@ -18207,6 +18269,21 @@
 "title": "Qwik affected by unauthenticated RCE via server$ Deserialization",
 "vendor": "QwikDev"
 },
+"CVE-2026-28226": {
+"assigner": "GitHub_M",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "phishingclub",
+"published": "2026-02-26",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Phishing Club has Authenticated Blind SQL Injection in GetOrphaned Recipient Listing",
+"vendor": "phishingclub"
+},
 "CVE-2026-28409": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -19249,6 +19326,21 @@
 "state": "PUBLISHED",
 "title": "Dify v1.14.1 Path Traversal via Plugin Daemon Internal API Access",
 "vendor": "langgenius"
+},
+"CVE-2026-42031": {
+"assigner": "GitHub_M",
+"cvss": 8.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "ckan",
+"published": "2026-05-13",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CKAN: Unauthenticated SQL Injection and Authorization Bypass in `datastore_search_sql`",
+"vendor": "ckan"
 },
 "CVE-2026-42140": {
 "assigner": "GitHub_M",
@@ -21457,7 +21549,7 @@
 "assigner": "cisco",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-09",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Cisco TelePresence Video Communication Server (VCS) Expressway",
 "published": "2026-10-21",
@@ -21602,6 +21694,21 @@
 "state": "PUBLISHED",
 "title": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execution",
 "vendor": "stellarwp"
+},
+"CVE-2026-78152": {
+"assigner": "WPScan",
+"cvss": 5.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "SureRank SEO",
+"published": "2026-09-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SureRank 1.6.2 - 1.10.0 - Unauthenticated Author Email Disclosure via Person Schema",
+"vendor": "Unknown"
 },
 "CVE-2026-78659": {
 "assigner": "Go",

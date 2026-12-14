@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12 (breach and detection dates not disclosed)
 disclosed: 2026-12-04
-updated: 2026-12-11   # ABC News live blog 12-11 read 2026-12-11; ABC News live blog 12-10 read 2026-12-10; Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
+updated: 2026-12-14   # ABC News markets live blog 12-14 read 2026-12-14; ABC News live blog 12-11 read 2026-12-11; ABC News live blog 12-10 read 2026-12-10; Help Net Security 12-09 (KrimCo sale per the Guardian) read 2026-12-09; GBHackers 12-08 (citing Woolworths ASX announcement 12-08) and SBS News bulletin 12-09 read 2026-12-09; The Register 12-08 and the ASX PDF not read (fetch blocked); ABC News and Cyber Daily 12-04 read 2026-12-04
 victims: >
   Woolworths Group (Australian supermarket group): customer database holding ~14 million Australian member and customer records;
   "the number of impacted members and customers is being assessed". New Zealand customers not affected.
@@ -41,6 +41,12 @@ summary: >
   said Coles had stepped in for some services. ASD chief Abigail Bradshaw asked affected businesses to share indicators of
   compromise, saying ASD is working with international partners to "verify and track down the networks". No restoration date,
   attribution or ransom reported. Same day the Attorney-General's Department disclosed a breach ([[australia-agd-fdr-register-2026]]).
+  ABC News markets live blog (14 Dec 2026): Woolworths announced a "$180 million sales slump" from the incident (shares fell); stores
+  revert to manual ordering ("people running around the stores with clipboards and pens", Victorian Farmers Federation) and goods pile
+  up in distribution centres; it was "unclear how long it would be until services were restored". The KrimCo seller is "still trying
+  to sell the Woolworths data of more than 10 million records" and has also listed an Australia Post database ([[australia-post-2026]]).
+  The Treasurer announced an instrument letting the ACCC "act quickly to enable businesses to plan contingencies" from 15 Dec. Same day
+  Origin Energy disclosed an incident at its 1Bill subsidiary ([[origin-1bill-2026]]). Still no attribution, ransom or IOCs.
 cves: []
 techniques: []
 sources:
@@ -51,6 +57,7 @@ sources:
   - {url: "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/", reporter: Help Net Security, date: 2026-12-09}
   - {url: "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302", reporter: ABC News, date: 2026-12-10}
   - {url: "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496", reporter: ABC News, date: 2026-12-11}
+  - {url: "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624", reporter: ABC News, date: 2026-12-14}
   - {url: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", reporter: "BleepingComputer (not read - fetch failed)", date: 2026-12-04}
 ioc_feeds: []
 iocs: []
