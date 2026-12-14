@@ -165,6 +165,11 @@
 "first": "2026-12-11",
 "hash": "94e89ff3ca21e6b6"
 },
+"Berserk Bear|https://therecord.media/uk-blames-fsb-for-energy-cyberattack|1": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "0894d6a2d2bd5595"
+},
 "BladedFeline|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1748,10 +1753,10 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-13",
+"changed": "2026-12-14",
 "first": "2026-12-10",
-"hash": "9aaa62e611248a0b",
-"updated": "2026-12-11"
+"hash": "b3f3e087e6fb4529",
+"updated": "2026-12-13"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",
@@ -1986,6 +1991,12 @@
 "first": "2026-11-29",
 "hash": "a60b7e54186f660a",
 "updated": "2026-12-01"
+},
+"uk-energy-fsb-centre16-2026": {
+"changed": "2026-12-14",
+"first": "2026-12-14",
+"hash": "2d5d0a3541e78954",
+"updated": "2026-12-14"
 },
 "uk-labour-party-2026": {
 "changed": "2026-12-12",

@@ -1,0 +1,33 @@
+id: uk-energy-fsb-centre16-2026
+name: Russian FSB Centre 16 cyberattack on a UK energy-sector organization (June 2026; UK attribution and sanctions)
+category: other
+status: contained
+activity: 2026-06
+disclosed: 2026-12-14
+updated: 2026-12-14
+victims: An unidentified organization in the UK energy sector (government has not named it or said how long the intrusion lasted)
+sectors: [Energy]
+countries: [United Kingdom]
+watch: true
+keywords: [FSB Centre 16, Center 16, Berserk Bear, Energetic Bear, Dragonfly, CYB0130]
+attribution: STATE
+actors:
+  - name: Berserk Bear
+    attribution: "UK government (14 Dec 2026): the FSB \"almost certainly carried out an offensive cyber-attack against a target in Britain's energy sector\", attributed to FSB Centre 16; the UK's 2022 FSB factsheet links Centre 16 to Energetic Bear, Berserk Bear and Dragonfly (the 2026 statement names only the unit)"
+summary: >
+  UK government statement issued by Prime Minister Andy Burnham's office on 14 Dec 2026: Russia's FSB Centre 16 almost certainly
+  carried out an offensive cyber-attack against an unidentified UK energy-sector organization in June 2026, described as "the first
+  known of its kind by the Russian state against the UK". Impact was "limited" and at no point threatened UK energy supply; the
+  government said "hostile intent was clear". After the attack, the energy department, NCSC and Ofgem briefed energy company CEOs.
+  The UK sanctioned FSB Centre 16 (Center for Radio-Electronic Intelligence by Means of Communication; asset freeze and director
+  disqualification). Same unit was blamed by CERT Polska and, in July 2026, the UK and EU for the December 2025 destructive attacks
+  on Poland's energy sector. Russia called the allegations "utterly baseless". No access vector, malware, CVEs or IOCs disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/uk-blames-fsb-for-energy-cyberattack", reporter: The Record, date: 2026-12-14}
+  - {url: "https://www.euronews.com/2026/12/14/uk-blames-russias-fsb-for-first-known-state-cyberattack-on-its-energy-sector", reporter: Euronews, date: 2026-12-14}
+  - {url: "https://search-uk-sanctions-list.service.gov.uk/designations/CYB0130/Entity", reporter: UK Sanctions List, date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No primary gov.uk press release or NCSC advisory found yet (statement reported by The Record and Euronews); the sanctions statement of reasons reportedly does not mention the energy attack. Actor mapped to Berserk Bear because the dataset's Berserk Bear entry is sponsored by FSB Centre 16; the UK named only the unit. Watch for an NCSC advisory or technical details/IOCs."

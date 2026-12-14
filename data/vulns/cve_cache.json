@@ -1317,7 +1317,7 @@
 },
 "CVE-2019-9053": {
 "assigner": "mitre",
-"fetched": "2026-12-10",
+"fetched": "2026-12-14",
 "found": true,
 "product": "n/a",
 "published": "2019-03-26",
@@ -4766,6 +4766,36 @@
 "title": "In Eclipse MWE <= 2.27.0 if you debug mwe workflows a remote attacker can cause arbitrary classes with an zero arg constructor from your mwe classpath to be instantiated in a timed attack",
 "vendor": "Eclipse Foundation"
 },
+"CVE-2026-103397": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "OpenSave",
+"published": "2026-09-30",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenSave before 2.4.0-beta.1 Authentication Bypass via Spoofed Relay Sender",
+"vendor": "Liquid-co"
+},
+"CVE-2026-103398": {
+"assigner": "VulnCheck",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "OpenSave",
+"published": "2026-09-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenSave through 2.4.0 Arbitrary File Read and Write via Peer-Controlled Save Path",
+"vendor": "Liquid-co"
+},
 "CVE-2026-103406": {
 "assigner": "juniper",
 "cvss": 9.8,
@@ -4780,6 +4810,21 @@
 "state": "PUBLISHED",
 "title": "Session Smart Conductor: An unauthenticated attacker causes arbitrary command execution during key management.",
 "vendor": "Juniper Networks"
+},
+"CVE-2026-103663": {
+"assigner": "CERT-PL",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Ollama",
+"published": "2026-10-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Path Traversal leading to Remote Code Execution in Ollama",
+"vendor": "Ollama"
 },
 "CVE-2026-103873": {
 "assigner": "apache",
@@ -4810,6 +4855,51 @@
 "state": "PUBLISHED",
 "title": "Missing authentication for critical function in Loom for AWS",
 "vendor": "AWS"
+},
+"CVE-2026-104057": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "podgrab",
+"published": "2026-10-01",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Podgrab Unauthenticated DoS via Concurrent Map Access in WebSocket Handler",
+"vendor": "akhilrex"
+},
+"CVE-2026-104058": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "podgrab",
+"published": "2026-10-01",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Podgrab Missing Authentication on WebSocket /ws Endpoint",
+"vendor": "akhilrex"
+},
+"CVE-2026-104059": {
+"assigner": "VulnCheck",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "lektor",
+"published": "2026-10-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Lektor 3.3.14 CSRF via Admin API Endpoints",
+"vendor": "lektor"
 },
 "CVE-2026-104088": {
 "assigner": "GitHub_M",
@@ -5458,6 +5548,36 @@
 "title": "Cockpit CMS 2.14.1 Account Enumeration via Timing Discrepancy in /auth/check",
 "vendor": "cockpit-hq"
 },
+"CVE-2026-109426": {
+"assigner": "VulnCheck",
+"cvss": 8.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Telegram-Stremio",
+"published": "2026-10-12",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Telegram-Stremio 5.1.0 Insecure Session Storage via encode_string",
+"vendor": "weebzone"
+},
+"CVE-2026-109427": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Telegram-Stremio",
+"published": "2026-10-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Telegram-Stremio 5.1.0 Broken Object Authorization via Stream IDs",
+"vendor": "weebzone"
+},
 "CVE-2026-109480": {
 "assigner": "microsoft",
 "cvss": 9.6,
@@ -5487,6 +5607,21 @@
 "state": "PUBLISHED",
 "title": "Authentication Methods Portal Extension Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-109564": {
+"assigner": "VulnCheck",
+"cvss": 3.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "LearnHouse",
+"published": "2026-10-12",
+"severity": "LOW",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "LearnHouse before 1.4.0 Missing Authorization via Playground Duplicate Endpoint",
+"vendor": "learnhouse"
 },
 "CVE-2026-109586": {
 "assigner": "Wordfence",
@@ -5522,7 +5657,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -5717,6 +5852,21 @@
 "title": "nodejs-whisper through 0.3.1 OS Command Injection via convertToWavType",
 "vendor": "ChetanXpro"
 },
+"CVE-2026-110690": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "cloudcmd",
+"published": "2026-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cloud Commander 19.20.2 through 19.21.1 Path Traversal via GET /api/v1/pack",
+"vendor": "coderaiser"
+},
 "CVE-2026-110796": {
 "assigner": "GitHub_M",
 "cvss": 9.3,
@@ -5792,6 +5942,21 @@
 "title": "Mercury: Unauthenticated Remote Code Execution in /api/terminals - access control bypass",
 "vendor": "mljar"
 },
+"CVE-2026-111169": {
+"assigner": "VulnCheck",
+"cvss": 3.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "docs",
+"published": "2026-10-15",
+"severity": "LOW",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "La Suite Docs through 6.0.1 Authorization Bypass via Comment Thread Creation",
+"vendor": "suitenumerique"
+},
 "CVE-2026-111182": {
 "assigner": "OAI",
 "fetched": "2026-12-13",
@@ -5851,7 +6016,7 @@
 "assigner": "Google",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Brotli",
 "published": "2026-10-22",
@@ -6492,6 +6657,36 @@
 "title": "Incus 7.0.0 before 7.0.2 and 7.1.0 before 7.5.0 Path Traversal via Instance Backup Dependent Volumes",
 "vendor": "lxc"
 },
+"CVE-2026-115400": {
+"assigner": "VulnCheck",
+"cvss": 6.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "crawlseo",
+"published": "2026-10-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "crawlseo before 0.2.5 Cleartext Storage of Google OAuth Tokens",
+"vendor": "crawlseo"
+},
+"CVE-2026-115411": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "crawlseo",
+"published": "2026-10-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "crawlseo before 0.2.4 Server-Side Request Forgery via Crawler",
+"vendor": "crawlseo"
+},
 "CVE-2026-115560": {
 "assigner": "php",
 "cvss": 9.2,
@@ -6536,6 +6731,36 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: Camel-Netty-HTTP Endpoint Security Options Mutate Component-Shared Security Configuration",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-115717": {
+"assigner": "VulnCheck",
+"cvss": 7.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "builder",
+"published": "2026-10-26",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Frappe Builder before 1.36.1 SSRF via convert_to_webp",
+"vendor": "frappe"
+},
+"CVE-2026-115718": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "builder",
+"published": "2026-10-26",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Frappe Builder 1.33.0 before 1.36.0 Missing Authorization via improve_prompt",
+"vendor": "frappe"
 },
 "CVE-2026-115731": {
 "assigner": "Perforce",
@@ -6856,7 +7081,7 @@
 "assigner": "Wordfence",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-14",
 "found": true,
 "product": "LocateAndFilter",
 "published": "2026-12-10",
@@ -6941,6 +7166,21 @@
 "state": "PUBLISHED",
 "title": "FreeSWITCH: Inbound SIP MESSAGE can select the api chat proto and run FreeSWITCH API commands",
 "vendor": "signalwire"
+},
+"CVE-2026-116845": {
+"assigner": "VulnCheck",
+"cvss": 5.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "netbox",
+"published": "2026-11-03",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "NetBox from 2.9.0 before 4.7.4 Authorization Bypass via BulkComponentCreateView",
+"vendor": "netbox-community"
 },
 "CVE-2026-116991": {
 "fetched": "2026-12-13",
@@ -7926,6 +8166,36 @@
 "title": "Integer Overflow in EVP_EncodeBlock() with Very Large Input Lengths",
 "vendor": "OpenSSL"
 },
+"CVE-2026-121729": {
+"assigner": "VulnCheck",
+"cvss": 8.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "emailflare",
+"published": "2026-11-03",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "emailflare before commit cf31f33 Missing Authorization via /api/keys Routes",
+"vendor": "0xdps"
+},
+"CVE-2026-121730": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "emailflare",
+"published": "2026-11-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "emailflare before commit cf31f33 Missing Authorization via Inbox Compose Endpoint",
+"vendor": "0xdps"
+},
 "CVE-2026-121810": {
 "assigner": "f5",
 "cvss": 9.2,
@@ -7985,6 +8255,36 @@
 "state": "PUBLISHED",
 "title": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
 "vendor": "sensiolabs"
+},
+"CVE-2026-122007": {
+"assigner": "VulnCheck",
+"cvss": 7.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "oqtane.framework",
+"published": "2026-11-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Oqtane Framework before 10.3.0 Broken Access Control via SettingController",
+"vendor": "oqtane"
+},
+"CVE-2026-122008": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "oqtane.framework",
+"published": "2026-11-04",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Oqtane Framework before 10.3.0 SSRF via File Upload From URL",
+"vendor": "oqtane"
 },
 "CVE-2026-122029": {
 "assigner": "apache",
@@ -14240,6 +14540,36 @@
 "title": "Zefan-Cai R-KV FlashInfer weight loader loader.py _shard_files path traversal",
 "vendor": "Zefan-Cai"
 },
+"CVE-2026-136152": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Prevent Direct Access \u2013 Protect WordPress Files",
+"published": "2026-11-24",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Prevent Direct Access before 2.8.9.2 Information Disclosure via robots.txt",
+"vendor": "buildwps"
+},
+"CVE-2026-136177": {
+"assigner": "VulnCheck",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "gitea-mirror",
+"published": "2026-11-24",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "gitea-mirror before 3.38.1 Unauthenticated SSRF via Connection Test Endpoints",
+"vendor": "RayLabsHQ"
+},
 "CVE-2026-136270": {
 "assigner": "glibc",
 "cvss": 7.8,
@@ -14821,7 +15151,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2026-12-10",
@@ -16341,6 +16671,21 @@
 "title": "Red Star OS 3.0 Local Privilege Escalation via securityd Socket",
 "vendor": "Korea Computer Center"
 },
+"CVE-2026-146431": {
+"assigner": "mitre",
+"cvss": 8.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Dropbear SSH",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host \u2026",
+"vendor": "Dropbear SSH Project"
+},
 "CVE-2026-146593": {
 "assigner": "VulnCheck",
 "cvss": 3.1,
@@ -16384,6 +16729,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "CRMEB 4.4.2 through 6.0.0 Authentication Bypass via Customer Service Login",
+"vendor": "crmeb"
+},
+"CVE-2026-146604": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-14",
+"found": true,
+"product": "CRMEB",
+"published": "2026-12-07",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CRMEB 4.4.2 through 6.0.0 Unauthenticated SQL Injection via store_list latitude Parameter",
 "vendor": "crmeb"
 },
 "CVE-2026-14662": {
@@ -16968,6 +17328,19 @@
 "CVE-2026-151114": {
 "fetched": "2026-12-14",
 "found": false
+},
+"CVE-2026-151154": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "fusionpbx",
+"published": "2026-12-14",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "FusionPBX through 5.6.5 OS Command Injection via Caller ID Name in hangup_rx.lua",
+"vendor": "fusionpbx"
 },
 "CVE-2026-15347": {
 "assigner": "Wordfence",
@@ -20968,6 +21341,21 @@
 "title": "Avada (Fusion) Builder <= 3.15.2 - Unauthenticated Remote Code Execution via PHP Function Injection via 'render_logics' Shortcode Attribute via Widget AJAX Handler",
 "vendor": "themefusion"
 },
+"CVE-2026-6290": {
+"assigner": "rapid7",
+"cvss": 8.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Velociraptor",
+"published": "2026-04-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Velociraptor Query() Plugin Misapplies Permissions To Orgs",
+"vendor": "Rapid7"
+},
 "CVE-2026-62970": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -21234,6 +21622,21 @@
 "title": "Algernon: Case-insensitive filesystem lets unauthenticated requests bypass /admin,/repo,/data permission-prefix gate",
 "vendor": "xyproto"
 },
+"CVE-2026-6863": {
+"assigner": "rapid7",
+"cvss": 6.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Velociraptor",
+"published": "2026-05-06",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "HTTP Filestore Endpoints Misapply Permissions Across Organizations",
+"vendor": "Rapid7"
+},
 "CVE-2026-6875": {
 "assigner": "SN",
 "cvss": 9.5,
@@ -21321,6 +21724,21 @@
 "state": "PUBLISHED",
 "title": "Flowise RCE via TypeORM DataSource",
 "vendor": "FlowiseAI"
+},
+"CVE-2026-6948": {
+"assigner": "rapid7",
+"cvss": 4.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "Velociraptor",
+"published": "2026-05-03",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unbounded Memory Allocation in VQLResponse Result-Set Writer",
+"vendor": "Rapid7"
 },
 "CVE-2026-71851": {
 "assigner": "GitHub_M",
@@ -22009,6 +22427,19 @@
 "state": "PUBLISHED",
 "title": "An authorization issue was addressed with improved access control. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, macOS Sequoia 15.8, macOS Tahoe 26.7, \u2026",
 "vendor": "Apple"
+},
+"CVE-2026-84976": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-14",
+"found": true,
+"product": "hestiacp",
+"published": "2026-12-11",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Hestia Control Panel: Unauthenticated Remote Code Execution via Session Deserialisation Mismatch in Web Terminal",
+"vendor": "hestiacp"
 },
 "CVE-2026-85046": {
 "assigner": "Chrome",
@@ -22833,7 +23264,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
