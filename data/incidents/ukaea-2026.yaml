@@ -1,0 +1,30 @@
+id: ukaea-2026
+name: UK Atomic Energy Authority (UKAEA) cyber incident; some Microsoft services shut down, operations suspended
+category: other
+status: contained
+activity: 2026-12 (discovered week of 7 Dec)
+disclosed: 2026-12-10
+updated: 2026-12-12   # ITV and Al Jazeera 12-12 read 2026-12-15; Check Point weekly report 12-14 read 2026-12-15; UKAEA incident-update page not read (fetch not approved)
+victims: UK Atomic Energy Authority (UK government fusion-research agency); staff email and Teams disrupted; data exposure not disclosed
+sectors: [Government, Energy, Research]
+countries: [United Kingdom]
+watch: true
+keywords: [UKAEA, UK Atomic Energy Authority, Culham]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  UKAEA disclosed a cyber incident on 10 Dec 2026 (Check Point weekly report) and "closed some of our Microsoft services as a
+  precautionary measure", disrupting staff email and Teams; it "suspended some operations" and staff were told they "may not be
+  able to complete their work" (ITV). On 12 Dec UKAEA said "The incident is contained" and that "Recovery work is under way as part
+  of a carefully managed, phased return to normal operations"; operational sites and facilities "remained safe and secure". The
+  NCSC: "We are working with the UK Atomic Energy Authority and partners in response to a cyber incident." Not disclosed: when the
+  incident began, which Microsoft services were affected, whether data was taken. No actor named.
+cves: []
+sources:
+  - {url: "https://www.ukaea.org/news/incident-update/", reporter: "UKAEA (not read; quoted via ITV/Al Jazeera)", date: 2026-12-12}
+  - {url: "https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained", reporter: ITV News, date: 2026-12-12}
+  - {url: "https://aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident", reporter: Al Jazeera, date: 2026-12-12}
+  - {url: "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/", reporter: Check Point Research (weekly report), date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or attribution published. Watch for an actor claim, a data-exposure statement or an NCSC attribution; read UKAEA's own incident page."

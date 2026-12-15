@@ -2093,6 +2093,21 @@
 "title": "Unauthenticated Command Injection",
 "vendor": "Cacti"
 },
+"CVE-2022-46364": {
+"assigner": "apache",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache CXF",
+"published": "2022-12-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache CXF SSRF Vulnerability",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2022-46689": {
 "assigner": "apple",
 "cvss": 7.0,
@@ -3664,6 +3679,21 @@
 "title": "Remote code execution in Wazuh server",
 "vendor": "wazuh"
 },
+"CVE-2025-24472": {
+"assigner": "fortinet",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "FortiOS",
+"published": "2025-02-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote \u2026",
+"vendor": "Fortinet"
+},
 "CVE-2025-24813": {
 "assigner": "apache",
 "cvss": 10.0,
@@ -4227,7 +4257,7 @@
 "assigner": "GitHub_M",
 "cvss": 10.0,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-11",
+"fetched": "2026-12-15",
 "found": true,
 "product": "endpoint",
 "published": "2025-08-28",
@@ -14516,6 +14546,21 @@
 "title": "Dispatcharr VODLogoViewSet/M3UAccountViewSet get_permissions authorization",
 "vendor": "n/a"
 },
+"CVE-2026-135912": {
+"assigner": "apache",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache CXF",
+"published": "2026-12-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache CXF: JMS StreamMessage deserialization bypasses the allowObjectMessages restriction",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2026-135915": {
 "assigner": "apache",
 "cvss": 4.2,
@@ -15676,7 +15721,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "found": true,
 "product": "vite",
 "published": "2026-11-30",
@@ -15685,6 +15730,21 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+"vendor": "vitejs"
+},
+"CVE-2026-140098": {
+"assigner": "GitHub_M",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "vite",
+"published": "2026-11-30",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
 "vendor": "vitejs"
 },
 "CVE-2026-140102": {
@@ -15936,6 +15996,21 @@
 "title": "An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance",
 "vendor": "Citrix"
 },
+"CVE-2026-141123": {
+"assigner": "NetScaler",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "NetScaler Console",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Multiple injection vulnerabilities in NetScaler Console and NetScaler Console Agent could allow a low-privileged user/attacker to escalate privileges to root",
+"vendor": "Citrix"
+},
 "CVE-2026-141128": {
 "assigner": "f5",
 "cvss": 6.9,
@@ -16159,7 +16234,7 @@
 "assigner": "Wordfence",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-12",
+"fetched": "2026-12-15",
 "found": true,
 "product": "FireBox \u2013 WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart \u2026",
 "published": "2026-12-05",
@@ -16975,11 +17050,26 @@
 "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 \u2026",
 "vendor": "Fortinet"
 },
+"CVE-2026-147683": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "litellm",
+"published": "2026-12-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "BerriAI LiteLLM 1.81.9 before 1.89.0 Information Disclosure via /public/mcp_hub",
+"vendor": "BerriAI"
+},
 "CVE-2026-147791": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "found": true,
 "product": "OpenL Studio",
 "published": "2026-12-09",
@@ -17043,6 +17133,21 @@
 "state": "PUBLISHED",
 "title": "AREC\uff5cCI-T10 Auto-Tracking PTZ Conferencing Camera - Initialization of a Resource with an Insecure Default",
 "vendor": "AREC"
+},
+"CVE-2026-148830": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "many-notes",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "many-notes before 0.19.0 Path Traversal via ZIP Archive Filename",
+"vendor": "brufdev"
 },
 "CVE-2026-148833": {
 "assigner": "VulnCheck",
@@ -17545,11 +17650,13 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "found": true,
 "product": "fusionpbx",
 "published": "2026-12-14",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "FusionPBX through 5.6.5 OS Command Injection via Caller ID Name in hangup_rx.lua",
 "vendor": "fusionpbx"
@@ -17568,6 +17675,19 @@
 "state": "PUBLISHED",
 "title": "ToolJet before 4.0.11-lts SQL Injection via Database Join Queries and Column Defaults",
 "vendor": "ToolJet"
+},
+"CVE-2026-151973": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "net-snmp",
+"published": "2026-12-14",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 Missing Authorization via Omitted VACM Module",
+"vendor": "net-snmp"
 },
 "CVE-2026-15347": {
 "assigner": "Wordfence",
@@ -19432,6 +19552,21 @@
 "title": "alerta-server has potential SQL Injection vulnerability in Query String Syntax (q=) API",
 "vendor": "alerta"
 },
+"CVE-2026-34411": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Appsmith",
+"published": "2026-03-27",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Appsmith < 1.98 Unauthenticated Instance Configuration Disclosure via Management APIs",
+"vendor": "Appsmith"
+},
 "CVE-2026-34413": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -19927,6 +20062,21 @@
 "title": "ESX insufficient logging vulnerability",
 "vendor": "VMware"
 },
+"CVE-2026-41901": {
+"assigner": "GitHub_M",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "thymeleaf",
+"published": "2026-05-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Thymeleaf: Improper recognition of unauthorized syntax patterns in sandboxed Thymeleaf expressions",
+"vendor": "thymeleaf"
+},
 "CVE-2026-41940": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -20166,6 +20316,21 @@
 "state": "PUBLISHED",
 "title": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 26.7 and iPadOS 26.7, iOS 27 and iPadOS 27, macOS Golden Gate 27, visionOS 27. A malicious app may be able \u2026",
 "vendor": "Apple"
+},
+"CVE-2026-43994": {
+"assigner": "GitHub_M",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "coturn",
+"published": "2026-06-18",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Coturn: Stack buffer overflow in decode_oauth_token_gcm()",
+"vendor": "coturn"
 },
 "CVE-2026-44262": {
 "assigner": "GitHub_M",
@@ -22610,6 +22775,21 @@
 "title": "argocd-mcp 0.8.0 Authentication Bypass via Unauthenticated HTTP",
 "vendor": "argoproj-labs"
 },
+"CVE-2026-83529": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Front End Users",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Front End Users <= 3.2.35 - Unauthenticated Privilege Escalation via Arbitrary User Account Modification via 'User_ID' Parameter",
+"vendor": "rustaurius"
+},
 "CVE-2026-83548": {
 "assigner": "sonicwall",
 "cvss": 10.0,
@@ -23191,6 +23371,21 @@
 "title": "Langflow OSS is affected by multiple vulnerabilities",
 "vendor": "IBM"
 },
+"CVE-2026-93680": {
+"assigner": "ibm",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Langflow OSS",
+"published": "2026-10-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Langflow OSS is affected by multiple vulnerabilities",
+"vendor": "IBM"
+},
 "CVE-2026-94127": {
 "assigner": "f5",
 "cvss": 9.8,
@@ -23463,7 +23658,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",

@@ -1398,6 +1398,12 @@
 "hash": "b886c9eaa4bc37d7",
 "updated": "2026-11-28"
 },
+"contracon-fortigate-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "8e59c55acb49ceb9",
+"updated": "2026-12-10"
+},
 "cyberstrikeai-isp-2026": {
 "changed": "2026-12-04",
 "first": "2026-12-04",
@@ -1783,10 +1789,10 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-14",
+"changed": "2026-12-15",
 "first": "2026-12-10",
-"hash": "dc5d970e1c3af006",
-"updated": "2026-12-14"
+"hash": "1aad7758572da8d6",
+"updated": "2026-12-15"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",
@@ -1920,6 +1926,12 @@
 "hash": "ef3a195df42a0097",
 "updated": "2026-11-21"
 },
+"radnet-deephealth-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "669ab42e0ceb9290",
+"updated": "2026-12-14"
+},
 "radware-cloud-waf-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -2034,6 +2046,12 @@
 "hash": "33c75a4aaa073a3b",
 "updated": "2026-12-10"
 },
+"ukaea-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "7ade7a97e1dfb84e",
+"updated": "2026-12-12"
+},
 "ultramob-robco-spyware-2026": {
 "changed": "2026-12-07",
 "first": "2026-12-07",
@@ -2047,10 +2065,10 @@
 "updated": "2026-12-10"
 },
 "us-state-unemployment-portals-2026": {
-"changed": "2026-12-11",
+"changed": "2026-12-15",
 "first": "2026-12-11",
-"hash": "a1ff1a50180c1738",
-"updated": "2026-12-10"
+"hash": "4b96f66be628fa2c",
+"updated": "2026-12-14"
 },
 "usaf-cloud-one-2026": {
 "changed": "2026-11-29",

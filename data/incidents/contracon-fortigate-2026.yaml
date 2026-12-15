@@ -1,0 +1,38 @@
+id: contracon-fortigate-2026
+name: Contracon ransomware affiliate's exposed server reveals 238 compromised FortiGate firewalls in 27 countries (SOCRadar)
+category: ransomware
+status: ongoing
+activity: 2026-09 to 2026-10-07
+disclosed: 2026-12-10
+updated: 2026-12-10   # BleepingComputer 12-10 read 2026-12-15; SOCRadar blog not read (fetch not approved)
+victims: >
+  238 FortiGate devices with stolen administrator sessions across 27 countries; ~60 exported firewall configurations; Windows
+  domains, virtualization and backup infrastructure targeted, incl. a textile manufacturer (14 VMware ESXi hosts prepared for
+  encryption) and Malaysia's Main Place Mall (Krybit data-theft target, later on a leak site); nine organizations compromised
+  (Check Point summary of SOCRadar).
+sectors: [Multiple]
+countries: [Multiple]
+watch: true
+keywords: [Contracon, FortiGate, forticloud-sync, Automatically Syncing, The Gentlemen, Krybit, README-CONTRACON.txt, .t3zkep]
+attribution: CRIMINAL
+actors:
+  - name: Contracon
+    attribution: "SOCRadar (via BleepingComputer): researchers believe Contracon is the private ransomware brand of an affiliate using modified The Gentlemen encryptors and Krybit-associated data-theft tools"
+summary: >
+  SOCRadar found an unauthenticated Python HTTP server run by a ransomware operator exposing stolen FortiGate configurations,
+  administrative session cookies, corporate credentials, stolen data and Contracon Windows and ESXi encryptors (files collected
+  3-7 Oct 2026; configs exported early Sep to 6 Oct). 34 of 59 configs were exported with planted admin accounts such as
+  "forticloud-sync"; 18 contained malicious FortiOS Automation Stitches that restored the account and its password daily. How
+  initial admin access was obtained is unknown ("What the files do not show is how the operator initially obtained administrator
+  access"); backdoor names match those in reporting on CVE-2024-55591 / CVE-2025-24472 exploitation, but no CVE is confirmed.
+  Tooling: Contracon encryptors (".t3zkep" extension, README-CONTRACON.txt), credential theft, vCenter access, Veeam exploitation
+  and EDR-disabling tools. No dedicated Contracon leak site found. SOCRadar notified Fortinet. Advice: audit FortiGates for unknown
+  admin accounts, config exports and automation stitches named "Automatically Syncing"/"Forticloud-Sync"; rebuild, rotate admin,
+  VPN and LDAP credentials, reissue VPN certificates, restrict management interfaces.
+cves: []
+sources:
+  - {url: "https://bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls", reporter: BleepingComputer, date: 2026-12-10}
+  - {url: "https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/", reporter: "SOCRadar (not read; fetch not approved)", date: 2026-12-10}
+ioc_feeds: []
+iocs: []
+notes: "BleepingComputer lists no IOCs; SOCRadar's report may have an IOC table: read it and key in verbatim. CVE-2024-55591/CVE-2025-24472 only described as similar, so not listed in cves:."
