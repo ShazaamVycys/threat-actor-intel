@@ -11,6 +11,16 @@
 "title": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQueryInformationPolicy policy function via a null session and using the SID to list the users.",
 "vendor": "n/a"
 },
+"CVE-2005-1513": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2005-05-11",
+"state": "PUBLISHED",
+"title": "Integer overflow in the stralloc_readyplus function in qmail, when running on 64 bit platforms with a large amount of virtual memory, allows remote attackers to cause a denial of service and possibly \u2026",
+"vendor": "n/a"
+},
 "CVE-2005-1921": {
 "assigner": "redhat",
 "fetched": "2026-12-08",
@@ -2709,6 +2719,21 @@
 "title": "runc container breakout through process.cwd trickery and leaked fds",
 "vendor": "opencontainers"
 },
+"CVE-2024-21762": {
+"assigner": "fortinet",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "FortiOS",
+"published": "2024-02-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A out-of-bounds write vulnerability in Fortinet FortiOS 7.4.0 through 7.4.2, FortiOS 7.2.0 through 7.2.6, FortiOS 7.0.0 through 7.0.13, FortiOS 6.4.0 through 6.4.14, FortiOS 6.2.0 through 6.2.15, \u2026",
+"vendor": "Fortinet"
+},
 "CVE-2024-22415": {
 "assigner": "GitHub_M",
 "cvss": 7.3,
@@ -3849,6 +3874,21 @@
 "title": "Ceph: AES-CBC misuse in CephX and RADOSGW enables authentication bypass and credential forgery",
 "vendor": "ceph"
 },
+"CVE-2025-30876": {
+"assigner": "Patchstack",
+"cvss": 9.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Ads by WPQuads",
+"published": "2025-04-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Ads by WPQuads plugin <= 2.0.87.1 - SQL Injection Vulnerability",
+"vendor": "Ads by WPQuads"
+},
 "CVE-2025-31133": {
 "assigner": "GitHub_M",
 "cvss": 7.3,
@@ -4322,7 +4362,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2026-12-15",
 "found": true,
 "product": "zitadel",
 "published": "2025-12-09",
@@ -4495,6 +4535,21 @@
 "state": "PUBLISHED",
 "title": "Rucio: Improper Authentication via SSH Challenge Tokens",
 "vendor": "rucio"
+},
+"CVE-2026-100418": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "flame",
+"published": "2026-09-25",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Flame through 2.4.0 Information Exposure via GET /api/config",
+"vendor": "pawelmalak"
 },
 "CVE-2026-10054": {
 "assigner": "eclipse",
@@ -5415,6 +5470,21 @@
 "title": "One to one user Chat by WPGuppy <= 1.1.6 - Unauthenticated SQL Injection via 'userId' Parameter",
 "vendor": "amentotechpvtltd"
 },
+"CVE-2026-107659": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Modula Image Gallery \u2013 Photo Grid & Video Gallery",
+"published": "2026-10-16",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Modula Image Gallery <= 3.0.11 - Missing Authorization to Unauthenticated Sensitive Information Exposure via Exposed 'modulaSettings' REST field on the modula-gallery CPT",
+"vendor": "wpchill"
+},
 "CVE-2026-107784": {
 "assigner": "PSF",
 "cvss": 6.3,
@@ -6267,6 +6337,16 @@
 "title": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO",
 "vendor": "python-pillow"
 },
+"CVE-2026-112445": {
+"assigner": "apple",
+"fetched": "2026-12-15",
+"found": true,
+"product": "macOS",
+"published": "2026-12-14",
+"state": "PUBLISHED",
+"title": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+"vendor": "Apple"
+},
 "CVE-2026-112477": {
 "assigner": "apple",
 "cvss": 7.0,
@@ -6281,6 +6361,10 @@
 "state": "PUBLISHED",
 "title": "A race condition was addressed with improved locking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.2, \u2026",
 "vendor": "Apple"
+},
+"CVE-2026-112520": {
+"fetched": "2026-12-15",
+"found": false
 },
 "CVE-2026-112554": {
 "assigner": "apple",
@@ -7335,6 +7419,21 @@
 "state": "PUBLISHED",
 "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-118203": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more!",
+"published": "2026-12-05",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Events Manager <= 7.4.10 - Unauthenticated Sensitive Information Exposure to 'format' Parameter",
+"vendor": "netweblogic"
 },
 "CVE-2026-11824": {
 "assigner": "VulnCheck",
@@ -9188,13 +9287,15 @@
 "assigner": "jpcert",
 "cvss": 9.8,
 "cvss_src": "CNA v3.0",
-"fetched": "2026-12-06",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Movable Type",
 "published": "2026-12-01",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
-"title": "Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.",
+"title": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be \u2026",
 "vendor": "Six Apart Ltd."
 },
 "CVE-2026-125683": {
@@ -10709,6 +10810,16 @@
 "state": "PUBLISHED",
 "title": "AutoGPT: Credit charge bypass in AutoPilot via placeholder block credentials",
 "vendor": "Significant-Gravitas"
+},
+"CVE-2026-132412": {
+"assigner": "apple",
+"fetched": "2026-12-15",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-12-14",
+"state": "PUBLISHED",
+"title": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2. An app may be able to disclose kernel memory.",
+"vendor": "Apple"
 },
 "CVE-2026-132658": {
 "assigner": "EDB",
@@ -16834,6 +16945,21 @@
 "title": "MISP Feed Update Could Bypass Protected Event Signature Validation",
 "vendor": "MISP"
 },
+"CVE-2026-147453": {
+"assigner": "eclipse",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "",
+"published": "2026-12-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set` tag evaluates the expressions in its body and then evaluates the \u2026",
+"vendor": "Eclipse Foundation"
+},
 "CVE-2026-147577": {
 "assigner": "fortinet",
 "cvss": 9.6,
@@ -17190,6 +17316,19 @@
 "state": "PUBLISHED",
 "title": "Rallly before 4.17.0 Participant Email Disclosure via Public Poll Participant List",
 "vendor": "lukevella"
+},
+"CVE-2026-149771": {
+"assigner": "OpenNMS",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Meridian",
+"published": "2026-12-10",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OpenNMS Hawtio console allows unauthenticated JMX access and remote code execution",
+"vendor": "The OpenNMS Group"
 },
 "CVE-2026-149781": {
 "assigner": "Pydantic",
@@ -18520,6 +18659,21 @@
 "title": "Group-Office is vulnerable to RCE due to Command Injection via TNEF Attachment Handler",
 "vendor": "Intermesh"
 },
+"CVE-2026-25887": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "chartbrew",
+"published": "2026-03-06",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Chartbrew: Remote Code Execution (RCE) via MongoDB Dataset Query",
+"vendor": "chartbrew"
+},
 "CVE-2026-25895": {
 "assigner": "GitHub_M",
 "cvss": 9.5,
@@ -19457,6 +19611,21 @@
 "state": "PUBLISHED",
 "title": "Remote code execution via git push option injection in GitHub Enterprise Server",
 "vendor": "GitHub"
+},
+"CVE-2026-3872": {
+"assigner": "redhat",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "",
+"published": "2026-04-02",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Keycloak: keycloak: information disclosure due to redirect_uri validation bypass",
+"vendor": ""
 },
 "CVE-2026-3891": {
 "assigner": "Wordfence",
@@ -22976,6 +23145,21 @@
 "state": "PUBLISHED",
 "title": "Cri-o: cri-o checkpoint restore bypasses destination security context",
 "vendor": ""
+},
+"CVE-2026-93399": {
+"assigner": "Wordfence",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Online Scheduling and Appointment Booking System \u2013 Bookly",
+"published": "2026-09-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Online Scheduling and Appointment Booking System <= 28.2 - Insecure Direct Object Reference to Unauthenticated Arbitrary Booking Token Disclosure and Deletion via 'order_id' Parameter",
+"vendor": "ladela"
 },
 "CVE-2026-93616": {
 "assigner": "checkpoint",

@@ -1,0 +1,29 @@
+id: mailbird-installer-2026
+name: Mailbird Next for Windows 4.38.2 installer and updates trojanized with malware (supply-chain compromise)
+category: supply-chain
+status: contained
+activity: 2026-12 (exposure period not given by vendor)
+disclosed: 2026-12-14
+updated: 2026-12-14   # BleepingComputer 12-14 read 2026-12-15; Mailbird security notice not read (fetch refused)
+victims: A limited number of users (vendor wording) of Mailbird Next for Windows x64 who installed or auto-updated to 4.38.2; Mailbird has over 3.3 million registered users overall
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [Mailbird, Mailbird Next, 4.38.2]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (14 Dec 2026), citing Mailbird's security notice: Windows x64 installation and update packages distributed as
+  Mailbird Next 4.38.2 were modified to include malware that gave attackers a way to access affected systems ("broad access
+  malware", not specifically targeting Mailbird email data). Original and modified packages shared the same version number; direct
+  downloads and in-app updates were both affected. Mailbird did not say how its environment was breached, the exposure period, or
+  whether access was abused. Fixed in 4.39.1, which includes a scanner to detect and remove the injected malware; Mailbird
+  removed the affected downloads and advises AV scans, password changes, session revocation and MFA (OS reinstall for critical data).
+cves: []
+techniques: [T1195.002]
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/", reporter: BleepingComputer, date: 2026-12-14}
+  - {url: "https://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2", reporter: "Mailbird security notice (not read - fetch refused; holds IOCs)", date: 2026-12}
+ioc_feeds: []
+iocs: []
+notes: "The vendor notice lists two domains and the SHA-256 of the tampered installer; not captured because the page could not be read. No malware family or attribution reported."

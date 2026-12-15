@@ -1428,6 +1428,12 @@
 "hash": "b6bd8af825f8912b",
 "updated": "2026-12-09"
 },
+"deutz-serdia-updater-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "ae2495cb685b7701",
+"updated": "2026-12-14"
+},
 "dod-dmdc-personnel-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1702,6 +1708,12 @@
 "changed": "2026-12-14",
 "first": "2026-12-14",
 "hash": "000e5b64bb41ff25",
+"updated": "2026-12-14"
+},
+"mailbird-installer-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "cbaf9bce4cb16cd5",
 "updated": "2026-12-14"
 },
 "medcom-solutions-2026": {

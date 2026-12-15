@@ -1,0 +1,58 @@
+id: deutz-serdia-updater-2026
+name: DEUTZ SerDia updater supply-chain attack delivering credential stealers to hundreds of organizations (agentic framework, possibly ARTEX-derived)
+category: supply-chain
+status: ongoing
+activity: 2026-12-02 to 2026-12-03 (later activity per passive DNS)
+disclosed: 2026-12-14   # Microsoft blog; Field Effect reported first (date not read)
+updated: 2026-12-14   # Microsoft blog 12-14 read 2026-12-15 (full page incl. IOC tables); Field Effect blog not read
+victims: Users of DEUTZ AG SerDia engine-diagnostic software; over a thousand devices across hundreds of enterprises (Microsoft). The breached update host deutz-diagnose[.]de served malicious updates and received stolen data; Microsoft says deutz[.]com shows no sign of impact
+sectors: [Manufacturing, Industrial, Transportation]
+countries: [Germany]
+watch: true
+keywords: [DEUTZ, SerDia, DeutzUpdateTool, deutz-diagnose, zz9911, zz9977, Sontheim, ARTEX]
+attribution: UNATTRIBUTED
+actors:
+  - name: ARTEX
+    attribution: "Microsoft: conducted using an agentic offensive framework (AOF), \"potentially ARTEX-derived, though we have lower confidence in attributing the activity to a specific framework\"; no actor named; ARTEX is used by multiple unrelated actors"
+summary: >
+  Microsoft (14 Dec 2026), following initial reporting by Field Effect: from 2 Dec 2026 19:00 UTC (widespread from 3 Dec 01:00 UTC)
+  the official DEUTZ SerDia updater (DeutzUpdateTool.exe) wrote malicious VBScript, PowerShell, a launcher, a shortcut and DLLs to
+  customer devices after attackers breached the update host deutz-diagnose[.]de (likely via GetContentListWildcard.php). Payloads
+  persisted through the all-users Startup folder and a Group Policy Startup script, and harvested browser logins/cookies/keys,
+  Windows Credential Manager and DPAPI files, registry hives, SSH keys, AWS/Git/vault/Kubernetes/Docker/npm credentials,
+  remote-access tool configs (PuTTY, WinSCP, FileZilla, mRemoteNG, VNC), VPN configs and SerDia/Sontheim configs, uploading them by
+  HTTPS POST to /zz9911b/c.php on the same host. The collection script was revised and redelivered seven times (v8-v14) in under
+  two hours. Intent-ID naming (zz9911, later zz9977 in passive DNS), task-descriptive file names and the rapid revision loop lead
+  Microsoft to assess an agentic offensive framework, potentially ARTEX-derived (see [[artex-2026]]). Over a thousand devices in
+  hundreds of enterprises affected. Removing payloads does not invalidate stolen credentials.
+cves: []
+techniques: [T1195.002, T1059.005, T1059.001, T1059.003, T1547.001, T1218.011, T1555.003, T1555.004, T1552.001, T1552.004, T1082, T1016, T1005, T1048.002]
+sources:
+  - {url: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/", reporter: Microsoft Threat Intelligence, date: 2026-12-14}
+  - {url: "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz", reporter: "Field Effect (initial report; not read)", date: 2026-12}
+ioc_feeds: []
+iocs:
+  - {type: sha256, value: "b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb", context: "Microsoft: zzd32.dll - x86 browser-key recovery DLL", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470", context: "Microsoft: zzd64.dll - x64 browser-key recovery DLL", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505", context: "Microsoft: zz9911_beacon.vbs - Local collector and existing-PS1 launcher", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51", context: "Microsoft: zz9911v9.vbs - v9 reconnaissance and file uploader", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd", context: "Microsoft: zz9911v8.vbs - v8 text collector and uploader", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606", context: "Microsoft: zz9911v10.vbs - v10 credential-file collector and uploader", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf", context: "Microsoft: zz9911v11.vbs - v11 credential and diagnostic-config collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905", context: "Microsoft: zz9911v13.vbs - v13 browser and DPAPI-file collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b", context: "Microsoft: zz9911v12.vbs - v12 developer/cloud and remote-access collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389", context: "Microsoft: zz9911v14.vbs - v14 VPN and network-config collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38", context: "Microsoft: zz9911.ps1 - Local PowerShell DPAPI collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715", context: "Microsoft: zz9911.exe - Startup launcher for sibling zz9911.ps1", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47", context: "Microsoft: zz9911.lnk - Startup shortcut targeting zz9911.exe", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b", context: "Microsoft: zz9911v9.vbs - Earlier v9 VBScript variant", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea", context: "Microsoft: zz9911gpo.vbs - GPO-path hive and credential-store collector", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3", context: "Microsoft: zz9911.ps1 - Earlier PowerShell payload variant", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf", context: "Microsoft: zz9911gpo.vbs - VBScript placed in the Group Policy Startup scripts directory", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436", context: "Microsoft: zz9911_beacon.vbs - Downloader requesting /zz9911b/g.php", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: sha256, value: "1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478", context: "Microsoft: zz9911_beacon.vbs - Earlier zz9911_beacon.vbs variant", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: url, value: "hxxps://deutz-diagnose[.]de/zz9911b/c.php", context: "Microsoft: Configured text/file collector; also receives download-error reports", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: url, value: "hxxps://deutz-diagnose[.]de/zz9911b/b.php", context: "Microsoft: Host-identity and downloader-status reporting", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: url, value: "hxxps://deutz-diagnose[.]de/zz9911b/p.ps1", context: "Microsoft: PowerShell download location referenced by an early variant", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+  - {type: url, value: "hxxps://deutz-diagnose[.]de/zz9911b/g.php", context: "Microsoft: PowerShell download location referenced by another variant", source: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"}
+notes: "IOCs copied from Microsoft's IOC tables (19 SHA-256, 4 URLs). Left out: domain deutz-diagnose[.]de (Microsoft: also hosts the legitimate update service; domain-only matches need context), IP 85.209.49[.]57 (Microsoft: historical serving IP, not a standalone malicious indicator), passive-DNS URL hxxps://deutz-diagnose[.]de/zz9977b/c.php (not confirmed by Microsoft), and host artifacts (C:\\ProgramData\\zz9911probe\\, Startup zz9911*, GPO Startup scripts dir, zz_$COMPUTERNAME_$USERNAME, keys.txt/done10.txt/bk_<user>.txt/zzd_ran.txt). Field Effect's report not read; check it for further IOCs."
