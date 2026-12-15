@@ -1,0 +1,29 @@
+id: lot-polish-airlines-2026
+name: LOT Polish Airlines passenger data stolen via compromised complaints-handling supplier
+category: data-theft
+status: contained
+activity: 2026-12 (exact intrusion date not given)
+disclosed: 2026-12-12
+updated: 2026-12-14   # The Record 12-14 read 2026-12-15; PGL statement not read (fetch not permitted)
+victims: >
+  LOT Polish Airlines (Poland's national airline): some passenger data downloaded from an external service provider that handles
+  passenger complaints and claims; number affected not disclosed.
+sectors: [Transportation, Aviation]
+countries: [Poland]
+watch: true
+keywords: [LOT Polish Airlines, PLL LOT, Polish Aviation Group, PGL]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (14 Dec): LOT's parent Polish Aviation Group (PGL) said in a statement on 12 Dec that attackers used login
+  credentials stolen from a third-party provider handling passenger complaints and claims; its security systems detected and
+  blocked the intrusion, but some data was downloaded first. No actor named. PGL says the attack is unrelated to the Ryanair /
+  Jet2 / Virgin Atlantic (APEXX) and Wizz Air incidents (see [[ryanair-apexx-2026]]).
+cves: []
+techniques: [T1078]
+sources:
+  - {url: "https://therecord.media/poland-airline-cyberattack-europe", reporter: The Record, date: 2026-12-14}
+  - {url: "https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/", reporter: "Polish Aviation Group statement (not read - fetch not permitted)", date: 2026-12-12}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Data types and number of affected passengers not confirmed from the PGL statement."

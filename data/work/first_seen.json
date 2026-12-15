@@ -1255,10 +1255,10 @@
 "updated": "2026-12-07"
 },
 "artex-2026": {
-"changed": "2026-12-13",
+"changed": "2026-12-15",
 "first": "2026-11-20",
-"hash": "7dae5b27e5958abd",
-"updated": "2026-12-13"
+"hash": "0ee7fb72e340790f",
+"updated": "2026-12-15"
 },
 "australia-agd-fdr-register-2026": {
 "changed": "2026-12-11",
@@ -1429,10 +1429,10 @@
 "updated": "2026-12-14"
 },
 "delta-inception-2026": {
-"changed": "2026-12-14",
+"changed": "2026-12-15",
 "first": "2026-12-14",
-"hash": "b6bd8af825f8912b",
-"updated": "2026-12-09"
+"hash": "c7ff8e7b13cd8ce5",
+"updated": "2026-12-15"
 },
 "deutz-serdia-updater-2026": {
 "changed": "2026-12-15",
@@ -1567,10 +1567,10 @@
 "updated": "2026-12-02"
 },
 "france-supermarket-refrigeration-2026": {
-"changed": "2026-11-26",
+"changed": "2026-12-15",
 "first": "2026-11-21",
-"hash": "e2fe4c22ad2f71bd",
-"updated": "2026-11-25"
+"hash": "7ce173c27d560644",
+"updated": "2026-12-14"
 },
 "ghana-banking-agent-swarm-2026": {
 "changed": "2026-12-06",
@@ -1709,6 +1709,12 @@
 "first": "2026-12-06",
 "hash": "08e5db9865aedf2b",
 "updated": "2026-12-07"
+},
+"lot-polish-airlines-2026": {
+"changed": "2026-12-15",
+"first": "2026-12-15",
+"hash": "69d9789df5ccb855",
+"updated": "2026-12-14"
 },
 "m365-softseal-2026": {
 "changed": "2026-12-14",
@@ -1957,10 +1963,10 @@
 "updated": "2026-12-04"
 },
 "ryanair-apexx-2026": {
-"changed": "2026-12-12",
+"changed": "2026-12-15",
 "first": "2026-12-12",
-"hash": "dbe29ed8ad3e60f3",
-"updated": "2026-12-12"
+"hash": "fea8874c006bccd5",
+"updated": "2026-12-14"
 },
 "sap-github-2026": {
 "changed": "2026-11-27",

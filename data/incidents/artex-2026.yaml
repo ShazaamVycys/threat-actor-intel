@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-13   # CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-15   # Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -14,7 +14,7 @@ sectors: [Financial services, Cryptocurrency, Government, Telecommunications, De
 countries: [South Korea, Southeast Asia, Greece, Global]
 attribution: MIXED
 watch: true                          # radar flags new vendor reports / KEV entries matching the keywords below
-keywords: [ARTEX, Sub2API, lanmao666, BLOODALCHEMY, Storm-0940, Storm-3358, Vapor Panda, tomicdd, Salt Typhoon, Crystal Typhoon, Onyx Sleet, Pearl Sleet, ThreatBook]
+keywords: [ARTEX, CL-CRI-1331, artex-recon, spa-api-recon, Sub2API, lanmao666, BLOODALCHEMY, Storm-0940, Storm-3358, Vapor Panda, tomicdd, Salt Typhoon, Crystal Typhoon, Onyx Sleet, Pearl Sleet, ThreatBook]
 actors:
   - name: Storm-0940
     attribution: "Microsoft: China-state aligned actor"
@@ -28,6 +28,8 @@ actors:
     attribution: "Microsoft (via Infosecurity Magazine / Help Net Security, 2026-11-26/27): DPRK-linked actor observed leveraging ARTEX"
   - name: Pearl Sleet
     attribution: "Microsoft (via Infosecurity Magazine / Help Net Security, 2026-11-26/27): DPRK-linked actor observed leveraging ARTEX"
+  - name: Inception
+    attribution: "Unit 42 (15 Dec): CL-CRI-1331, a Com-affiliated extortion brand; Unit 42 says defenders who see ARTEX could be dealing with a Com-affiliated extortion actor"
   - name: Storm-3358
     attribution: "Talos: financially motivated, Cambodia-based, targets financial organizations in Southeast Asia"
   - name: Unnamed Chinese-speaking actor
@@ -72,9 +74,13 @@ summary: >
   campaign") hit about 290 organizations in nearly 60 countries and territories (governments and foreign ministries, pharma,
   defense, semiconductors, shipping, critical-minerals mining, US think tanks, telecom providers incl. in the US, Belgium and the
   Philippines), with late-November phishing; tooling: ARTEX, BLOODALCHEMY, Cobalt Strike, Pressgang, Graphode, 100+ bespoke web shells.
+  Unit 42 (15 Dec): in an Inception (CL-CRI-1331) extortion incident the actor enumerated infrastructure with ARTEX's api-recon
+  skill; the source IP briefly exposed an ARTEX console on port 8787, and wider targeting hit healthcare, manufacturing,
+  high-technology and retail organizations (see [[delta-inception-2026]]).
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt", reporter: Palo Alto Networks Unit 42 (CL-CRI-1331 / Inception), date: 2026-12-15}
   - {url: "https://www.ic3.gov/PSA/2026/PSA261205", reporter: "FBI IC3 PSA (not read - fetch permission timed out; via Data Phoenix)", date: 2026-12-05}
   - {url: "https://dataphoenix.info/news/fbi-december-2026-ai-enabled-cyberattack-advisory", reporter: Data Phoenix (on FBI PSA261205), date: 2026-12-05}
   - {url: "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/", reporter: BleepingComputer (CrowdStrike VAPOR PANDA report), date: 2026-11-02}
@@ -103,6 +109,7 @@ sources:
 ioc_feeds:
   - talos:2026/11/artex-and-beyond.json
   - unit42:2026-10-30-activity-using-ARTEX-agentic-AI.txt
+  - unit42:2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt
 iocs:
   # Microsoft (Storm-0940); the three 144.172.64.x addresses are also in Wiz's table
   - {type: ipv4, value: "144.172.64[.]128", context: "Microsoft: Storm-0940 ARTEX activity", source: "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"}
@@ -131,6 +138,10 @@ iocs:
   - {type: http-header, value: 'WWW-Authenticate: Basic realm="ARTEX"', context: "Unit 42: response header on ARTEX infrastructure", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt"}
   - {type: user-agent, value: "Mozilla/5.0 (security-testing; authorized)", context: "Unit 42: self-describing ARTEX user agent", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt"}
   - {type: user-agent, value: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) recon-audit", context: "Unit 42: self-describing ARTEX user agent", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt"}
+  # Unit 42 2026-12-15 (CL-CRI-1331); python-requests/2.34.2 also listed but left out as a generic library user agent
+  - {type: user-agent, value: "Mozilla/5.0 (spa-api-recon)", context: "Unit 42: ARTEX-related user agent (CL-CRI-1331 / Inception)", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt"}
+  - {type: user-agent, value: "Mozilla/5.0 (spa-api-recon spider)", context: "Unit 42: ARTEX-related user agent (CL-CRI-1331 / Inception)", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt"}
+  - {type: user-agent, value: "Mozilla/5.0 (artex-recon)", context: "Unit 42: ARTEX-related user agent (CL-CRI-1331 / Inception)", source: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt"}
   # FBI FLASH-20261113-001 IOC table (Storm-3358 per Microsoft; xcai.pro per CrowdStrike)
   - {type: ipv4, value: "199.19.95[.]66", context: "FBI FLASH: WISP C2 node, Storm-3358 (Microsoft), active as of 6 Nov 2026", source: "https://www.ic3.gov/CSA/2026/261113.pdf"}
   - {type: ipv4, value: "199.19.95[.]67", context: "FBI FLASH: WISP C2 node, Storm-3358 (Microsoft), active as of 6 Nov 2026", source: "https://www.ic3.gov/CSA/2026/261113.pdf"}

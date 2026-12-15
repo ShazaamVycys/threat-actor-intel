@@ -4,7 +4,7 @@ category: breach
 status: contained
 activity: 2026-12 (unauthorized access to APEXX's database "on or around December 3, 2026")
 disclosed: 2026-12-11
-updated: 2026-12-12   # BleepingComputer 12-11, TNW 12-12, Malay Mail (PA) 12-12 read 2026-12-12; BBC/FT not read
+updated: 2026-12-14   # The Record 12-14 (Virgin Atlantic ~100 customers; Wizz Air separate) read 2026-12-15; BleepingComputer 12-11, TNW 12-12, Malay Mail (PA) 12-12 read 2026-12-12; BBC/FT not read
 victims: >
   Ryanair (Irish airline): ~500,000 passengers' names, contact information and flight booking references, held by third-party
   payment service provider APEXX (APEXX Global). Ryanair says no payment information was compromised and its own IT systems were
@@ -13,7 +13,7 @@ victims: >
 sectors: [Transportation, Aviation, Financial Services]
 countries: [Ireland, United Kingdom]
 watch: true
-keywords: [Ryanair, Jet2, APEXX, APEXX Global, payment service provider]
+keywords: [Ryanair, Jet2, Virgin Atlantic, APEXX, APEXX Global, payment service provider]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -26,12 +26,17 @@ summary: >
   within the systems of third-party payment platform APEXX"): about 75,000 customers, 23 with payment details accessed (BBC, as
   reported by TNW and PA). Same-week incidents at Wizz Air (account emails and password hashes, found 10 Dec), Premier Inn
   (booking data; says "no link to Apexx") and Gumtree are reported as separate. No group has claimed it.
+  The Record (14 Dec): Virgin Atlantic confirmed on 12 Dec that about 100 of its customers were affected, no payment information
+  was compromised and APEXX processed less than 1% of its transactions (the article does not state the breach path). Wizz Air
+  separately disclosed unauthorized access to email addresses and password hashes; there is "no confirmed connection" to APEXX.
+  LOT Polish Airlines' supplier breach is unrelated per its parent PGL (see [[lot-polish-airlines-2026]]).
 cves: []
 techniques: []
 sources:
   - {url: "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/", reporter: BleepingComputer, date: 2026-12-11}
   - {url: "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit", reporter: The Next Web, date: 2026-12-12}
   - {url: "https://www.malaymail.com/news/money/2026/12/12/wizz-air-jet2-premier-inn-gumtree-among-latest-companies-hit-by-data-breaches/246978", reporter: PA Media (via Malay Mail), date: 2026-12-12}
+  - {url: "https://therecord.media/poland-airline-cyberattack-europe", reporter: The Record (Virgin Atlantic, Wizz Air, LOT), date: 2026-12-14}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs published. Watch for other APEXX merchants affected and any claim."

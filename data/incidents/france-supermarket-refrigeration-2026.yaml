@@ -4,7 +4,7 @@ category: destructive
 status: historical
 activity: 2026-10-11 to 2026-10-12 (second wave in Nov across six European countries)
 disclosed: 2026-10
-updated: 2026-11-25   # CISA KEV additions 2026-11-25 (catalog read 2026-11-26)
+updated: 2026-12-14   # The Record 12-14 (EU Council sanctions) read 2026-12-15; EU Council press release not read (fetch not permitted); CISA KEV additions 2026-11-25 (catalog read 2026-11-26)
 victims: >
   About 700 French retail locations (French authorities), including Casino, Leclerc, Coopérative U, Metro, Carrefour and
   Intermarché stores, butcher shops, a slaughterhouse and food-processing cooperatives; at least 15 fires; tens of millions of
@@ -13,11 +13,11 @@ victims: >
 sectors: [Retail, Food, Energy, Healthcare]
 countries: [France, Belgium, Estonia, Finland, Luxembourg, Sweden]
 watch: true
-keywords: [Shahid Kaveh, CyberAveng3rs, CyberAv3ngers, Soldiers of Solomon, Cyber Isnaad Front, Danfoss, AK-SM 800A, CyberbanNews]
+keywords: [Shahid Kaveh, Mahdi Lashgarian, Reza Salarvand, CyberAveng3rs, CyberAv3ngers, Soldiers of Solomon, Cyber Isnaad Front, Danfoss, AK-SM 800A, CyberbanNews]
 attribution: STATE
 actors:
   - name: Shahid Kaveh
-    attribution: "French Ministry for Europe and Foreign Affairs (9 Nov): \"Shahid Kaveh, a cyber-offensive unit affiliated with the electronic and cyber center of Iran's Islamic Revolutionary Guard Corps (IRGC)\"; C4/CERT-FR attribution covers the October French attacks only"
+    attribution: "French Ministry for Europe and Foreign Affairs (9 Nov): \"Shahid Kaveh, a cyber-offensive unit affiliated with the electronic and cyber center of Iran's Islamic Revolutionary Guard Corps (IRGC)\"; C4/CERT-FR attribution covers the October French attacks only; EU Council (14 Dec, via The Record) sanctioned the unit for \"large-scale campaigns against industrial control systems for sabotage purposes against France and other countries\""
 summary: >
   BleepingComputer (9 Nov, citing CERT-FR CERTFR-2026-CTI-009): overnight 11-12 Oct attackers compromised Danfoss refrigeration
   controllers and remotely changed defrost settings to high temperatures. France's Cyber Crisis Coordination Center (C4)
@@ -29,6 +29,10 @@ summary: >
   On 25 Nov CISA added three Danfoss AK-SM 800A flaws to the KEV catalog as exploited (CVE-2025-41450 improper authentication,
   CVE-2023-25914 path traversal, CVE-2023-25915 improper input validation); the KEV entries do not say who exploited them or link
   them to these attacks.
+  On 14 Dec 2026 the EU Council sanctioned Shahid Kaveh, its commanders Mahdi Lashgarian and Reza Salarvand, and Hamid Reza
+  Lashgarian (head of the IRGC Electronic and Cyber Center) over the attacks (The Record). The Record says the attributions do
+  not cover the second, November wave (at least 11 European countries, including British meat suppliers and three French blood
+  service sites).
 cves: [CVE-2025-41450, CVE-2023-25914, CVE-2023-25915]
 techniques: []
 sources:
@@ -36,6 +40,8 @@ sources:
   - {url: "https://kutv.com/news/nation-world/france-foreign-minister-jean-noel-barrot-groupd-of-seven-blames-iran-linked-hackers-for-supermarket-fridge-attack-vows-sanctions-islamic-revolutionary-guard-corps-shahid-kaveh-ip-addresses", reporter: The National News Desk, date: 2026-11-09}
   - {url: "http://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/", reporter: CERT-FR, date: 2026-11-09}
   - {url: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog", reporter: CISA, date: 2026-11-25}
+  - {url: "https://therecord.media/iran-cyberattacks-france-eu", reporter: The Record (EU Council sanctions), date: 2026-12-14}
+  - {url: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/", reporter: "Council of the EU (not read - fetch not permitted)", date: 2026-12-14}
 ioc_feeds: []
 iocs: []
 notes: >

@@ -1,4 +1,14 @@
 {
+"CVE-1999-0278": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "1999-09-29",
+"state": "PUBLISHED",
+"title": "In IIS, remote attackers can obtain source code for ASP files by appending \"::$DATA\" to the URL.",
+"vendor": "n/a"
+},
 "CVE-2000-1200": {
 "assigner": "mitre",
 "fetched": "2026-12-03",
@@ -29,6 +39,16 @@
 "published": "2005-07-01",
 "state": "PUBLISHED",
 "title": "Eval injection vulnerability in PEAR XML_RPC 1.3.0 and earlier (aka XML-RPC or xmlrpc) and PHPXMLRPC (aka XML-RPC For PHP or php-xmlrpc) 1.1 and earlier, as used in products such as (1) WordPress, \u2026",
+"vendor": "n/a"
+},
+"CVE-2005-3352": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2005-12-13",
+"state": "PUBLISHED",
+"title": "Cross-site scripting (XSS) vulnerability in the mod_imap module of Apache httpd before 1.3.35-dev and Apache httpd 2.0.x before 2.0.56-dev allows remote attackers to inject arbitrary web script or \u2026",
 "vendor": "n/a"
 },
 "CVE-2006-3464": {
@@ -71,6 +91,16 @@
 "title": "The MS-RPC functionality in smbd in Samba 3.0.0 through 3.0.25rc3 allows remote attackers to execute arbitrary commands via shell metacharacters involving the (1) SamrChangePassword function, when \u2026",
 "vendor": "n/a"
 },
+"CVE-2007-6388": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2008-01-08",
+"state": "PUBLISHED",
+"title": "Cross-site scripting (XSS) vulnerability in mod_status in the Apache HTTP Server 2.2.0 through 2.2.6, 2.0.35 through 2.0.61, and 1.3.2 through 1.3.39, when the server-status page is enabled, allows \u2026",
+"vendor": "n/a"
+},
 "CVE-2007-6483": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -79,6 +109,16 @@
 "published": "2007-12-20",
 "state": "PUBLISHED",
 "title": "Directory traversal vulnerability in SafeNet Sentinel Protection Server 7.0.0 through 7.4.0 and possibly earlier versions, and Sentinel Keys Server 1.0.3 and possibly earlier versions, allows remote \u2026",
+"vendor": "n/a"
+},
+"CVE-2008-2168": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2008-05-13",
+"state": "PUBLISHED",
+"title": "Cross-site scripting (XSS) vulnerability in Apache 2.2.6 and earlier allows remote attackers to inject arbitrary web script or HTML via UTF-7 encoded URLs that are not properly handled when \u2026",
 "vendor": "n/a"
 },
 "CVE-2008-4668": {
@@ -101,6 +141,16 @@
 "title": "Multiple PHP remote file inclusion vulnerabilities in Qt quickteam 2 allow remote attackers to execute arbitrary PHP code via a URL in the (1) qte_web_path parameter to qte_web.php and the (2) \u2026",
 "vendor": "n/a"
 },
+"CVE-2009-4444": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2009-12-29",
+"state": "PUBLISHED",
+"title": "Microsoft Internet Information Services (IIS) 5.x and 6.x uses only the portion of a filename before a ; (semicolon) character to determine the file extension, which allows remote attackers to bypass \u2026",
+"vendor": "n/a"
+},
 "CVE-2010-0738": {
 "assigner": "redhat",
 "cvss": 3.7,
@@ -114,6 +164,46 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The JMX-Console web application in JBossAs in Red Hat JBoss Enterprise Application Platform (aka JBoss EAP or JBEAP) 4.2 before 4.2.0.CP09 and 4.3 before 4.3.0.CP08 performs access control only for \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-1157": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2010-04-23",
+"state": "PUBLISHED",
+"title": "Apache Tomcat 5.5.0 through 5.5.29 and 6.0.0 through 6.0.26 might allow remote attackers to discover the server's hostname or IP address by sending a request for a resource that requires (1) BASIC or \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-1429": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2010-04-28",
+"state": "PUBLISHED",
+"title": "Red Hat JBoss Enterprise Application Platform (aka JBoss EAP or JBEAP) 4.2 before 4.2.0.CP09 and 4.3 before 4.3.0.CP08 allows remote attackers to obtain sensitive information about \"deployed web \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-1622": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2010-06-21",
+"state": "PUBLISHED",
+"title": "SpringSource Spring Framework 2.5.x before 2.5.6.SEC02, 2.5.7 before 2.5.7.SR01, and 3.0.x before 3.0.3 allows remote attackers to execute arbitrary code via an HTTP request containing \u2026",
+"vendor": "n/a"
+},
+"CVE-2010-4052": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2011-01-13",
+"state": "PUBLISHED",
+"title": "Stack consumption vulnerability in the regcomp implementation in the GNU C Library (aka glibc or libc6) through 2.11.3, and 2.12.x through 2.12.2, allows context-dependent attackers to cause a denial \u2026",
 "vendor": "n/a"
 },
 "CVE-2010-4239": {
@@ -155,6 +245,18 @@
 "state": "PUBLISHED",
 "title": "vsftpd 2.3.4 downloaded between 20110630 and 20110703 contains a backdoor which opens a shell on port 6200/tcp.",
 "vendor": "vsftpd"
+},
+"CVE-2011-3389": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2011-09-06",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "The SSL protocol, as used in certain configurations in Microsoft Windows and Microsoft Internet Explorer, Mozilla Firefox, Google Chrome, Opera, and other products, encrypts data by using CBC mode \u2026",
+"vendor": "n/a"
 },
 "CVE-2012-2982": {
 "assigner": "certcc",
@@ -238,6 +340,16 @@
 "title": "The IPMI 2.0 specification supports RMCP+ Authenticated Key-Exchange Protocol (RAKP) authentication, which allows remote attackers to obtain password hashes and conduct offline password guessing \u2026",
 "vendor": "n/a"
 },
+"CVE-2013-5704": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-04-15",
+"state": "PUBLISHED",
+"title": "The mod_headers module in the Apache HTTP Server 2.2.22 allows remote attackers to bypass \"RequestHeader unset\" directives by placing a header in the trailer portion of data sent with chunked \u2026",
+"vendor": "n/a"
+},
 "CVE-2013-7285": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -265,6 +377,16 @@
 "title": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process \u2026",
 "vendor": "n/a"
 },
+"CVE-2014-0282": {
+"assigner": "microsoft",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-06-11",
+"state": "PUBLISHED",
+"title": "Microsoft Internet Explorer 6 through 11 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Internet Explorer Memory \u2026",
+"vendor": "n/a"
+},
 "CVE-2014-1203": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -287,7 +409,7 @@
 },
 "CVE-2014-2323": {
 "assigner": "mitre",
-"fetched": "2026-12-05",
+"fetched": "2026-12-15",
 "found": true,
 "product": "n/a",
 "published": "2014-03-14",
@@ -303,6 +425,36 @@
 "published": "2018-02-23",
 "state": "PUBLISHED",
 "title": "Seagate BlackArmor NAS allows remote attackers to execute arbitrary code via the session parameter to localhost/backupmgt/localJob.php or the auth_name parameter to \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-3507": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-08-13",
+"state": "PUBLISHED",
+"title": "Memory leak in d1_both.c in the DTLS implementation in OpenSSL 0.9.8 before 0.9.8zb, 1.0.0 before 1.0.0n, and 1.0.1 before 1.0.1i allows remote attackers to cause a denial of service (memory \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-3512": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-08-13",
+"state": "PUBLISHED",
+"title": "Multiple buffer overflows in crypto/srp/srp_lib.c in the SRP implementation in OpenSSL 1.0.1 before 1.0.1i allow remote attackers to cause a denial of service (application crash) or possibly have \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-3515": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-07-09",
+"state": "PUBLISHED",
+"title": "The SPL component in PHP before 5.4.30 and 5.5.x before 5.5.14 incorrectly anticipates that certain data structures will have the array data type after unserialization, which allows remote attackers \u2026",
 "vendor": "n/a"
 },
 "CVE-2014-3704": {
@@ -330,6 +482,16 @@
 "title": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, \u2026",
 "vendor": "n/a"
 },
+"CVE-2014-8142": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2014-12-20",
+"state": "PUBLISHED",
+"title": "Use-after-free vulnerability in the process_nested_data function in ext/standard/var_unserializer.re in PHP before 5.4.36, 5.5.x before 5.5.20, and 5.6.x before 5.6.4 allows remote attackers to \u2026",
+"vendor": "n/a"
+},
 "CVE-2014-8739": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -338,6 +500,26 @@
 "published": "2020-02-08",
 "state": "PUBLISHED",
 "title": "Unrestricted file upload vulnerability in server/php/UploadHandler.php in the jQuery File Upload Plugin 6.4.4 for jQuery, as used in the Creative Solutions Creative Contact Form (formerly Sexy \u2026",
+"vendor": "n/a"
+},
+"CVE-2014-9708": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-03-31",
+"state": "PUBLISHED",
+"title": "Embedthis Appweb before 4.6.6 and 5.x before 5.2.1 allows remote attackers to cause a denial of service (NULL pointer dereference) via a Range header with an empty value, as demonstrated by \"Range: \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-0206": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-01-09",
+"state": "PUBLISHED",
+"title": "Memory leak in the dtls1_buffer_record function in d1_pkt.c in OpenSSL 1.0.0 before 1.0.0p and 1.0.1 before 1.0.1k allows remote attackers to cause a denial of service (memory consumption) by sending \u2026",
 "vendor": "n/a"
 },
 "CVE-2015-10141": {
@@ -370,6 +552,16 @@
 "title": "HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers to execute arbitrary code via crafted HTTP \u2026",
 "vendor": "n/a"
 },
+"CVE-2015-1833": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-05-29",
+"state": "PUBLISHED",
+"title": "XML external entity (XXE) vulnerability in Apache Jackrabbit before 2.0.6, 2.2.x before 2.2.14, 2.4.x before 2.4.6, 2.6.x before 2.6.6, 2.8.x before 2.8.1, and 2.10.x before 2.10.1 allows remote \u2026",
+"vendor": "n/a"
+},
 "CVE-2015-2294": {
 "assigner": "mitre",
 "fetched": "2026-12-11",
@@ -378,6 +570,26 @@
 "published": "2015-04-01",
 "state": "PUBLISHED",
 "title": "Multiple cross-site scripting (XSS) vulnerabilities in the WebGUI in pfSense before 2.2.1 allow remote attackers to inject arbitrary web script or HTML via the (1) zone parameter to \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-3080": {
+"assigner": "adobe",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-05-13",
+"state": "PUBLISHED",
+"title": "Use-after-free vulnerability in Adobe Flash Player before 13.0.0.289 and 14.x through 17.x before 17.0.0.188 on Windows and OS X and before 11.2.202.460 on Linux, Adobe AIR before 17.0.0.172, Adobe \u2026",
+"vendor": "n/a"
+},
+"CVE-2015-3088": {
+"assigner": "adobe",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-05-13",
+"state": "PUBLISHED",
+"title": "Heap-based buffer overflow in Adobe Flash Player before 13.0.0.289 and 14.x through 17.x before 17.0.0.188 on Windows and OS X and before 11.2.202.460 on Linux, Adobe AIR before 17.0.0.172, Adobe AIR \u2026",
 "vendor": "n/a"
 },
 "CVE-2015-3306": {
@@ -393,6 +605,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The mod_copy module in ProFTPD 1.3.5 allows remote attackers to read and write to arbitrary files via the site cpfr and site cpto commands.",
+"vendor": "n/a"
+},
+"CVE-2015-4074": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2017-09-20",
+"state": "PUBLISHED",
+"title": "Directory traversal vulnerability in the Helpdesk Pro plugin before 1.4.0 for Joomla! allows remote attackers to read arbitrary files via a .. (dot dot) in the filename parameter in a \u2026",
 "vendor": "n/a"
 },
 "CVE-2015-4455": {
@@ -420,6 +642,16 @@
 "title": "The WLS Security component in Oracle WebLogic Server 10.3.6.0, 12.1.2.0, 12.1.3.0, and 12.2.1.0 allows remote attackers to execute arbitrary commands via a crafted serialized Java object in T3 \u2026",
 "vendor": "n/a"
 },
+"CVE-2015-5311": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-11-17",
+"state": "PUBLISHED",
+"title": "PowerDNS (aka pdns) Authoritative Server 3.4.4 before 3.4.7 allows remote attackers to cause a denial of service (assertion failure and server crash) via crafted query packets.",
+"vendor": "n/a"
+},
 "CVE-2015-7450": {
 "assigner": "ibm",
 "cvss": 9.8,
@@ -445,6 +677,16 @@
 "title": "Red Hat JBoss A-MQ 6.x; BPM Suite (BPMS) 6.x; BRMS 6.x and 5.x; Data Grid (JDG) 6.x; Data Virtualization (JDV) 6.x and 5.x; Enterprise Application Platform 6.x, 5.x, and 4.3.x; Fuse 6.x; Fuse Service \u2026",
 "vendor": "n/a"
 },
+"CVE-2015-8000": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2015-12-16",
+"state": "PUBLISHED",
+"title": "db.c in named in ISC BIND 9.x before 9.9.8-P2 and 9.10.x before 9.10.3-P2 allows remote attackers to cause a denial of service (REQUIRE assertion failure and daemon exit) via a malformed class \u2026",
+"vendor": "n/a"
+},
 "CVE-2015-8351": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -465,6 +707,26 @@
 "title": "The Showbiz Pro plugin through 1.7.1 for WordPress has PHP code execution by uploading a .php file within a ZIP archive.",
 "vendor": "n/a"
 },
+"CVE-2016-0956": {
+"assigner": "adobe",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-02-10",
+"state": "PUBLISHED",
+"title": "The Servlets Post component 2.3.6 in Apache Sling, as used in Adobe Experience Manager 5.6.1, 6.0.0, and 6.1.0, allows remote attackers to obtain sensitive information via unspecified vectors.",
+"vendor": "n/a"
+},
+"CVE-2016-0957": {
+"assigner": "adobe",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-02-10",
+"state": "PUBLISHED",
+"title": "Dispatcher before 4.1.5 in Adobe Experience Manager 5.6.1, 6.0.0, and 6.1.0 does not properly implement a URL filter, which allows remote attackers to bypass dispatcher rules via unspecified vectors.",
+"vendor": "n/a"
+},
 "CVE-2016-10033": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -478,6 +740,28 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The mailSend function in the isMail transport in PHPMailer before 5.2.18 might allow remote attackers to pass extra parameters to the mail command and consequently execute arbitrary code via a \\\" \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-1285": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-03-09",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "named in ISC BIND 9.x before 9.9.8-P4 and 9.10.x before 9.10.3-P4 does not properly handle DNAME records when parsing fetch reply messages, which allows remote attackers to cause a denial of service \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-1286": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-03-09",
+"state": "PUBLISHED",
+"title": "named in ISC BIND 9.x before 9.9.8-P4 and 9.10.x before 9.10.3-P4 allows remote attackers to cause a denial of service (assertion failure and daemon exit) via a crafted signature record for a DNAME \u2026",
 "vendor": "n/a"
 },
 "CVE-2016-15042": {
@@ -523,6 +807,36 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "(1) boardData102.php, (2) boardData103.php, (3) boardDataJP.php, (4) boardDataNA.php, and (5) boardDataWW.php in Netgear WN604 before 3.3.3 and WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, and \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-2775": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-07-19",
+"state": "PUBLISHED",
+"title": "ISC BIND 9.x before 9.9.9-P2, 9.10.x before 9.10.4-P2, and 9.11.x before 9.11.0b2, when lwresd or the named lwres option is enabled, allows remote attackers to cause a denial of service (daemon \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-2842": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-03-03",
+"state": "PUBLISHED",
+"title": "The doapr_outch function in crypto/bio/b_print.c in OpenSSL 1.0.1 before 1.0.1s and 1.0.2 before 1.0.2g does not verify that a certain memory allocation succeeds, which allows remote attackers to \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-3078": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-08-07",
+"state": "PUBLISHED",
+"title": "Multiple integer overflows in php_zip.c in the zip extension in PHP before 7.0.6 allow remote attackers to cause a denial of service (heap-based buffer overflow and application crash) or possibly \u2026",
 "vendor": "n/a"
 },
 "CVE-2016-3088": {
@@ -582,6 +896,38 @@
 "title": "Race condition in mm/gup.c in the Linux kernel 2.x through 4.x before 4.8.3 allows local users to gain privileges by leveraging incorrect handling of a copy-on-write (COW) feature to write to a \u2026",
 "vendor": "n/a"
 },
+"CVE-2016-5385": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-07-19",
+"state": "PUBLISHED",
+"title": "PHP through 7.0.8 does not attempt to address RFC 3875 section 4.1.18 namespace conflicts and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-5387": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-07-19",
+"state": "PUBLISHED",
+"title": "The Apache HTTP Server through 2.4.23 follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY environment variable, \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-5388": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-07-19",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache Tomcat 7.x through 7.0.70 and 8.x through 8.5.4, when the CGI Servlet is enabled, follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted \u2026",
+"vendor": "n/a"
+},
 "CVE-2016-5649": {
 "assigner": "certcc",
 "fetched": "2026-12-05",
@@ -612,6 +958,26 @@
 "title": "phpMyAdmin 4.0.x before 4.0.10.16, 4.4.x before 4.4.15.7, and 4.6.x before 4.6.3 does not properly choose delimiters to prevent use of the preg_replace e (aka eval) modifier, which might allow remote \u2026",
 "vendor": "n/a"
 },
+"CVE-2016-6304": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-09-26",
+"state": "PUBLISHED",
+"title": "Multiple memory leaks in t1_lib.c in OpenSSL before 1.0.1u, 1.0.2 before 1.0.2i, and 1.1.0 before 1.1.0a allow remote attackers to cause a denial of service (memory consumption) via large OCSP Status \u2026",
+"vendor": "n/a"
+},
+"CVE-2016-6515": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2016-08-07",
+"state": "PUBLISHED",
+"title": "The auth_password function in auth-passwd.c in sshd in OpenSSH before 7.3 does not limit password lengths for password authentication, which allows remote attackers to cause a denial of service \u2026",
+"vendor": "n/a"
+},
 "CVE-2016-6816": {
 "assigner": "apache",
 "fetched": "2026-12-02",
@@ -623,6 +989,16 @@
 "state": "PUBLISHED",
 "title": "The code in Apache Tomcat 9.0.0.M1 to 9.0.0.M11, 8.5.0 to 8.5.6, 8.0.0.RC1 to 8.0.38, 7.0.0 to 7.0.72, and 6.0.0 to 6.0.47 that parsed the HTTP request line permitted invalid characters. This could \u2026",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2016-7434": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2017-01-13",
+"state": "PUBLISHED",
+"title": "The read_mru_list function in NTP before 4.2.8p9 allows remote attackers to cause a denial of service (crash) via a crafted mrulist query.",
+"vendor": "n/a"
 },
 "CVE-2016-8735": {
 "assigner": "apache",
@@ -673,6 +1049,16 @@
 "state": "PUBLISHED",
 "title": "OrientDB through 2.2.22 does not enforce privilege requirements during \"where\" or \"fetchplan\" or \"order by\" use, which allows remote attackers to execute arbitrary OS commands via a crafted request.",
 "vendor": "n/a"
+},
+"CVE-2017-11810": {
+"assigner": "microsoft",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Internet Explorer",
+"published": "2017-10-13",
+"state": "PUBLISHED",
+"title": "Internet Explorer in Microsoft Windows 7 SP1, Windows Server 2008 SP2 and R2 SP1, Windows 8.1 and Windows RT 8.1, Windows Server 2012 and R2, Windows 10 Gold, 1511, 1607, 1703, and Windows Server \u2026",
+"vendor": "Microsoft Corporation"
 },
 "CVE-2017-11882": {
 "assigner": "microsoft",
@@ -764,6 +1150,42 @@
 "title": "Due to differences in the Erlang-based JSON parser and JavaScript-based JSON parser, it is possible in Apache CouchDB before 1.7.0 and 2.x before 2.1.1 to submit _users documents with duplicate keys \u2026",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2017-13089": {
+"assigner": "certcc",
+"cvss": 8.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Wget",
+"published": "2017-10-27",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "GNU Wget: stack overflow in HTTP protocol handling",
+"vendor": "GNU Project"
+},
+"CVE-2017-14849": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2017-09-28",
+"state": "PUBLISHED",
+"title": "Node.js 8.5.0 before 8.6.0 allows remote attackers to access unintended files, because a change to \"..\" handling was incompatible with the pathname validation used by unspecified community modules.",
+"vendor": "n/a"
+},
+"CVE-2017-15120": {
+"assigner": "redhat",
+"cvss": 7.5,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "pdns-recursor",
+"published": "2018-07-27",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "An issue has been found in the parsing of authoritative answers in PowerDNS Recursor before 4.0.8, leading to a NULL pointer dereference when parsing a specially crafted answer containing a CNAME of \u2026",
+"vendor": "PowerDNS"
+},
 "CVE-2017-15944": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -787,6 +1209,16 @@
 "published": "2017-11-09",
 "state": "PUBLISHED",
 "title": "The UserPro plugin before 4.9.17.1 for WordPress, when used on a site with the \"admin\" username, allows remote attackers to bypass authentication and obtain administrative access via a \"true\" value \u2026",
+"vendor": "n/a"
+},
+"CVE-2017-16944": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2017-11-25",
+"state": "PUBLISHED",
+"title": "The receive_msg function in receive.c in the SMTP daemon in Exim 4.88 and 4.89 allows remote attackers to cause a denial of service (infinite loop and stack exhaustion) via vectors involving BDAT \u2026",
 "vendor": "n/a"
 },
 "CVE-2017-17215": {
@@ -834,6 +1266,16 @@
 "title": "Race condition in drivers/tty/n_hdlc.c in the Linux kernel through 4.10.1 allows local users to gain privileges or cause a denial of service (double free) by setting the HDLC line discipline.",
 "vendor": "n/a"
 },
+"CVE-2017-3730": {
+"assigner": "openssl",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2017-05-04",
+"state": "PUBLISHED",
+"title": "Bad (EC)DHE parameters cause a client crash",
+"vendor": "OpenSSL"
+},
 "CVE-2017-5638": {
 "assigner": "apache",
 "cvss": 9.8,
@@ -876,13 +1318,53 @@
 },
 "CVE-2017-7529": {
 "assigner": "redhat",
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "found": true,
 "product": "nginx",
 "published": "2017-07-13",
 "state": "PUBLISHED",
 "title": "Nginx versions since 0.5.6 up to and including 1.13.2 are vulnerable to integer overflow vulnerability in nginx range filter module resulting into leak of potentially sensitive information triggered \u2026",
 "vendor": "nginx"
+},
+"CVE-2017-7546": {
+"assigner": "redhat",
+"fetched": "2026-12-15",
+"found": true,
+"product": "postgresql",
+"published": "2017-08-16",
+"state": "PUBLISHED",
+"title": "PostgreSQL versions before 9.2.22, 9.3.18, 9.4.13, 9.5.8 and 9.6.4 are vulnerable to incorrect authentication flaw allowing remote attackers to gain access to database accounts with an empty password.",
+"vendor": "PostgreSQL"
+},
+"CVE-2017-7659": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2017-07-26",
+"state": "PUBLISHED",
+"title": "A maliciously constructed HTTP/2 request could cause mod_http2 in Apache HTTP Server 2.4.24, 2.4.25 to dereference a NULL pointer and crash the server process.",
+"vendor": "Apache Software Foundation"
+},
+"CVE-2017-7668": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2017-06-20",
+"state": "PUBLISHED",
+"title": "The HTTP strict parsing changes added in Apache httpd 2.2.32 and 2.4.24 introduced a bug in token list parsing, which allows ap_find_token() to search past the end of its input string. By maliciously \u2026",
+"vendor": "Apache Software Foundation"
+},
+"CVE-2017-7925": {
+"assigner": "icscert",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Dahua Technology Co., Ltd Digital Video Recorders and IP Cameras",
+"published": "2017-05-06",
+"state": "PUBLISHED",
+"title": "A Password in Configuration File issue was discovered in Dahua DH-IPC-HDBW23A0RN-ZS, DH-IPC-HDBW13A0SN, DH-IPC-HDW1XXX, DH-IPC-HDW2XXX, DH-IPC-HDW4XXX, DH-IPC-HFW1XXX, DH-IPC-HFW2XXX, DH-IPC-HFW4XXX, \u2026",
+"vendor": "n/a"
 },
 "CVE-2017-9757": {
 "assigner": "mitre",
@@ -893,6 +1375,16 @@
 "state": "PUBLISHED",
 "title": "IPFire 2.19 has a Remote Command Injection vulnerability in ids.cgi via the OINKCODE parameter, which is mishandled by a shell. This can be exploited directly by authenticated users, or through CSRF.",
 "vendor": "n/a"
+},
+"CVE-2017-9788": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2017-07-13",
+"state": "PUBLISHED",
+"title": "In Apache httpd before 2.2.34 and 2.4.x before 2.4.27, the value placeholder in [Proxy-]Authorization headers of type 'Digest' was not initialized or reset before or between successive key=value \u2026",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2017-9805": {
 "assigner": "apache",
@@ -924,6 +1416,36 @@
 "title": "A code execution vulnerability exists in the Stapler web framework used by Jenkins 2.153 and earlier, LTS 2.138.3 and earlier in stapler/core/src/main/java/org/kohsuke/stapler/MetaClass.java that \u2026",
 "vendor": "n/a"
 },
+"CVE-2018-1002200": {
+"assigner": "snyk",
+"fetched": "2026-12-15",
+"found": true,
+"product": "plexus-archiver",
+"published": "2018-07-25",
+"state": "PUBLISHED",
+"title": "plexus-archiver before 3.6.0 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in an archive entry that is mishandled during extraction. \u2026",
+"vendor": "Codehaus"
+},
+"CVE-2018-10956": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2018-06-25",
+"state": "PUBLISHED",
+"title": "IPConfigure Orchid Core VMS 2.0.5 allows Directory Traversal.",
+"vendor": "n/a"
+},
+"CVE-2018-11218": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2018-06-17",
+"state": "PUBLISHED",
+"title": "Memory Corruption was discovered in the cmsgpack library in the Lua subsystem in Redis before 3.2.12, 4.x before 4.0.10, and 5.x before 5.0 RC2 because of stack-based buffer overflows.",
+"vendor": "n/a"
+},
 "CVE-2018-11236": {
 "assigner": "mitre",
 "fetched": "2026-12-12",
@@ -933,6 +1455,16 @@
 "state": "PUBLISHED",
 "title": "stdlib/canonicalize.c in the GNU C Library (aka glibc or libc6) 2.27 and earlier, when processing very long pathname arguments to the realpath function, could encounter an integer overflow on 32-bit \u2026",
 "vendor": "n/a"
+},
+"CVE-2018-11763": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2018-09-25",
+"state": "PUBLISHED",
+"title": "In Apache HTTP Server 2.4.17 to 2.4.34, by sending continuous, large SETTINGS frames a client can occupy a connection, server thread and CPU time without any connection timeout coming to effect. This \u2026",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2018-11776": {
 "assigner": "apache",
@@ -964,6 +1496,16 @@
 "title": "Spring Data Commons, versions prior to 1.13 to 1.13.10, 2.0 to 2.0.5, and older unsupported versions, contain a property binder vulnerability caused by improper neutralization of special elements. An \u2026",
 "vendor": "Spring by Pivotal"
 },
+"CVE-2018-1303": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2018-03-26",
+"state": "PUBLISHED",
+"title": "A specially crafted HTTP request header could have crashed the Apache HTTP Server prior to version 2.4.30 due to an out of bound read while preparing data to be cached in shared memory. It could be \u2026",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2018-1336": {
 "assigner": "apache",
 "fetched": "2026-12-02",
@@ -975,6 +1517,16 @@
 "state": "PUBLISHED",
 "title": "An improper handing of overflow in the UTF-8 decoder with supplementary characters can lead to an infinite loop in the decoder causing a Denial of Service. Versions Affected: Apache Tomcat 9.0.0.M9 \u2026",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2018-14773": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2018-08-03",
+"state": "PUBLISHED",
+"title": "An issue was discovered in Http Foundation in Symfony 2.7.0 through 2.7.48, 2.8.0 through 2.8.43, 3.3.0 through 3.3.17, 3.4.0 through 3.4.13, 4.0.0 through 4.0.13, and 4.1.0 through 4.1.2. It arises \u2026",
+"vendor": "n/a"
 },
 "CVE-2018-17057": {
 "assigner": "mitre",
@@ -996,6 +1548,21 @@
 "title": "HooToo TripMate Titan HT-TM05 and HT-05 routers with firmware 2.000.022 and 2.000.082 allow remote command execution via shell metacharacters in the mac parameter of a \u2026",
 "vendor": "n/a"
 },
+"CVE-2018-25031": {
+"assigner": "mitre",
+"cvss": 4.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2022-03-11",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Swagger UI 4.1.2 and earlier could allow a remote attacker to conduct spoofing attacks. By persuading a victim to open a crafted URL, an attacker could exploit this vulnerability to display remote \u2026",
+"vendor": "n/a"
+},
 "CVE-2018-25032": {
 "assigner": "mitre",
 "cvss": 7.5,
@@ -1010,6 +1577,48 @@
 "state": "PUBLISHED",
 "title": "zlib before 1.2.12 allows memory corruption when deflating (i.e., when compressing) if the input has many distant matches.",
 "vendor": "n/a"
+},
+"CVE-2018-2894": {
+"assigner": "oracle",
+"fetched": "2026-12-15",
+"found": true,
+"product": "WebLogic Server",
+"published": "2018-07-18",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS - Web Services). Supported versions that are affected are 12.1.3.0, 12.2.1.2 and 12.2.1.3. Easily \u2026",
+"vendor": "Oracle Corporation"
+},
+"CVE-2018-5006": {
+"assigner": "adobe",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Adobe Experience Manager AEM 6.4 and earlier",
+"published": "2018-07-20",
+"state": "PUBLISHED",
+"title": "Adobe Experience Manager versions 6.4 and earlier have a Server-Side Request Forgery vulnerability. Successful exploitation could lead to sensitive information disclosure.",
+"vendor": "n/a"
+},
+"CVE-2018-8734": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2018-04-18",
+"state": "PUBLISHED",
+"title": "SQL injection vulnerability in the core config manager in Nagios XI 5.2.x through 5.4.x before 5.4.13 allows an attacker to execute arbitrary SQL commands via the selInfoKey1 parameter.",
+"vendor": "n/a"
+},
+"CVE-2019-0190": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2019-01-30",
+"state": "PUBLISHED",
+"title": "A bug exists in the way mod_ssl handled client renegotiations. A remote attacker could send a carefully crafted request that would cause mod_ssl to enter a loop leading to a denial of service. This \u2026",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2019-0193": {
 "assigner": "apache",
@@ -1063,6 +1672,16 @@
 "title": "A remote code execution vulnerability exists in Remote Desktop Services formerly known as Terminal Services when an unauthenticated attacker connects to the target system using RDP and sends \u2026",
 "vendor": "Microsoft"
 },
+"CVE-2019-10097": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2019-09-26",
+"state": "PUBLISHED",
+"title": "In Apache HTTP Server 2.4.32-2.4.39, when mod_remoteip was configured to use a trusted intermediary proxy server using the \"PROXY\" protocol, a specially crafted PROXY header could trigger a stack \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-1040": {
 "assigner": "microsoft",
 "cvss": 5.3,
@@ -1075,6 +1694,19 @@
 "state": "PUBLISHED",
 "title": "Windows NTLM Tampering Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2019-11248": {
+"assigner": "kubernetes",
+"cvss": 6.5,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Kubernetes",
+"published": "2019-08-29",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Kubernetes kubelet exposes /debug/pprof info on healthz port",
+"vendor": "Kubernetes"
 },
 "CVE-2019-11358": {
 "assigner": "mitre",
@@ -1103,6 +1735,19 @@
 "title": "In Pulse Secure Pulse Connect Secure (PCS) 8.2 before 8.2R12.1, 8.3 before 8.3R7.1, and 9.0 before 9.0R3.4, an unauthenticated remote attacker can send a specially crafted URI to perform an arbitrary \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-11542": {
+"assigner": "mitre",
+"cvss": 8.0,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-04-26",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "In Pulse Secure Pulse Connect Secure version 9.0RX before 9.0R3.4, 8.3RX before 8.3R7.1, 8.2RX before 8.2R12.1, and 8.1RX before 8.1R15.1 and Pulse Policy Secure version 9.0RX before 9.0R3.2, 5.4RX \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-12181": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -1121,6 +1766,16 @@
 "published": "2019-06-05",
 "state": "PUBLISHED",
 "title": "getchar.c in Vim before 8.1.1365 and Neovim before 0.3.6 allows remote attackers to execute arbitrary OS commands via the :source! command in a modeline, as demonstrated by execute in Vim, and \u2026",
+"vendor": "n/a"
+},
+"CVE-2019-13068": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-06-29",
+"state": "PUBLISHED",
+"title": "public/app/features/panel/panel_ctrl.ts in Grafana before 6.2.5 allows HTML Injection in panel drilldown links (via the Title or url field).",
 "vendor": "n/a"
 },
 "CVE-2019-13272": {
@@ -1147,6 +1802,36 @@
 "state": "PUBLISHED",
 "title": "lib/DocumentToText.php in OpenCats before 0.9.4-3 has XXE that allows remote users to read files on the underlying operating system. The attacker must upload a file in the docx or odt format.",
 "vendor": "n/a"
+},
+"CVE-2019-14241": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-07-23",
+"state": "PUBLISHED",
+"title": "HAProxy through 2.0.2 allows attackers to cause a denial of service (ha_panic) via vectors related to htx_manage_client_side_cookies in proto_htx.c.",
+"vendor": "n/a"
+},
+"CVE-2019-15226": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-10-09",
+"state": "PUBLISHED",
+"title": "Upon receiving each incoming request header data, Envoy will iterate over existing request headers to verify that the total size of the headers stays below a maximum limit. The implementation in \u2026",
+"vendor": "n/a"
+},
+"CVE-2019-15605": {
+"assigner": "hackerone",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Node",
+"published": "2020-02-07",
+"state": "PUBLISHED",
+"title": "HTTP request smuggling in Node.js 10, 12, and 13 causes malicious payload delivery when transfer-encoding is malformed",
+"vendor": "NodeJS"
 },
 "CVE-2019-1732": {
 "assigner": "cisco",
@@ -1194,7 +1879,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Log4j",
 "published": "2019-12-20",
@@ -1230,6 +1915,16 @@
 "title": "Cisco Integrated Management Controller Supervisor, Cisco UCS Director, and Cisco UCS Director Express for Big Data Command Injection Vulnerability",
 "vendor": "Cisco"
 },
+"CVE-2019-19609": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-12-05",
+"state": "PUBLISHED",
+"title": "The Strapi framework before 3.0.0-beta.17.8 is vulnerable to Remote Code Execution in the Install and Uninstall Plugin components of the Admin panel, because it does not sanitize the plugin name, and \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-19781": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -1247,7 +1942,7 @@
 },
 "CVE-2019-19844": {
 "assigner": "mitre",
-"fetched": "2026-12-02",
+"fetched": "2026-12-15",
 "found": true,
 "product": "n/a",
 "published": "2019-12-18",
@@ -1325,6 +2020,36 @@
 "title": "The Widget Connector macro in Atlassian Confluence Server before version 6.6.12 (the fixed version for 6.6.x), from version 6.7.0 before 6.12.3 (the fixed version for 6.12.x), from version 6.13.0 \u2026",
 "vendor": "Atlassian"
 },
+"CVE-2019-3403": {
+"assigner": "atlassian",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Jira",
+"published": "2019-05-22",
+"state": "PUBLISHED",
+"title": "The /rest/api/2/user/picker rest resource in Jira before version 7.13.3, from version 8.0.0 before version 8.0.4, and from version 8.1.0 before version 8.1.1 allows remote attackers to enumerate \u2026",
+"vendor": "Atlassian"
+},
+"CVE-2019-5434": {
+"assigner": "hackerone",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Revive Adserver",
+"published": "2019-05-06",
+"state": "PUBLISHED",
+"title": "An attacker could send a specifically crafted payload to the XML-RPC invocation script and trigger the unserialize() call on the \"what\" parameter in the \"openads.spc\" RPC method. Such vulnerability \u2026",
+"vendor": "n/a"
+},
+"CVE-2019-8442": {
+"assigner": "atlassian",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Jira",
+"published": "2019-05-22",
+"state": "PUBLISHED",
+"title": "The CachingResourceDownloadRewriteRule class in Jira before version 7.13.4, and from version 8.0.0 before version 8.0.4, and from version 8.1.0 before version 8.1.1 allows remote attackers to access \u2026",
+"vendor": "Atlassian"
+},
 "CVE-2019-9053": {
 "assigner": "mitre",
 "fetched": "2026-12-14",
@@ -1333,6 +2058,29 @@
 "published": "2019-03-26",
 "state": "PUBLISHED",
 "title": "An issue was discovered in CMS Made Simple 2.2.8. It is possible with the News module, through a crafted URL, to achieve unauthenticated blind time-based SQL injection via the m1_idlist parameter.",
+"vendor": "n/a"
+},
+"CVE-2019-9516": {
+"assigner": "certcc",
+"cvss": 7.5,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-08-13",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Some HTTP/2 implementations are vulnerable to a header leak, potentially leading to a denial of service",
+"vendor": "n/a"
+},
+"CVE-2019-9733": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2019-04-11",
+"state": "PUBLISHED",
+"title": "An issue was discovered in JFrog Artifactory 6.7.3. By default, the access-admin account is used to reset the password of the admin account in case an administrator gets locked out from the \u2026",
 "vendor": "n/a"
 },
 "CVE-2019-9848": {
@@ -1385,6 +2133,16 @@
 "title": "A remote code execution vulnerability exists in Microsoft Exchange software when the software fails to properly handle objects in memory, aka 'Microsoft Exchange Memory Corruption Vulnerability'.",
 "vendor": "Microsoft"
 },
+"CVE-2020-11100": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2020-04-02",
+"state": "PUBLISHED",
+"title": "In hpack_dht_insert in hpack-tbl.c in the HPACK decoder in HAProxy 1.8 through 2.x before 2.1.4, a remote attacker can write arbitrary bytes around a certain location on the heap via a crafted HTTP/2 \u2026",
+"vendor": "n/a"
+},
 "CVE-2020-11989": {
 "assigner": "apache",
 "fetched": "2026-12-02",
@@ -1394,6 +2152,28 @@
 "state": "PUBLISHED",
 "title": "Apache Shiro before 1.5.3, when using Apache Shiro with Spring dynamic controllers, a specially crafted request may cause an authentication bypass.",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2020-11993": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2020-08-07",
+"state": "PUBLISHED",
+"title": "Apache HTTP Server versions 2.4.20 to 2.4.43 When trace/debug was enabled for the HTTP/2 module and on certain traffic edge patterns, logging statements were made on the wrong connection, causing \u2026",
+"vendor": "n/a"
+},
+"CVE-2020-13934": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache Tomcat",
+"published": "2020-07-14",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An h2c direct connection to Apache Tomcat 10.0.0-M1 to 10.0.0-M6, 9.0.0.M5 to 9.0.36 and 8.5.1 to 8.5.56 did not release the HTTP/1.1 processor after the upgrade to HTTP/2. If a sufficient number of \u2026",
+"vendor": "n/a"
 },
 "CVE-2020-13957": {
 "assigner": "apache",
@@ -1430,6 +2210,26 @@
 "title": "Netlogon Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2020-1927": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2020-04-01",
+"state": "PUBLISHED",
+"title": "In Apache HTTP Server 2.4.0 to 2.4.41, redirects configured with mod_rewrite that were intended to be self-referential might be fooled by encoded newlines and redirect instead to an an unexpected URL \u2026",
+"vendor": "Apache"
+},
+"CVE-2020-1934": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2020-04-01",
+"state": "PUBLISHED",
+"title": "In Apache HTTP Server 2.4.0 to 2.4.41, mod_proxy_ftp may use uninitialized memory when proxying to a malicious FTP server.",
+"vendor": "Apache"
+},
 "CVE-2020-1935": {
 "assigner": "apache",
 "fetched": "2026-12-02",
@@ -1456,6 +2256,18 @@
 "state": "PUBLISHED",
 "title": "When using the Apache JServ Protocol (AJP), care must be taken when trusting incoming connections to Apache Tomcat. Tomcat treats AJP connections as having higher trust than, for example, a similar \u2026",
 "vendor": "Apache"
+},
+"CVE-2020-1967": {
+"assigner": "openssl",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2020-04-21",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Segmentation fault in SSL_check_chain",
+"vendor": "OpenSSL"
 },
 "CVE-2020-22623": {
 "assigner": "mitre",
@@ -1529,6 +2341,29 @@
 "title": "Deserialization of Untrusted Data in Liferay Portal prior to 7.2.1 CE GA2 allows remote attackers to execute arbitrary code via JSON web services (JSONWS).",
 "vendor": "n/a"
 },
+"CVE-2020-8277": {
+"assigner": "hackerone",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Node",
+"published": "2020-11-19",
+"state": "PUBLISHED",
+"title": "A Node.js application that allows an attacker to trigger a DNS request for a host of their choice could trigger a Denial of Service in versions < 15.2.1, < 14.15.1, and < 12.19.1 by getting the \u2026",
+"vendor": "NodeJS"
+},
+"CVE-2020-8625": {
+"assigner": "isc",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "BIND9",
+"published": "2021-02-17",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "A vulnerability in BIND's GSSAPI security policy negotiation can be targeted by a buffer overflow attack",
+"vendor": "ISC"
+},
 "CVE-2020-9402": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -1541,7 +2376,7 @@
 },
 "CVE-2020-9484": {
 "assigner": "apache",
-"fetched": "2026-12-02",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Apache Tomcat",
 "published": "2020-05-20",
@@ -1563,6 +2398,21 @@
 "state": "PUBLISHED",
 "title": "Specific cstrings input may not be properly validated in the Go Driver",
 "vendor": "MongoDB Inc."
+},
+"CVE-2021-21342": {
+"assigner": "GitHub_M",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "xstream",
+"published": "2021-03-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A Server-Side Forgery Request can be activated unmarshalling with XStream to access data streams from an arbitrary URL referencing a resource in an intranet or the local host",
+"vendor": "x-stream"
 },
 "CVE-2021-21551": {
 "assigner": "dell",
@@ -1624,6 +2474,18 @@
 "title": "Heap Out-Of-Bounds Write in Netfilter IP6T_SO_SET_REPLACE",
 "vendor": "n/a"
 },
+"CVE-2021-22901": {
+"assigner": "hackerone",
+"fetched": "2026-12-15",
+"found": true,
+"product": "https://github.com/curl/curl",
+"published": "2021-06-11",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "curl 7.75.0 through 7.76.1 suffers from a use-after-free vulnerability resulting in already freed memory being used when a TLS 1.3 session ticket arrives over a connection. A malicious server can use \u2026",
+"vendor": "n/a"
+},
 "CVE-2021-22986": {
 "assigner": "f5",
 "cvss": 9.8,
@@ -1638,6 +2500,31 @@
 "state": "PUBLISHED",
 "title": "On BIG-IP versions 16.0.x before 16.0.1.1, 15.1.x before 15.1.2.1, 14.1.x before 14.1.4, 13.1.x before 13.1.3.6, and 12.1.x before 12.1.5.3 amd BIG-IQ 7.1.0.x before 7.1.0.3 and 7.0.0.x before \u2026",
 "vendor": "n/a"
+},
+"CVE-2021-23017": {
+"assigner": "f5",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Nginx Web Server, Nginx Plus",
+"published": "2021-06-01",
+"state": "PUBLISHED",
+"title": "A security issue in nginx resolver was identified, which might allow an attacker who is able to forge UDP packets from the DNS server to cause 1-byte memory overwrite, resulting in worker process \u2026",
+"vendor": "n/a"
+},
+"CVE-2021-23840": {
+"assigner": "openssl",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2021-02-16",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Integer overflow in CipherUpdate",
+"vendor": "OpenSSL"
 },
 "CVE-2021-24774": {
 "assigner": "WPScan",
@@ -1699,6 +2586,44 @@
 "title": "The Bluetooth Classic implementation in Espressif ESP-IDF 4.4 and earlier does not properly restrict the Feature Page upon reception of an LMP Feature Response Extended packet, allowing attackers in \u2026",
 "vendor": "n/a"
 },
+"CVE-2021-28165": {
+"assigner": "eclipse",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Eclipse Jetty",
+"published": "2021-04-01",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In Eclipse Jetty 7.2.2 to 9.4.38, 10.0.0.alpha0 to 10.0.1, and 11.0.0.alpha0 to 11.0.1, CPU usage can reach 100% upon receiving a large invalid TLS frame.",
+"vendor": "The Eclipse Foundation"
+},
+"CVE-2021-28966": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2021-07-27",
+"state": "PUBLISHED",
+"title": "In Ruby through 3.0 on Windows, a remote attacker can submit a crafted path when a Web application handles a parameter with TmpDir.",
+"vendor": "n/a"
+},
+"CVE-2021-29492": {
+"assigner": "GitHub_M",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "envoy",
+"published": "2021-05-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Bypass of path matching rules using escaped slash characters",
+"vendor": "envoyproxy"
+},
 "CVE-2021-30327": {
 "assigner": "qualcomm",
 "cvss": 7.5,
@@ -1727,6 +2652,19 @@
 "title": "Sudo before 1.9.5p2 contains an off-by-one error that can result in a heap-based buffer overflow, which allows privilege escalation to root via \"sudoedit -s\" and a command-line argument that ends \u2026",
 "vendor": "n/a"
 },
+"CVE-2021-31602": {
+"assigner": "mitre",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2021-11-08",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "An issue was discovered in Hitachi Vantara Pentaho through 9.1 and Pentaho Business Intelligence Server through 7.x. The Security Model has different layers of Access Control. One of these layers is \u2026",
+"vendor": "n/a"
+},
 "CVE-2021-3163": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -1739,6 +2677,31 @@
 "title": "A vulnerability in the HTML editor of Slab Quill 4.8.0 allows an attacker to execute arbitrary JavaScript by storing an XSS payload (a crafted onloadstart attribute of an IMG element) in a text \u2026",
 "vendor": "n/a"
 },
+"CVE-2021-32819": {
+"assigner": "GitHub_M",
+"cvss": 8.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "squirrelly",
+"published": "2021-05-14",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Remote code execution in squirrelly",
+"vendor": "squirrellyjs"
+},
+"CVE-2021-33037": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache Tomcat",
+"published": "2021-07-12",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Incorrect Transfer-Encoding handling with HTTP/1.0",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2021-33200": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -1748,6 +2711,18 @@
 "state": "PUBLISHED",
 "title": "kernel/bpf/verifier.c in the Linux kernel through 5.12.7 enforces incorrect limits for pointer arithmetic operations, aka CID-bb01a1bba579. This can be abused to perform out-of-bounds reads and \u2026",
 "vendor": "n/a"
+},
+"CVE-2021-3449": {
+"assigner": "openssl",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2021-03-25",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NULL pointer deref in signature_algorithms processing",
+"vendor": "OpenSSL"
 },
 "CVE-2021-34527": {
 "assigner": "microsoft",
@@ -1796,12 +2771,32 @@
 },
 "CVE-2021-40346": {
 "assigner": "mitre",
-"fetched": "2026-12-07",
+"fetched": "2026-12-15",
 "found": true,
 "product": "n/a",
 "published": "2021-09-08",
 "state": "PUBLISHED",
 "title": "An integer overflow exists in HAProxy 2.0 through 2.5 in htx_add_header that can be exploited to perform an HTTP request smuggling attack, allowing an attacker to bypass all configured http-request \u2026",
+"vendor": "n/a"
+},
+"CVE-2021-4044": {
+"assigner": "openssl",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2021-12-14",
+"state": "PUBLISHED",
+"title": "Invalid handling of X509_verify_cert() internal errors in libssl",
+"vendor": "OpenSSL"
+},
+"CVE-2021-41381": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2021-09-23",
+"state": "PUBLISHED",
+"title": "Payara Micro Community 5.2021.6 and below allows Directory Traversal.",
 "vendor": "n/a"
 },
 "CVE-2021-41773": {
@@ -1886,6 +2881,19 @@
 "title": "Modern Events Calendar Lite <= 6.3.0 - Unauthenticated SQL Injection",
 "vendor": "webnus/"
 },
+"CVE-2021-44703": {
+"assigner": "adobe",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Acrobat Reader",
+"published": "2022-01-14",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Adobe Acrobat Pro DC Stack Overflow Vulnerability Arbitrary code execution",
+"vendor": "Adobe"
+},
 "CVE-2021-45046": {
 "assigner": "apache",
 "cvss": 9.0,
@@ -1915,6 +2923,16 @@
 "state": "PUBLISHED",
 "title": "Apache Log4j2 does not always protect from infinite recursion in lookup evaluation",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2021-45428": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2022-01-03",
+"state": "PUBLISHED",
+"title": "TLR-2005KSH is affected by an incorrect access control vulnerability. THe PUT method is enabled so an attacker can upload arbitrary files including HTML and CGI formats.",
+"vendor": "n/a"
 },
 "CVE-2022-0847": {
 "assigner": "redhat",
@@ -1991,6 +3009,21 @@
 "title": "A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires the application to run on Tomcat as a WAR \u2026",
 "vendor": "n/a"
 },
+"CVE-2022-23521": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "git",
+"published": "2023-01-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "gitattributes parsing integer overflow in git",
+"vendor": "git"
+},
 "CVE-2022-23940": {
 "assigner": "mitre",
 "fetched": "2026-12-08",
@@ -2000,6 +3033,31 @@
 "state": "PUBLISHED",
 "title": "SuiteCRM through 7.12.1 and 8.x through 8.0.1 allows Remote Code Execution. Authenticated users with access to the Scheduled Reports module can achieve this by leveraging PHP deserialization in the \u2026",
 "vendor": "n/a"
+},
+"CVE-2022-23943": {
+"assigner": "apache",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2022-03-14",
+"state": "PUBLISHED",
+"title": "mod_sed: Read/write beyond bounds",
+"vendor": "Apache Software Foundation"
+},
+"CVE-2022-24834": {
+"assigner": "GitHub_M",
+"cvss": 7.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "redis",
+"published": "2023-07-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Heap overflow issue with the Lua cjson library used by Redis",
+"vendor": "redis"
 },
 "CVE-2022-24905": {
 "assigner": "GitHub_M",
@@ -2036,6 +3094,19 @@
 "title": "An issue was discovered in the 3CX Phone System Management Console prior to version 18 Update 3 FINAL. An unauthenticated attacker could abuse improperly secured access to arbitrary files on the \u2026",
 "vendor": "n/a"
 },
+"CVE-2022-28171": {
+"assigner": "hikvision",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "DS-A71024/48/72R,DS-A80624S,DS-A81016S,DS-A72024/72R,DS-A80316S,DS-A82024D",
+"published": "2022-06-27",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "The web module in some Hikvision Hybrid SAN/Cluster Storage products have the following security vulnerability. Due to the insufficient input validation, attacker can exploit the vulnerability to \u2026",
+"vendor": "hikvision"
+},
 "CVE-2022-29464": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -2066,6 +3137,74 @@
 "title": "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2022-31626": {
+"assigner": "php",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "PHP",
+"published": "2022-06-16",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "mysqlnd/pdo password buffer overflow",
+"vendor": "PHP Group"
+},
+"CVE-2022-31629": {
+"assigner": "php",
+"cvss": 6.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "PHP",
+"published": "2022-09-28",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "$_COOKIE names string replacement (. -> _): cookie integrity vulnerabilities",
+"vendor": "PHP Group"
+},
+"CVE-2022-35919": {
+"assigner": "GitHub_M",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "minio",
+"published": "2022-08-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Authenticated requests for server update admin API allows path traversal in minio",
+"vendor": "minio"
+},
+"CVE-2022-36633": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2022-08-24",
+"state": "PUBLISHED",
+"title": "Teleport 9.3.6 is vulnerable to Command injection leading to Remote Code Execution. An attacker can craft a malicious ssh agent installation link by URL encoding a bash escape with carriage return \u2026",
+"vendor": "n/a"
+},
+"CVE-2022-37436": {
+"assigner": "apache",
+"cvss": 5.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2023-01-17",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache HTTP Server: mod_proxy prior to 2.4.55 allows a backend to trigger HTTP response splitting",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2022-42889": {
 "assigner": "apache",
 "fetched": "2026-12-13",
@@ -2077,6 +3216,21 @@
 "state": "PUBLISHED",
 "title": "Apache Commons Text prior to 1.10.0 allows RCE when applied to untrusted input due to insecure interpolation defaults",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2022-45933": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2022-11-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "KubeView through 0.1.31 allows attackers to obtain control of a Kubernetes cluster because api/scrape/kube-system does not require authentication, and retrieves certificate files that can be used for \u2026",
+"vendor": "n/a"
 },
 "CVE-2022-46169": {
 "assigner": "GitHub_M",
@@ -2122,6 +3276,21 @@
 "state": "PUBLISHED",
 "title": "A race condition was addressed with additional validation. This issue is fixed in tvOS 16.2, macOS Monterey 12.6.2, macOS Ventura 13.1, macOS Big Sur 11.7.2, iOS 15.7.2 and iPadOS 15.7.2, iOS 16.2 \u2026",
 "vendor": "Apple"
+},
+"CVE-2023-0286": {
+"assigner": "openssl",
+"cvss": 7.4,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2023-02-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "X.400 address type confusion in X.509 GeneralName",
+"vendor": "OpenSSL"
 },
 "CVE-2023-1679": {
 "assigner": "VulDB",
@@ -2346,6 +3515,51 @@
 "title": "Novi Survey before 8.9.43676 allows remote attackers to execute arbitrary code on the server in the context of the service account. This does not provide access to stored survey or response data.",
 "vendor": "n/a"
 },
+"CVE-2023-29919": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2023-05-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "SolarView Compact <= 6.0 is vulnerable to Insecure Permissions. Any file on the server can be read or modified because texteditor.php is not restricted.",
+"vendor": "n/a"
+},
+"CVE-2023-31102": {
+"assigner": "mitre",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2023-11-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Ppmd7.c in 7-Zip before 23.00 allows an integer underflow and invalid read operation via a crafted 7Z archive.",
+"vendor": "n/a"
+},
+"CVE-2023-31446": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2024-01-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In Cassia Gateway firmware XC1000_2.1.1.2303082218 and XC2000_2.1.1.2303090947, the queueUrl parameter in /bypass/config is not sanitized. This leads to injecting Bash code and executing it with root \u2026",
+"vendor": "n/a"
+},
 "CVE-2023-31546": {
 "assigner": "mitre",
 "fetched": "2026-12-13",
@@ -2355,6 +3569,21 @@
 "state": "PUBLISHED",
 "title": "Cross Site Scripting (XSS) vulnerability in DedeBIZ v6.0.3 allows attackers to run arbitrary code via the search feature.",
 "vendor": "n/a"
+},
+"CVE-2023-32068": {
+"assigner": "GitHub_M",
+"cvss": 4.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "xwiki-platform",
+"published": "2023-05-15",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "URL Redirection to Untrusted Site in XWiki",
+"vendor": "xwiki"
 },
 "CVE-2023-32784": {
 "assigner": "mitre",
@@ -2443,6 +3672,21 @@
 "title": "Unauthenticated remote code execution",
 "vendor": "Citrix"
 },
+"CVE-2023-38039": {
+"assigner": "hackerone",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "curl",
+"published": "2023-09-15",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "When curl retrieves an HTTP response, it stores the incoming headers so that they can be accessed later via the libcurl headers API. However, curl did not have a limit in how many or how large \u2026",
+"vendor": "curl"
+},
 "CVE-2023-38831": {
 "assigner": "mitre",
 "cvss": 7.8,
@@ -2487,6 +3731,16 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
+"vendor": "n/a"
+},
+"CVE-2023-46695": {
+"assigner": "mitre",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2023-11-02",
+"state": "PUBLISHED",
+"title": "An issue was discovered in Django 3.2 before 3.2.23, 4.1 before 4.1.13, and 4.2 before 4.2.7. The NFKC normalization is slow on Windows. As a consequence, django.contrib.auth.forms.UsernameField is \u2026",
 "vendor": "n/a"
 },
 "CVE-2023-48795": {
@@ -2586,6 +3840,21 @@
 "title": "MLflow Arbitrary File Write",
 "vendor": "mlflow"
 },
+"CVE-2023-6623": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Essential Blocks",
+"published": "2024-01-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Essential Blocks < 4.4.3 - Unauthenticated Local File Inclusion",
+"vendor": "Unknown"
+},
 "CVE-2023-6931": {
 "assigner": "Google",
 "cvss": 7.8,
@@ -2673,6 +3942,21 @@
 "state": "PUBLISHED",
 "title": "Booster for WooCommerce 4.0.1 - 7.2.4 - Unauthenticated Arbitrary File Upload",
 "vendor": "pluggabl"
+},
+"CVE-2024-1380": {
+"assigner": "Wordfence",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Relevanssi Premium",
+"published": "2024-03-13",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Relevanssi \u2013 A Better Search <= 4.22.0 (Free) and <= 2.25.0 (Premium) - Missing Authorization to Unauthenticated Query Log Export",
+"vendor": "Relevanssi"
 },
 "CVE-2024-2087": {
 "assigner": "Wordfence",
@@ -2778,6 +4062,36 @@
 "state": "PUBLISHED",
 "title": "Cross-Site Scripting vulnerability in Django MarkdownX",
 "vendor": "Django MarkdownX"
+},
+"CVE-2024-2511": {
+"assigner": "openssl",
+"cvss": 5.9,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "OpenSSL",
+"published": "2024-04-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unbounded memory growth with session handling in TLSv1.3",
+"vendor": "OpenSSL"
+},
+"CVE-2024-25735": {
+"assigner": "mitre",
+"cvss": 9.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2024-03-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "An issue was discovered on WyreStorm Apollo VX20 devices before 1.3.58. Remote attackers can discover cleartext passwords via a SoftAP /device/config GET request.",
+"vendor": "n/a"
 },
 "CVE-2024-27834": {
 "assigner": "apple",
@@ -2899,6 +4213,21 @@
 "title": "Local File Inclusion in NiceGUI leaflet component",
 "vendor": "zauberzeug"
 },
+"CVE-2024-32030": {
+"assigner": "GitHub_M",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "kafka-ui",
+"published": "2024-06-19",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Remote code execution via JNDI resolution in JMX metrics collection in Kafka UI",
+"vendor": "provectus"
+},
 "CVE-2024-32982": {
 "assigner": "GitHub_M",
 "cvss": 8.2,
@@ -2959,6 +4288,21 @@
 "title": "DHCP routing options can manipulate interface-based VPN traffic",
 "vendor": "IETF"
 },
+"CVE-2024-37843": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2024-06-25",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Craft CMS up to v3.7.31 was discovered to contain a SQL injection vulnerability via the GraphQL API endpoint.",
+"vendor": "n/a"
+},
 "CVE-2024-39205": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -2972,6 +4316,21 @@
 "ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary code via a crafted HTTP request.",
+"vendor": "n/a"
+},
+"CVE-2024-39931": {
+"assigner": "mitre",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "n/a",
+"published": "2024-07-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Gogs through 0.13.0 allows deletion of internal files.",
 "vendor": "n/a"
 },
 "CVE-2024-4367": {
@@ -3033,6 +4392,21 @@
 "state": "PUBLISHED",
 "title": "IDURAR has a Path Traversal (unauthenticated user can read sensitive data)",
 "vendor": "idurar"
+},
+"CVE-2024-48914": {
+"assigner": "GitHub_M",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "vendure",
+"published": "2024-10-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vendure asset server plugin has local file read vulnerability with AssetServerPlugin & LocalAssetStorageStrategy",
+"vendor": "vendure-ecommerce"
 },
 "CVE-2024-4956": {
 "assigner": "Sonatype",
@@ -3138,6 +4512,21 @@
 "state": "PUBLISHED",
 "title": "Vue client-side XSS via prototype pollution",
 "vendor": "vue"
+},
+"CVE-2024-6886": {
+"assigner": "Gitea",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Gitea Open Source Git Server",
+"published": "2024-08-06",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Inproper Sanitation of field leading to stored XSS",
+"vendor": "Gitea"
 },
 "CVE-2024-8517": {
 "assigner": "VulnCheck",
@@ -3273,6 +4662,21 @@
 "state": "PUBLISHED",
 "title": "MLflow Tracking Server Model Creation Directory Traversal Remote Code Execution Vulnerability",
 "vendor": "MLflow"
+},
+"CVE-2025-11833": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Post SMTP \u2013 Complete Email Deliverability and SMTP Solution with Email Logs, \u2026",
+"published": "2025-11-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Post SMTP \u2013 Complete SMTP Solution with Logs, Alerts, Backup SMTP & Mobile App <= 3.6.0 - Missing Authorization to Account Takeover via Unauthenticated Email Log Disclosure",
+"vendor": "saadiqbal"
 },
 "CVE-2025-11953": {
 "assigner": "JFROG",
@@ -3994,6 +5398,21 @@
 "title": "Shenzhen Aitemi M300 Wi-Fi Repeater OS Command Injection via Time Parameter",
 "vendor": "Shenzhen Aitemi E Commerce Co. Ltd."
 },
+"CVE-2025-34509": {
+"assigner": "VulnCheck",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Experience Manager",
+"published": "2025-06-17",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Sitecore XM and XP Hardcoded Credentials",
+"vendor": "Sitecore"
+},
 "CVE-2025-38616": {
 "assigner": "Linux",
 "cvss": 7.8,
@@ -4084,6 +5503,21 @@
 "title": "A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 26.2, iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS \u2026",
 "vendor": "Apple"
 },
+"CVE-2025-43566": {
+"assigner": "adobe",
+"cvss": 6.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "ColdFusion",
+"published": "2025-05-13",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ColdFusion | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') (CWE-22)",
+"vendor": "Adobe"
+},
 "CVE-2025-4427": {
 "assigner": "ivanti",
 "cvss": 5.3,
@@ -4099,6 +5533,21 @@
 "title": "Authentication Bypass",
 "vendor": "Ivanti"
 },
+"CVE-2025-47269": {
+"assigner": "GitHub_M",
+"cvss": 8.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "code-server",
+"published": "2025-05-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "code-server session cookie can be extracted by having user visit specially crafted proxy URL",
+"vendor": "coder"
+},
 "CVE-2025-48957": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -4113,6 +5562,36 @@
 "state": "PUBLISHED",
 "title": "AstrBot Has Path Traversal Vulnerability in /api/chat/get_file",
 "vendor": "AstrBotDevs"
+},
+"CVE-2025-49132": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "panel",
+"published": "2025-06-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Pterodactyl Panel Allows Unauthenticated Arbitrary Remote Code Execution",
+"vendor": "pterodactyl"
+},
+"CVE-2025-49533": {
+"assigner": "adobe",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Adobe Experience Manager (MS)",
+"published": "2025-07-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Adobe Experience Manager (MS) | Deserialization of Untrusted Data (CWE-502)",
+"vendor": "Adobe"
 },
 "CVE-2025-52876": {
 "assigner": "JetBrains",
@@ -4178,6 +5657,21 @@
 "title": "Livewire vulnerable to remote command execution during property update hydration",
 "vendor": "livewire"
 },
+"CVE-2025-54254": {
+"assigner": "adobe",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Adobe Experience Manager",
+"published": "2025-08-05",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Adobe Experience Manager | Improper Restriction of XML External Entity Reference ('XXE') (CWE-611)",
+"vendor": "Adobe"
+},
 "CVE-2025-54416": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -4207,6 +5701,21 @@
 "state": "PUBLISHED",
 "title": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, \u2026",
 "vendor": "Meta"
+},
+"CVE-2025-55752": {
+"assigner": "apache",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Apache Tomcat",
+"published": "2025-10-27",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache Tomcat: Directory traversal via rewrite with possible RCE if PUT is enabled",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2025-57231": {
 "assigner": "mitre",
@@ -4417,6 +5926,21 @@
 "state": "PUBLISHED",
 "title": "vitejs/plugin-rsc has Arbitrary File Read via `/__vite_rsc_findSourceMapURL` Endpoint on Development",
 "vendor": "vitejs"
+},
+"CVE-2025-6965": {
+"assigner": "Google",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "SQLite",
+"published": "2025-07-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Integer Truncation on SQLite",
+"vendor": "SQLite"
 },
 "CVE-2025-7083": {
 "assigner": "VulDB",
@@ -4745,6 +6269,21 @@
 "state": "PUBLISHED",
 "title": "EUSurvey 1.6 Unauthenticated Contribution Overwrite via Edit Endpoint",
 "vendor": "EUSurvey"
+},
+"CVE-2026-101892": {
+"assigner": "Document Fdn.",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "LibreOffice",
+"published": "2026-11-16",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Code execution through form control import in ODF documents",
+"vendor": "The Document Foundation"
 },
 "CVE-2026-102182": {
 "assigner": "juniper",
@@ -5200,7 +6739,7 @@
 "assigner": "microsoft",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Microsoft Visual Studio 2017 version 15.9",
 "published": "2026-12-10",
@@ -5862,7 +7401,7 @@
 "assigner": "GitLab",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-15",
 "found": true,
 "product": "GitLab",
 "published": "2026-10-22",
@@ -10697,7 +12236,7 @@
 "assigner": "cisco",
 "cvss": 6.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Cisco Secure Email",
 "published": "2026-12-09",
@@ -13855,6 +15394,21 @@
 "state": "PUBLISHED",
 "title": "Migration, Backup, Staging <= 0.9.123 - Unauthenticated Arbitrary File Upload",
 "vendor": "wpvividplugins"
+},
+"CVE-2026-135702": {
+"assigner": "EEF",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-15",
+"found": true,
+"product": "ueberauth_apple",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ueberauth_apple: unsigned user parameter email in Ueberauth.Strategy.Apple allows identity spoofing",
+"vendor": "ueberauth"
 },
 "CVE-2026-135703": {
 "assigner": "VulnCheck",
@@ -19736,7 +21290,7 @@
 "assigner": "GitHub_P",
 "cvss": 8.7,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-05",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Enterprise Server",
 "published": "2026-03-10",
@@ -20291,7 +21845,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -20999,6 +22553,21 @@
 "state": "PUBLISHED",
 "title": "ipv6: account for fraggap on the paged allocation path",
 "vendor": "Linux"
+},
+"CVE-2026-53435": {
+"assigner": "jenkins",
+"cvss": 8.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "Jenkins",
+"published": "2026-06-10",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "In Jenkins 2.567 and earlier, LTS 2.555.2 and earlier, it is possible for attackers to have Jenkins deserialize arbitrary types defined in Jenkins core or plugins from an attacker-controlled \u2026",
+"vendor": "Jenkins Project"
 },
 "CVE-2026-53519": {
 "assigner": "GitHub_M",
@@ -23430,6 +24999,21 @@
 "state": "PUBLISHED",
 "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
 "vendor": "PaperCut"
+},
+"CVE-2026-94266": {
+"assigner": "curl",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-15",
+"found": true,
+"product": "curl",
+"published": "2026-10-20",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "password leak in CURLINFO_EFFECTIVE_URL",
+"vendor": "curl"
 },
 "CVE-2026-94561": {
 "assigner": "GitHub_M",

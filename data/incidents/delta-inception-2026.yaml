@@ -4,7 +4,7 @@ category: extortion
 status: ongoing
 activity: 2026-11-18 (voice-phishing incident, per Delta)
 disclosed: 2026-12-04
-updated: 2026-12-09   # Cybernews 12-04 and Atlanta News First 12-09 read 2026-12-14; AJC and DataBreaches.net 12-11 not read (fetch not permitted)
+updated: 2026-12-15   # Unit 42 timely-threat-intel 12-15 (ARTEX use by CL-CRI-1331 / Inception) read 2026-12-15; Cybernews 12-04 and Atlanta News First 12-09 read 2026-12-14; AJC and DataBreaches.net 12-11 not read (fetch not permitted)
 victims: >
   Delta Air Lines (US airline): Delta confirms a "limited cybersecurity incident" (voice phishing on 18 Nov 2026) affecting a limited
   amount of customer data; operational systems not involved. The Inception group claims ~433,000 customers' data incl. 138,000+ passport
@@ -12,7 +12,7 @@ victims: >
 sectors: [Transportation, Aviation]
 countries: [United States]
 watch: true
-keywords: [Delta Air Lines, Delta, SkyMiles, Inception]
+keywords: [Delta Air Lines, Delta, SkyMiles, Inception, CL-CRI-1331]
 attribution: CRIMINAL
 actors:
   - name: Inception extortion group (leak site)
@@ -24,11 +24,15 @@ summary: >
   published. Delta told Atlanta News First it "has coordinated with law enforcement authorities following a recent limited cybersecurity
   incident" - a voice-phishing incident on 18 Nov 2026 - and "will notify those affected". A proposed class action was filed about
   4 Dec 2026. Inception also claimed Roche (see [[roche-inception-2026]]).
+  Unit 42 (15 Dec) tracks Inception as CL-CRI-1331, "a Com-affiliated extortion brand" that typically gains access through vishing
+  and phish kits; in one Inception extortion incident (victim not named, not tied to Delta) the actor used the ARTEX agentic
+  framework (see [[artex-2026]]); wider targeting hit healthcare, manufacturing, high-technology and retail organizations.
 cves: []
 techniques: []
 sources:
   - {url: "https://cybernews.com/security/delta-data-theft-claim-433k-customers/", reporter: Cybernews, date: 2026-12-04}
   - {url: "https://www.atlantanewsfirst.com/2026/12/09/class-action-lawsuit-against-delta-claims-airline-failed-protect-personal-data-cyberattack/", reporter: Atlanta News First, date: 2026-12-09}
+  - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt", reporter: Palo Alto Networks Unit 42 (Inception / CL-CRI-1331 profile; not about Delta), date: 2026-12-15}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs published. Victim count and data types are the group's claims; Delta has not confirmed a number."
