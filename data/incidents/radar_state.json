@@ -1828,7 +1828,7 @@
 "CVE-2026-96951": "2026-10-13",
 "CVE-2026-97229": "2026-10-29"
 },
-"last_run": "2026-12-14T18:49Z",
+"last_run": "2026-12-15T00:40Z",
 "vendor_reports": {
 "Cisco Talos|2022/04/hasker-zingostealer": "2026-11-20",
 "Cisco Talos|2022/04/haskers-gang-zingostealer": "2026-11-20",
@@ -2608,6 +2608,7 @@
 "Unit 42|2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt": "2026-12-10",
 "Unit 42|2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt": "2026-12-12",
 "Unit 42|2026-12-11-TonRAT-campaign.txt": "2026-12-12",
+"Unit 42|2026-12-14-Async-RAT-activity.txt": "2026-12-15",
 "Unit 42|2026-12-14-Evolution-of-LLM-driven-agent-named-Spectral.txt": "2026-12-14",
 "Volexity|2014/2014-10-09 - Democracy in Hong Kong Under Attack": "2026-11-20",
 "Volexity|2015/2015-04-09 - A New Shellshock Worm on the Loose": "2026-11-20",
