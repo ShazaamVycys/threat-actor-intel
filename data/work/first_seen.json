@@ -1801,10 +1801,10 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-15",
+"changed": "2026-12-16",
 "first": "2026-12-10",
-"hash": "1aad7758572da8d6",
-"updated": "2026-12-15"
+"hash": "01fa5f2df023318a",
+"updated": "2026-12-16"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",

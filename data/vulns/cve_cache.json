@@ -1426,6 +1426,19 @@
 "title": "plexus-archiver before 3.6.0 is vulnerable to directory traversal, allowing attackers to write to arbitrary files via a ../ (dot dot slash) in an archive entry that is mishandled during extraction. \u2026",
 "vendor": "Codehaus"
 },
+"CVE-2018-10933": {
+"assigner": "redhat",
+"cvss": 9.1,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-16",
+"found": true,
+"product": "libssh",
+"published": "2018-10-17",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "A vulnerability was found in libssh's server-side state machine before versions 0.7.6 and 0.8.4. A malicious client could create channels without first performing authentication, resulting in \u2026",
+"vendor": "[UNKNOWN]"
+},
 "CVE-2018-10956": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -2841,7 +2854,7 @@
 },
 "CVE-2021-42574": {
 "assigner": "mitre",
-"fetched": "2026-12-13",
+"fetched": "2026-12-16",
 "found": true,
 "product": "n/a",
 "published": "2021-11-01",
@@ -3349,6 +3362,21 @@
 "state": "PUBLISHED",
 "title": "Cisco is providing an update for the ongoing investigation into observed exploitation of the web UI feature in Cisco IOS XE Software. We are updating the list of fixed releases and adding the \u2026",
 "vendor": "Cisco"
+},
+"CVE-2023-20938": {
+"assigner": "google_android",
+"cvss": 8.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Android",
+"published": "2023-02-28",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "In binder_transaction_buffer_release of binder.c, there is a possible use after free due to improper input validation. This could lead to local escalation of privilege with no additional execution \u2026",
+"vendor": "n/a"
 },
 "CVE-2023-22622": {
 "assigner": "mitre",
@@ -5297,7 +5325,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-16",
 "found": true,
 "product": "next.js",
 "published": "2025-03-21",
@@ -5638,6 +5666,21 @@
 "title": "Adobe Experience Manager (MS) | Deserialization of Untrusted Data (CWE-502)",
 "vendor": "Adobe"
 },
+"CVE-2025-49866": {
+"assigner": "Patchstack",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Beautiful Cookie Consent Banner",
+"published": "2025-07-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Beautiful Cookie Consent Banner plugin <= 4.6.1 - Cross Site Scripting (XSS) Vulnerability",
+"vendor": "Nikel"
+},
 "CVE-2025-52876": {
 "assigner": "JetBrains",
 "cvss": 5.4,
@@ -5736,7 +5779,7 @@
 "assigner": "Meta",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-16",
 "found": true,
 "product": "react-server-dom-webpack",
 "published": "2025-12-03",
@@ -11007,6 +11050,10 @@
 "title": "React: Unauthenticated Remote Code Execution in React Server Components",
 "vendor": "react"
 },
+"CVE-2026-126341": {
+"fetched": "2026-12-16",
+"found": false
+},
 "CVE-2026-126443": {
 "assigner": "VulnCheck",
 "cvss": 7.1,
@@ -11486,6 +11533,19 @@
 "state": "PUBLISHED",
 "title": "GFI HelpDesk before 4.99.13 SQL Injection via Archiver ExportAll",
 "vendor": "GFI USA, LLC"
+},
+"CVE-2026-127227": {
+"assigner": "redhat",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "New Red Hat build of Keycloak 26.4.19",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Keycloak: account takeover via reusable post-broker login completion state in identity brokering",
+"vendor": "Red Hat"
 },
 "CVE-2026-127750": {
 "fetched": "2026-12-02",
@@ -19311,6 +19371,21 @@
 "state": "PUBLISHED",
 "title": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 Missing Authorization via Omitted VACM Module",
 "vendor": "net-snmp"
+},
+"CVE-2026-152762": {
+"assigner": "XWiki",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-16",
+"found": true,
+"product": "xwiki-platform",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "XWiki Platform Document Tree Macro vulnerable to remote code execution via the root parameter of the Children macro",
+"vendor": "xwiki"
 },
 "CVE-2026-152809": {
 "assigner": "VulnCheck",
