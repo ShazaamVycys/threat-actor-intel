@@ -1,0 +1,27 @@
+id: new-look-2026
+name: New Look (UK fashion retailer) cyber incident takes website and app offline during Christmas trading
+category: breach
+status: ongoing
+activity: 2026-12 (online trading paused from Friday 11 Dec 2026)
+disclosed: 2026-12-11
+updated: 2026-12-16   # SC Media 12-16, ITV and FashionUnited 12-14 read 2026-12-16; TechRadar, Retail Week and The Guardian not read
+victims: New Look (UK fashion retailer, 300+ UK stores); website and app trading paused; customer-data access not confirmed
+sectors: [Retail]
+countries: [United Kingdom]
+watch: true
+keywords: [New Look]
+attribution: UNATTRIBUTED
+summary: >
+  ITV (14 Dec 2026): New Look first reported on Friday (11 Dec) that it was investigating an incident affecting its online
+  services. A spokeswoman said: "We are investigating a cyber incident and, as a precaution, we have paused trading on our website
+  and app while we work with specialist cyber security experts." Stores remain open; New Look said it had "informed the relevant
+  authorities" and would contact customers directly if they need to act, with no confirmed time for restoring online services.
+  SC Media (16 Dec 2026, citing TechRadar): website and app still offline; New Look has not confirmed whether customer data was
+  accessed or identified the attackers. No actor or ransomware claim reported.
+sources:
+  - {url: "https://www.itv.com/news/2026-12-14/new-look-takes-down-website-and-app-as-it-deals-with-cyber-incident", reporter: ITV News, date: 2026-12-14}
+  - {url: "https://fashionunited.uk/news/business/new-look-pauses-online-trading-following-cyber-incident/2026121491841", reporter: FashionUnited, date: 2026-12-14}
+  - {url: "https://www.scworld.com/brief/new-look-suspends-online-services-amid-suspected-cyberattack", reporter: SC Media, date: 2026-12-16}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. TechRadar, Retail Week and The Guardian reports not read directly."

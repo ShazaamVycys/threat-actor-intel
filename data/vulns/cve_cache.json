@@ -1366,6 +1366,16 @@
 "title": "A Password in Configuration File issue was discovered in Dahua DH-IPC-HDBW23A0RN-ZS, DH-IPC-HDBW13A0SN, DH-IPC-HDW1XXX, DH-IPC-HDW2XXX, DH-IPC-HDW4XXX, DH-IPC-HFW1XXX, DH-IPC-HFW2XXX, DH-IPC-HFW4XXX, \u2026",
 "vendor": "n/a"
 },
+"CVE-2017-8541": {
+"assigner": "microsoft",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Malware Protection Engine",
+"published": "2017-05-26",
+"state": "PUBLISHED",
+"title": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and \u2026",
+"vendor": "Microsoft Corporation"
+},
 "CVE-2017-9757": {
 "assigner": "mitre",
 "fetched": "2026-12-11",
@@ -2212,7 +2222,7 @@
 "assigner": "microsoft",
 "cvss": 5.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-14",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Windows Server version 2004",
 "published": "2020-08-17",
@@ -2831,7 +2841,7 @@
 "assigner": "apache",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2021-10-05",
@@ -3743,6 +3753,21 @@
 "title": "Chamilo LMS Unauthenticated Remote Code Execution via Arbitrary File Write",
 "vendor": "Chamilo"
 },
+"CVE-2023-36756": {
+"assigner": "microsoft",
+"cvss": 8.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Microsoft Exchange Server 2016 Cumulative Update 23",
+"published": "2023-09-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2023-38039": {
 "assigner": "hackerone",
 "cvss": 7.5,
@@ -3833,7 +3858,7 @@
 "assigner": "mitre",
 "cvss": 5.9,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-16",
 "found": true,
 "product": "n/a",
 "published": "2023-12-18",
@@ -4073,6 +4098,21 @@
 "state": "PUBLISHED",
 "title": "Ultimate Member <= 2.8.3 - Unauthenticated Stored Cross-Site Scripting",
 "vendor": "ultimatemember"
+},
+"CVE-2024-21412": {
+"assigner": "microsoft",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Windows 10 Version 1809",
+"published": "2024-02-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Internet Shortcut Files Security Feature Bypass Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2024-21413": {
 "assigner": "microsoft",
@@ -4388,6 +4428,21 @@
 "state": "PUBLISHED",
 "title": "Craft CMS up to v3.7.31 was discovered to contain a SQL injection vulnerability via the GraphQL API endpoint.",
 "vendor": "n/a"
+},
+"CVE-2024-38474": {
+"assigner": "apache",
+"cvss": 8.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Apache HTTP Server",
+"published": "2024-07-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache HTTP Server weakness with encoded question marks in backreferences",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2024-39205": {
 "assigner": "mitre",
@@ -5942,7 +5997,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Windows Server 2012",
 "published": "2025-10-14",
@@ -9744,6 +9799,21 @@
 "state": "PUBLISHED",
 "title": "ape-volo-admin before 3.6.1 Hardcoded JWT Signing Key Authentication Bypass",
 "vendor": "xianhc"
+},
+"CVE-2026-120523": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "UserPro - Community and User Profile WordPress Plugin",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "UserPro - Community and User Profile WordPress Plugin <= 5.1.17 - Unauthenticated Privilege Escalation to 'form_role' Parameter via Facebook Connect",
+"vendor": "n/a"
 },
 "CVE-2026-120539": {
 "assigner": "Wordfence",
@@ -22131,6 +22201,21 @@
 "title": "Coturn: Stack buffer overflow in decode_oauth_token_gcm()",
 "vendor": "coturn"
 },
+"CVE-2026-4408": {
+"assigner": "redhat",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-05-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: remote code execution in samr",
+"vendor": "Red Hat"
+},
 "CVE-2026-44262": {
 "assigner": "GitHub_M",
 "cvss": 9.4,
@@ -24683,6 +24768,21 @@
 "title": "Gravity Forms <= 3.1.0.4 - Unauthenticated Arbitrary File Upload via Hidden File Upload Field",
 "vendor": "Gravity Forms"
 },
+"CVE-2026-84494": {
+"assigner": "apple",
+"cvss": 7.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2026-10-26",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. An app may be able to cause \u2026",
+"vendor": "Apple"
+},
 "CVE-2026-84612": {
 "assigner": "apple",
 "cvss": 5.5,
@@ -25223,7 +25323,7 @@
 "assigner": "f5",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-16",
 "found": true,
 "product": "BIG-IP",
 "published": "2026-09-22",
