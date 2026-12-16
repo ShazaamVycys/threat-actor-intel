@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12 (suspicious activity identified late on 2 Dec 2026)
 disclosed: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-16   # SecurityWeek 12-16 read 2026-12-16
 victims: >
   Principal Financial Group (US retirement, insurance and asset-management firm): website, customer portals, mobile app and
   call centers taken offline; company says no impact to customer data or accounts found so far.
@@ -19,10 +19,14 @@ summary: >
   environment" late on 2 December and "proactively took all systems offline as a protective measure", disrupting its website,
   online customer portals, mobile app and call centers. An initial generic outage notice was later updated to disclose the
   incident. The investigation "has not found any impact to customer data or customer accounts". Type of attack, initial access
-  and any data theft not disclosed; no group has claimed it.
+  and any data theft not disclosed; no group has claimed it. SecurityWeek (16 Dec 2026), citing Principal's SEC 8-K filings:
+  retirement plan transactions were disrupted for nearly two weeks; on 15 Dec Principal said those capabilities were restored
+  and recovery continues. SecurityWeek lists it among a wave of US insurer incidents (MetLife, Athene, Allstate).
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/", reporter: SecurityWeek, date: 2026-12-16}
+  - {url: "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm", reporter: Principal Financial Group (SEC 8-K), date: 2026-12-15}
   - {url: "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/", reporter: BleepingComputer, date: 2026-12-06}
 ioc_feeds: []
 iocs: []

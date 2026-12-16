@@ -2377,6 +2377,21 @@
 "title": "A vulnerability in BIND's GSSAPI security policy negotiation can be targeted by a buffer overflow attack",
 "vendor": "ISC"
 },
+"CVE-2020-8816": {
+"assigner": "mitre",
+"cvss": 9.1,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-16",
+"found": true,
+"product": "n/a",
+"published": "2020-05-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Pi-hole Web v4.3.2 (aka AdminLTE) allows Remote Code Execution by privileged dashboard users via a crafted DHCP static lease.",
+"vendor": "n/a"
+},
 "CVE-2020-9402": {
 "assigner": "mitre",
 "fetched": "2026-12-02",
@@ -3714,6 +3729,19 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated remote code execution",
 "vendor": "Citrix"
+},
+"CVE-2023-3533": {
+"assigner": "STAR_Labs",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Chamilo",
+"published": "2023-11-28",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Chamilo LMS Unauthenticated Remote Code Execution via Arbitrary File Write",
+"vendor": "Chamilo"
 },
 "CVE-2023-38039": {
 "assigner": "hackerone",
@@ -5938,6 +5966,21 @@
 "ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "DataEase's DB2 is vulnerable to SSRF",
+"vendor": "dataease"
+},
+"CVE-2025-64164": {
+"assigner": "GitHub_M",
+"cvss": 8.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-16",
+"found": true,
+"product": "dataease",
+"published": "2025-11-06",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "DataEase is vulnerable to Oracle JNDI Injection",
 "vendor": "dataease"
 },
 "CVE-2025-64512": {
@@ -11054,6 +11097,21 @@
 "fetched": "2026-12-16",
 "found": false
 },
+"CVE-2026-126380": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Vvveb",
+"published": "2026-11-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Vvveb before 1.0.9.0 RCE via .phar Extension Denylist Bypass in Media Upload",
+"vendor": "givanz"
+},
 "CVE-2026-126443": {
 "assigner": "VulnCheck",
 "cvss": 7.1,
@@ -11546,6 +11604,21 @@
 "state": "PUBLISHED",
 "title": "Keycloak: account takeover via reusable post-broker login completion state in identity brokering",
 "vendor": "Red Hat"
+},
+"CVE-2026-127507": {
+"assigner": "oracle",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "Oracle Database Server",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows \u2026",
+"vendor": "Oracle Corporation"
 },
 "CVE-2026-127750": {
 "fetched": "2026-12-02",
@@ -20475,6 +20548,21 @@
 "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-25253": {
+"assigner": "mitre",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "OpenClaw",
+"published": "2026-02-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "OpenClaw (aka clawdbot or Moltbot) before 2026.1.29 obtains a gatewayUrl value from a query string and automatically makes a WebSocket connection without prompting, sending a token value.",
+"vendor": "OpenClaw"
+},
 "CVE-2026-25512": {
 "assigner": "GitHub_M",
 "cvss": 9.4,
@@ -23144,6 +23232,21 @@
 "title": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
 "vendor": "Veeam"
 },
+"CVE-2026-58115": {
+"assigner": "siemens",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-16",
+"found": true,
+"product": "SIMATIC IoT2050 Advanced (6ES7647-0BA00-1YA2)",
+"published": "2026-08-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A vulnerability has been identified in SIMATIC IoT2050 Advanced (6ES7647-0BA00-1YA2) (All versions < V4.3.4-1 running Industrial OS with Node-RED installed), SIMATIC IoT2050 Advanced \u2026",
+"vendor": "Siemens"
+},
 "CVE-2026-58123": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -24509,7 +24612,7 @@
 "assigner": "Wordfence",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Front End Users",
 "published": "2026-12-15",
@@ -25105,7 +25208,7 @@
 "assigner": "ibm",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Langflow OSS",
 "published": "2026-10-29",
@@ -25442,7 +25545,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-07",
+"fetched": "2026-12-16",
 "found": true,
 "product": "Linux",
 "published": "2026-11-02",

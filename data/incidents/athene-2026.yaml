@@ -1,0 +1,27 @@
+id: athene-2026
+name: Athene (US retirement and annuity insurer) intrusion; personal information of "a substantial number of individuals" suspected accessed (SEC filing)
+category: breach
+status: ongoing
+activity: 2026-12 (intrusion detected 9 Dec 2026)
+disclosed: 2026-12-14
+updated: 2026-12-16   # SecurityWeek 12-16 read 2026-12-16; Athene SEC filing not read directly
+victims: Athene (US retirement services and annuity insurer, Apollo subsidiary); personal information of "a substantial number of individuals" suspected accessed; number not disclosed
+sectors: [Insurance, Financial services]
+countries: [United States]
+watch: true
+keywords: [Athene, agentic AI]
+attribution: UNATTRIBUTED
+summary: >
+  SecurityWeek (16 Dec 2026), citing Athene's SEC filing of 14 Dec 2026: an intrusion detected on 9 December; investigators
+  suspect the hackers accessed personal information of "a substantial number of individuals", extent unclear. Some systems were
+  taken offline but normal operations were largely maintained, and no evidence of financial loss to the company or customers was
+  found. CEO Grant Kvalheim referred to the speed and scale of attacks "in the era of agentic AI" and credited the company's AI
+  tools with detecting the intrusion; Athene has not explicitly attributed the attack to AI use. No attacker named. SecurityWeek
+  says there is no evidence linking it to the MetLife and Allstate incidents, though they appear part of a wider wave hitting the
+  insurance industry.
+sources:
+  - {url: "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/", reporter: SecurityWeek, date: 2026-12-16}
+  - {url: "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm", reporter: Athene (SEC filing), date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Facts from SecurityWeek's reading of the SEC filing (filing not read directly)."

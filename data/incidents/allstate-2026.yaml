@@ -1,0 +1,27 @@
+id: allstate-2026
+name: Allstate cyberattack disrupts customer service, agent support and new policy sales nationwide (SEC filing)
+category: breach
+status: ongoing
+activity: 2026-11-18 onward (suspicious activity detected 18 Nov; customer-facing disruption from 23 Nov 2026)
+disclosed: 2026-12-15
+updated: 2026-12-16   # SecurityWeek 12-16 read 2026-12-16; Allstate SEC filing and Insurance Journal 12-15 not read directly
+victims: Allstate (US insurer); customer service, agent support and new policy sales disrupted nationwide; whether data was compromised not yet stated
+sectors: [Insurance, Financial services]
+countries: [United States]
+watch: true
+keywords: [Allstate]
+attribution: UNATTRIBUTED
+summary: >
+  SecurityWeek (16 Dec 2026), citing Allstate's SEC filing of 15 Dec 2026: suspicious activity was detected on 18 November; the
+  activity "was believed to have been driven by AI" (Allstate has not explained AI's role). Containment measures caused nationwide
+  customer-facing disruption from 23 November, affecting customer service, agent support and new policy sales; Oklahoma lawmakers
+  intervened. Allstate reported significant restoration progress in early December, but agents told Insurance Journal problems
+  persisted. Allstate is still investigating and has not said whether information was compromised. No attacker named; SecurityWeek
+  says there is no evidence linking it to the MetLife and Athene incidents.
+sources:
+  - {url: "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/", reporter: SecurityWeek, date: 2026-12-16}
+  - {url: "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm", reporter: Allstate (SEC filing), date: 2026-12-15}
+  - {url: "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm", reporter: Insurance Journal, date: 2026-12-15}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Facts from SecurityWeek's reading of the SEC filing and Insurance Journal (neither read directly)."

@@ -32,3 +32,4 @@ Unit 42,2024-08-09-olympic-themed-domains-for-Chinese-gambling-sites.txt,,,,gamb
 Unit 42,2025-03-18-IOCs-for-APT-C-36-activity.txt,,,,APT-C-36 / Blind Eagle is not in the state-sponsored set,exclude,2026-11-20
 Unit 42,2025-03-19-IOCs-for-Chinese-Language-trojanized-installers.txt,,,,criminal malware campaign,exclude,2026-11-20
 Unit 42,2025-05-30-IOCs-for-Chinese-language-campaign-impersonating-legitimate-applications.txt,,,,criminal malware campaign,exclude,2026-11-20
+ESET,randreaper,,Rusty Boots,Iran,"ESET: ""a suspected Iran-aligned threat actor"" Rusty Boots; not linked to any known APT group",include,2026-12-16

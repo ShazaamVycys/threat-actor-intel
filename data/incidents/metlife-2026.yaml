@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-11-18
 disclosed: 2026-12-15
-updated: 2026-12-15   # TechCrunch 12-15 read 2026-12-16; MetLife 8-K not read (fetch refused)
+updated: 2026-12-16   # SecurityWeek 12-16 read 2026-12-16; TechCrunch 12-15 read 2026-12-16; MetLife 8-K not read (fetch refused)
 victims: MetLife (US insurance and benefits provider); information in the US group benefits portal exposed; number of people affected not disclosed
 sectors: [Insurance, Financial services]
 countries: [United States]
@@ -15,11 +15,14 @@ summary: >
   TechCrunch (15 Dec 2026), citing MetLife's SEC filing: a cyberattack on 18 November 2026 did not affect MetLife's ability
   to provide benefits, but information in its US group benefits portal (used by US members to manage benefits, personal and
   payment information) was exposed. The data types and number of people affected were unclear; MetLife did not say how many
-  it would notify. No attacker named.
+  it would notify. No attacker named. SecurityWeek (16 Dec 2026): some systems were shut down for less than a day and the
+  portals have been restored; it lists MetLife with Athene (athene-2026) and Allstate (allstate-2026) as part of a wave of
+  insurer incidents but says no evidence links the three attacks.
 sources:
+  - {url: "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/", reporter: SecurityWeek, date: 2026-12-16}
   - {url: "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/", reporter: TechCrunch, date: 2026-12-15}
   - {url: "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm", reporter: MetLife (SEC 8-K), date: 2026-12-15}
 notes: >
   The MetLife 8-K itself could not be fetched this run; facts are from TechCrunch's reading of it. TechCrunch also pointed to an
   Athene SEC filing (14 Dec 2026) reporting theft of information of a "substantial number of individuals" with AI hacking tools
-  involved; not verified this run (8-K fetch refused), so not recorded as an incident. No IOCs published.
+  involved; now recorded as athene-2026 from SecurityWeek (16 Dec 2026). No IOCs published.
