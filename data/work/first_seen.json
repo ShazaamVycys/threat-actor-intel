@@ -1263,6 +1263,12 @@
 "hash": "16b6fb986f4912f7",
 "updated": "2026-11-22"
 },
+"alberta-government-azur-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "2d87e1eb23985077",
+"updated": "2026-12-16"
+},
 "allstate-2026": {
 "changed": "2026-12-16",
 "first": "2026-12-16",
@@ -1828,9 +1834,9 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-16",
+"changed": "2026-12-17",
 "first": "2026-12-10",
-"hash": "01fa5f2df023318a",
+"hash": "89ebfac029e2cc82",
 "updated": "2026-12-16"
 },
 "nestle-emperador-2026": {
@@ -2126,6 +2132,12 @@
 "first": "2026-11-21",
 "hash": "b0c3b7781a49d50a",
 "updated": "2026-12-04"
+},
+"vcenter-armory-castle-cve-2026-123890": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "8fe25347588a1fc5",
+"updated": "2026-12-15"
 },
 "veeam-vspc-cve-2026-58072": {
 "changed": "2026-12-04",

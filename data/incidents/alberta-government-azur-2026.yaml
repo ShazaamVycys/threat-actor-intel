@@ -1,0 +1,39 @@
+id: alberta-government-azur-2026
+name: Government of Alberta IT systems breach; personal information of Albertans accessed (Azur group claims 523 GB leak)
+category: data-theft
+status: ongoing
+activity: 2026-12 (dates not disclosed)
+disclosed: 2026-12-12
+updated: 2026-12-16   # Global News / Canadian Press 12-16 and BreachNews 12-16 read 2026-12-17; BNN Bloomberg 12-14, CTV, CBC, Edmonton Sun not read
+victims: >
+  Government of Alberta (Canada) information technology systems; Technology and Innovation Minister Nate Glubish (16 Dec):
+  "some personal information of Albertans was accessed"; number of people, data types and ministries not disclosed.
+sectors: [Government]
+countries: [Canada]
+watch: true
+keywords: [Alberta, Azur, azur1337, Glubish, FIRE_PROD]
+attribution: UNATTRIBUTED
+actors:
+  - name: Azur
+    attribution: "Self-claimed on its leak site (12 Dec); the Alberta government has not named or confirmed the group"
+summary: >
+  A group calling itself Azur listed "State of Alberta (Canada)" on its leak site on 12 Dec 2026, claiming 523 GB of government
+  data, including 415 GB from 26 Azure storage accounts (claimed contents: a wildfire database FIRE_PROD, HR and finance records,
+  aviation records, Oracle and SQL Server databases, a GitHub backup and scripts), with "no ransom demands" and a free release;
+  trackers recorded it as leaked on 15 Dec (claims unverified). On 14 Dec the minister's office said there was "no evidence
+  confirming that Albertans' information was breached"; some systems were taken offline as a precaution (CTV, via BreachNews).
+  On 16 Dec Minister Nate Glubish confirmed "a cybersecurity incident involving our information technology systems" and that
+  "some personal information of Albertans was accessed"; affected individuals will be notified and the government "has also
+  taken action to secure government systems" (Canadian Press via Global News). Premier Danielle Smith said cyberattacks have
+  escalated "since October" but did not comment on this incident specifically. No access method or attribution disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://globalnews.ca/news/12195530/alberta-government-cyberattack", reporter: "The Canadian Press (via Global News)", date: 2026-12-16}
+  - {url: "https://breachnews.com/cyber-attacks/alberta-confirms-cyberattack-accessed-some-residents-personal-information-after-azur-group-leak-threat/", reporter: BreachNews, date: 2026-12-16}
+  - {url: "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/", reporter: "BNN Bloomberg (not read)", date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Leak-site claim details (523 GB, 26 Azure storage accounts, claimed contents) are from BreachNews's summary
+  of the Azur listing and are unverified. Glubish's X post not read directly.
