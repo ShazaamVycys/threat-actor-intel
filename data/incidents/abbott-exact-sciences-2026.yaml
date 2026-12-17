@@ -1,0 +1,33 @@
+id: abbott-exact-sciences-2026
+name: Abbott Cancer Diagnostics (formerly Exact Sciences) breach via voice phishing; trackers report ~14.5 million people affected (ShinyHunters claim)
+category: data-theft
+status: contained
+activity: 2026-06-19 to 2026-07-08
+disclosed: 2026-07-16
+updated: 2026-12-17   # SecurityWeek 12-17 read 2026-12-17; Abbott statement not read (fetch not approved in unattended run)
+victims: >
+  Abbott's Cancer Diagnostics business (formerly Exact Sciences): breach trackers report 14,458,982 affected individuals
+  (SecurityWeek could not verify), about 1.3 million in Texas per the Texas AG listing; names, SSNs, dates of birth, financial and
+  contact information and medical records.
+sectors: [Healthcare]
+countries: [United States]
+watch: true
+keywords: [Abbott, Exact Sciences, Cancer Diagnostics, ShinyHunters, voice phishing]
+attribution: CRIMINAL
+actors:
+  - name: ShinyHunters
+    attribution: "SecurityWeek: ShinyHunters \"took credit\" for an attack on Exact Sciences on 15 Jul and later leaked data"
+summary: >
+  SecurityWeek (17 Dec 2026): attackers accessed Abbott's Cancer Diagnostics business (formerly Exact Sciences) on or around
+  19 Jun 2026; detected 8 Jul, first disclosed 16 Jul; Abbott said in early August the hackers used voice phishing and that no
+  file-encrypting malware was involved. ShinyHunters claimed the attack on 15 Jul and later leaked data (HIBP: ~11 million distinct
+  email addresses). Notifications announced 11 Dec; breach trackers report 14.5 million affected.
+cves: []
+techniques: [T1566.004]
+sources:
+  - {url: "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/", reporter: SecurityWeek, date: 2026-12-17}
+  - {url: "https://www.abbott.com/en-us/corpnewsroom/cancer/abbott-statement-on-cyber-incident-in-cancer-diagnostics-business", reporter: "Abbott (primary; not read)", date: 2026-07-16}
+  - {url: "https://haveibeenpwned.com/Breach/ExactSciences", reporter: "Have I Been Pwned (not read)", date: 2026-12-17}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Affected count from breach trackers, not confirmed by Abbott in the sources read."

@@ -2997,6 +2997,16 @@
 "title": "TLR-2005KSH is affected by an incorrect access control vulnerability. THe PUT method is enabled so an attacker can upload arbitrary files including HTML and CGI formats.",
 "vendor": "n/a"
 },
+"CVE-2021-45788": {
+"assigner": "mitre",
+"fetched": "2026-12-17",
+"found": true,
+"product": "n/a",
+"published": "2021-12-27",
+"state": "PUBLISHED",
+"title": "Time-based SQL Injection vulnerabilities were found in Metersphere v1.15.4 via the \"orders\" parameter.",
+"vendor": "n/a"
+},
 "CVE-2022-0847": {
 "assigner": "redhat",
 "cvss": 7.8,
@@ -7160,6 +7170,21 @@
 "title": "Langflow OSS is affected by multiple vulnerabilities",
 "vendor": "IBM"
 },
+"CVE-2026-107412": {
+"assigner": "NetScaler",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "ADC",
+"published": "2026-11-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway",
+"vendor": "Citrix NetScaler"
+},
 "CVE-2026-107485": {
 "assigner": "apache",
 "cvss": 8.6,
@@ -8077,6 +8102,21 @@
 "title": "Mopidy before 4.0.5 Path Traversal via File Backend library.lookup",
 "vendor": "Mopidy"
 },
+"CVE-2026-111975": {
+"assigner": "WPScan",
+"cvss": 5.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "GiveWP",
+"published": "2026-11-21",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GiveWP < 4.19.2.1 - Unauthenticated Anonymous Donor Information Disclosure",
+"vendor": "Unknown"
+},
 "CVE-2026-112194": {
 "assigner": "apache",
 "cvss": 7.5,
@@ -8154,10 +8194,12 @@
 },
 "CVE-2026-112445": {
 "assigner": "apple",
-"fetched": "2026-12-15",
+"fetched": "2026-12-17",
 "found": true,
 "product": "macOS",
 "published": "2026-12-14",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
 "vendor": "Apple"
@@ -8630,6 +8672,21 @@
 "state": "PUBLISHED",
 "title": "crawlseo before 0.2.4 Server-Side Request Forgery via Crawler",
 "vendor": "crawlseo"
+},
+"CVE-2026-115487": {
+"assigner": "Google",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "MCP Toolbox",
+"published": "2026-12-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Authentication bypass in Google MCP Toolbox via tool-level Authorized() override",
+"vendor": "Google"
 },
 "CVE-2026-115499": {
 "assigner": "GoogleCloud",
@@ -12465,6 +12522,21 @@
 "title": "Uncontrolled Recursion in Wireshark",
 "vendor": "Wireshark Foundation"
 },
+"CVE-2026-130526": {
+"assigner": "adobe",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "ColdFusion 2025",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ColdFusion | Improper Restriction of XML External Entity Reference ('XXE') (CWE-611)",
+"vendor": "Adobe"
+},
 "CVE-2026-1306": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -13302,7 +13374,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-17",
 "found": true,
 "product": "Apache Tomcat",
 "published": "2026-11-19",
@@ -15493,6 +15565,21 @@
 "title": "Pomerium 0.30.0 before 0.34.0 Missing Client Secret Verification via MCP Token Endpoint",
 "vendor": "pomerium"
 },
+"CVE-2026-135352": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": ".NET 10.0 installed on Windows",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Microsoft QUIC Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-135388": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -17104,7 +17191,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-02",
+"fetched": "2026-12-17",
 "found": true,
 "product": "jupyter-mcp-server",
 "published": "2026-11-30",
@@ -18104,13 +18191,13 @@
 "assigner": "fortinet",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-17",
 "found": true,
 "product": "FortiWeb",
 "published": "2026-12-09",
 "severity": "CRITICAL",
 "ssvc_automatable": "yes",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, \u2026",
 "vendor": "Fortinet"
@@ -18636,6 +18723,21 @@
 "title": "Default partial_chain handler skips the hostname check when the trust store holds an end-entity certificate",
 "vendor": "elixir-mint"
 },
+"CVE-2026-145179": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "StoreEngine",
+"published": "2026-12-04",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "StoreEngine WordPress Plugin before 2.7.1 Missing Authorization via Webhook REST API",
+"vendor": "Kodezen"
+},
 "CVE-2026-145240": {
 "assigner": "GitHub_M",
 "cvss": 7.4,
@@ -18901,11 +19003,21 @@
 "title": "Red Star OS 3.0 Local Privilege Escalation via securityd Socket",
 "vendor": "Korea Computer Center"
 },
+"CVE-2026-145930": {
+"assigner": "Linux",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Linux",
+"published": "2026-12-16",
+"state": "PUBLISHED",
+"title": "tls: set the copy cursor before cloning plaintext",
+"vendor": "Linux"
+},
 "CVE-2026-146431": {
 "assigner": "mitre",
 "cvss": 8.7,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-17",
 "found": true,
 "product": "Dropbear SSH",
 "published": "2026-12-09",
@@ -19817,6 +19929,10 @@
 "title": "Valve Source SDK 2013 before commit f7095e3 Incorrect Authorization via ent_create",
 "vendor": "Valve"
 },
+"CVE-2026-154269": {
+"fetched": "2026-12-17",
+"found": false
+},
 "CVE-2026-15723": {
 "assigner": "GitLab",
 "cvss": 8.2,
@@ -20399,6 +20515,21 @@
 "state": "PUBLISHED",
 "title": "A memory corruption issue was addressed with improved state management. This issue is fixed in iOS 26.3 and iPadOS 26.3, macOS Tahoe 26.3, tvOS 26.3, visionOS 26.3, watchOS 26.3. An attacker with \u2026",
 "vendor": "Apple"
+},
+"CVE-2026-20961": {
+"assigner": "microsoft",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Microsoft Entra Connect",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Microsoft Entra Connect Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-20963": {
 "assigner": "microsoft",
@@ -23726,6 +23857,21 @@
 "title": "SunEditor: Critical XSS vulnerability - sanitizer bypass",
 "vendor": "JiHong88"
 },
+"CVE-2026-59309": {
+"assigner": "vmware",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Cloud Foundation",
+"published": "2026-07-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "vCenter authentication-bypass vulnerability",
+"vendor": "VMware"
+},
 "CVE-2026-59310": {
 "assigner": "vmware",
 "cvss": 9.8,
@@ -24877,6 +25023,21 @@
 "title": "Burst Statistics 3.4.0 - 3.4.1.1 - Authentication Bypass to Admin Account Takeover",
 "vendor": "burstbv"
 },
+"CVE-2026-8206": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Kirki \u2013 Freeform Page Builder, Website Builder & Customizer",
+"published": "2026-06-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Kirki 6.0.0 - 6.0.6 - Unauthenticated Privilege Escalation via 'handle_forgot_password'",
+"vendor": "themeum"
+},
 "CVE-2026-82067": {
 "assigner": "mongodb",
 "cvss": 9.2,
@@ -25280,6 +25441,21 @@
 "title": "LibreNMS before 26.8.0 Authentication Bypass via API Token Type Confusion",
 "vendor": "librenms"
 },
+"CVE-2026-86934": {
+"assigner": "apple",
+"cvss": 9.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "FileMaker Server",
+"published": "2026-09-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML \u2026",
+"vendor": "Claris"
+},
 "CVE-2026-86974": {
 "assigner": "apple",
 "cvss": 7.5,
@@ -25665,6 +25841,21 @@
 "state": "PUBLISHED",
 "title": "password leak in CURLINFO_EFFECTIVE_URL",
 "vendor": "curl"
+},
+"CVE-2026-94503": {
+"assigner": "Patchstack",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Zombify",
+"published": "2026-10-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress Zombify plugin <= 1.7.7 - Arbitrary File Upload vulnerability",
+"vendor": "PX-lab"
 },
 "CVE-2026-94561": {
 "assigner": "GitHub_M",

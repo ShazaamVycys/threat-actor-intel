@@ -240,6 +240,11 @@
 "first": "2026-12-02",
 "hash": "2a6ef2be39597ab5"
 },
+"Cyber Av3ngers|https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/|1": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "994cdf52a74bd0df"
+},
 "Cyber Av3ngers|https://www.recordedfuture.com/blog/ai-industrial-attack-workflow|1": {
 "changed": "2026-12-04",
 "first": "2026-12-04",
@@ -1000,6 +1005,11 @@
 "first": "baseline",
 "hash": "fe28879a694966ec"
 },
+"Turla|https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/|1": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "d4e2c8882d54c23f"
+},
 "Turla|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1232,6 +1242,12 @@
 "first": "2026-11-26",
 "hash": "7b9e8dcd785fa2e0",
 "updated": "2026-11-25"
+},
+"abbott-exact-sciences-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "fa299a16f7a24b7b",
+"updated": "2026-12-17"
 },
 "accenture-inc-2026": {
 "changed": "2026-12-03",
@@ -1592,6 +1608,12 @@
 "first": "2026-12-11",
 "hash": "155d7cffdc91bfce",
 "updated": "2026-12-10"
+},
+"fortiweb-cve-2026-142383": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "5628e3b190cca1eb",
+"updated": "2026-12-16"
 },
 "fortra-cobalt-strike-2026": {
 "changed": "2026-12-09",
@@ -2006,6 +2028,12 @@
 "first": "2026-12-02",
 "hash": "9dfdcc6b4b806fcf",
 "updated": "2026-12-01"
+},
+"redis-github-ci-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "fd3b3a5e41af4861",
+"updated": "2026-12-16"
 },
 "riken-fugaku-2026": {
 "changed": "2026-11-24",

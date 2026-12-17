@@ -1,0 +1,34 @@
+id: redis-github-ci-2026
+name: Redis GitHub/CI compromise - secret-dumping workflows pushed to nine repos reach Linux APT package-signing key; 26 customer DB backups accessed
+category: supply-chain
+status: ongoing
+activity: 2026-12-13 to 2026-12-14
+disclosed: 2026-12-16
+updated: 2026-12-16   # The Hacker News 12-16 (updated 12-17) read 2026-12-17; Redis statement, StepSecurity and Aikido not read (fetch not approved in unattended run)
+victims: >
+  Redis (developer of the Redis database and Redis Cloud): nine GitHub repositories received malicious workflows; 26 entry-level
+  Redis Cloud customer databases had backup data retrieved (8.4 MB total); 208 repositories in Redis's incident inventory.
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [Redis, Redis Cloud, GitHub Actions, APT signing key, memtier_benchmark, terraform-provider-rediscloud, StepSecurity, Aikido]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Hacker News (citing Redis, StepSecurity and Aikido): using compromised GitHub tokens, an attacker pushed secret-dumping
+  GitHub Actions workflows to nine Redis repositories (intrusion traced to 13 Dec 2026, pushes on 14 Dec); two workflows reached
+  the key used to sign Redis's Linux APT packages. Redis revoked the tokens on 14 Dec and confirmed the incident on 16 Dec; backup
+  data of 26 entry-level customer databases (8.4 MB) was retrieved. Items examined include a memtier_benchmark signing job (8 Dec
+  release) and the Redis Cloud Terraform provider 2.21.0 tag; no tampered release had been found. No actor named.
+cves: []
+techniques: [T1195.002, T1552]
+sources:
+  - {url: "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html", reporter: The Hacker News, date: 2026-12-16}
+  - {url: "https://redis.io/blog/security-incident-redis-development-systems-122026/", reporter: "Redis (primary; not read)", date: 2026-12-16}
+  - {url: "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline", reporter: "StepSecurity (not read)", date: 2026-12-16}
+  - {url: "https://www.aikido.dev/blog/redis-github-accounts-compromised", reporter: "Aikido (not read)", date: 2026-12-16}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs keyed in: the primary Redis/StepSecurity/Aikido pages were not read in this run. Check them for workflow names,
+  accounts and whether the APT signing key was rotated.
