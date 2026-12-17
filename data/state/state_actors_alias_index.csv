@@ -405,8 +405,8 @@ Comment Panda,APT1,alias,MISP + ETDA + MITRE
 Comnie,Blackgear,alias,MISP
 Comrade Saiga,YoroTrooper,alias,MISP
 Confucious,Confucious,primary,MISP
-Confucius,Confucius,primary,ETDA + MITRE
-Confucius APT,Confucius,alias,MITRE
+Confucius,Confucious,alias,MISP + ETDA + MITRE
+Confucius APT,Confucious,alias,MISP + MITRE
 Conimes,GOBLIN PANDA,alias,MISP + ETDA
 ControlX,Earth Lusca,alias,MISP + MITRE
 COPERNICIUM,Bluenoroff,alias,ETDA + MITRE

@@ -584,8 +584,8 @@ Comrade Saiga,YoroTrooper,alias,MISP
 CONFERENCE CASTLE,Conference Crew,alias,MISP
 Conference Crew,Conference Crew,primary,MISP
 Confucious,Confucious,primary,MISP
-Confucius,Confucius,primary,ETDA + MITRE
-Confucius APT,Confucius,alias,MITRE
+Confucius,Confucious,alias,MISP + ETDA + MITRE
+Confucius APT,Confucious,alias,MISP + MITRE
 Conimes,GOBLIN PANDA,alias,MISP + ETDA
 Conquerors Electronic Army,Conquerors Electronic Army,primary,MISP
 Contagious Interview,Contagious Interview,primary,MISP + MITRE

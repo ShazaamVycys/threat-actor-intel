@@ -1301,6 +1301,21 @@
 "title": "The Jakarta Multipart parser in Apache Struts 2 2.3.x before 2.3.32 and 2.5.x before 2.5.10.1 has incorrect exception handling and error-message generation during file-upload attempts, which allows \u2026",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2017-5753": {
+"assigner": "intel",
+"cvss": 5.6,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Most Modern Operating Systems",
+"published": "2018-01-04",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Systems with microprocessors utilizing speculative execution and branch prediction may allow unauthorized disclosure of information to an attacker with local user access via a side-channel analysis.",
+"vendor": "Intel Corporation"
+},
 "CVE-2017-5941": {
 "assigner": "mitre",
 "fetched": "2026-12-08",
@@ -3854,6 +3869,21 @@
 "title": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.",
 "vendor": "n/a"
 },
+"CVE-2023-46604": {
+"assigner": "apache",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Apache ActiveMQ",
+"published": "2023-10-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Apache ActiveMQ, Apache ActiveMQ Legacy OpenWire Module: Unbounded deserialization causes ActiveMQ to be vulnerable to a remote code execution (RCE) attack",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2023-46695": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -5433,13 +5463,13 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-17",
 "found": true,
 "product": "next.js",
 "published": "2025-03-21",
 "severity": "CRITICAL",
 "ssvc_automatable": "yes",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "Authorization Bypass in Next.js Middleware",
 "vendor": "vercel"
@@ -7537,7 +7567,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-14",
+"fetched": "2026-12-17",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -8600,6 +8630,21 @@
 "state": "PUBLISHED",
 "title": "crawlseo before 0.2.4 Server-Side Request Forgery via Crawler",
 "vendor": "crawlseo"
+},
+"CVE-2026-115499": {
+"assigner": "GoogleCloud",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Google Cloud CLI remote MCP server",
+"published": "2026-12-16",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Server-Side Request Forgery and Arbitrary Sandbox Code Execution in Google Cloud CLI Remote MCP Server",
+"vendor": "Google Cloud"
 },
 "CVE-2026-115560": {
 "assigner": "php",
@@ -10729,7 +10774,7 @@
 "assigner": "vmware",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-12",
+"fetched": "2026-12-17",
 "found": true,
 "product": "VMware vCenter",
 "published": "2026-11-19",
@@ -11704,7 +11749,7 @@
 "assigner": "oracle",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-17",
 "found": true,
 "product": "Oracle Database Server",
 "published": "2026-12-15",
@@ -12523,6 +12568,66 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+"vendor": "Cisco"
+},
+"CVE-2026-131525": {
+"assigner": "cisco",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+"published": "2026-12-16",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Secure Firewall ASA Software and Secure FTD Software Remote Access SSL VPN Authentication Bypass Vulnerability",
+"vendor": "Cisco"
+},
+"CVE-2026-131526": {
+"assigner": "cisco",
+"cvss": 6.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+"published": "2026-12-16",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN Login Cancellation Denial of Service Vulnerability",
+"vendor": "Cisco"
+},
+"CVE-2026-131527": {
+"assigner": "cisco",
+"cvss": 6.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+"published": "2026-12-16",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote SSL VPN Login Highjack Vulnerability",
+"vendor": "Cisco"
+},
+"CVE-2026-131529": {
+"assigner": "cisco",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+"published": "2026-12-16",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Secure Adaptive Security Appliance Software and Cisco Secure Firewall Threat Defense Software Invalid VPN Username Match Vulnerability",
 "vendor": "Cisco"
 },
 "CVE-2026-131530": {
@@ -15448,6 +15553,19 @@
 "title": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
 "vendor": "pion"
 },
+"CVE-2026-135413": {
+"assigner": "Okta",
+"cvss": 5.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "okta-mcp-server",
+"published": "2026-12-15",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected \u2026",
+"vendor": "Okta"
+},
 "CVE-2026-135414": {
 "assigner": "AMZN",
 "cvss": 5.5,
@@ -17572,7 +17690,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-16",
+"fetched": "2026-12-17",
 "found": true,
 "product": "vite",
 "published": "2026-11-30",
@@ -17996,6 +18114,21 @@
 "state": "PUBLISHED",
 "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, \u2026",
 "vendor": "Fortinet"
+},
+"CVE-2026-142487": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "joinly",
+"published": "2026-12-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Joinly 0.3.2 before 0.5.4 Unsafe Reflection RCE via joinly-settings Header",
+"vendor": "joinly-ai"
 },
 "CVE-2026-142505": {
 "assigner": "VulnCheck",
@@ -19376,6 +19509,19 @@
 "title": "CESNET libnetconf2 2.0.1 through 4.6.4 Type Confusion via NETCONF Hello Handling",
 "vendor": "CESNET"
 },
+"CVE-2026-150232": {
+"assigner": "VulnCheck",
+"cvss": 7.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "context-mode",
+"published": "2026-12-15",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "context-mode before 2.0.0 Command Deny Policy Bypass via Shell Syntax in ctx_execute",
+"vendor": "mksglu"
+},
 "CVE-2026-150359": {
 "assigner": "VulnCheck",
 "cvss": 7.1,
@@ -19570,6 +19716,21 @@
 "title": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 Missing Authorization via Omitted VACM Module",
 "vendor": "net-snmp"
 },
+"CVE-2026-152634": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "orbit",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Schmitech ORBIT before 2.23.1 Authentication Bypass via Spoofed Host Header on /mcp",
+"vendor": "schmitech"
+},
 "CVE-2026-152762": {
 "assigner": "XWiki",
 "cvss": 9.3,
@@ -19597,6 +19758,19 @@
 "state": "PUBLISHED",
 "title": "Neovim 0.10.0 before 0.13.0 Stack-based Buffer Overflow via grid_line Cell in TUI",
 "vendor": "neovim"
+},
+"CVE-2026-152932": {
+"assigner": "VulnCheck",
+"cvss": 3.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "mcp-atlassian",
+"published": "2026-12-15",
+"severity": "LOW",
+"state": "PUBLISHED",
+"title": "mcp-atlassian before 0.24.8 Session Hijacking and OAuth Proxy Resource Exhaustion",
+"vendor": "sooperset"
 },
 "CVE-2026-15347": {
 "assigner": "Wordfence",
@@ -19702,6 +19876,21 @@
 "state": "PUBLISHED",
 "title": "User Profile Builder <= 3.16.4 - Unauthenticated Authentication Bypass via Type Confusion to Administrator Account Takeover via 'username' Parameter",
 "vendor": "cozmoslabs"
+},
+"CVE-2026-15976": {
+"assigner": "certcc",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-17",
+"found": true,
+"product": "SGLang",
+"published": "2026-07-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "CVE-2026-15976",
+"vendor": "SGLang"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -25181,6 +25370,19 @@
 "title": "A remote code execution vulnerability exists due to improper input validation, which can allow an unauthenticated attacker to execute arbitrary commands",
 "vendor": "Citrix NetScaler"
 },
+"CVE-2026-88821": {
+"assigner": "eclipse",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-17",
+"found": true,
+"product": "Eclipse GlassFish",
+"published": "2026-12-16",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can \u2026",
+"vendor": "Eclipse Foundation"
+},
 "CVE-2026-88965": {
 "assigner": "GRAFANA",
 "cvss": 7.4,
@@ -25691,7 +25893,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-17",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",

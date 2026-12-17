@@ -1,0 +1,31 @@
+id: yotpo-barnes-noble-2026
+name: Yotpo (e-commerce reviews/marketing platform) internal-system breach exposes customer data of client retailers incl. Barnes & Noble
+category: breach
+status: ongoing
+activity: 2026-12 (intrusion dates not disclosed)
+disclosed: 2026-12-14
+updated: 2026-12-15   # BleepingComputer 12-15 and Cybernews 12-15 read 2026-12-17
+victims: >
+  Yotpo (serves ~200,000 businesses per Cybernews) and its clients' customers; Barnes & Noble notified customers of bn.com and
+  papersource.com on 14 Dec. Data shared with Yotpo: "first name, last name, email address and, in some cases, phone number"
+  (Barnes & Noble); Cybernews also lists order details. Payment data not included. Number affected not disclosed.
+sectors: [Retail, Technology]
+countries: [United States]
+watch: true
+keywords: [Yotpo, Barnes & Noble, Paper Source]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Barnes & Noble told customers (Monday 14 Dec 2026) that a third-party provider "has informed us that they have suffered a data
+  breach" (BleepingComputer, 15 Dec). Cybernews (15 Dec): the provider is Yotpo, which confirmed "an unauthorized third party
+  accessed one of its internal systems and downloaded data belonging to its customers". Initial access, intrusion dates, number of
+  affected people and other Yotpo clients not disclosed; no group has claimed it. Barnes & Noble also took down its Press site.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/", reporter: BleepingComputer, date: 2026-12-15}
+  - {url: "https://cybernews.com/security/barnes-noble-data-breach/", reporter: Cybernews, date: 2026-12-15}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Yotpo's own statement not read. Watch for other downstream retailers' notices, an extortion claim and a count.

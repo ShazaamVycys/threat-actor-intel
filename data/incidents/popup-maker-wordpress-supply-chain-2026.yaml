@@ -1,0 +1,35 @@
+id: popup-maker-wordpress-supply-chain-2026
+name: Popup Maker WordPress plugin notice feed poisoned to install backdoor plugin "WP Uploads Manager" (~300,000 sites exposed)
+category: supply-chain
+status: ongoing
+activity: 2026-12-13 to 2026-12-14 (first malicious plugin upload 2026-12-13 23:02 UTC)
+disclosed: 2026-12-14
+updated: 2026-12-14   # BleepingComputer 12-14 read 2026-12-17; Wordfence primary report not read (fetch failed)
+victims: >
+  WordPress sites running Popup Maker Core 1.17.1 through 1.24.0 whose administrators opened a dashboard page showing the malicious
+  notice; the plugin has ~600,000 installs and about half were below 1.25 (~300,000 exposed, per WordPress.org figures cited by
+  BleepingComputer). Number of compromised sites not stated.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [Popup Maker, WP Uploads Manager, wpopupmakerr]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Wordfence, as reported by BleepingComputer (14 Dec 2026): attackers placed a malicious global notice in the Popup Maker vendor
+  notification feed; JavaScript in the notice ran when an administrator viewed it and used the admin session to install and
+  activate a rogue plugin disguised as "WP Uploads Manager", giving hidden admin accounts, PHP code execution and file management,
+  and sending "returned credentials and a passwordless login URL to the attacker". The JS payload was hosted on a look-alike domain.
+  First malicious plugin upload 13 Dec 23:02 UTC; the notice was still served 14 Dec 03:58 UTC. Version 1.25.0 removes the remote
+  notice mechanism. Wordfence did not link it to the same actor as the ExtendThemes feed poisoning
+  ([[extendthemes-wordpress-supply-chain-2026]]). No CVE, no actor named.
+cves: []
+techniques: [T1195]
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/", reporter: BleepingComputer, date: 2026-12-14}
+  - {url: "https://www.wordfence.com/blog/2026/12/popup-maker-supply-chain-compromise/", reporter: "Wordfence (primary; not read - fetch failed)", date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: >
+  IOCs not keyed in: BleepingComputer prose names the look-alike payload domain wpopupmakerr[.]com and the rogue plugin name;
+  key them from Wordfence's own IOC section when readable.

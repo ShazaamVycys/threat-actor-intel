@@ -1407,6 +1407,12 @@
 "hash": "d87ad9c05f2612c4",
 "updated": "2026-12-04"
 },
+"cisco-asa-ftd-cve-2026-131524": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "3867863d764f2742",
+"updated": "2026-12-16"
+},
 "cisco-expressway-cve-2026-76466": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -1836,7 +1842,7 @@
 "nemesiis-cve-2026-142748": {
 "changed": "2026-12-17",
 "first": "2026-12-10",
-"hash": "89ebfac029e2cc82",
+"hash": "4b68e471f236bad9",
 "updated": "2026-12-16"
 },
 "nestle-emperador-2026": {
@@ -1952,6 +1958,12 @@
 "first": "2026-12-01",
 "hash": "d5025fe7ade83509",
 "updated": "2026-11-29"
+},
+"popup-maker-wordpress-supply-chain-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "8b29cc5b307ab4e8",
+"updated": "2026-12-14"
 },
 "port-of-rotterdam-2026": {
 "changed": "2026-12-05",
@@ -2164,10 +2176,10 @@
 "updated": "2026-11-30"
 },
 "woolworths-2026": {
-"changed": "2026-12-14",
+"changed": "2026-12-17",
 "first": "2026-12-04",
-"hash": "efa437b5ffcfcbae",
-"updated": "2026-12-14"
+"hash": "3e75e0290cea8002",
+"updated": "2026-12-17"
 },
 "wp-rocket-cve-2026-125812": {
 "changed": "2026-12-02",
@@ -2180,6 +2192,12 @@
 "first": "2026-12-04",
 "hash": "604ec6be9a182e16",
 "updated": "2026-12-04"
+},
+"yotpo-barnes-noble-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "e7bc6fc880ba6bbc",
+"updated": "2026-12-15"
 }
 }
 }
