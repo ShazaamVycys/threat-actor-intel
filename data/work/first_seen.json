@@ -1273,6 +1273,12 @@
 "hash": "f100cec13332cc48",
 "updated": "2026-12-05"
 },
+"ai-hulud-github-worm-2026": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "38e718dd8741c914",
+"updated": "2026-12-15"
+},
 "ai-inference-providers-prompt-theft-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-23",
@@ -1512,6 +1518,12 @@
 "first": "2026-11-30",
 "hash": "42bff1a1a11318c0",
 "updated": "2026-11-27"
+},
+"drupal-jsonapi-cve-2026-154269": {
+"changed": "2026-12-17",
+"first": "2026-12-17",
+"hash": "5b2483c8bd71122d",
+"updated": "2026-12-17"
 },
 "eagerbee-russia-belarus-2026": {
 "changed": "2026-12-07",

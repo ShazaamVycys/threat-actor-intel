@@ -1,0 +1,41 @@
+id: ai-hulud-github-worm-2026
+name: AI Hulud worm plants credential stealers in AI coding-agent config files across 400+ GitHub repositories (AIR)
+category: supply-chain
+status: ongoing
+activity: 2026-08 to 2026-12
+disclosed: 2026-12-10
+updated: 2026-12-15   # Dark Reading 12-14, DevOps.com 12-14 and Hackread 12-15 read 2026-12-17; AIR primary report not read (fetch not approved in unattended run)
+victims: More than 400 GitHub repositories across about 50 hijacked accounts (345 repositories in 39 accounts in ~44 minutes on 7 Dec 2026); about half the accounts appear to belong to ordinary developers
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [AI Hulud, AI-Hulud, Shai-Hulud, AIR Security, deploy-pipeline-action, DontRevokeOrItGoesBoom, .cheopis, setup.js, Claude Code, Gemini CLI, Cursor]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AIR (Air Security / AIR Research Lab; researchers Shay Lempert and Ariel Shadkhan, published 10 Dec 2026): a self-spreading
+  Shai-Hulud-family stealer, "its own build, with its own server and delivery", uses stolen GitHub tokens to commit a loader
+  (.github/setup.js) plus AI coding-tool configs that run it when a repository is opened: SessionStart hooks in
+  .claude/settings.json and .gemini/settings.json, an always-applied Cursor rule (.cursor/rules/setup.mdc) and a VS Code
+  folder-open task (.vscode/tasks.json). It also creates a deploy-pipeline-action repository under the victim account and
+  injects a workflow step calling it into every repository the token can push to. The loader skips Russian-locale systems,
+  installs the Bun runtime into ~/.cheopis and steals GitHub, cloud (AWS, Azure, GCP), Vault, Kubernetes, npm and Docker
+  credentials, SSH keys, browser logins, crypto wallets and Claude Code files; stolen tokens are published in commit messages
+  beginning "DontRevokeOrItGoesBoom:" and a token monitor reportedly wipes the home directory when a stolen token is revoked
+  (not verified by AIR). First activity late Aug 2026; mass spread 7 Dec 2026; the exfiltration server stopped resolving
+  between 8 and 10 Dec (DevOps.com). AIR advises checking machines before revoking tokens and inspecting suspect
+  repositories outside AI tools.
+cves: []
+techniques: [T1195.001, T1552.001, T1485]
+sources:
+  - {url: "https://www.air.security/blog-posts/ai-hulud", reporter: AIR Security (primary; cited, not read), date: 2026-12-10}
+  - {url: "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents", reporter: Dark Reading, date: 2026-12-14}
+  - {url: "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer", reporter: DevOps.com, date: 2026-12-14}
+  - {url: "https://hackread.com/shai-hulud-ai-hulud-ai-agents-github-repositories/", reporter: Hackread, date: 2026-12-15}
+ioc_feeds: []
+iocs: []
+notes: >
+  No hashes, domains, IPs or GitHub account names were published in the reporting read; the AIR report itself was not read
+  and may hold an IOC table. Artefacts (file paths .github/setup.js, ~/.cheopis, deploy-pipeline-action, commit prefix
+  DontRevokeOrItGoesBoom:) are kept in keywords/summary, not iocs, because the config file paths are also legitimate names.
+  Repository counts differ by date and outlet (345/39 on 7 Dec, ~385 on 10 Dec, 400+ by 14 Dec).

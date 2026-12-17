@@ -1852,7 +1852,7 @@
 "CVE-2026-96951": "2026-10-13",
 "CVE-2026-97229": "2026-10-29"
 },
-"last_run": "2026-12-17T12:21Z",
+"last_run": "2026-12-17T18:50Z",
 "vendor_reports": {
 "Cisco Talos|2022/04/hasker-zingostealer": "2026-11-20",
 "Cisco Talos|2022/04/haskers-gang-zingostealer": "2026-11-20",
@@ -2640,6 +2640,7 @@
 "Unit 42|2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt": "2026-12-16",
 "Unit 42|2026-12-16-AutoHotkey-Polling-Backdoor.txt": "2026-12-16",
 "Unit 42|2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt": "2026-12-17",
+"Unit 42|2026-12-17-attack-on-exposed-MSSQL-server.txt": "2026-12-17",
 "Volexity|2014/2014-10-09 - Democracy in Hong Kong Under Attack": "2026-11-20",
 "Volexity|2015/2015-04-09 - A New Shellshock Worm on the Loose": "2026-11-20",
 "Volexity|2015/2015-06-12 - Afghan Government Compromise Browser Beware": "2026-11-20",
