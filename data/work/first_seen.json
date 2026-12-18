@@ -1375,6 +1375,12 @@
 "hash": "a1b7e6df8d25e5a3",
 "updated": "2026-11-23"
 },
+"bex-github-actions-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "95685218b9870421",
+"updated": "2026-12-16"
+},
 "binance-theft-2026": {
 "changed": "2026-12-16",
 "first": "2026-11-20",
@@ -1880,9 +1886,9 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-17",
+"changed": "2026-12-18",
 "first": "2026-12-10",
-"hash": "4b68e471f236bad9",
+"hash": "083344f4cf401171",
 "updated": "2026-12-16"
 },
 "nestle-emperador-2026": {
@@ -1920,6 +1926,12 @@
 "first": "2026-12-08",
 "hash": "d197faf5b3cf40e8",
 "updated": "2026-12-07"
+},
+"onlyoffice-workspace-cve-2026-142119": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "e05ad1e93ad6fa03",
+"updated": "2026-12-16"
 },
 "openemr-exploitation-2026": {
 "changed": "2026-12-06",
@@ -2083,6 +2095,12 @@
 "hash": "82d16365227d43ee",
 "updated": "2026-11-27"
 },
+"sap-netweaver-cve-2026-120017": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "9a5b71d31c98d5f0",
+"updated": "2026-12-16"
+},
 "softwareok-qdir-desktopok-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
@@ -2204,10 +2222,10 @@
 "updated": "2026-12-04"
 },
 "vcenter-armory-castle-cve-2026-123890": {
-"changed": "2026-12-17",
+"changed": "2026-12-18",
 "first": "2026-12-17",
-"hash": "8fe25347588a1fc5",
-"updated": "2026-12-15"
+"hash": "1eb8ef4c00c977cc",
+"updated": "2026-12-16"
 },
 "veeam-vspc-cve-2026-58072": {
 "changed": "2026-12-04",

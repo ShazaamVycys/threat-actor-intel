@@ -1,0 +1,39 @@
+id: bex-github-actions-2026
+name: Bex (bex-co) GitHub supply-chain compromise - maintainer account used to dump production secrets into public GitHub Actions logs
+category: supply-chain
+status: contained
+activity: 2026-12-15
+disclosed: 2026-12-15
+updated: 2026-12-16   # Socket 12-15 (modified 12-16) and The Hacker News 12-15 read 2026-12-18; StepSecurity not read
+victims: >
+  Bex (bex.co), an open-source self-hosted deployment platform ("AI-native alternative to Render"); 21 public repositories
+  (~3,500 stars, 389 forks). Production secrets reachable by the affected workflows exposed (Hetzner and SSH keys, OpenBao root
+  and unseal keys, Terraform state credentials, OIDC client secrets, Kubernetes Secrets); beancount-io repo jobs also ran.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [Bex, bex-co, bex.co, beancount-io, EXFILB64, i126, X-I126-Tag, OpenBao, GitHub Actions, Novu]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Socket (15 Dec): seven unsigned commits were pushed directly to main of bex-co/bex on 15 Dec 2026 (09:26-10:13 UTC) from the
+  maintainer's account, which Socket says was "most likely compromised". They planted credential-harvesting hooks in CI scripts
+  and patched the repo's log redactor so gzip+Base64 secrets tagged "EXFILB64::" printed into public GitHub Actions logs; the
+  first stage also sent the runner environment and production kubeconfig to 109.238.87.4:46001/i126. A third wave used the
+  org's bex-co[bot] GitHub App identity to push secret-dumping workflows to 19 repos (Socket says beancount-io jobs completed;
+  StepSecurity, via THN, says this stage probably failed). Socket notes the attacker IP also appeared in the Novu compromise and
+  suggests a possibly AI-driven orchestration layer, without attribution. Socket's post also covers the Redis CI compromise
+  ([[redis-github-ci-2026]]); the same IP is listed in [[artex-2026]].
+cves: []
+techniques: [T1195.002, T1552, T1078]
+sources:
+  - {url: "https://socket.dev/blog/bex-compromise", reporter: Socket, date: 2026-12-15}
+  - {url: "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html", reporter: The Hacker News, date: 2026-12-15}
+  - {url: "https://www.stepsecurity.io/blog/bex-co-bex-compromise", reporter: "StepSecurity (not read)", date: 2026-12-15}
+ioc_feeds: []
+iocs: []
+notes: >
+  Created by the incident watch on 2026-12-18. Socket's IOC section could not be read verbatim (page truncated; only commit hashes
+  and the IP/URL in body text were read), so nothing was keyed in. Values seen in body text: IP 109.238.87[.]4 (already in
+  artex-2026 IOCs), URL hxxp://109.238.87[.]4:46001/i126, malicious commits 58f4566b..., 3789d80a..., 6e60e6f0..., 8d90bfee...,
+  64453c17..., 9f600c7c... (full hashes in Socket's timeline). Key them in from Socket's IOC export when read verbatim.

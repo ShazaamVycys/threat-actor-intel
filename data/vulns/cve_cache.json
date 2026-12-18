@@ -3748,6 +3748,18 @@
 "title": "Canto <= 3.0.4 - Unauthenticated Remote File Inclusion",
 "vendor": "flightbycanto"
 },
+"CVE-2023-34939": {
+"assigner": "mitre",
+"fetched": "2026-12-18",
+"found": true,
+"product": "n/a",
+"published": "2023-06-22",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Onlyoffice Community Server before v12.5.2 was discovered to contain a remote code execution (RCE) vulnerability via the component UploadProgress.ashx.",
+"vendor": "n/a"
+},
 "CVE-2023-35042": {
 "assigner": "mitre",
 "fetched": "2026-12-04",
@@ -3959,6 +3971,21 @@
 "state": "PUBLISHED",
 "title": "WordPress Piotnet Forms Plugin <= 1.0.25 is vulnerable to Arbitrary File Upload",
 "vendor": "Piotnet"
+},
+"CVE-2023-54357": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Joomla! com_booking component",
+"published": "2026-06-19",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Joomla com_booking 2.4.9 Information Disclosure via Account Enumeration",
+"vendor": "Artio"
 },
 "CVE-2023-54419": {
 "assigner": "VulnCheck",
@@ -8282,6 +8309,21 @@
 "title": "Improper Cleanup on Thrown Exception in GitLab",
 "vendor": "GitLab"
 },
+"CVE-2026-112363": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "crawl4ai",
+"published": "2026-10-19",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Crawl4AI 0.8.7 through 0.9.5 SSRF Bypass via SSLCertificate.from_url URL Userinfo",
+"vendor": "unclecode"
+},
 "CVE-2026-112393": {
 "assigner": "GitHub_M",
 "cvss": 9.2,
@@ -8670,6 +8712,21 @@
 "title": "Etherpad: Pre-auth arbitrary file read",
 "vendor": "ether"
 },
+"CVE-2026-114595": {
+"assigner": "icscert",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "EPICS Base",
+"published": "2026-10-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Integer overflow or wraparound in EPICS Base",
+"vendor": "The EPICS Community"
+},
 "CVE-2026-114713": {
 "assigner": "mitre",
 "cvss": 8.6,
@@ -8789,6 +8846,21 @@
 "state": "PUBLISHED",
 "title": "crawlseo before 0.2.4 Server-Side Request Forgery via Crawler",
 "vendor": "crawlseo"
+},
+"CVE-2026-115422": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Directory Server 11.5 E4S for RHEL 8",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "389-ds-base: 389-ds-base: vlv response metadata exposes protected ldap attribute values",
+"vendor": "Red Hat"
 },
 "CVE-2026-115487": {
 "assigner": "Google",
@@ -9833,6 +9905,21 @@
 "state": "PUBLISHED",
 "title": "Visual Studio Code Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
+},
+"CVE-2026-120017": {
+"assigner": "sap",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+"published": "2026-11-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+"vendor": "SAP_SE"
 },
 "CVE-2026-120201": {
 "assigner": "VulnCheck",
@@ -11346,6 +11433,21 @@
 "state": "PUBLISHED",
 "title": "Ghostscript before 10.08.0 -dSAFER Bypass via .putgstringcopy .forceput Recovery",
 "vendor": "ArtifexSoftware"
+},
+"CVE-2026-125554": {
+"assigner": "microsoft",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NetBIOS Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-125615": {
 "assigner": "jpcert",
@@ -13033,7 +13135,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
 "published": "2026-12-16",
@@ -18956,6 +19058,21 @@
 "title": "tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket",
 "vendor": "Linux"
 },
+"CVE-2026-143945": {
+"assigner": "openjs",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "node",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Node.js is vulnerable to remote code execution via memory corruption in JSON.parse() of malformed nested input",
+"vendor": "nodejs"
+},
 "CVE-2026-143951": {
 "assigner": "redhat",
 "cvss": 8.8,
@@ -20100,6 +20217,21 @@
 "title": "context-mode before 2.0.0 Command Deny Policy Bypass via Shell Syntax in ctx_execute",
 "vendor": "mksglu"
 },
+"CVE-2026-150239": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "rsyncwrapper",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "rsyncwrapper before 4.0.0 OS Command Injection via Shell-Interpreted rsync Options",
+"vendor": "jedrichards"
+},
 "CVE-2026-150359": {
 "assigner": "VulnCheck",
 "cvss": 7.1,
@@ -20454,6 +20586,10 @@
 "state": "PUBLISHED",
 "title": "Valve Source SDK 2013 before commit f7095e3 Incorrect Authorization via ent_create",
 "vendor": "Valve"
+},
+"CVE-2026-154253": {
+"fetched": "2026-12-18",
+"found": false
 },
 "CVE-2026-154269": {
 "fetched": "2026-12-17",
@@ -24599,6 +24735,21 @@
 "title": "zereight/mcp-gitlab's unauthenticated arbitrary file read via `upload_markdown` enables PAT exfiltration and full account takeover",
 "vendor": "zereight"
 },
+"CVE-2026-61689": {
+"assigner": "GitHub_M",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "xwiki-platform",
+"published": "2026-11-17",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "XWiki Platform: HQL injection in search allows unauthenticated database extraction including password hashes",
+"vendor": "xwiki"
+},
 "CVE-2026-61740": {
 "assigner": "GitHub_M",
 "cvss": 9.3,
@@ -25284,6 +25435,21 @@
 "state": "PUBLISHED",
 "title": "AnsibleForms: Authentication bypass via hard-coded default JWT signing secret",
 "vendor": "ansibleguy76"
+},
+"CVE-2026-74910": {
+"assigner": "Tcpdump",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "RackTables",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "RCE without authentication in RackTables installer",
+"vendor": "RackTables development team"
 },
 "CVE-2026-75128": {
 "assigner": "VulnCheck",
@@ -26796,7 +26962,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
