@@ -1,10 +1,10 @@
 id: state-department-shifts-2026
-name: US State Department SHIFTS embassy payment system breached and taken offline
+name: US State Department SHIFTS embassy payment system breached and taken offline; more systems taken offline 17 Dec
 category: breach
 status: ongoing
 activity: 2026-11 (about two weeks before 7 Dec 2026 per NBC News)
 disclosed: 2026-12-07
-updated: 2026-12-08   # The Record 12-08, US News (Reuters) 12-07 headline and OpenClassActions 12-08 (NBC/Fox/Nextgov summary) read 2026-12-09; NBC News, Reuters and CNBC pages not read directly
+updated: 2026-12-17   # ABC News 12-17 and Gulf News 12-17 (Reuters memo, AFP) read 2026-12-18; The Record 12-08, US News (Reuters) 12-07 headline and OpenClassActions 12-08 (NBC/Fox/Nextgov summary) read 2026-12-09; NBC News, Reuters and CNBC pages not read directly
 victims: >
   US Department of State: SHIFTS (Secure HTTP Internet File Transfer System), the unclassified system US embassies use to
   distribute funds for housing, transportation and pay; reportedly also handles transactions for other federal agencies
@@ -22,9 +22,16 @@ summary: >
   proactively protected sensitive information"; an official said the vulnerability "has been discovered and patched" and a
   workaround keeps payments moving while the platform is restored. No attacker named; The Record notes only that other recent
   federal breaches were reported (NYT) as China-linked, without tying SHIFTS to them.
+  Update 17 Dec 2026: per an internal memo seen by Reuters (via Gulf News) the State Department took "some of its computer systems"
+  offline "as a precaution", with its Cyber Incident Response Team leading the investigation; a spokesman told AFP "potentially
+  inappropriate activity was identified". ABC News (one official) said the incident "had not majorly disrupted" operations and it
+  "appears that no data was inappropriately accessed". The systems are not named, and reporting says it is unclear whether this is
+  connected to the earlier SHIFTS breach.
 cves: []
 techniques: []
 sources:
+  - {url: "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113", reporter: ABC News, date: 2026-12-17}
+  - {url: "https://gulfnews.com/world/americas/us-state-department-takes-systems-offline-after-security-incident-1.500787931", reporter: Gulf News citing Reuters and AFP, date: 2026-12-17}
   - {url: "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system", reporter: The Record (Recorded Future News), date: 2026-12-08}
   - {url: "https://www.usnews.com/news/top-news/articles/2026-12-07/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports", reporter: Reuters (via US News) citing NBC News, date: 2026-12-07}
   - {url: "https://openclassactions.com/news/data-breaches/state-department-shifts-payment-system-breach-2026.php", reporter: OpenClassActions (summary of NBC, Fox News, Nextgov/FCW), date: 2026-12-08}

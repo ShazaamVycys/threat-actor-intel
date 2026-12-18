@@ -165,6 +165,11 @@
 "first": "2026-12-11",
 "hash": "94e89ff3ca21e6b6"
 },
+"Bahamut|https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing|1": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "b8a2176abc905c38"
+},
 "Berserk Bear|https://therecord.media/uk-blames-fsb-for-energy-cyberattack|1": {
 "changed": "2026-12-14",
 "first": "2026-12-14",
@@ -2108,10 +2113,10 @@
 "updated": "2026-11-27"
 },
 "state-department-shifts-2026": {
-"changed": "2026-12-09",
+"changed": "2026-12-18",
 "first": "2026-12-09",
-"hash": "ac41a04affb86d87",
-"updated": "2026-12-08"
+"hash": "c398007a4d23cfbc",
+"updated": "2026-12-17"
 },
 "struvite-turntag-plc-2026": {
 "changed": "2026-12-14",

@@ -1221,6 +1221,21 @@
 "title": "The UserPro plugin before 4.9.17.1 for WordPress, when used on a site with the \"admin\" username, allows remote attackers to bypass authentication and obtain administrative access via a \"true\" value \u2026",
 "vendor": "n/a"
 },
+"CVE-2017-16651": {
+"assigner": "mitre",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "n/a",
+"published": "2017-11-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Roundcube Webmail before 1.1.10, 1.2.x before 1.2.7, and 1.3.x before 1.3.3 allows unauthorized access to arbitrary files on the host's filesystem, including configuration files, as exploited in the \u2026",
+"vendor": "n/a"
+},
 "CVE-2017-16944": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -1453,7 +1468,7 @@
 },
 "CVE-2018-1002200": {
 "assigner": "snyk",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "plexus-archiver",
 "published": "2018-07-25",
@@ -1720,6 +1735,16 @@
 "title": "A remote code execution vulnerability exists in Remote Desktop Services formerly known as Terminal Services when an unauthenticated attacker connects to the target system using RDP and sends \u2026",
 "vendor": "Microsoft"
 },
+"CVE-2019-1003005": {
+"assigner": "jenkins",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Jenkins Script Security Plugin",
+"published": "2019-02-06",
+"state": "PUBLISHED",
+"title": "A sandbox bypass vulnerability exists in Jenkins Script Security Plugin 1.50 and earlier in src/main/java/org/jenkinsci/plugins/scriptsecurity/sandbox/groovy/SecureGroovyScript.java that allows \u2026",
+"vendor": "Jenkins project"
+},
 "CVE-2019-10097": {
 "assigner": "apache",
 "fetched": "2026-12-15",
@@ -1900,7 +1925,7 @@
 "assigner": "apache",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Apache Solr",
 "published": "2019-12-30",
@@ -2599,6 +2624,16 @@
 "title": "Check & Log Email < 1.0.3 - Admin+ SQL Injections",
 "vendor": "Unknown"
 },
+"CVE-2021-24908": {
+"assigner": "WPScan",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Check & Log Email",
+"published": "2021-11-29",
+"state": "PUBLISHED",
+"title": "Check & Log Email < 1.0.4 - Reflected Cross-Site Scripting",
+"vendor": "Unknown"
+},
 "CVE-2021-25741": {
 "assigner": "kubernetes",
 "cvss": 8.8,
@@ -3036,6 +3071,16 @@
 "state": "PUBLISHED",
 "title": "On F5 BIG-IP 16.1.x versions prior to 16.1.2.2, 15.1.x versions prior to 15.1.5.1, 14.1.x versions prior to 14.1.4.6, 13.1.x versions prior to 13.1.5, and all 12.1.x and 11.6.x versions, undisclosed \u2026",
 "vendor": "F5"
+},
+"CVE-2022-1547": {
+"assigner": "WPScan",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Check & Log Email",
+"published": "2022-05-23",
+"state": "PUBLISHED",
+"title": "Check & Log email < 1.0.6 - Reflected Cross-Site Scripting",
+"vendor": "Unknown"
 },
 "CVE-2022-22947": {
 "assigner": "vmware",
@@ -5045,6 +5090,21 @@
 "state": "PUBLISHED",
 "title": "Print Invoice & Delivery Notes for WooCommerce <= 5.8.0 - Unauthenticated Remote Code Execution",
 "vendor": "tychesoftwares"
+},
+"CVE-2025-13780": {
+"assigner": "PostgreSQL",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "pgAdmin 4",
+"published": "2025-12-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Remote Code Execution vulnerability when restoring PLAIN-format SQL dumps in server mode (pgAdmin 4)",
+"vendor": "pgadmin.org"
 },
 "CVE-2025-14174": {
 "assigner": "Chrome",
@@ -9087,6 +9147,21 @@
 "title": "NiubiGEO before 0.3.2 Unauthenticated SSRF via /audit-plan domain Field",
 "vendor": "Albert-Weasker"
 },
+"CVE-2026-116165": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "parse-server",
+"published": "2026-10-25",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Parse Server 9.0.0 before 9.10.4-alpha.4 Unauthenticated Class Schema Deletion on MongoDB",
+"vendor": "parse-community"
+},
 "CVE-2026-116196": {
 "assigner": "VulnCheck",
 "cvss": 6.0,
@@ -9570,6 +9645,21 @@
 "state": "PUBLISHED",
 "title": "Akaunting 3.3.0 - Stored XSS through imported item names",
 "vendor": "Akaunting"
+},
+"CVE-2026-118421": {
+"assigner": "WPScan",
+"cvss": 6.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "WP Directory Kit",
+"published": "2026-11-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WP Directory Kit < 1.6.3 - Listing Admin+ SQL Injection via 'order_by' Parameter",
+"vendor": "Unknown"
 },
 "CVE-2026-118423": {
 "assigner": "WPScan",
@@ -11359,6 +11449,19 @@
 "title": "WP Remote Users Sync <= 2.3.0 - Unauthenticated Privilege Escalation via Account Takeover via Password Sync Action \u2014 cross-site user_login collision",
 "vendor": "frogerme"
 },
+"CVE-2026-125148": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Microsoft Purview",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Microsoft Purview Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-125180": {
 "assigner": "VulnCheck",
 "cvss": 6.8,
@@ -12237,7 +12340,7 @@
 "assigner": "redhat",
 "cvss": 9.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-18",
 "found": true,
 "product": "New Red Hat build of Keycloak 26.4.19",
 "published": "2026-12-15",
@@ -12250,7 +12353,7 @@
 "assigner": "oracle",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Oracle Database Server",
 "published": "2026-12-15",
@@ -19458,22 +19561,22 @@
 "assigner": "microsoft",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-14",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Windows 10 Version 1809",
 "published": "2026-12-08",
 "severity": "HIGH",
 "ssvc_automatable": "yes",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
-"title": "HTTP.sys Information Disclosure Vulnerability",
+"title": "Windows HTTP.sys Information Disclosure Vulnerability",
 "vendor": "Microsoft"
 },
 "CVE-2026-145717": {
 "assigner": "f5",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "BIG-IP",
 "published": "2026-12-09",
@@ -20540,6 +20643,21 @@
 "severity": "LOW",
 "state": "PUBLISHED",
 "title": "mcp-atlassian before 0.24.8 Session Hijacking and OAuth Proxy Resource Exhaustion",
+"vendor": "sooperset"
+},
+"CVE-2026-152976": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "mcp-atlassian",
+"published": "2026-12-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "mcp-atlassian 0.22.0 before 0.24.1 JQL/CQL Injection Bypasses Project/Space Allowlist",
 "vendor": "sooperset"
 },
 "CVE-2026-15347": {
@@ -25631,6 +25749,21 @@
 "title": "SPIP before 4.4.20 allows unauthenticated remote attackers to execute arbitrary code, as exploited in the wild in August 2026. This is related to incorrect identification of <?php blocks, and \u2026",
 "vendor": "SPIP"
 },
+"CVE-2026-77790": {
+"assigner": "WPScan",
+"cvss": 5.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "RegistrationMagic",
+"published": "2026-08-26",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "RegistrationMagic < 6.0.9.4 - Admin+ SQLi via 'rm_sortby' Parameter",
+"vendor": "Unknown"
+},
 "CVE-2026-77806": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -27035,7 +27168,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
