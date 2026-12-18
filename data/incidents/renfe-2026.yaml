@@ -1,0 +1,35 @@
+id: renfe-2026
+name: Renfe customer-data breaches (Sep 2026 ticket-sales systems; Dec 2026 theft of emails, phone numbers and hashed passwords)
+category: breach
+status: ongoing
+activity: 2026-09-24; 2026-12-11 to 2026-12-14
+disclosed: 2026-09-26
+updated: 2026-12-18   # TNW 12-18 and Renfe September notice read 2026-12-18
+victims: >
+  Renfe (Spanish state rail operator), registered website users. Sep 2026: systems related to ticket sales; identification and
+  contact data, ticket and trip data, national ID and tax ID numbers and cryptographically protected passwords may be affected.
+  Dec 2026: email addresses, phone numbers, hashed passwords and Mas Renfe loyalty card numbers stolen. Numbers affected not stated.
+sectors: [Transportation]
+countries: [Spain]
+watch: true
+keywords: [Renfe, Mas Renfe, Adif]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Renfe notice (September incident): unauthorised third-party access on 24 Sep 2026 to corporate systems related to ticket sales,
+  detected by internal monitoring; reported to CCN, OCC, CNPIC, the Guardia Civil and the AEPD; users told to change passwords.
+  TNW (18 Dec): in a second breach, "a hacker stole the email addresses, phone numbers and hashed passwords" of registered users plus
+  Mas Renfe loyalty card numbers; per Renfe's notice the intrusion began 11 Dec, data left its systems 13 Dec and it was detected
+  14 Dec. Renfe found no sign card details or ID documents were affected and no evidence of misuse; it contained systems, brought in
+  forensic specialists, rotated passwords, applied patches, restricted some connections, filed a complaint with the Guardia Civil and
+  notified the AEPD and the National Cryptologic Centre, and emailed affected users on 18 Dec telling them to change passwords. TNW
+  says the September incident reportedly started in previously compromised Adif servers and the Guardia Civil arrested the alleged
+  attacker in October (per Maldita). No attacker named for December.
+cves: []
+sources:
+  - {url: "https://thenextweb.com/news/renfe-data-breach-passwords-mas-renfe-december", reporter: TNW, date: 2026-12-18}
+  - {url: "https://www.renfe.com/es/en/ayuda/notificacion-personas-afectadas", reporter: "Renfe notice (September incident)", date: 2026-09-26}
+  - {url: "https://www.thelocal.es/20260926/cyberattack-hits-spanish-train-operator-user-data", reporter: "The Local / AFP (not read)", date: 2026-09-26}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Renfe's December notice (Spanish page) was not read directly; December details from TNW."

@@ -4,9 +4,9 @@ category: breach
 status: contained
 activity: 2026-09 (identified 2026-09-21)
 disclosed: 2026-12-11
-updated: 2026-12-14   # SecurityWeek 12-14 read 2026-12-14 (BleepingComputer 12-14 could not be fetched)
+updated: 2026-12-18   # BleepingComputer 12-18 read 2026-12-18
 victims: >
-  Deloitte (US); US employees' payroll records. Number affected not disclosed. Deloitte says no client data or client systems
+  Deloitte (US); US employees' payroll records. 389,450 individuals, including 37,296 Texans (Texas AG filing, via BleepingComputer). Deloitte says no client data or client systems
   were affected.
 sectors: [Professional Services]
 countries: [United States]
@@ -22,8 +22,13 @@ summary: >
   California filing 11 Dec. Access method and perpetrator not disclosed ("It is unclear how the company was hacked, who was behind
   the attack"). The Gentlemen ransomware group claimed to have hacked Deloitte in October, but SecurityWeek says it is unclear
   whether that claim is related.
+  Update (BleepingComputer 18 Dec): a Texas Attorney General filing puts the total at 389,450 people (37,296 in Texas). "Deloitte has
+  yet to attribute the security breach, and no extortion gang or ransomware operation has claimed the attack"; Deloitte says the data
+  has not been misused or leaked and it notified law enforcement.
 cves: []
 sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/", reporter: BleepingComputer, date: 2026-12-18}
+  - {url: "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage", reporter: "Texas AG data breach reports (not read)", date: 2026-12-18}
   - {url: "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/", reporter: SecurityWeek, date: 2026-12-14}
   - {url: "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf", reporter: "Deloitte notice to California AG (not read)", date: 2026-12-11}
   - {url: "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/", reporter: "BleepingComputer (not read; fetch failed)", date: 2026-12-14}

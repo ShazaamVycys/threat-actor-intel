@@ -1,0 +1,30 @@
+id: liberty-mutual-redwire-2026
+name: Liberty Mutual homeowners-claims photo vendor breach; Redwire extortion group emails customers (claims 47 GB, 165,014 records)
+category: extortion
+status: ongoing
+activity: 2026-12 (extortion emails 2026-12-05)
+disclosed: 2026-12-06
+updated: 2026-12-06   # BleepingComputer 12-06 read 2026-12-18
+victims: >
+  Liberty Mutual (US insurer) customers, via an unnamed third-party vendor used for photo submission in the mobile app's homeowners
+  claims flow. Redwire claims 47 GB, 165,014 insurance project records and 257,063 home photos (names, addresses, property details,
+  claim information, interior/exterior/roof photos). Liberty Mutual has not confirmed numbers; no operational impact on its systems.
+sectors: [Insurance]
+countries: [United States]
+watch: true
+keywords: [Liberty Mutual, Redwire]
+attribution: CRIMINAL
+actors:
+  - name: Redwire
+    attribution: "BleepingComputer: a new data-theft extortion gang"
+summary: >
+  BleepingComputer (6 Dec): Liberty Mutual is investigating a data breach after "a new data extortion group known as Redwire" emailed
+  customers. The data came from a third-party vendor used for photo submission in the homeowners claims flow of its mobile app;
+  Liberty Mutual suspended the vendor's access. Redwire's leak-site listing claims 47 GB, 165,014 insurance project records and 257,063
+  home photos. BleepingComputer says Redwire has also listed several healthcare organizations (URMC claimed 3.4 million records).
+cves: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/", reporter: BleepingComputer, date: 2026-12-06}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Vendor not named. Added late (disclosed 6 Dec, missed by earlier runs). Related Redwire victims may be in lifestance-2026 / osaic-wealth-2026."

@@ -1,0 +1,32 @@
+id: uk-christmas-breach-wave-2026
+name: Wave of breaches at 20+ British consumer brands in December 2026 (Yotpo, Apexx, Runa and undisclosed suppliers)
+category: breach
+status: ongoing
+activity: 2026-12 (at least 22 brands in 10 days to 2026-12-18)
+disclosed: 2026-12-18
+updated: 2026-12-18   # The Record 12-18 read 2026-12-18
+victims: >
+  At least 22 UK brands (The Record). Via Yotpo: TM Lewin, Liverpool FC, The Wimbledon Shop, Ann Summers. Via Apexx: Ryanair, Jet2,
+  Virgin Atlantic (~575,000 passengers). Via Runa gift cards: Sainsbury's, John Lewis, Marks & Spencer. Gatherwell (council and
+  charity lotteries). No shared vendor stated: Sainsbury's (Food to Order site; names, contact details, home addresses), The Range
+  (CDS Superstores), New Look, Tesco, Lakeland, HyperJar, Nobody's Child, Odd Muse, Boots (Online Doctor; prescriptions and
+  consultation outcomes), Hargreaves Lansdown, AJ Bell, Travelodge, Gumtree, Travis Perkins.
+sectors: [Retail, Travel, Financial Services, Healthcare]
+countries: [United Kingdom]
+watch: true
+keywords: [Yotpo, Apexx, Runa, Gatherwell, Sainsbury's, The Range, CDS Superstores, Lakeland, Boots Online Doctor, Travelodge, Gumtree, Travis Perkins, HyperJar]
+attribution: MIXED
+actors: []
+summary: >
+  The Record (18 Dec): more than 20 brands reported breaches in 10 days. Several share suppliers: marketing platform Yotpo (found the
+  intrusion on 10 Dec, contained it four days later; attackers contacted some clients, "a common tactic among cyber extortionists"),
+  payment platform Apexx and gift-card provider Runa; others cite undisclosed technology suppliers. The Record says "there is no
+  suggestion that the wave incidents are linked in a single campaign" and the nature of the breaches is "not yet clear". The ICO is
+  assessing reports from Sainsbury's, CDS Superstores and New Look; NCSC declined to discuss individual cases. Individually tracked:
+  [[yotpo-barnes-noble-2026]], [[ryanair-apexx-2026]], [[gift-card-platforms-2026]], [[new-look-2026]], [[hargreaves-lansdown-2026]].
+cves: []
+sources:
+  - {url: "https://therecord.media/british-brands-report-wave-of-christmas-breaches", reporter: The Record, date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "Umbrella entry for the UK wave; vendor-specific incidents have their own files. No IOCs published."

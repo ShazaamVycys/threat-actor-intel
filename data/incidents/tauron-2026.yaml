@@ -1,0 +1,31 @@
+id: tauron-2026
+name: Tauron retail subsidiaries breach; personal data of "a significant number of customers" possibly taken, ransom reportedly demanded
+category: breach
+status: ongoing
+activity: 2026-12 (disclosed 2026-12-17)
+disclosed: 2026-12-17
+updated: 2026-12-18   # The Record 12-18 and IntelliNews 12-18 read 2026-12-18
+victims: >
+  Tauron (Polish energy group, ~6 million customers): IT systems of retail subsidiaries Tauron Sprzedaz and Tauron Sprzedaz GZE;
+  personal data of "a significant number of customers" may have been obtained (number and data types not disclosed). No power-supply
+  disruption; some online customer-service channels interrupted.
+sectors: [Energy]
+countries: [Poland]
+watch: true
+keywords: [Tauron, Tauron Sprzedaz]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (18 Dec): Tauron reported a "possible breach" of IT systems of two retail subsidiaries on 17 Dec; preliminary findings
+  say an unauthorized party may have obtained customers' personal data; access to some IT systems was restricted. IntelliNews (18 Dec):
+  Tauron found "unauthorised access to data", reported it to the national CERT and the data-protection authority UODO, and told
+  customers to block their PESEL numbers and beware of impersonation calls. Rzeczpospolita, Business Insider Polska and money.pl,
+  citing unofficial sources, reported the hackers demanded a ransom, which the ministry does not intend to pay. The government says it
+  has no information linking the breach to the same-week Orlen attack ([[orlen-2026]]). No actor named.
+cves: []
+sources:
+  - {url: "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions", reporter: The Record, date: 2026-12-18}
+  - {url: "https://www.intellinews.com/corpwatch-poland-sees-no-link-between-tauron-data-breach-and-orlen-cyberattack/", reporter: IntelliNews, date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published."

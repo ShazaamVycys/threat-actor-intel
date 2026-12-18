@@ -1,0 +1,36 @@
+id: orlen-2026
+name: Orlen ransomware attack disrupts fuel-station card payments in four countries and halts gas trading on the Polish Power Exchange
+category: ransomware
+status: ongoing
+activity: 2026-12 (disclosed 2026-12-17)
+disclosed: 2026-12-17
+updated: 2026-12-18   # The Record 12-18 and IntelliNews 12-18 read 2026-12-18; Reuters 12-17 not read
+victims: >
+  Orlen (Polish state-controlled oil and gas group, ~3,500 fuel stations in Europe): card payments at stations disrupted in Poland,
+  Lithuania, Slovakia and Czechia; gas trading on the Polish Power Exchange suspended; all 30 Lithuanian stations suspended and the
+  Slovak network temporarily closed; Orlen Unipetrol temporarily unable to process some wholesale orders; refuelling delays at Warsaw
+  Chopin Airport. Refineries and power plants kept running.
+sectors: [Energy]
+countries: [Poland, Lithuania, Slovakia, Czechia]
+watch: true
+keywords: [Orlen, Orlen Unipetrol, Orlen Lietuva, Akira]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (18 Dec): Orlen disclosed a cyberattack on Thursday 17 Dec; Deputy Defence Minister Cezary Tomczyk called it "the largest
+  cyberattack on Orlen in years". Digital Affairs Minister Krzysztof Gawkowski confirmed hackers used ransomware in the Orlen attack.
+  Energy Minister Milosz Motyka told local media Orlen suspected Russia; an Orlen spokesperson told Reuters the attack likely
+  originated "from the East". Authorities have not publicly attributed it to a specific actor, and government spokesperson Adam
+  Szlapka said there was no information linking it to the same-week Tauron breach ([[tauron-2026]]). IntelliNews (18 Dec): IT systems
+  were partly shut down; a government source said there was no extortion attempt against Orlen; Radio ZET, citing unofficial sources,
+  reported security services suspect the Akira ransomware group; PM Tusk distanced himself from the Russia attribution (Interia).
+  Depot fuel distribution was later restored (The Record).
+cves: []
+techniques: [T1486]
+sources:
+  - {url: "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions", reporter: The Record, date: 2026-12-18}
+  - {url: "https://www.intellinews.com/corpwatch-poland-sees-no-link-between-tauron-data-breach-and-orlen-cyberattack/", reporter: IntelliNews, date: 2026-12-18}
+  - {url: "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/", reporter: "Reuters (not read)", date: 2026-12-17}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Akira link is from unofficial sources (Radio ZET) only; Russia suspicion is Orlen's/the energy minister's, not a formal attribution."

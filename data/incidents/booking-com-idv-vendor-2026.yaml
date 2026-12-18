@@ -1,0 +1,29 @@
+id: booking-com-idv-vendor-2026
+name: Booking.com third-party identity-verification provider breach exposing travelers' ID documents and verification images
+category: breach
+status: contained
+activity: unknown (disclosed 2026-12-17)
+disclosed: 2026-12-17
+updated: 2026-12-17   # BleepingComputer 12-17 read 2026-12-18
+victims: >
+  Booking.com customers (possibly also accommodation partners) who submitted identity verification through an unnamed third-party
+  identity verification provider: ID document data, images submitted during verification and verification results. Number not
+  disclosed.
+sectors: [Travel, Technology]
+countries: []
+watch: true
+keywords: [Booking.com, identity verification]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (17 Dec): Booking.com is notifying people that unauthorized third parties "may have accessed personal information
+  previously submitted as part of the company's identity verification process" at a third-party identity verification service
+  provider. Booking.com says "Booking.com's own systems were not affected by this incident"; the provider says it has "investigated,
+  remediated, and contained the breach". The provider, the date of the breach and the number affected were not disclosed. No actor
+  named.
+cves: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/", reporter: BleepingComputer, date: 2026-12-17}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Identity of the verification provider unknown - check whether other platforms using it report breaches."

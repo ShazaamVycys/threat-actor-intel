@@ -1243,10 +1243,10 @@
 },
 "incidents": {
 "1password-2026": {
-"changed": "2026-11-26",
+"changed": "2026-12-18",
 "first": "2026-11-26",
-"hash": "7b9e8dcd785fa2e0",
-"updated": "2026-11-25"
+"hash": "f0ba07796c90b35b",
+"updated": "2026-12-18"
 },
 "abbott-exact-sciences-2026": {
 "changed": "2026-12-17",
@@ -1392,6 +1392,12 @@
 "hash": "278e3e2d9a6fcd4c",
 "updated": "2026-12-16"
 },
+"booking-com-idv-vendor-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "d7b41e318bc5ed6a",
+"updated": "2026-12-17"
+},
 "bred-banque-populaire-2026": {
 "changed": "2026-12-03",
 "first": "2026-12-03",
@@ -1501,10 +1507,10 @@
 "updated": "2026-12-11"
 },
 "deloitte-payroll-2026": {
-"changed": "2026-12-14",
+"changed": "2026-12-18",
 "first": "2026-12-14",
-"hash": "3761f27bb7098575",
-"updated": "2026-12-14"
+"hash": "e6c3d7298ea3473c",
+"updated": "2026-12-18"
 },
 "delta-inception-2026": {
 "changed": "2026-12-15",
@@ -1794,6 +1800,12 @@
 "hash": "9a7e70d14584b587",
 "updated": "2026-12-08"
 },
+"liberty-mutual-redwire-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "11750ec0122d5789",
+"updated": "2026-12-06"
+},
 "lifestance-2026": {
 "changed": "2026-12-11",
 "first": "2026-12-06",
@@ -1968,6 +1980,12 @@
 "hash": "979d7a94258996d9",
 "updated": "2026-12-14"
 },
+"orlen-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "03decb051a0fe45f",
+"updated": "2026-12-18"
+},
 "osaic-wealth-2026": {
 "changed": "2026-12-02",
 "first": "2026-12-02",
@@ -2076,6 +2094,12 @@
 "hash": "eb47a77780997e25",
 "updated": "2026-12-15"
 },
+"renfe-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "ef1c43c20ebd377f",
+"updated": "2026-12-18"
+},
 "riken-fugaku-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -2130,6 +2154,12 @@
 "hash": "4a2a7732dbe3606b",
 "updated": "2026-11-24"
 },
+"tauron-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "a6d097488a8f175a",
+"updated": "2026-12-18"
+},
 "tceq-texas-2026": {
 "changed": "2026-12-06",
 "first": "2026-12-06",
@@ -2171,6 +2201,12 @@
 "first": "2026-11-26",
 "hash": "c6c20aac896f255f",
 "updated": "2026-11-24"
+},
+"uk-christmas-breach-wave-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "7b3ba880f38cbf47",
+"updated": "2026-12-18"
 },
 "uk-dwp-2026": {
 "changed": "2026-12-07",

@@ -6713,6 +6713,21 @@
 "title": "Junos OS: MX Series: Certificate-based IKE packets cause root-level code execution",
 "vendor": "Juniper Networks"
 },
+"CVE-2026-102498": {
+"assigner": "redhat",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-12-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Freeipa: ipa: freeipa: anonymous vlv proxy aci and delegated cn=config add permission allow unauthenticated ldap client to assume the admin identity",
+"vendor": "Red Hat"
+},
 "CVE-2026-102764": {
 "assigner": "BT",
 "cvss": 9.3,
@@ -7152,7 +7167,7 @@
 "assigner": "microsoft",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Microsoft Visual Studio 2017 version 15.9",
 "published": "2026-12-10",
@@ -7557,6 +7572,21 @@
 "title": "Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via whitespace-padded kerberos principal names (incomplete fix of cve-2025-4404 / cve-2025-7493)",
 "vendor": "Red Hat"
 },
+"CVE-2026-108122": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-11-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Freeipa: freeipa: predictable all-zero nt hash accepted for samba pass-the-hash authentication when nthash generation is disabled",
+"vendor": "Red Hat"
+},
 "CVE-2026-108391": {
 "assigner": "GitHub_M",
 "cvss": 8.7,
@@ -7784,7 +7814,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-17",
+"fetched": "2026-12-18",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -8920,6 +8950,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "389-ds-base: 389-ds-base: vlv response metadata exposes protected ldap attribute values",
+"vendor": "Red Hat"
+},
+"CVE-2026-115423": {
+"assigner": "redhat",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-12-01",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Freeipa: ipa: freeipa: unrestricted secret-attribute search grant permits authenticated value reconstruction",
 "vendor": "Red Hat"
 },
 "CVE-2026-115487": {
@@ -20350,6 +20395,21 @@
 "title": "freeDiameter 1.1.0 before 2.0.1 Stack Buffer Over-read via app_radgw auth_diam_ans()",
 "vendor": "freeDiameter"
 },
+"CVE-2026-150447": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "parse-nested-form-data",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "parse-nested-form-data from 1.0.0 before 1.1.0 Inefficient Algorithmic Complexity via parseFormData",
+"vendor": "milamer"
+},
 "CVE-2026-150504": {
 "assigner": "VulnCheck",
 "cvss": 9.2,
@@ -20496,6 +20556,21 @@
 "state": "PUBLISHED",
 "title": "Link Library <= 7.9.2 - Unauthenticated SQL Injection via 'link_url' Parameter",
 "vendor": "jackdewey"
+},
+"CVE-2026-151056": {
+"assigner": "php",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "PHP",
+"published": "2026-12-17",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SOAP WSDL schema group references resolved without a depth limit can crash PHP",
+"vendor": "PHP Group"
 },
 "CVE-2026-151070": {
 "assigner": "php",
@@ -20974,6 +21049,21 @@
 "title": "Request a Quote for WooCommerce <= 2.9.2 - Unauthenticated Arbitrary File Upload via AJAX Popup Handler",
 "vendor": "Addify"
 },
+"CVE-2026-18147": {
+"assigner": "redhat",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-09-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Freeipa: ipa: freeipa/idm: cross-site scripting vulnerability allows arbitrary code execution via crafted url",
+"vendor": "Red Hat"
+},
 "CVE-2026-1830": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -21121,6 +21211,21 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated arbitrary file read via /uploads path traversal (URL-encoded separators) leading to instance takeover",
 "vendor": "gitroomhq"
+},
+"CVE-2026-1933": {
+"assigner": "redhat",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-05-27",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: missing access check on reparse point operations",
+"vendor": "Red Hat"
 },
 "CVE-2026-19478": {
 "assigner": "GitLab",
@@ -21583,6 +21688,21 @@
 "state": "PUBLISHED",
 "title": "i2c: i801: Revert \"i2c: i801: replace acpi_lock with I2C bus lock\"",
 "vendor": "Linux"
+},
+"CVE-2026-2340": {
+"assigner": "redhat",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-05-27",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: vfs_worm does not block directory modification",
+"vendor": "Red Hat"
 },
 "CVE-2026-23696": {
 "assigner": "VulnCheck",
@@ -22228,6 +22348,21 @@
 "state": "PUBLISHED",
 "title": "Insufficient ownership check in `clientarea.php` allows an authenticated client area user to submit requests using another user\u2019s `addonId` without any ownership validation leading to unauthorized \u2026",
 "vendor": "WebPros"
+},
+"CVE-2026-3012": {
+"assigner": "redhat",
+"cvss": 8.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-05-27",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: group policy certificate enrollment uses http:// without validation",
+"vendor": "Red Hat"
 },
 "CVE-2026-30333": {
 "fetched": "2026-12-02",
@@ -23411,7 +23546,7 @@
 "assigner": "redhat",
 "cvss": 9.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Red Hat Enterprise Linux 10",
 "published": "2026-05-28",
@@ -23441,7 +23576,7 @@
 "assigner": "redhat",
 "cvss": 9.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-18",
 "found": true,
 "product": "Red Hat Enterprise Linux 10",
 "published": "2026-05-26",
@@ -24568,6 +24703,36 @@
 "title": "Orkes Conductor 3.21.21 < 3.30.2 Unauthenticated RCE via GraalVM Script Evaluators",
 "vendor": "conductor-oss"
 },
+"CVE-2026-58221": {
+"assigner": "redhat",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Samba",
+"published": "2026-12-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: authenticated ldap access to internal ldb special dns permits domain takeover",
+"vendor": "Samba"
+},
+"CVE-2026-58222": {
+"assigner": "redhat",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-07-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Samba: samba ad ldap compare filter injection and trusted-request confusion disclose protected attributes",
+"vendor": "Red Hat"
+},
 "CVE-2026-58250": {
 "assigner": "GitHub_M",
 "cvss": 7.5,
@@ -24975,7 +25140,7 @@
 "assigner": "JetBrains",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-15",
+"fetched": "2026-12-18",
 "found": true,
 "product": "TeamCity",
 "published": "2026-07-27",
@@ -25659,6 +25824,21 @@
 "title": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability",
 "vendor": "Cisco"
 },
+"CVE-2026-76578": {
+"assigner": "redhat",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-18",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-09-07",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ipa: freeipa: freeipa: unauthenticated ldap client can obtain administrator credentials via the self-managed-token aci",
+"vendor": "Red Hat"
+},
 "CVE-2026-76904": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -26196,6 +26376,21 @@
 "state": "PUBLISHED",
 "title": "Authentication Bypass in Webhook Endpoints Allowed Unauthorized Flow Execution",
 "vendor": "IBM"
+},
+"CVE-2026-85091": {
+"assigner": "VulnCheck",
+"cvss": 8.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-18",
+"found": true,
+"product": "zlib",
+"published": "2026-09-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "zlib 1.2.11 through 1.3.2 Heap Buffer Overflow via Stale gzwrite Pointer After Failed Write",
+"vendor": "zlib"
 },
 "CVE-2026-85097": {
 "assigner": "Wordfence",
