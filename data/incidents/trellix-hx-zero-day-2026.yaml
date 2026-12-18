@@ -1,0 +1,33 @@
+id: trellix-hx-zero-day-2026
+name: Trellix HX endpoint-security appliance zero-day exploited against a small number of customers (CVE-2026-13403 and related)
+category: exploitation
+status: ongoing
+activity: 2026-12 (Trellix Threat Research confirmed exploitation 5 Dec 2026 after customer reports)
+disclosed: 2026-12-08
+updated: 2026-12-16   # Trellix advisory (last updated 12-16) and SecurityOnline CVE Watchtower read 2026-12-18; Trellix KB 000015975 not read
+victims: >
+  No victims named. Trellix had "reports of exploitation from a small number of HX customers". Affects HX Primary 10.0.5, 10.0.4,
+  10.0.2, 10.0.1, 5.3.3-5.3.0 and HX-DMZ 10.0.5, 10.0.4.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [Trellix, Trellix HX, HX Console, HX-DMZ, FireEye HX, CVE-2026-13403, CVE-2026-107105, CVE-2026-107101]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Trellix's advisory "Security Update for Trellix HX Appliances" (posted 14 Dec, updated 16 Dec 2026) says it released updates
+  for a zero-day after customer reports; Trellix Threat Research confirmed exploitation on 5 Dec. Hotfix 22 released 7 Dec,
+  customer notification 8 Dec, Hotfix 25 (5.3.x HF2 / 10.0.x HF3) auto-deployed 12 Dec, CVE-2026-13403, CVE-2026-107105 and
+  CVE-2026-107101 issued 14 Dec, HX-DMZ hotfix and security content 999.110/999.210 on 16 Dec with updated IOCs. Trellix does not
+  say which CVE was exploited. CVE-2026-13403 is an unauthenticated SSRF in the HX Console PDF-generation endpoint leading to
+  command execution (CVSS 4.0 10.0 per the CVE record). Fixed by security content 999.108/999.208 or later (999.109/999.209 for
+  5.3.0-5.3.2; 999.110/999.210 for HX-DMZ).
+cves: [CVE-2026-13403, CVE-2026-107105, CVE-2026-107101]
+techniques: [T1190]
+sources:
+  - {url: "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/", reporter: Trellix, date: 2026-12-16}
+  - {url: "https://securityonline.info/cve-watchtower/cve-2026-13403/", reporter: SecurityOnline CVE Watchtower, date: 2026-12-17}
+  - {url: "https://support.trellix.com/s/article/000015975", reporter: "Trellix KB (not read)", date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "Trellix shares IOCs with customers on request only; none public. Not on CISA KEV as of 2026-12-17."

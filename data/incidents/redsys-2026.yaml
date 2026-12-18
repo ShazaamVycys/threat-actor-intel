@@ -1,0 +1,33 @@
+id: redsys-2026
+name: Redsys (Spanish card-payment processor) e-commerce gateway breach exposing ~500,000 payment cards
+category: breach
+status: contained
+activity: 2026-11 (attack at the end of November; detected 30 Nov per Redsys)
+disclosed: 2026-12-14
+updated: 2026-12-15   # BleepingComputer 12-15 read 2026-12-18; El País and EuropaPress 12-14 not read
+victims: >
+  Redsys (Spain's leading electronic payment processor, ~1.6 million merchants). About 500,000 cards "could have been
+  compromised" (Redsys; early bank-sourced reports said 3 million): buyers who entered card details manually on the e-commerce
+  gateway. Card numbers, expiry dates and CVV codes exposed per EuropaPress; reports conflict on cardholder names.
+sectors: [Financial Services]
+countries: [Spain]
+watch: true
+keywords: [Redsys]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Attackers breached part of Redsys's e-commerce payment gateway at the end of November 2026; Redsys detected it on 30 Nov, says
+  the incident "has been neutralized", and disclosed on 14 Dec, delaying notice under GDPR Art. 34(3)(b) to prevent further fraud.
+  Physical stores, card terminals, Bizum and purchases with saved cards were reportedly not affected. Redsys put the exposure at
+  ~500,000 cards (0.34% of instruments it handles), reports no linked fraud, and informed Spain's financial, data-protection and
+  cybersecurity authorities. No attribution.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/", reporter: BleepingComputer, date: 2026-12-15}
+  - {url: "https://x.com/redsys_es/status/2132588359050461221", reporter: "Redsys (not read)", date: 2026-12-14}
+  - {url: "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html", reporter: "El País (not read)", date: 2026-12-14}
+  - {url: "https://www.europapress.es/economia/finanzas-00340/noticia-redsys-detecta-ciberataque-black-friday-salda-robo-datos-500000-tarjeta-20261214224053.html", reporter: "EuropaPress (not read)", date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published."

@@ -1345,6 +1345,12 @@
 "hash": "aeb85f0a5544d378",
 "updated": "2026-12-04"
 },
+"barracuda-esg-cve-2026-151754": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "f2f84978dd7fb8cf",
+"updated": "2026-12-17"
+},
 "bazaarvoice-2026": {
 "changed": "2026-12-02",
 "first": "2026-12-02",
@@ -2047,6 +2053,12 @@
 "hash": "fd3b3a5e41af4861",
 "updated": "2026-12-16"
 },
+"redsys-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "eb47a77780997e25",
+"updated": "2026-12-15"
+},
 "riken-fugaku-2026": {
 "changed": "2026-11-24",
 "first": "2026-11-24",
@@ -2118,6 +2130,12 @@
 "first": "2026-12-09",
 "hash": "b79899dc94ab5014",
 "updated": "2026-12-08"
+},
+"trellix-hx-zero-day-2026": {
+"changed": "2026-12-18",
+"first": "2026-12-18",
+"hash": "74edcf9c66ea1a2e",
+"updated": "2026-12-16"
 },
 "tsmc-employee-data-2026": {
 "changed": "2026-11-27",
