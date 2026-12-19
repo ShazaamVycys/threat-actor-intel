@@ -1,15 +1,15 @@
 id: mitel-micollab-zero-days-2026
-name: Mitel MiCollab zero-day exploitation (five CVEs added to CISA KEV)
+name: Mitel MiCollab / MiVB SVI zero-day exploitation (MISA-2026-0012 and MISA-2026-0015; 13 CVEs on CISA KEV)
 category: exploitation
 status: ongoing
-activity: 2026-11 (victim server talking to attacker infrastructure since 9 Nov; web shell placed 15 Nov)
+activity: 2026-11 to 2026-12 (victim server talking to attacker infrastructure since 9 Nov; web shell placed 15 Nov; further zero-day exploitation reported by Mitel 2 Dec)
 disclosed: 2026-11-25
-updated: 2026-11-26
-victims: At least two organisations running Mitel MiCollab (unnamed); one had a privileged MiCollab server compromised and its identity infrastructure reached
+updated: 2026-12-18
+victims: Multiple organisations running Mitel MiCollab or MiVoice Business SVI (unnamed); in the first wave at least two organisations running Mitel MiCollab (unnamed); one had a privileged MiCollab server compromised and its identity infrastructure reached
 sectors: [Unknown]
 countries: []
 watch: true
-keywords: [MiCollab, Mitel, MISA-2026-0012, CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324]
+keywords: [MiCollab, Mitel, MiVB SVI, MISA-2026-0012, MISA-2026-0015, CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112, CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -19,9 +19,20 @@ summary: >
   infrastructure since 9 Nov. Some activity may have been AI-assisted (attacker infrastructure talked to two commercial AI
   API services). Possibly an extortion campaign. Mitel announced patches for the five CVEs on 16 Nov (MISA-2026-0012, updated
   24 Nov). CISA added all five to KEV on 25 Nov (due dates 28 Nov for four, 9 Dec for CVE-2026-133311).
-cves: [CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324]
+  Second wave: Mitel advisory MISA-2026-0015 (2 Dec 2026) said further MiCollab (10.3.0.18 and earlier) and MiVB SVI
+  (R2.1.0.9 and earlier) flaws "are being actively exploited", with only service-impacting hardening scripts (KB000129466)
+  at first. On 18 Dec Mitel's updated advisory assigned 15 CVEs and released fixes (MiCollab 10.3 HF1 / 10.3.0.105, MiVB SVI
+  R2.1.0.9-06), per SecurityOnline. CISA added eight of them to KEV on 18 Dec 2026 (due 21 Dec): CVE-2026-146888,
+  CVE-2026-146859 and CVE-2026-155112 (OS command injection), CVE-2026-146879 (hard-coded credentials), CVE-2026-146868
+  (unrestricted file upload, MiCollab and MiVoice), CVE-2026-146857 (SQL injection), CVE-2026-155117 (untrusted search
+  path) and CVE-2026-155111 (insecure default initialization). No ransomware use recorded by CISA.
+cves: [CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324, CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112]
 techniques: []
 sources:
+  - {url: "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog", reporter: CISA KEV (catalog entries read; alert page not reachable this run), date: 2026-12-18}
+  - {url: "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015", reporter: Mitel MISA-2026-0015 (not read this run), date: 2026-12-18}
+  - {url: "https://securityonline.info/mitel-micollab-mivb-svi-zero-day-exploited/", reporter: SecurityOnline (secondary; summarises MISA-2026-0015 update), date: 2026-12-18}
+  - {url: "https://fieldeffect.com/blog/active-exploitation-micollab", reporter: Field Effect, date: 2026-12-01}
   - {url: "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/", reporter: SecurityWeek (Accenture research), date: 2026-11-26}
   - {url: "https://accenture.github.io/cyber-intelligence/micollab-exploitation/", reporter: Accenture (primary; not read this run), date: 2026-11-26}
   - {url: "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog", reporter: CISA KEV, date: 2026-11-25}
@@ -31,4 +42,7 @@ iocs: []
 notes: >
   "The researchers have not linked the attacks to a known cybercrime group" (SecurityWeek, quoting Accenture). The Accenture
   report and Mitel advisory could not be opened in this run, so any IOC table, ATT&CK IDs and affected/fixed versions were not
-  captured; capture IOCs from the Accenture report when it can be read.
+  captured; capture IOCs from the Accenture report when it can be read. SecurityOnline reports that Mitel published no
+  IOCs for MISA-2026-0015; reported attacker hunting artefacts (files under /pictures/, shell.asp, requests to
+  /awcuser/cgi-bin/) are not IOCs and were not keyed in. MISA-2026-0015 fixed versions and CVE list are from secondary
+  reporting; verify against Mitel's advisory. No discoverer or actor has been named for the second wave.
