@@ -7266,6 +7266,21 @@
 "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-105537": {
+"assigner": "microsoft",
+"cvss": 5.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-19",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-11-10",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Mailslot File System Information Disclosure Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-105697": {
 "assigner": "GitHub_M",
 "cvss": 9.9,
@@ -13138,6 +13153,21 @@
 "title": "Apache Camel: Camel-FTP command injection - a CR or LF in a file or directory name sends an extra FTP command",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-129922": {
+"assigner": "SN",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-19",
+"found": true,
+"product": "ServiceNow AI Platform",
+"published": "2026-12-17",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cross-Site Scripting in ServiceNow AI Platform",
+"vendor": "ServiceNow"
+},
 "CVE-2026-129975": {
 "assigner": "redhat",
 "cvss": 8.1,
@@ -13371,7 +13401,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-19",
 "found": true,
 "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
 "published": "2026-12-16",
@@ -14360,6 +14390,21 @@
 "state": "PUBLISHED",
 "title": "D-Link DIR-600L GENA gena.cgi genacgi_main os command injection",
 "vendor": "D-Link"
+},
+"CVE-2026-133518": {
+"assigner": "SN",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-19",
+"found": true,
+"product": "ServiceNow AI Platform",
+"published": "2026-12-17",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Improper Authentication in ServiceNow AI Platform",
+"vendor": "ServiceNow"
 },
 "CVE-2026-133525": {
 "assigner": "Patchstack",
@@ -18326,6 +18371,21 @@
 "title": "react-native-pure-jwt before 3.1.1 JWT Signature Verification Bypass via alg none",
 "vendor": "zaguiini"
 },
+"CVE-2026-138442": {
+"assigner": "SN",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-19",
+"found": true,
+"product": "ServiceNow AI Platform",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
+"vendor": "ServiceNow"
+},
 "CVE-2026-138444": {
 "assigner": "VulnCheck",
 "cvss": 8.4,
@@ -19268,7 +19328,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-19",
 "found": true,
 "product": "Linux",
 "published": "2026-12-03",
@@ -23758,7 +23818,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-19",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -27385,6 +27445,21 @@
 "title": "D-Link DAP-1360 6.14 Unauthenticated RCE via Web Management Interface",
 "vendor": "D-LINK"
 },
+"CVE-2026-95855": {
+"assigner": "GitHub_M",
+"cvss": 9.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-19",
+"found": true,
+"product": "mcp-server-circleci",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+"vendor": "CircleCI-Public"
+},
 "CVE-2026-95856": {
 "assigner": "GitHub_M",
 "cvss": 9.5,
@@ -27631,7 +27706,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "found": true,
 "product": "Linux",
 "published": "2026-11-02",
@@ -27665,7 +27740,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-18",
+"fetched": "2026-12-19",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
