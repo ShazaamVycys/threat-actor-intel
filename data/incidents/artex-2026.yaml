@@ -4,12 +4,15 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-15   # Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-19   # Sophos CTU 'Backstage at an ARTEX financial campaign' (stored copy, truncated; SecurityOnline 12-04 date) and Vectra 12-02 read 2026-12-19; Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
   The College Board (US; reported 28 Nov, see college-board-2026); Greek Foreign and Justice ministries (Vapor Panda per
-  ProtoThema / CrowdStrike; see greece-ministries-2026)
+  ProtoThema / CrowdStrike; see greece-ministries-2026); about 100 mostly financial-services organizations (digital-asset and
+  payment platforms, Indonesian payment / e-wallet / digital-bank providers, other Southeast Asia, Middle East, South Asia,
+  West Africa) per Sophos CTU; Dutch Institute for Vulnerability Disclosure (DIVD, breached 21 Sep, attacker "likely using ARTEX"
+  per its forensic report, via Vectra)
 sectors: [Financial services, Cryptocurrency, Government, Telecommunications, Defense, Aerospace, Semiconductors, Technology, Software, Pharmaceuticals]
 countries: [South Korea, Southeast Asia, Greece, Global]
 attribution: MIXED
@@ -77,9 +80,16 @@ summary: >
   Unit 42 (15 Dec): in an Inception (CL-CRI-1331) extortion incident the actor enumerated infrastructure with ARTEX's api-recon
   skill; the source IP briefly exposed an ARTEX console on port 8787, and wider targeting hit healthcare, manufacturing,
   high-technology and retail organizations (see [[delta-inception-2026]]).
+  Sophos CTU (reported 4 Dec by SecurityOnline): an exposed ARTEX host showed "approximately 100 organizations" targeted, with up
+  to 16 concurrent intrusion tasks between 9 Oct and 11 Nov, about 80% financial services; "insufficient evidence to attribute
+  this activity to a known threat group"; tasks excluded mainland-Chinese IP ranges; AdaptixC2 backdoor (msdtc.exe) staged on
+  the host; no exfiltration, ransomware or extortion observed. Vectra (2 Dec) adds the DIVD breach via two helpdesk zero-days.
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign", reporter: Sophos CTU (financial campaign; no attribution), date: 2026-12-04}
+  - {url: "https://securityonline.info/sophos-ctu-artex-financial-campaign/", reporter: SecurityOnline (on Sophos CTU), date: 2026-12-04}
+  - {url: "https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september", reporter: Vectra AI, date: 2026-12-02}
   - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt", reporter: Palo Alto Networks Unit 42 (CL-CRI-1331 / Inception), date: 2026-12-15}
   - {url: "https://www.ic3.gov/PSA/2026/PSA261205", reporter: "FBI IC3 PSA (not read - fetch permission timed out; via Data Phoenix)", date: 2026-12-05}
   - {url: "https://dataphoenix.info/news/fbi-december-2026-ai-enabled-cyberattack-advisory", reporter: Data Phoenix (on FBI PSA261205), date: 2026-12-05}
@@ -111,6 +121,9 @@ ioc_feeds:
   - unit42:2026-10-30-activity-using-ARTEX-agentic-AI.txt
   - unit42:2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt
 iocs:
+  # Sophos CTU financial campaign (IPs read verbatim in the report body)
+  - {type: ipv4, value: "85.202.161[.]25", context: "Sophos CTU: ARTEX operational host (orchestrator, LLM gateway, open directory) in financial-sector campaign", source: "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"}
+  - {type: ipv4, value: "45.249.89[.]172", context: "Sophos CTU: second host with same LLM gateway fingerprint and AdaptixC2 listeners", source: "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"}
   # Microsoft (Storm-0940); the three 144.172.64.x addresses are also in Wiz's table
   - {type: ipv4, value: "144.172.64[.]128", context: "Microsoft: Storm-0940 ARTEX activity", source: "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"}
   - {type: ipv4, value: "144.172.64[.]99", context: "Microsoft: Storm-0940 ARTEX activity", source: "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"}
@@ -251,6 +264,8 @@ iocs:
   - {type: user-agent, value: "artex-enrich/1.0", context: "Kodem: ARTEX user agent seen against targets", source: "https://www.kodemsecurity.com/resources/artex-ai-pentest-framework-backdoored-docker-image-iocs-response-runbook"}
   - {type: user-agent, value: "Mozilla/5.0 (compatible; ArtEx/1.0)", context: "Kodem: ARTEX user agent seen against targets", source: "https://www.kodemsecurity.com/resources/artex-ai-pentest-framework-backdoored-docker-image-iocs-response-runbook"}
 notes: >
+  2026-12-19: Sophos CTU's IOC table (three AdaptixC2 msdtc.exe hashes: SHA256/SHA1/MD5) could not be read verbatim (page fetch
+  truncated); only the two host IPs from the report body were captured. Re-read the Sophos page for the hashes.
   2026-12-05: Data Phoenix reports a broadened FBI warning (ic3.gov PSA261205, to be read with the 13 Nov FLASH) that AI-enabled
   campaigns have targeted government, law enforcement and other critical-infrastructure organizations worldwide since at least
   October 2026, naming ARTEX as one example of a broader set of tools; no victims, IOCs or CVEs named per the article. The PSA
