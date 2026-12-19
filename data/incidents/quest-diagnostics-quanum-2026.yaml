@@ -1,0 +1,31 @@
+id: quest-diagnostics-quanum-2026
+name: Quest Diagnostics Quanum Lab Services Manager breach - health data of ~2.45 million patients
+category: breach
+status: contained
+activity: 2026-10 (discovered 2026-10-21)
+disclosed: 2026-10
+updated: 2026-12-18   # BleepingComputer 12-18 (citing Quest SEC 8-K) read 2026-12-19
+victims: >
+  Quest Diagnostics (US clinical laboratory); about 2.45 million individuals notified (SEC 8-K, via BleepingComputer).
+sectors: [Healthcare]
+countries: [United States]
+watch: true
+keywords: [Quest Diagnostics, Quanum, Quanum Lab Services Manager, LSM]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (18 Dec 2026, citing Quest's SEC Form 8-K): on 21 Oct 2026 Quest discovered that a threat actor had gained
+  unauthorized access to its Quanum Lab Services Manager (LSM), an online platform healthcare providers use to order lab tests,
+  access results and manage lab services. Quest is "notifying approximately 2.45 million individuals affected by this incident via
+  direct mailed notices". Exposed data varies by individual and may include names, contact information, gender, dates of birth,
+  Social Security numbers, laboratory tests ordered, diagnosis codes and test results, and health insurance plan names and
+  group/member IDs. Kroll identity monitoring offered; Quest says operations were not materially disrupted. Access method and
+  start date not disclosed; no actor or group named and no claim reported.
+cves: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/", reporter: BleepingComputer, date: 2026-12-18}
+  - {url: "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm", reporter: "Quest Diagnostics SEC Form 8-K (not read; quoted by BleepingComputer)", date: 2026-12-18}
+  - {url: "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/", reporter: "BleepingComputer (earlier report, not read)", date: 2026-10}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. October disclosure article not read; disclosed date is month-only."

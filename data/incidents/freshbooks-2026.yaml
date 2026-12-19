@@ -1,0 +1,30 @@
+id: freshbooks-2026
+name: FreshBooks takes cloud accounting platform offline after security incident
+category: other
+status: ongoing
+activity: 2026-12-17
+disclosed: 2026-12-18
+updated: 2026-12-18   # BleepingComputer 12-18 read 2026-12-19
+victims: >
+  FreshBooks (cloud accounting and invoicing platform); multi-day outage of accounting, payment processing, payroll, mobile apps,
+  billing and support for its customers. No customer data impact confirmed so far.
+sectors: [Technology, Financial Services]
+countries: [Canada]
+watch: true
+keywords: [FreshBooks]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (18 Dec 2026): FreshBooks posted "emergency maintenance" on its status page at 9:21 AM ET on 17 Dec and on 18 Dec
+  confirmed a security incident: "On December 17, 2026, we identified a security threat attempting to target our system." The outage
+  lasted more than 24 hours, with restoration targeted for the weekend; affected services included accounting, payment processing,
+  automatic expense imports, Android/iOS apps, payroll, the free invoice creator, website, billing and customer support. FreshBooks
+  has not said what the threat was, whether systems were compromised or whether ransomware was involved; it told customers it had
+  "no indication that information on your account was impacted" while the review continues. No actor named.
+cves: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/", reporter: BleepingComputer, date: 2026-12-18}
+  - {url: "https://status.freshbooks.com/incidents/dt5v35rvyq3f", reporter: "FreshBooks status page (not read)", date: 2026-12-17}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Nature of the threat undisclosed; recheck for a ransomware claim or data-impact update."

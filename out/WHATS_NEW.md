@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-13 to 2026-12-19)
 
-Built 2026-12-19 12:19 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-19 18:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 8 / 0 |
-| Incidents — new / updated | 43 / 16 |
+| Incidents — new / updated | 46 / 16 |
 | Actor IOCs (vendor reports) | 6 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 72 |
@@ -19,7 +19,7 @@ Built 2026-12-19 12:19 UTC. Newest first. "New" = first added to this dataset in
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
 - `2026-12-19` **[CVE-2026-9198](https://www.cve.org/CVERecord?id=CVE-2026-9198)** IBM Langflow OSS — Unauthenticated Remote Code Execution via Auto-Login Bypass and Code Validation · CVSS 9.8 · EPSS 0.7088 · _CISA KEV 2026-08-04; CISA ADP: exploitation active_ — [GitHub](https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER) · [GitHub](https://github.com/RiadhBenlamine/CVE-2026-9198-exploit)
-- `2026-12-19` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9981 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) · [GitHub](https://github.com/JustDanz/CVE-2026-142748) · [GitHub](https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC) +86
+- `2026-12-19` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9984 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/johnlodan/nemesiis-rce) · [GitHub](https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH) · [GitHub](https://github.com/10021725/CVE-2026-142748-Toolkit-v3.1) +88
 - `2026-12-19` **[CVE-2026-140097](https://www.cve.org/CVERecord?id=CVE-2026-140097)** vitejs vite — Vite: Remote code execution using `__vite-browser-external` virtual module · CVSS 9.1 · EPSS 0.5948 · _incident: vite-cve-2026-140097; CISA KEV 2026-12-11; CISA ADP: exploitation active_ — [GitHub](https://github.com/Quaerendir/cve-2026-140097-vite-audit) · [GitHub](https://github.com/numoru-ia/vite-host-check) · [GitHub](https://github.com/googlesky/CVE-2026-140097) +5
 - `2026-12-19` **[CVE-2026-131524](https://www.cve.org/CVERecord?id=CVE-2026-131524)** Cisco Cisco Secure Firewall Adaptive Security Appliance (ASA) Software — Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN … · CVSS 10.0 · EPSS 0.0985 · _incident: cisco-asa-ftd-cve-2026-131524; CISA KEV 2026-12-16; CISA ADP: exploitation active_ — [GitHub](https://github.com/MrMusaaa/cve-2026-131524-recon) · [GitHub](https://github.com/foxcornlab/cisco-asa-ftd-scanner) · [GitHub](https://github.com/raikoit/CVE-2026-131524-cisco-asa-check) +2
 - `2026-12-18` **[CVE-2026-90436](https://www.cve.org/CVERecord?id=CVE-2026-90436)** Apache Software Foundation Apache Axis 1.x (EOL) — Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName · CVSS 9.8 · EPSS 0.7186 · _CISA KEV 2026-11-18; CISA ADP: exploitation active_ · _bulk-generated PoC only_ — [GitHub](https://github.com/sweetpotatohack/CVE-2026-90436)
@@ -65,7 +65,10 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-19` **FreshBooks takes cloud accounting platform offline after security incident** (`freshbooks-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-18, updated 2026-12-18 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
+- `2026-12-19` **Quest Diagnostics Quanum Lab Services Manager breach - health data of ~2.45 million patients** (`quest-diagnostics-quanum-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-10, updated 2026-12-18 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 - `2026-12-19` **ServiceNow AI Platform unauthenticated sandbox-escape RCE (CVE-2026-138442) exploited** (`servicenow-cve-2026-138442`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-18, updated 2026-12-18 — [thehackernews.com](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+- `2026-12-19` **Julia language CI secrets compromise - AWS keys, PyPI tokens, deploy and R2 keys stolen via leaked sealing key** (`julia-ci-secrets-2026`) — UNATTRIBUTED; supply-chain, contained; no IOCs yet; reported 2026-12-16, updated 2026-12-17 — [thehackernews.com](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)
 - `2026-12-18` **Orlen ransomware attack disrupts fuel-station card payments in four countries and halts gas trading on the Polish Power Exchange** (`orlen-2026`) — UNATTRIBUTED; ransomware, ongoing; no IOCs yet; reported 2026-12-17, updated 2026-12-18 — [therecord.media](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
 - `2026-12-18` **Renfe customer-data breaches (Sep 2026 ticket-sales systems; Dec 2026 theft of emails, phone numbers and hashed passwords)** (`renfe-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-09-26, updated 2026-12-18 — [thenextweb.com](https://thenextweb.com/news/renfe-data-breach-passwords-mas-renfe-december)
 - `2026-12-18` **Tauron retail subsidiaries breach; personal data of "a significant number of customers" possibly taken, ransom reportedly demanded** (`tauron-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-17, updated 2026-12-18 — [therecord.media](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)

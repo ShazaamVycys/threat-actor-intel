@@ -1668,6 +1668,12 @@
 "hash": "7ce173c27d560644",
 "updated": "2026-12-14"
 },
+"freshbooks-2026": {
+"changed": "2026-12-19",
+"first": "2026-12-19",
+"hash": "6808aea8c5b78bdc",
+"updated": "2026-12-18"
+},
 "ghana-banking-agent-swarm-2026": {
 "changed": "2026-12-06",
 "first": "2026-12-06",
@@ -1769,6 +1775,12 @@
 "first": "2026-12-01",
 "hash": "ab92ba2dcbe3420d",
 "updated": "2026-11-30"
+},
+"julia-ci-secrets-2026": {
+"changed": "2026-12-19",
+"first": "2026-12-19",
+"hash": "c285609d580b40fa",
+"updated": "2026-12-17"
 },
 "kmex-imss-mexico-2026": {
 "changed": "2026-12-06",
@@ -2057,6 +2069,12 @@
 "first": "2026-11-20",
 "hash": "76fe06f687f2b999",
 "updated": "2026-11-20"
+},
+"quest-diagnostics-quanum-2026": {
+"changed": "2026-12-19",
+"first": "2026-12-19",
+"hash": "0c8571286698b25b",
+"updated": "2026-12-18"
 },
 "rackspace-spot-2026": {
 "changed": "2026-11-24",
