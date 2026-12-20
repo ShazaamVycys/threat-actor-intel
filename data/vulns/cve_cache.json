@@ -1483,7 +1483,7 @@
 },
 "CVE-2018-1002200": {
 "assigner": "snyk",
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "found": true,
 "product": "plexus-archiver",
 "published": "2018-07-25",
@@ -6013,6 +6013,21 @@
 "state": "PUBLISHED",
 "title": "code-server session cookie can be extracted by having user visit specially crafted proxy URL",
 "vendor": "coder"
+},
+"CVE-2025-48572": {
+"assigner": "google_android",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Android",
+"published": "2025-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "In multiple locations, there is a possible way to launch activities from the background due to a permissions bypass. This could lead to local escalation of privilege with no additional execution \u2026",
+"vendor": "Google"
 },
 "CVE-2025-48703": {
 "assigner": "mitre",
@@ -13897,6 +13912,21 @@
 "title": "WebToffee Product Feed before 2.4.4 Authorization Bypass via Hard-coded Cron Salt",
 "vendor": "webtoffee"
 },
+"CVE-2026-133146": {
+"assigner": "Ping Identity",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-20",
+"found": true,
+"product": "PingAM",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+"vendor": "Ping Identity"
+},
 "CVE-2026-133168": {
 "assigner": "VulnCheck",
 "cvss": 8.5,
@@ -19438,7 +19468,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "found": true,
 "product": "Linux",
 "published": "2026-12-07",
@@ -20744,6 +20774,21 @@
 "state": "PUBLISHED",
 "title": "context-mode before 2.0.0 Command Deny Policy Bypass via Shell Syntax in ctx_execute",
 "vendor": "mksglu"
+},
+"CVE-2026-150238": {
+"assigner": "VulnCheck",
+"cvss": 5.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-20",
+"found": true,
+"product": "agent-infra/mcp-server-filesystem",
+"published": "2026-12-17",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "agent-infra/mcp-server-filesystem through 1.2.29 Path Validation Bypass via Colliding Directory Prefix",
+"vendor": "ByteDance"
 },
 "CVE-2026-150239": {
 "assigner": "VulnCheck",
@@ -27931,6 +27976,19 @@
 "title": "ipv4: free inet_opt and ireq_opt after an RCU grace period",
 "vendor": "Linux"
 },
+"CVE-2026-98499": {
+"assigner": "Linux",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Linux",
+"published": "2026-10-18",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "HID: wacom: fix OOB read in wacom_wac_pen_serial_enforce()",
+"vendor": "Linux"
+},
 "CVE-2026-99235": {
 "assigner": "Linux",
 "cvss": 7.8,
@@ -27969,7 +28027,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

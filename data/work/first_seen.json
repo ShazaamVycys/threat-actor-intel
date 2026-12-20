@@ -555,6 +555,11 @@
 "first": "2026-11-29",
 "hash": "92114b789f4f8887"
 },
+"Kimsuky|https://www.genians.co.kr/en/blog/threat_intelligence/nodelinkrat|1": {
+"changed": "2026-12-20",
+"first": "2026-12-20",
+"hash": "99967aef760a050e"
+},
 "Kimsuky|https://www.genians.co.kr/en/blog/threat_intelligence/operation-gitpower|1": {
 "changed": "2026-12-02",
 "first": "2026-12-02",
@@ -579,6 +584,11 @@
 "changed": "baseline",
 "first": "baseline",
 "hash": "0d49744e5cdb84f2"
+},
+"Lazarus Group|https://asec.ahnlab.com/en/97207/|1": {
+"changed": "2026-12-20",
+"first": "2026-12-20",
+"hash": "e0ca6994af01bff7"
 },
 "Lazarus Group|https://documents.trendmicro.com/assets/pdf/Annual-APT-Report-2025.pdf|1": {
 "changed": "baseline",
@@ -694,6 +704,11 @@
 "changed": "baseline",
 "first": "baseline",
 "hash": "6409abf2ffe8d718"
+},
+"MuddyWater|https://www.catonetworks.com/blog/cato-ctrl-research-suspected-iranian-muddywater-activity-using-israel-tax-authority-lures-simplehelp/|1": {
+"changed": "2026-12-20",
+"first": "2026-12-20",
+"hash": "3e977676289763aa"
 },
 "MuddyWater|https://www.rapid7.com/blog/post/tr-muddying-tracks-state-sponsored-shadow-behind-chaos-ransomware/|1": {
 "changed": "2026-11-29",
