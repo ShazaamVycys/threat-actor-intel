@@ -81,6 +81,16 @@
 "title": "Signal handler race condition in OpenSSH before 4.4 allows remote attackers to cause a denial of service (crash), and possibly execute arbitrary code if GSSAPI authentication is enabled, via \u2026",
 "vendor": "n/a"
 },
+"CVE-2007-2386": {
+"assigner": "mitre",
+"fetched": "2026-12-20",
+"found": true,
+"product": "n/a",
+"published": "2007-05-24",
+"state": "PUBLISHED",
+"title": "Buffer overflow in mDNSResponder in Apple Mac OS X 10.4 up to 10.4.9 allows remote attackers to cause a denial of service (application termination) or execute arbitrary code via a crafted UPnP \u2026",
+"vendor": "n/a"
+},
 "CVE-2007-2447": {
 "assigner": "redhat",
 "fetched": "2026-12-12",
@@ -1891,6 +1901,16 @@
 "title": "lib/DocumentToText.php in OpenCats before 0.9.4-3 has XXE that allows remote users to read files on the underlying operating system. The attacker must upload a file in the docx or odt format.",
 "vendor": "n/a"
 },
+"CVE-2019-13627": {
+"assigner": "mitre",
+"fetched": "2026-12-20",
+"found": true,
+"product": "n/a",
+"published": "2019-09-25",
+"state": "PUBLISHED",
+"title": "It was discovered that there was a ECDSA timing attack in the libgcrypt20 cryptographic library. Version affected: 1.8.4-5, 1.7.6-2+deb9u3, and 1.6.3-2+deb8u4. Versions fixed: 1.8.5-2 and \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-14241": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -2298,6 +2318,19 @@
 "title": "Netlogon Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2020-17136": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Windows 10 Version 1803",
+"published": "2020-12-09",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2020-19248": {
 "assigner": "mitre",
 "cvss": 5.1,
@@ -2508,7 +2541,7 @@
 "assigner": "qualcomm",
 "cvss": 8.4,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "found": true,
 "product": "Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon \u2026",
 "published": "2021-05-07",
@@ -3368,6 +3401,21 @@
 "title": "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2022-30216": {
+"assigner": "microsoft",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Windows 10 Version 21H1",
+"published": "2022-07-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows Server Service Tampering Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2022-31626": {
 "assigner": "php",
 "cvss": 7.5,
@@ -4038,7 +4086,7 @@
 "assigner": "mitre",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-20",
 "found": true,
 "product": "n/a",
 "published": "2023-10-10",
@@ -6212,6 +6260,21 @@
 "state": "PUBLISHED",
 "title": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, \u2026",
 "vendor": "Meta"
+},
+"CVE-2025-55680": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Windows 10 Version 1809",
+"published": "2025-10-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2025-55752": {
 "assigner": "apache",
@@ -20195,7 +20258,7 @@
 "assigner": "mitre",
 "cvss": 9.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "found": true,
 "product": "MiCollab",
 "published": "2026-12-18",
@@ -21016,7 +21079,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "found": true,
 "product": "PHP",
 "published": "2026-12-17",
@@ -21315,6 +21378,21 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with \u2026",
+"vendor": "Mitel"
+},
+"CVE-2026-155121": {
+"assigner": "mitre",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "MiCollab",
+"published": "2026-12-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands \u2026",
 "vendor": "Mitel"
 },
 "CVE-2026-155645": {
@@ -25534,6 +25612,10 @@
 "title": "Gitea Org-mode file disclosure and code execution",
 "vendor": "Gitea"
 },
+"CVE-2026-59872": {
+"fetched": "2026-12-20",
+"found": false
+},
 "CVE-2026-60004": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -26025,6 +26107,21 @@
 "title": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
 "vendor": "agentfront"
 },
+"CVE-2026-67601": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Rotor CMS",
+"published": "2026-12-09",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Rotor CMS before 14.9.0 Server-Side Request Forgery via resolve-image Endpoint",
+"vendor": "visavi"
+},
 "CVE-2026-68524": {
 "assigner": "apache",
 "cvss": 7.5,
@@ -26370,6 +26467,21 @@
 "title": "RCE without authentication in RackTables installer",
 "vendor": "RackTables development team"
 },
+"CVE-2026-75127": {
+"assigner": "VulnCheck",
+"cvss": 7.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-20",
+"found": true,
+"product": "mx-core",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "mx-core < 15.2.0 SSRF Guard Bypass via Hex-Compressed IPv4-Mapped IPv6 Address",
+"vendor": "mx-space"
+},
 "CVE-2026-75128": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -26668,6 +26780,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Code Injection Vulnerability in Code Validation Endpoint",
+"vendor": "IBM"
+},
+"CVE-2026-79724": {
+"assigner": "ibm",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-20",
+"found": true,
+"product": "Langflow OSS",
+"published": "2026-09-10",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Langflow is vulnerable to arbitrary code execution due to multiple incomplete code security controls and missing execution guards",
 "vendor": "IBM"
 },
 "CVE-2026-80325": {
