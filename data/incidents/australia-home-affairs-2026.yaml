@@ -1,0 +1,33 @@
+id: australia-home-affairs-2026
+name: Australian Department of Home Affairs cyber incident takes some online forms and portals offline
+category: breach
+status: ongoing
+activity: 2026-12 (intrusion and detection dates not disclosed)
+disclosed: 2026-12-20
+updated: 2026-12-20   # ABC News, Al Jazeera (AFP/Reuters) and Euronews 12-20 read 2026-12-21
+victims: >
+  Australian Department of Home Affairs: a public-facing system and "a limited number of non-core online services"; some online
+  forms and portals taken offline as a precaution. Whether any data was accessed, and whose, is not stated.
+sectors: [Government]
+countries: [Australia]
+watch: true
+keywords: [Department of Home Affairs, Home Affairs Australia]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Department website notice (20 Dec 2026, as quoted by ABC News, Al Jazeera and Euronews): it is "responding to a cyber incident
+  affecting a limited number of non-core online services" and "as a precaution, the department has taken some online forms and
+  portals offline while investigations continue". Another version of the notice describes "a public-facing system that supports a discrete
+  business function and is not part of its core operational systems", identified through the department's own monitoring (ABC) and
+  contained (Euronews). The affected services are not named and no data theft is confirmed or ruled out in the sources read. No
+  attribution. It follows a wave of Australian incidents this month: ABC counts more than 60 organisations in recent weeks
+  ([[woolworths-2026]], [[australia-post-2026]], [[australia-agd-fdr-register-2026]]); no link has been reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296", reporter: ABC News, date: 2026-12-20}
+  - {url: "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department", reporter: "Al Jazeera (AFP/Reuters)", date: 2026-12-20}
+  - {url: "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack", reporter: Euronews, date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. The department's own notice was not read directly. Check for affected portals, data exposure and attribution."

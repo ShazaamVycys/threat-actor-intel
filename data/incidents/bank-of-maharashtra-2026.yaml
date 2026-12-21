@@ -1,0 +1,28 @@
+id: bank-of-maharashtra-2026
+name: Bank of Maharashtra (India) intrusion steals about Rs 92 crore from BCCI and state government accounts
+category: data-theft
+status: ongoing
+activity: 2026-12-14 to 2026-12-17
+disclosed: 2026-12-19
+updated: 2026-12-20   # The Quint 12-20 read 2026-12-21
+victims: >
+  Bank of Maharashtra (Indian public-sector bank): about Rs 92 crore taken, about Rs 88 crore from the Maharashtra government's Chief Minister
+  Gram Sadak Yojana account and about Rs 3.5 crore from the BCCI (cricket board) account.
+sectors: [Financial Services, Government]
+countries: [India]
+watch: true
+keywords: [Bank of Maharashtra, Gram Sadak Yojana, BCCI]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Quint (20 Dec 2026), citing Pune Police Commissioner Amitesh Kumar: the bank's systems were breached between 14 and 17 Dec.
+  The bank's portal and one-time-password (OTP) system were compromised (Indian Express, as cited) and funds were routed through
+  about 1,100 bank accounts (Hindustan Times, as cited). The bank says it detected the breach itself and expects no material impact
+  on operations. Police are tracing the culprits; no actor named and no recovery figure confirmed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.thequint.com/news/breaking-news/bank-maharashtra-cyber-fraud-bcci-state-accounts", reporter: The Quint, date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: "Theft of funds, filed under data-theft as the closest category. Single directly read source (AI-assisted, editor-reviewed roundup of Indian press); disclosure date approximate. No IOCs published."

@@ -1,10 +1,10 @@
 id: lg-energy-solution-2026
 name: LG Energy Solution cyberattack halts battery production at 15 plants worldwide
 category: ransomware
-status: ongoing
+status: contained
 activity: 2026-12-06 (external attack detected early Sunday 6 Dec; plants restarting 7-9 Dec)
 disclosed: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09   # Poland Insight 12-09 read 2026-12-21
 victims: >
   LG Energy Solution (South Korean battery maker): global network systems preemptively shut down and production halted at its
   15 production facilities (Ochang in Korea, the US, Canada, China, Indonesia, Poland). 7 of 15 plants resumed on 7 Dec and 13 of
@@ -24,11 +24,15 @@ summary: >
   "reportedly notified the Korea Internet & Security Agency (KISA) after suspecting a ransomware attack, but declined to confirm
   the reports". No attacker, ransomware family, access vector or CVE disclosed. LG Group IT affiliate LG CNS reported a separate
   suspected cloud PC intrusion the same day (see [[lg-cns-cloud-pc-2026]]); no link has been reported.
+  Poland Insight (9 Dec): the company said production had resumed at all 15 plants by 22:00 Korean time on 9 Dec, the last in China.
+  Checks had not detected theft of technology or data, or loss of control over factory systems (Yonhap, as cited). Investigated by
+  the Korean National Police Agency's National Office of Investigation; attack type and attacker still undisclosed.
 cves: []
 techniques: []
 sources:
   - {url: "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know", reporter: Al Jazeera, date: 2026-12-07}
   - {url: "https://www.koreatimes.co.kr/business/companies/20261208/lg-energy-resumes-operations-at-13-plants-after-cyberattack", reporter: Korea Times (Yonhap), date: 2026-12-08}
+  - {url: "https://polandinsight.com/lg-energy-solution-all-factories-resume-production-cyberattack-december-2026/", reporter: Poland Insight, date: 2026-12-09}
 ioc_feeds: []
 iocs: []
 notes: "Ransomware suspected per reports (unconfirmed by the company); category set to ransomware on that basis - revise if the company or KISA says otherwise. No IOCs published."

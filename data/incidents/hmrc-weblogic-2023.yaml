@@ -1,0 +1,30 @@
+id: hmrc-weblogic-2023
+name: HMRC (UK tax authority) 2023 breach of ~8.5 million contact records via unpatched Oracle WebLogic flaw, disclosed December 2026
+category: breach
+status: historical
+activity: 2023-09 to 2023-10 (active until at least 2023-10-25)
+disclosed: 2026-12-18
+updated: 2026-12-18   # The Record and HMRC statement (GOV.UK) 12-18 read 2026-12-21
+victims: >
+  HM Revenue & Customs (HMRC): about 8.5 million customer contact records (names, addresses, dates and times of contact). HMRC says
+  no personal or business tax accounts were accessed. The people affected were not notified.
+sectors: [Government]
+countries: [United Kingdom]
+watch: false
+keywords: [HMRC, WebLogic, CVE-2017-10271]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  HMRC (GOV.UK, 18 Dec 2026): in late 2023 "a third party gained unauthorised access"; the NCSC alerted HMRC in January 2024 and HMRC
+  reported it to the Information Commissioner in February 2024. The Record (18 Dec): the regulator reprimanded HMRC; the attackers
+  exploited CVE-2017-10271 in Oracle WebLogic, a flaw patched in 2017 that HMRC had been told about in March 2023, and stayed active until at
+  least 25 Oct 2023. An attempt to use CVE-2020-2555 as well failed, per HMRC. Patching ran from February to December 2024. The
+  reprimand does not identify the attacker. HMRC says customers "do not need to contact us about this incident".
+cves: [CVE-2017-10271]
+techniques: []
+sources:
+  - {url: "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident", reporter: HMRC, date: 2026-12-18}
+  - {url: "https://therecord.media/british-tax-agency-hacked-and-never-told-victims", reporter: The Record, date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "2023 intrusion, newly public. The Record counts 8.5 million people; HMRC says 8.5 million records. No IOCs published."

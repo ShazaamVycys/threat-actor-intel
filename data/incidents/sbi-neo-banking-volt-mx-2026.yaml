@@ -1,0 +1,35 @@
+id: sbi-neo-banking-volt-mx-2026
+name: SBI Neo Banking System breach via Volt MX platform flaw stops the mobile apps of 13 Japanese banks
+category: breach
+status: ongoing
+activity: 2026-12-16 to 2026-12-18
+disclosed: 2026-12-17
+updated: 2026-12-20   # Japan Cyber Watch 12-20 and eSecurity Planet 12-18 read 2026-12-21
+victims: >
+  SBI Neo Banking System (SBI Holdings subsidiary that builds and runs apps for 13 Japanese financial institutions). Five banks say
+  customer data leaked or may have: Yamaguchi, Momiji, Kitakyushu, Ehime and Miyazaki. No customer count published.
+sectors: [Financial Services]
+countries: [Japan]
+watch: true
+keywords: [SBI Neo Banking, Volt MX, Yamaguchi Bank, Ehime Bank, Miyazaki Bank]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Japan Cyber Watch (20 Dec 2026): on 16 Dec SBI Neo Banking System detected unauthorized access to a development management
+  system, and server logs holding personal data were taken (name, gender, date of birth, email, account number, some payee details;
+  for some banks also phone number and access tokens). SBI said stolen tokens were used to attempt further unauthorized access. After
+  traces appeared on more servers, the apps of all 13 client banks were stopped at about 08:00 JST on 18 Dec. The same day the cause was
+  identified as a vulnerability in the Volt MX development platform (made by HCL, sold in Japan by SoftBank), and SoftBank began
+  emergency maintenance. No restart date. No unauthorized transfers were confirmed as of the 17 Dec notice, and the 18 Dec update
+  reported no new finding on losses (eSecurity Planet). Branches, ATMs and internet banking stayed open. No attacker named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://japancyberwatch.com/articles/sbi-neo-banking-volt-mx-flaw-13-bank-apps-stopped-2026", reporter: Japan Cyber Watch, date: 2026-12-20}
+  - {url: "https://www.esecurityplanet.com/threats/news-sbi-neo-banking-japan-app-suspensions-apac/", reporter: eSecurity Planet, date: 2026-12-18}
+  - {url: "https://www.sbineobanking.co.jp/news/20261218", reporter: "SBI Neo Banking System notice (Japanese; not read, fetch blocked)", date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. As of 20 Dec Japan Cyber Watch found no HCL advisory and no CVE number for the Volt MX flaw; add the CVE when
+  assigned and check for other Volt MX customers. eSecurity Planet says the Yamaguchi group had not confirmed access to its own systems.
