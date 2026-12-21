@@ -1,0 +1,30 @@
+id: konami-style-2026
+name: "Konami Style online store breach may affect about 2.24 million user records; Konami Sports reports a separate exposure"
+category: breach
+status: ongoing
+activity: "2026-12-16"
+disclosed: 2026-12-17
+updated: 2026-12-21   # SecurityWeek 12-21 read 2026-12-21
+victims: >
+  Konami Style store: about 2.24 million user records from 2003 to 16 Dec 2026 and up to 6 million transaction records with
+  shipping details (largely overlapping). Data: names, addresses, phone numbers, emails, birth dates, purchase history, login IDs;
+  no passwords. Konami Sports: about 390,000 customers of a shop closed in 2023 and 2,800 expired payment cards including security
+  codes.
+sectors: [Gaming, Retail]
+countries: [Japan]
+watch: true
+keywords: ["Konami", "Konami Style"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (21 Dec 2026), citing Konami's 17 Dec notices: unauthorized access to Konami Style store data occurred on 16 Dec;
+  external access was blocked, the store suspended and Japan's privacy regulator notified. Game digital codes, including for
+  content already sold, may also be affected. Konami Sports published a separate notice the same day. No cause or actor given.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/", reporter: "SecurityWeek (citing Konami notices)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Konami notices not read directly.

@@ -1,0 +1,33 @@
+id: cmu-duke-2026
+name: "Carnegie Mellon and Duke universities restrict networks and online services after weekend cyberattacks (CMU suspects an AI-based attack)"
+category: other
+status: ongoing
+activity: "2026-12-18 to 2026-12-21"
+disclosed: 2026-12-18
+updated: 2026-12-21   # WPXI 12-20 and HOL 12-21 read 2026-12-21; NBC News 12-21 not read (blocked)
+victims: >
+  Carnegie Mellon University: several networks offline, including the campus VPN and departmental services. Duke University: Duke
+  Stores offline and Fuqua School of Business sites restricted to the Duke network or VPN. No data theft reported by either.
+sectors: [Education]
+countries: [United States]
+watch: true
+keywords: ["Carnegie Mellon", "Duke University"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  CMU: an attack it was containing spread overnight from Friday 18 to Saturday 19 Dec 2026. A campus email obtained by WPXI cites
+  the speed of compromise, use of "the tiniest of vulnerabilities" and persistence as "strong indicators" of an AI-based attack,
+  and says the attacker appears to seek login information and access to systems. By Monday remote access to critical on-campus
+  services was back, not all departmental services. Duke disclosed "a cybersecurity incident" on 18 Dec and will restore access
+  "when it is safe to do so"; it has not suggested AI. No source links the two incidents, and no tool or actor is named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/", reporter: "WPXI", date: 2026-12-20}
+  - {url: "https://hol.org/blog/duke-carnegie-mellon-weekend-cyberattacks", reporter: "HOL (citing CMU and Duke notices)", date: 2026-12-21}
+  - {url: "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772", reporter: "NBC News (not read - blocked)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Two separate incidents kept in one file because they were reported together. The AI claim is CMU's own,
+  without published technical findings.

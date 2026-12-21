@@ -1,0 +1,29 @@
+id: luxembourg-act-cadastre-2026
+name: "Luxembourg land registry and topography administration (ACT) servers compromised; national Geoportail offline"
+category: breach
+status: ongoing
+activity: "2026-12-20 to 2026-12-21"
+disclosed: 2026-12-21
+updated: 2026-12-21   # Luxembourg government (CERC) communique 12-21 read 2026-12-21
+victims: >
+  Administration du cadastre et de la topographie (ACT), Luxembourg: servers compromised; all ACT IT services and applications
+  suspended, including the national Géoportail.
+sectors: [Government]
+countries: [Luxembourg]
+watch: true
+keywords: ["Administration du cadastre", "Géoportail", "GOVCERT.LU"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Luxembourg government communiqué (21 Dec 2026): during the night of 20 to 21 Dec "un acte malveillant a conduit à la
+  compromission de serveurs" of the ACT. The intrusion was detected and GOVCERT, the state IT centre (CTIE) and ACT teams were
+  mobilised to contain it. All ACT services are temporarily suspended and the cyber risk evaluation cell (CERC) met on 21 Dec.
+  Analysis continues; no data impact, method or actor stated.
+cves: []
+techniques: []
+sources:
+  - {url: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html", reporter: "Luxembourg government (CERC)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. No vulnerability named.

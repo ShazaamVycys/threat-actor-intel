@@ -1,0 +1,30 @@
+id: spain-dgt-2026
+name: "Spanish traffic authority (DGT) cybersecurity incident limits online services"
+category: other
+status: ongoing
+activity: "2026-12 (date not disclosed)"
+disclosed: 2026-12-21
+updated: 2026-12-21   # Infobae and TNW 12-21 read 2026-12-21
+victims: >
+  Dirección General de Tráfico (DGT), Spain: certain services may be limited "over the coming days"; services not named. No data
+  impact stated.
+sectors: [Government, Transportation]
+countries: [Spain]
+watch: true
+keywords: ["DGT", "Dirección General de Tráfico"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The DGT said on 21 Dec 2026 (Interior Ministry communiqué, via Infobae) that because of a cybersecurity incident some services
+  may experience temporary limitations over the coming days, the result of exceptional measures to guarantee system security.
+  Restoration will be progressive as safe operation is verified. It is working with the National Cryptologic Centre (CCN) and the
+  government cybersecurity operations centre (COCS). No actor, method or data impact given.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.infobae.com/espana/2026/12/21/un-nuevo-incidente-de-ciberseguridad-a-grandes-organizaciones-amenaza-a-la-dgt-determinados-servicios-podran-experimentar-limitaciones-temporales/", reporter: "Infobae (Interior Ministry communiqué)", date: 2026-12-21}
+  - {url: "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib", reporter: "The Next Web", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. DGT wording is translated from Spanish.

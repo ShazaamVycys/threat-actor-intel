@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12 (intrusion dates not disclosed)
 disclosed: 2026-12-14
-updated: 2026-12-20   # iPCRIME 12-20 (Canadian retailers) and PlayCISO December tracker read 2026-12-21; PlayCISO Yotpo index 12-19 read 2026-12-21; The Record 12-18 and ABC News 12-19 not read (fetch blocked)
+updated: 2026-12-21   # Ouest-France, TNW and Cryptika 12-21 (IKEA) read 2026-12-21; iPCRIME 12-20 (Canadian retailers) and PlayCISO December tracker read 2026-12-21; PlayCISO Yotpo index 12-19 read 2026-12-21; The Record 12-18 and ABC News 12-19 not read (fetch blocked)
 victims: >
   Yotpo (serves ~200,000 businesses per Cybernews) and its clients' customers; Barnes & Noble notified customers of bn.com and
   papersource.com on 14 Dec. Data shared with Yotpo: "first name, last name, email address and, in some cases, phone number"
@@ -12,7 +12,7 @@ victims: >
 sectors: [Retail, Technology]
 countries: [United States, Canada, Australia, New Zealand, United Kingdom]
 watch: true
-keywords: [Yotpo, Indigo, Kmart Australia, Kathmandu, Rip Curl, Barnes & Noble, Paper Source]
+keywords: [IKEA, Ingka, Yotpo, Indigo, Kmart Australia, Kathmandu, Rip Curl, Barnes & Noble, Paper Source]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -28,9 +28,14 @@ summary: >
   iPCRIME (20 Dec, citing Yotpo's 14 Dec notice, Global News, Agence QMI and MobileSyrup): Canadian retailers Indigo, Trevi, Endy and
   Casper notified customers on 15-18 Dec; contact and order details, no payment data or passwords; Yotpo recommends merchants rotate
   their API keys. Kmart Australia also told customers on 19 Dec (ABC, via PlayCISO): names, emails, order numbers and products.
+  21 Dec: IKEA's Ingka Group confirmed to AFP a data breach at its reviews supplier Yotpo. Reviews posted in 2024 or earlier
+  exposed names or nicknames and email addresses; IKEA France, Finland, Denmark and Singapore are named in coverage, and Singapore
+  also lists order numbers and dates. No total given.
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc", reporter: "Ouest-France (AFP, Ingka Group)", date: 2026-12-21}
+  - {url: "https://www.cryptika.com/ikea-data-breach-exposes-customers-names-and-emails-in-hack-of-review-partner/", reporter: "Cryptika (repost of cybersecuritynews.com)", date: 2026-12-21}
   - {url: "https://www.ipcrime.com/2026/12/20/canada-yotpo-indigo-trevi-endy-casper-customer-data-breach-december-2026/", reporter: "iPCRIME (citing Yotpo, Global News, Agence QMI, MobileSyrup)", date: 2026-12-20}
   - {url: "https://playciso.com/blog/confirmed-data-breaches-december-2026", reporter: "PlayCISO (citing ABC News)", date: 2026-12-20}
   - {url: "https://playciso.com/breach-index/yotpo", reporter: "PlayCISO (tracker citing Yotpo, SBS, SmartCompany, RNZ, The Record)", date: 2026-12-19}

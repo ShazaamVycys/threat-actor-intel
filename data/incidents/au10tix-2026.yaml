@@ -1,0 +1,37 @@
+id: au10tix-2026
+name: "AU10TIX identity-verification platform breach exposes ID documents and selfies of customers of Coinbase, Payoneer and Saxo Bank"
+category: supply-chain
+status: ongoing
+activity: "2026-08-14 to 2026-11-25 (windows reported by client companies)"
+disclosed: 2026-12-05
+updated: 2026-12-21   # BleepingComputer 12-21, FrenchBreaches 12-19 and crypto.news 12-18 read 2026-12-21; AU10TIX notice of 12-05 not read directly
+victims: >
+  AU10TIX (identity-verification vendor) client companies: Coinbase (17,382 people in Texas; total not disclosed), Payoneer and
+  Saxo Bank. Data varies by company: names, dates of birth, ID numbers, ID-document images, photos and selfies; Dutch BSN numbers
+  potentially (Saxo).
+sectors: [Technology, Financial Services]
+countries: [United States, Netherlands]
+watch: true
+keywords: ["AU10TIX", "Coinbase", "Payoneer", "Saxo Bank"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AU10TIX disclosed on 5 Dec 2026 that it found unauthorized access to identity-verification data on 25 Nov. The attacker started
+  from legitimate verification links issued through one client's account and used a platform flaw to reach other organizations'
+  records; AU10TIX says it fixed the flaw within hours. Coinbase began notifying customers on 18 Dec, says its own systems were
+  not breached and no SSNs, payment data or credentials were found, and has dropped the vendor; its filing gives a window of 19
+  Oct to 25 Nov. Payoneer says copies of ID documents and selfies were downloaded (verifications from 14 Aug to 11 Nov). Saxo Bank
+  says documents may have been viewed or downloaded. Booking.com, whose provider is unnamed ([[booking-com-idv-vendor-2026]]), and
+  FXCM are not confirmed as related. No actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/", reporter: "BleepingComputer", date: 2026-12-21}
+  - {url: "https://frenchbreaches.com/en/blog/au10tix-cyberattack-kyc-data-leak-clients", reporter: "FrenchBreaches (citing AU10TIX, Coinbase, Payoneer and Saxo notices)", date: 2026-12-19}
+  - {url: "https://crypto.news/coinbase-au10tix-customer-data-breach/", reporter: "crypto.news (Coinbase Support statement)", date: 2026-12-18}
+  - {url: "https://www.au10tix.com/blog/security-incident-update/", reporter: "AU10TIX (not read directly)", date: 2026-12-05}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs or CVE published. Coinbase says "a small group of customers". AU10TIX has published no client list; being an AU10TIX
+  client does not mean being affected.

@@ -1,0 +1,33 @@
+id: caixa-geral-depositos-2026
+name: "Caixa Geral de Depósitos (Portugal state-owned bank) cyberattack takes website, app and online banking offline"
+category: other
+status: ongoing
+activity: "2026-12-20 (access problems from 2026-12-18)"
+disclosed: 2026-12-21
+updated: 2026-12-21   # Observador/Lusa, Tek Notícias and TNW 12-21 read 2026-12-21
+victims: >
+  Caixa Geral de Depósitos (CGD): website, app and Caixadireta home banking suspended; TNW puts digital-channel customers at more
+  than 2.6 million. No customer data or account compromise found so far.
+sectors: [Financial Services]
+countries: [Portugal]
+watch: true
+keywords: ["Caixa Geral de Depósitos", "Caixadireta"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  CGD said on 21 Dec 2026 that it was "objeto de um ciberataque" on Sunday 20 Dec, detected by its internal security systems. It
+  activated contingency and security plans, informed the authorities and suspended its website and app as a precaution; they will
+  return "logo que estejam reunidas todas as condições de segurança". It says it found no evidence that customer data or accounts
+  were compromised. Cards and ATMs work normally. Tek Notícias dates the first access problems to Friday 18 Dec. No cause, actor
+  or recovery date given.
+cves: []
+techniques: []
+sources:
+  - {url: "https://observador.pt/2026/12/21/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-site-e-aplicacao/", reporter: "Observador / Lusa (CGD statement)", date: 2026-12-21}
+  - {url: "https://tek.sapo.pt/noticias/internet/artigos/caixa-geral-de-depositos-site-app-e-homebanking-continuam-em-baixo-apos-tres-dias-instabilidade-ainda-sem-previsao-de-resolucao/", reporter: "Tek Notícias", date: 2026-12-21}
+  - {url: "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib", reporter: "The Next Web", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Whether the problems from 18 Dec were already the attack is not stated by the bank. Check restoration, data
+  impact and attribution.

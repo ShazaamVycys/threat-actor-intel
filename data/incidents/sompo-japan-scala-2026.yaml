@@ -1,0 +1,31 @@
+id: sompo-japan-scala-2026
+name: "Sompo Japan customer data exposed in breach of Scala Communications i-entry survey system (up to 11.62 million records in the largest category)"
+category: supply-chain
+status: ongoing
+activity: "2026-12-04"
+disclosed: 2026-12-07
+updated: 2026-12-21   # Sompo Japan second report (PDF) 12-21 read 2026-12-21
+victims: >
+  Sompo Japan Insurance customers, via contractor Scala Communications: up to 11.62 million records of policyholder name, contact
+  details, birth date and policy number, up to 2.39 million without birth date, up to 2.28 million insured persons, and up to 0.96
+  million survey free-text answers that may include health information. Counts are maximums still being verified; Sompo gives no
+  total.
+sectors: [Insurance, Technology]
+countries: [Japan]
+watch: true
+keywords: ["Sompo Japan", "損保ジャパン", "Scala Communications", "スカラコミュニケーションズ", "i-entry", "i-ask"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Sompo Japan's second report (21 Dec 2026): a third party accessed the i-entry survey system run by Scala Communications between
+  about 03:28 and 18:11 on 4 Dec 2026. Financial account, credit card and My Number data are not confirmed as included, Sompo's
+  own systems were not accessed, and no publication or misuse has been confirmed. Scala's i-ask chat system was breached
+  separately and disclosed on 7 Oct 2026. No actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf?la=ja-JP", reporter: "Sompo Japan (second report)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Other Scala i-entry / i-ask clients may be affected; not checked.

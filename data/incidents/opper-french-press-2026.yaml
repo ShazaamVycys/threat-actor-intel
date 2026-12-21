@@ -1,0 +1,35 @@
+id: opper-french-press-2026
+name: "Opper subscription-software breach exposes subscribers of more than 100 French newspapers and magazines"
+category: supply-chain
+status: ongoing
+activity: "2026-12-18 to 2026-12-19"
+disclosed: 2026-12-21
+updated: 2026-12-21   # Ouest-France, DPO Partage and FrenchBreaches 12-21 read 2026-12-21
+victims: >
+  Opper (ex-TBS Group, French press subscription software) and its client titles: Charlie Hebdo, L'Humanité and Pour la Science;
+  L'Express reports the same-day breach of its subscription provider. Charlie Hebdo says more than a hundred other newspapers were
+  affected. Data: names, emails, postal addresses, phone numbers, subscription and billing details, login identifiers or passwords
+  and, in some cases, BIC/IBAN. No total given.
+sectors: [Media, Technology]
+countries: [France]
+watch: true
+keywords: ["Opper", "AboShop", "Charlie Hebdo", "L'Express", "L'Humanité", "Pour la Science"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  L'Express and Charlie Hebdo told subscribers that their subscription-management provider detected unauthorised access on Friday
+  18 Dec 2026; Charlie Hebdo said "plus d'une centaine d'autres journaux" were also affected (Ouest-France, 21 Dec). DPO Partage
+  and FrenchBreaches identify the provider as Opper, which L'Humanité confirmed to readers, saying subscription and billing data
+  were copied. Opper reset all its access. Pour la Science forced a password reset. Opper had not published a statement when DPO
+  Partage wrote. Intrusion method, volume and actor unknown.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc", reporter: "Ouest-France", date: 2026-12-21}
+  - {url: "https://frenchbreaches.com/blog/opper-cyberattaque-fuite-donnees-abonnes-presse-francaise", reporter: "FrenchBreaches", date: 2026-12-21}
+  - {url: "https://www.dpo-partage.fr/cyberattaque-opper-presse-francaise-obligations-rgpd/", reporter: "DPO Partage", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. L'Express did not name its provider in the text read. FrenchBreaches lists other Opper clients but says the
+  list is not a list of victims.

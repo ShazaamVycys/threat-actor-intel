@@ -1,0 +1,31 @@
+id: nojima-2026
+name: "Nojima (Japan electronics retailer) breach leaks up to 18.48 million mobile-member records, second incident in two months"
+category: breach
+status: ongoing
+activity: "2026-12-16 (detected)"
+disclosed: 2026-12-18
+updated: 2026-12-21   # ITmedia 12-19 read 2026-12-21; NHK 12-21 lead only
+victims: >
+  Nojima Mobile members: up to about 18.48 million records (email, date of birth, gender, postal code, town-level address,
+  point-card number) and 398 employees (name, staff code, store, email, encrypted password). Not included: names, phone numbers,
+  full addresses, card data or login passwords of members.
+sectors: [Retail]
+countries: [Japan]
+watch: true
+keywords: ["Nojima", "ノジマ"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Nojima announced on 18 Dec 2026 that part of an internal data-analysis system was accessed without authorization. It detected
+  and blocked the access on 16 Dec and confirmed the leak on 17 Dec. The cause and scope are still being investigated. In November
+  it had reported about 7.18 million records leaked from six sites. No actor named, and no link between the two incidents is
+  stated in the sources read.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.itmedia.co.jp/news/article/2612/19/2000004205/", reporter: "ITmedia NEWS (Nojima announcement)", date: 2026-12-19}
+  - {url: "https://news.web.nhk/newsweb/na/nd-20261221de94982", reporter: "NHK (lead only; paywalled)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Nojima's PDF notice was not read directly.

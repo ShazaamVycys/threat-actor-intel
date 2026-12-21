@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-19   # Sophos CTU 'Backstage at an ARTEX financial campaign' (stored copy, truncated; SecurityOnline 12-04 date) and Vectra 12-02 read 2026-12-19; Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-21   # Unit 42 timely-threat-intel 12-21, Help Net Security 12-21 (CrowdStrike, Okta) and Okta O-UNC-103 blog 12-17 (first part verbatim, no IOC table) read 2026-12-21; Sophos CTU 'Backstage at an ARTEX financial campaign' (stored copy, truncated; SecurityOnline 12-04 date) and Vectra 12-02 read 2026-12-19; Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -17,7 +17,7 @@ sectors: [Financial services, Cryptocurrency, Government, Telecommunications, De
 countries: [South Korea, Southeast Asia, Greece, Global]
 attribution: MIXED
 watch: true                          # radar flags new vendor reports / KEV entries matching the keywords below
-keywords: [ARTEX, CL-CRI-1331, artex-recon, spa-api-recon, Sub2API, lanmao666, BLOODALCHEMY, Storm-0940, Storm-3358, Vapor Panda, tomicdd, Salt Typhoon, Crystal Typhoon, Onyx Sleet, Pearl Sleet, ThreatBook]
+keywords: [O-UNC-103, ARTEX, CL-CRI-1331, artex-recon, spa-api-recon, Sub2API, lanmao666, BLOODALCHEMY, Storm-0940, Storm-3358, Vapor Panda, tomicdd, Salt Typhoon, Crystal Typhoon, Onyx Sleet, Pearl Sleet, ThreatBook]
 actors:
   - name: Storm-0940
     attribution: "Microsoft: China-state aligned actor"
@@ -84,9 +84,19 @@ summary: >
   to 16 concurrent intrusion tasks between 9 Oct and 11 Nov, about 80% financial services; "insufficient evidence to attribute
   this activity to a known threat group"; tasks excluded mainland-Chinese IP ranges; AdaptixC2 backdoor (msdtc.exe) staged on
   the host; no exfiltration, ransomware or extortion observed. Vectra (2 Dec) adds the DIVD breach via two helpdesk zero-days.
+  Unit 42 (21 Dec 2026): an ARTEX operation added Unit 42's exposed-Ollama decoys to its LLM backend pool and sent them 616 agent
+  task prompts (activity 26 Oct to 2 Dec, ongoing); the goal was to take over small online shops and card platforms. By the
+  agents' own reports it obtained a shop's payment-provider merchant private key, opened a company finance system with a default
+  password (46 bank account records) and had working SQL injection on an online mall. Okta (17 Dec) tracks O-UNC-103, using ARTEX
+  and similar frameworks mainly against US semiconductor and media organizations with already compromised high-privilege
+  credentials, as "likely aligned with the interests of the People's Republic of China (PRC)"; Help Net Security says some
+  techniques and infrastructure resemble Vapor Panda, but Okta does not attribute it to a specific entity.
 cves: []
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt", reporter: "Palo Alto Networks Unit 42", date: 2026-12-21}
+  - {url: "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/", reporter: "Help Net Security (CrowdStrike, Okta)", date: 2026-12-21}
+  - {url: "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/", reporter: "Okta Threat Intelligence (IOCs only for Okta customers)", date: 2026-12-17}
   - {url: "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign", reporter: Sophos CTU (financial campaign; no attribution), date: 2026-12-04}
   - {url: "https://securityonline.info/sophos-ctu-artex-financial-campaign/", reporter: SecurityOnline (on Sophos CTU), date: 2026-12-04}
   - {url: "https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september", reporter: Vectra AI, date: 2026-12-02}
@@ -117,6 +127,7 @@ sources:
   - {url: "https://mynews4.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions", reporter: TNND (relaying NYT), date: 2026-12-04}
   - {url: "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks", reporter: Interesting Engineering (relaying NYT), date: 2026-12-04}
 ioc_feeds:
+  - unit42:2026-12-21-ARTEX-agent-prompts-and-attacks.txt
   - talos:2026/11/artex-and-beyond.json
   - unit42:2026-10-30-activity-using-ARTEX-agentic-AI.txt
   - unit42:2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt

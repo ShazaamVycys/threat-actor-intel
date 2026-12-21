@@ -4,7 +4,7 @@ category: other
 status: ongoing
 activity: 2026-12-19
 disclosed: 2026-12-19
-updated: 2026-12-21   # iPCRIME 12-21, Linformatique 12-20 and News Minimalist/NewsAgent summaries of HLN 12-20 read 2026-12-21
+updated: 2026-12-21   # L'Avenir/Belga 12-21 read 2026-12-21; RetailDetail and BruxellesToday 12-21 on partial restoration not read (fetch blocked); iPCRIME 12-21, Linformatique 12-20 and News Minimalist/NewsAgent summaries of HLN 12-20 read 2026-12-21
 victims: >
   bpost: Shipping Manager (webshop label creation), online shop and Mobile Postcard offline; about a quarter of forecast parcel
   volumes affected (bpost spokesperson via HLN). Webshops including bol affected downstream.
@@ -20,9 +20,14 @@ summary: >
   parcel lockers and parcels already in the network are not affected. bol cut its digital links with bpost as a precaution and moved
   some volume to PostNL Belgium. bpost is investigating whether personal data was taken and has notified the Centre for Cybersecurity
   Belgium. No ransom demand, claim or actor reported, and no restoration time given.
+  Update 21 Dec (Belga via L'Avenir): a spokesperson dates discovery to Friday evening 18 Dec; affected services were not restored
+  on Sunday evening. A few hundred webshops, mostly small and medium, use Shipping Manager. Later on 21 Dec RetailDetail and
+  BruxellesToday headlines report parcel processing resuming and some services restored (articles not read).
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.lavenir.net/actu/belgique/2026/12/21/cyberattaque-chez-bpost-le-retour-a-la-normale-nest-pas-encore-pour-tout-de-suite-XE2L2YYIZNGWXCCP3L36XC3TOI/", reporter: "L'Avenir / Belga", date: 2026-12-21}
+  - {url: "https://www.retaildetail.eu/news/general/bpost-resumes-package-delivery-after-cyberattack-christmas-deliveries-seem-to-be-saved/", reporter: "RetailDetail (headline only; not read)", date: 2026-12-21}
   - {url: "https://www.linformatique.org/cyberattaque-bpost-belgique-shipping-manager-colis-noel/", reporter: "Linformatique (citing RTL Today, bpost)", date: 2026-12-20}
   - {url: "https://www.newsminimalist.com/articles/bpost-cyberattack-disrupts-quarter-of-parcels-in-belgium-29b71687", reporter: "News Minimalist (summary of HLN)", date: 2026-12-20}
   - {url: "https://www.ipcrime.com/2026/12/21/bpost-belgium-shipping-manager-cyberattack-december-2026/", reporter: "iPCRIME (citing Belga, bol)", date: 2026-12-21}

@@ -1357,16 +1357,22 @@
 "updated": "2026-12-18"
 },
 "artex-2026": {
-"changed": "2026-12-19",
+"changed": "2026-12-21",
 "first": "2026-11-20",
-"hash": "4ad26d80b2c32ca8",
-"updated": "2026-12-19"
+"hash": "707fdbaedd8d9907",
+"updated": "2026-12-21"
 },
 "athene-2026": {
 "changed": "2026-12-16",
 "first": "2026-12-16",
 "hash": "3416a81de7c54e43",
 "updated": "2026-12-16"
+},
+"au10tix-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "05b8e6d91d926a11",
+"updated": "2026-12-21"
 },
 "australia-agd-fdr-register-2026": {
 "changed": "2026-12-11",
@@ -1467,7 +1473,7 @@
 "bpost-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
-"hash": "35aa7c6658e58aec",
+"hash": "93ad5a28b2a70be1",
 "updated": "2026-12-21"
 },
 "bred-banque-populaire-2026": {
@@ -1475,6 +1481,12 @@
 "first": "2026-12-03",
 "hash": "00ffa369e0a33c80",
 "updated": "2026-12-03"
+},
+"caixa-geral-depositos-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "df43db4cd8e628b9",
+"updated": "2026-12-21"
 },
 "canada-government-ai-intrusion-2026": {
 "changed": "2026-12-06",
@@ -1554,6 +1566,12 @@
 "hash": "89c7134e3b09d2dc",
 "updated": "2026-11-23"
 },
+"cmu-duke-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "9e654e3c5b657384",
+"updated": "2026-12-21"
+},
 "college-board-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1566,11 +1584,17 @@
 "hash": "8e59c55acb49ceb9",
 "updated": "2026-12-10"
 },
+"credit-mutuel-arkea-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "4ac5f10a654439e2",
+"updated": "2026-12-21"
+},
 "csg-forte-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
-"hash": "6cc13d9c188bcd03",
-"updated": "2026-12-20"
+"hash": "91703e7532965871",
+"updated": "2026-12-21"
 },
 "cyberstrikeai-isp-2026": {
 "changed": "2026-12-04",
@@ -1728,6 +1752,12 @@
 "hash": "dfd45ae6cfba04de",
 "updated": "2026-11-26"
 },
+"fnac-darty-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "0279a8b5b9e90b43",
+"updated": "2026-12-21"
+},
 "fortimanager-cve-2026-147577": {
 "changed": "2026-12-11",
 "first": "2026-12-11",
@@ -1817,6 +1847,12 @@
 "first": "2026-12-05",
 "hash": "f9332057d66766df",
 "updated": "2026-12-04"
+},
+"guitar-center-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "1135bedb96e3985d",
+"updated": "2026-12-21"
 },
 "gumtree-2026": {
 "changed": "2026-12-11",
@@ -1908,6 +1944,12 @@
 "hash": "4344e93f30aaee3c",
 "updated": "2026-12-03"
 },
+"konami-style-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "4b0cfb0ae246fba7",
+"updated": "2026-12-21"
+},
 "korea-post-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1949,6 +1991,12 @@
 "first": "2026-12-15",
 "hash": "69d9789df5ccb855",
 "updated": "2026-12-14"
+},
+"luxembourg-act-cadastre-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "ff133a767c660bcd",
+"updated": "2026-12-21"
 },
 "m365-softseal-2026": {
 "changed": "2026-12-14",
@@ -2035,10 +2083,10 @@
 "updated": "2026-12-10"
 },
 "nemesiis-cve-2026-142748": {
-"changed": "2026-12-18",
+"changed": "2026-12-21",
 "first": "2026-12-10",
-"hash": "083344f4cf401171",
-"updated": "2026-12-16"
+"hash": "61c9de129ff24814",
+"updated": "2026-12-21"
 },
 "nestle-emperador-2026": {
 "changed": "2026-12-13",
@@ -2070,6 +2118,12 @@
 "hash": "4e73b9d30eb26807",
 "updated": "2026-12-11"
 },
+"nojima-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "2f688ac3dcbb2f6b",
+"updated": "2026-12-21"
+},
 "nrg-energy-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-08",
@@ -2100,6 +2154,12 @@
 "hash": "ca075784df46b965",
 "updated": "2026-11-11"
 },
+"opper-french-press-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "8e9b61c960c795ff",
+"updated": "2026-12-21"
+},
 "optimizely-2026": {
 "changed": "2026-11-25",
 "first": "2026-11-22",
@@ -2111,6 +2171,12 @@
 "first": "2026-12-14",
 "hash": "979d7a94258996d9",
 "updated": "2026-12-14"
+},
+"orlando-health-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "0c9e40e4f1e06610",
+"updated": "2026-12-21"
 },
 "orlen-2026": {
 "changed": "2026-12-18",
@@ -2298,11 +2364,23 @@
 "hash": "a7685d461b50141d",
 "updated": "2026-11-27"
 },
+"sompo-japan-scala-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "b9c29ff21f1563ad",
+"updated": "2026-12-21"
+},
 "sonicwall-sma1000-cve-2026-152654": {
 "changed": "2026-12-20",
 "first": "2026-12-20",
 "hash": "f33fb81ff623f969",
 "updated": "2026-12-18"
+},
+"spain-dgt-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "35bc08b588ab0490",
+"updated": "2026-12-21"
 },
 "state-department-shifts-2026": {
 "changed": "2026-12-18",
@@ -2466,6 +2544,12 @@
 "hash": "1dffcf3cecb4e539",
 "updated": "2026-11-26"
 },
+"wellsky-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "8133912854bd44e5",
+"updated": "2026-12-21"
+},
 "wolters-kluwer-2026": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
@@ -2493,8 +2577,8 @@
 "yotpo-barnes-noble-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-17",
-"hash": "84020077e8904b8c",
-"updated": "2026-12-20"
+"hash": "97e6a2fbb2360a49",
+"updated": "2026-12-21"
 }
 }
 }

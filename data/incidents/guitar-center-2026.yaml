@@ -1,0 +1,29 @@
+id: guitar-center-2026
+name: "Guitar Center payment-card data breach affecting nearly 4.4 million people"
+category: breach
+status: ongoing
+activity: "detected 2026-11-27"
+disclosed: 2026-12-16
+updated: 2026-12-21   # SecurityWeek 12-21 read 2026-12-21
+victims: >
+  Guitar Center (US musical-instrument retailer): nearly 4.4 million people; payment card numbers exposed. About 120,000 in
+  Massachusetts and more than 8,600 in Vermont.
+sectors: [Retail]
+countries: [United States]
+watch: true
+keywords: ["Guitar Center"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (21 Dec 2026), from state regulator filings: Guitar Center detected the incident on 27 Nov and reported it on 16
+  Dec. Payment card data was exposed; the Vermont notice lists financial account codes and credit and debit card information.
+  Massachusetts lists no Social Security or driver's license numbers. The cause, duration and whether online or in-store payments
+  were affected are not disclosed. No group has claimed it.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/", reporter: "SecurityWeek (citing Oregon, Massachusetts and Vermont filings)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. State filings not read directly. Watch for a skimmer or point-of-sale explanation.

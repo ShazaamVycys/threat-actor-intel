@@ -1,0 +1,30 @@
+id: fnac-darty-2026
+name: "Fnac Darty customer contact data stolen through an application flaw"
+category: data-theft
+status: ongoing
+activity: "2026-12 (intrusion date not disclosed)"
+disclosed: 2026-12-21
+updated: 2026-12-21   # Le Monde Informatique and Ouest-France 12-21 read 2026-12-21
+victims: >
+  Fnac Darty (French retail group) customers: first and last names, email and postal addresses. Number not disclosed. No bank data
+  or passwords, per the company.
+sectors: [Retail]
+countries: [France]
+watch: true
+keywords: ["Fnac Darty", "Darty"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Fnac Darty told customers on 21 Dec 2026 that "l'exploitation d'une faille applicative" let an attacker extract data from a
+  database on one group server. It says the incident is "désormais maîtrisé" and was reported to the CNIL. The flaw, date and
+  count are not disclosed. Le Monde Informatique also mentions a separate incident at a Darty Cuisine appointment-tool provider,
+  where extraction is not confirmed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees", reporter: "Le Monde Informatique", date: 2026-12-21}
+  - {url: "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc", reporter: "Ouest-France", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs or CVE published.

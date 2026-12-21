@@ -1,0 +1,31 @@
+id: orlando-health-2026
+name: "Orlando Health \"cyber event\" takes hospital electronic systems and phone lines offline"
+category: other
+status: ongoing
+activity: "2026-12-21"
+disclosed: 2026-12-21
+updated: 2026-12-21   # WESH and HOL 12-21 read 2026-12-21
+victims: >
+  Orlando Health (US hospital system, mainly Florida): several electronic systems and phone lines. Number of facilities and
+  patients affected not stated.
+sectors: [Healthcare]
+countries: [United States]
+watch: true
+keywords: ["Orlando Health", "Vortex"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Orlando Health said on Monday 21 Dec 2026 that it "experienced a cyber event and is working diligently to restore affected
+  systems. This outage is impacting several electronic systems and phone lines." It has not said whether this is ransomware or
+  whether data was taken, and gave no restoration time. HOL reports that a group called Vortex claimed in November to hold Orlando
+  Health data and said on 10 Dec it had published files; Orlando Health has not confirmed that, and nothing links it to this
+  outage.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425", reporter: "WESH 2 (Orlando Health statement)", date: 2026-12-21}
+  - {url: "https://hol.org/blog/orlando-health-cyber-event", reporter: "HOL", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Developing; check for ransomware confirmation, patient diversions and data impact.

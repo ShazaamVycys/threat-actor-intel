@@ -1,4 +1,5 @@
 First Added,CVE,Priority,EPSS,EPSS Percentile,CVSS,Severity,CISA Exploitation,Vendor,Product,Title,PoCs,Tracked Actors,Tracked Incidents,CVE Record
+2026-12-21,CVE-2026-123007,HIGHLIGHT,0.9065,0.998,9.2,CRITICAL,none,F5,NGINX Plus,NGINX ngx_http_v2_module vulnerability,GitHub 45,,,https://www.cve.org/CVERecord?id=CVE-2026-123007
 2026-12-16,CVE-2026-4408,HIGHLIGHT,0.5640,0.991,9.0,CRITICAL,none,Red Hat,Red Hat Enterprise Linux 10,Samba: remote code execution in samr,GitHub 1,,,https://www.cve.org/CVERecord?id=CVE-2026-4408
 2026-12-15,CVE-2026-110264,HIGHLIGHT,0.5405,0.990,10.0,CRITICAL,none,GitLab,GitLab,Integer Overflow or Wraparound in GitLab,GitHub 12,,,https://www.cve.org/CVERecord?id=CVE-2026-110264
 2026-12-13,CVE-2025-12420,HIGHLIGHT,0.5030,0.990,9.3,CRITICAL,none,ServiceNow,Now Assist AI Agents,Unauthenticated Privilege Escalation in ServiceNow AI Platform,GitHub 2,,,https://www.cve.org/CVERecord?id=CVE-2025-12420

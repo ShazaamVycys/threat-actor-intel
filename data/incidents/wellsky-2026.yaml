@@ -1,0 +1,29 @@
+id: wellsky-2026
+name: "WellSky takes home health, hospice and personal care software offline after suspicious activity"
+category: other
+status: ongoing
+activity: "2026-12-17 to 2026-12-20"
+disclosed: 2026-12-18
+updated: 2026-12-21   # DysruptionHub 12-20 read 2026-12-21
+victims: >
+  WellSky (US healthcare software; more than 20,000 client sites per Business Insider via DysruptionHub): home health, hospice and
+  personal care platforms offline for several days. Number of agencies affected not disclosed.
+sectors: [Healthcare, Technology]
+countries: [United States]
+watch: true
+keywords: ["WellSky"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  DysruptionHub (20 Dec 2026): WellSky began emergency maintenance on Thursday evening (17 Dec) and disclosed on Friday that it
+  had detected suspicious activity. On Sunday morning it was testing security updates with outside experts and had no restoration
+  time. It has not said what the activity was or whether patient or customer data was compromised. AdvancedMD took systems offline
+  the same week for a separate security concern; no connection is established.
+cves: []
+techniques: []
+sources:
+  - {url: "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/", reporter: "DysruptionHub (citing WellSky status pages)", date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. A compromise is not confirmed. WellSky status pages not read directly.

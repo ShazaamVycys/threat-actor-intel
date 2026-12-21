@@ -1,0 +1,33 @@
+id: credit-mutuel-arkea-2026
+name: "Crédit Mutuel Arkéa (France) cyberattack steals about 220 million euros; nine people charged"
+category: data-theft
+status: ongoing
+activity: "2026-07-01 to 2026-12-15"
+disclosed: 2026-11
+updated: 2026-12-21   # Ouest-France and Clubic 12-20 read 2026-12-21
+victims: >
+  Crédit Mutuel Arkéa, its subsidiary Arkéa Capital, and B4Finance (named by the Paris prosecutor). About 220 million euros taken.
+  The bank says retail customers' funds were not touched.
+sectors: [Financial Services]
+countries: [France]
+watch: true
+keywords: ["Crédit Mutuel Arkéa", "Arkéa Capital", "B4Finance", "Arkea"]
+attribution: CRIMINAL
+actors: []
+summary: >
+  The Paris prosecutor told AFP (19 Dec 2026) that nine people were placed under formal investigation, five of them detained, for
+  offences including criminal association and aggravated money laundering. The hacking, theft and laundering are dated to 1 July
+  to 15 Dec 2026, and the loss is put at about 220 million euros, up from the bank's early estimate of about 100 million. The bank
+  said in November that the attack came through a service provider's platform; fraudulent transfers were spotted in early
+  November. Its president described a "groupe criminel très bien organisé". Who breached the systems is not established, and
+  whether the nine took part in the intrusion is unknown.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-visant-le-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-deuros-956ea9d4-fc79-11f1-a606-fb5dc38b9a4b", reporter: "Ouest-France / AFP (Paris prosecutor)", date: 2026-12-20}
+  - {url: "https://www.clubic.com/actualite-645238-credit-mutuel-arkea-piratage-neuf-mises-en-examen-220-millions-euros.html", reporter: "Clubic", date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. First reported in early November 2026 and added here on the December update. B4Finance's role is not
+  explained in the sources read. Category is data-theft for lack of a bank-theft category: what was stolen is money.
