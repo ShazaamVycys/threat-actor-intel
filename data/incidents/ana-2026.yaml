@@ -1,0 +1,24 @@
+id: ana-2026
+name: "All Nippon Airways and ANA Cargo unauthorized access attempts halt member services and domestic cargo acceptance"
+category: other
+status: contained
+activity: "2026-12-12 to 2026-12-14"
+disclosed: 2026-12-12
+updated: 2026-12-18
+victims: "ANA (Mileage Club has about 47 million members) and ANA Cargo; services suspended. ANA says no customer information was accessed; flights unaffected."
+sectors: ["Aviation", "Transportation"]
+countries: ["Japan"]
+watch: true
+keywords: ["All Nippon Airways", "ANA Cargo", "ANA Mileage Club"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "Jiji Press (13 Dec 2026): ANA suspended member-only functions on 12 Dec, at first citing a system glitch, and ANA Cargo stopped cargo reservations and acceptance at all airports in Japan. ANA Holdings said unauthorized access attempts hit the two companies' separate systems at around the same time. Parcel delays were expected at Yamato, Sagawa and Japan Post. Member services returned at about 9 PM on 14 Dec and ANA confirmed no customer information was accessed (Kyodo, via Qazinform). Japan Cyber Watch: domestic cargo partly resumed on 15 Dec; the ANA Cargo website went offline on 18 Dec, which ANA says is unrelated. No actor or method disclosed."
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.nippon.com/en/articles/-/58852", reporter: "Jiji Press via Nippon.com", date: 2026-12-13}
+  - {url: "https://qazinform.com/news/japans-ana-restores-member-services-after-cyberattack-attempt-207fee", reporter: "Kyodo via Qazinform", date: 2026-12-15}
+  - {url: "https://japancyberwatch.com/articles/japan-cyberattack-business-stoppages-december-2026", reporter: "Japan Cyber Watch", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. ANA describes attempts, not a confirmed intrusion. ANA's own notice was not read."

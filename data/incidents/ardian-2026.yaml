@@ -1,0 +1,24 @@
+id: ardian-2026
+name: "Ardian (French private investment firm) major cybersecurity incident; WhiteArmor claims theft and demands $10 million"
+category: extortion
+status: ongoing
+activity: "2026-12 (intrusion date not disclosed)"
+disclosed: 2026-12-16
+updated: 2026-12-18
+victims: "Ardian (about $200 billion managed or advised); some internal systems affected and the Trustview client platform offline. Data theft claimed by the group, not confirmed by Ardian."
+sectors: ["Financial Services"]
+countries: ["France"]
+watch: true
+keywords: ["Ardian", "WhiteArmor", "Trustview"]
+attribution: CRIMINAL
+actors:
+  - {name: "WhiteArmor", attribution: "Claimed by the group on its leak site (16 Dec); not named by Ardian"}
+summary: "WhiteArmor claimed the attack on 16 Dec 2026. Ardian said on 17 Dec (as reported by BreachNews, quoting Reuters) that it is \"responding to a major cybersecurity incident involving some of its internal systems\" and is in contact with the authorities. The Paris prosecutor confirmed on 18 Dec an investigation for hacking and organised-gang extortion, assigned to the cybercrime brigade (AFP, via Le Nouvel Obs). The group demands $10 million and threatens publication on 5 Jan 2027. Its claims (581 GB, about 135,000 investor contacts, 232,000 emails, CRM and KYC records) are unverified; Reuters could not authenticate the sample."
+cves: []
+techniques: []
+sources:
+  - {url: "https://fr.news.yahoo.com/demande-ran%C3%A7on-enqu%C3%AAte-ouverte-l-171514189.html", reporter: "Le Nouvel Obs / AFP via Yahoo", date: 2026-12-18}
+  - {url: "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/", reporter: "BreachNews (citing Reuters, Bloomberg, Franceinfo)", date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Reuters, Franceinfo and Ardian's notice were not read directly. See also [[foxconn-whitearmor-2026]]. Recheck around 5 Jan 2027 for publication."

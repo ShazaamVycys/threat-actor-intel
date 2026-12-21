@@ -1281,6 +1281,12 @@
 "hash": "ea8a03ddc660d7c7",
 "updated": "2026-12-04"
 },
+"acronis-cpanel-cve-2026-152070": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "6a679027653a547a",
+"updated": "2026-12-19"
+},
 "agco-ptx-2026": {
 "changed": "2026-12-10",
 "first": "2026-12-10",
@@ -1317,11 +1323,23 @@
 "hash": "46520eb6368105c4",
 "updated": "2026-12-16"
 },
+"ana-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "259068310eb5efc3",
+"updated": "2026-12-18"
+},
 "apereo-cas-llm-campaign-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-08",
 "hash": "0c794599f3f116db",
 "updated": "2026-12-07"
+},
+"ardian-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "b8fc54c330b98f75",
+"updated": "2026-12-18"
 },
 "artex-2026": {
 "changed": "2026-12-19",
@@ -1344,8 +1362,8 @@
 "australia-home-affairs-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
-"hash": "89cb6d440f84ced2",
-"updated": "2026-12-20"
+"hash": "55590f335c75884b",
+"updated": "2026-12-21"
 },
 "australia-post-2026": {
 "changed": "2026-12-14",
@@ -1400,6 +1418,12 @@
 "first": "2026-11-22",
 "hash": "985433f6d61cf66a",
 "updated": "2026-11-09"
+},
+"belgium-fps-finance-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "f5055c6077818e50",
+"updated": "2026-12-18"
 },
 "bell-canada-2026": {
 "changed": "2026-11-23",
@@ -1514,6 +1538,12 @@
 "first": "2026-12-15",
 "hash": "8e59c55acb49ceb9",
 "updated": "2026-12-10"
+},
+"csg-forte-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "6cc13d9c188bcd03",
+"updated": "2026-12-20"
 },
 "cyberstrikeai-isp-2026": {
 "changed": "2026-12-04",
@@ -1702,10 +1732,10 @@
 "updated": "2026-12-14"
 },
 "freshbooks-2026": {
-"changed": "2026-12-19",
+"changed": "2026-12-21",
 "first": "2026-12-19",
-"hash": "6808aea8c5b78bdc",
-"updated": "2026-12-18"
+"hash": "cf207a534961bd65",
+"updated": "2026-12-20"
 },
 "ghana-banking-agent-swarm-2026": {
 "changed": "2026-12-06",
@@ -1832,6 +1862,12 @@
 "first": "2026-12-19",
 "hash": "c285609d580b40fa",
 "updated": "2026-12-17"
+},
+"keycloak-cve-2026-127227": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "958b70c30e403c1c",
+"updated": "2026-12-20"
 },
 "kmex-imss-mexico-2026": {
 "changed": "2026-12-06",
@@ -2079,6 +2115,12 @@
 "hash": "fc08cc3a0b63f1f8",
 "updated": "2026-12-02"
 },
+"pingam-cve-2026-133146": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "16eec58f74358085",
+"updated": "2026-12-18"
+},
 "plaid-karte-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -2167,6 +2209,12 @@
 "changed": "2026-12-18",
 "first": "2026-12-18",
 "hash": "ef1c43c20ebd377f",
+"updated": "2026-12-18"
+},
+"research-council-norway-outsystems-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "209efed9b54ecd74",
 "updated": "2026-12-18"
 },
 "riken-fugaku-2026": {
@@ -2258,6 +2306,12 @@
 "first": "2026-12-04",
 "hash": "6b809bc6ffd8fa5b",
 "updated": "2026-12-10"
+},
+"thredd-bybit-card-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "5c4f4b49e215bbc8",
+"updated": "2026-12-17"
 },
 "todoist-2026": {
 "changed": "2026-11-26",
@@ -2361,6 +2415,12 @@
 "hash": "a0a1082ebf92eb12",
 "updated": "2026-12-03"
 },
+"vimo-health-marketplaces-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "919f4254cc17370c",
+"updated": "2026-12-18"
+},
 "vite-cve-2026-140097": {
 "changed": "2026-12-14",
 "first": "2026-12-13",
@@ -2398,10 +2458,10 @@
 "updated": "2026-12-04"
 },
 "yotpo-barnes-noble-2026": {
-"changed": "2026-12-17",
+"changed": "2026-12-21",
 "first": "2026-12-17",
-"hash": "e7bc6fc880ba6bbc",
-"updated": "2026-12-15"
+"hash": "9e81a7ea71176a9e",
+"updated": "2026-12-19"
 }
 }
 }

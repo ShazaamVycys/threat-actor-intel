@@ -2117,7 +2117,7 @@
 "assigner": "google_android",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-21",
 "found": true,
 "product": "Android",
 "published": "2019-10-11",
@@ -4832,6 +4832,21 @@
 "title": "Gogs through 0.13.0 allows deletion of internal files.",
 "vendor": "n/a"
 },
+"CVE-2024-42483": {
+"assigner": "GitHub_M",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "esp-now",
+"published": "2024-09-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ESP-NOW Replay Attacks Vulnerability",
+"vendor": "espressif"
+},
 "CVE-2024-4367": {
 "assigner": "mozilla",
 "cvss": 5.6,
@@ -5356,6 +5371,21 @@
 "state": "PUBLISHED",
 "title": "Out of bounds memory access in ANGLE in Google Chrome on Mac prior to 143.0.7499.110 allowed a remote attacker to perform out of bounds memory access via a crafted HTML page. (Chromium security \u2026",
 "vendor": "Google"
+},
+"CVE-2025-15030": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "User Profile Builder",
+"published": "2026-02-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "User Profile Builder < 3.15.2 - Unauthenticated Arbitrary Password Reset",
+"vendor": "Unknown"
 },
 "CVE-2025-15503": {
 "assigner": "VulDB",
@@ -8125,7 +8155,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-17",
+"fetched": "2026-12-21",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -11405,6 +11435,21 @@
 "state": "PUBLISHED",
 "title": "CVE-2026-123270",
 "vendor": "Redpanda Data"
+},
+"CVE-2026-123349": {
+"assigner": "GitHub_M",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "kestra",
+"published": "2026-12-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Kestra: Unauthenticated flow/namespace enumeration oracle in Kestra webhook endpoint via distinguishable \"Flow not found\" vs \"Webhook not found\" responses",
+"vendor": "kestra-io"
 },
 "CVE-2026-123488": {
 "assigner": "VulnCheck",
@@ -19595,7 +19640,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "found": true,
 "product": "Linux",
 "published": "2026-12-07",
@@ -19621,7 +19666,7 @@
 "assigner": "openjs",
 "cvss": 9.8,
 "cvss_src": "CNA v3.0",
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "found": true,
 "product": "node",
 "published": "2026-12-17",
@@ -20144,7 +20189,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "found": true,
 "product": "Linux",
 "published": "2026-12-16",
@@ -21231,6 +21276,21 @@
 "title": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
 "vendor": "Acronis"
 },
+"CVE-2026-152079": {
+"assigner": "Acronis",
+"cvss": 8.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Acronis Backup plugin for cPanel & WHM",
+"published": "2026-12-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"vendor": "Acronis"
+},
 "CVE-2026-152634": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -21512,6 +21572,19 @@
 "state": "PUBLISHED",
 "title": "Agenta before 0.133.2 Default Credentials via AGENTA_AUTH_KEY replace-me Fallback",
 "vendor": "Agenta-AI"
+},
+"CVE-2026-156125": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "snipe-it",
+"published": "2026-12-19",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing",
+"vendor": "grokability"
 },
 "CVE-2026-15723": {
 "assigner": "GitLab",
@@ -24378,6 +24451,21 @@
 "title": "Samba: samba: remote code execution in printing subsystem via unescaped job description",
 "vendor": "Red Hat"
 },
+"CVE-2026-45033": {
+"assigner": "GitHub_M",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-21",
+"found": true,
+"product": "copilot-cli",
+"published": "2026-05-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "GitHub Copilot CLI: Nested Bare Repository Can Execute Arbitrary Commands via core.fsmonitor",
+"vendor": "github"
+},
 "CVE-2026-45051": {
 "assigner": "GitHub_M",
 "cvss": 9.2,
@@ -25404,6 +25492,21 @@
 "title": "Suricata mqtt: unbounded resource consumption from repeated pubrec and pubrel messages",
 "vendor": "OISF"
 },
+"CVE-2026-5747": {
+"assigner": "AMZN",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Firecracker",
+"published": "2026-04-07",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Out-of-bounds Write in Firecracker virtio-pci Transport",
+"vendor": "AWS"
+},
 "CVE-2026-57516": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -26377,6 +26480,21 @@
 "title": "Unbounded Memory Allocation in VQLResponse Result-Set Writer",
 "vendor": "Rapid7"
 },
+"CVE-2026-71203": {
+"assigner": "TuranSec",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "changedetection.io",
+"published": "2026-08-05",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "changedetection.io - Missing Authentication on /api/v1/full-spec Discloses Full OpenAPI Schema",
+"vendor": "dgtlmoon"
+},
 "CVE-2026-71515": {
 "fetched": "2026-12-16",
 "found": false
@@ -26908,15 +27026,30 @@
 "assigner": "Ping Identity",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-08",
+"fetched": "2026-12-21",
 "found": true,
 "product": "PingIDM",
 "published": "2026-12-02",
 "severity": "CRITICAL",
 "ssvc_automatable": "no",
-"ssvc_exploitation": "active",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Incorrect Permission Assignment for Policy Objects",
+"vendor": "Ping Identity"
+},
+"CVE-2026-80326": {
+"assigner": "Ping Identity",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-21",
+"found": true,
+"product": "PingIDM",
+"published": "2026-12-02",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Improper Preservation of Permissions for Managed Object Fields",
 "vendor": "Ping Identity"
 },
 "CVE-2026-8037": {

@@ -1,0 +1,26 @@
+id: csg-forte-2026
+name: "CSG Forte payment platform cyberattack takes card, ACH and bill payments offline (US merchants, utilities, local government)"
+category: other
+status: ongoing
+activity: "2026-12-17 onward"
+disclosed: 2026-12-17
+updated: 2026-12-20
+victims: "CSG Forte (US payment processor; says it serves about 175,000 merchants and more than $195 billion in payments a year). Downstream disruption reported at DC Water, Buncombe and Mecklenburg counties (NC), Southold (NY), Rentvine and Buildium. No data theft confirmed."
+sectors: ["Financial Services", "Technology", "Government", "Utilities"]
+countries: ["United States"]
+watch: true
+keywords: ["CSG Forte", "CSG Systems"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "Forte's status page reported degraded performance from about 1:25 AM ET on 17 Dec 2026 and later that day a security incident. CSG (18 Dec, as quoted by isitahack and ForeThreat): it \"was recently the subject of what we believe to be a sophisticated, AI-assisted cyberattack\" and is \"not in a position to draw conclusions around potential impact on data at this time\". The AI claim is CSG's own; no technical findings are published. CSG (19 Dec): it is \"collaborating with the FBI and other federal authorities\". 26 of 30 status components, including bill pay, card terminals, ACH and settlement, were degraded on the evening of 19 Dec. Rentvine (19 Dec) expected card and ACH payments to stay unavailable through the weekend and says CSG took its systems offline to protect customers; Buildium said payments would not resume before Monday 21 Dec. No restoration time, initial access, ransomware or actor disclosed. Impact on large telecom and pay-TV companies is reported by some outlets but not established (DysruptionHub)."
+cves: []
+techniques: []
+sources:
+  - {url: "https://dysruptionhub.com/csg-forte-cyber-government-payments/", reporter: "DysruptionHub", date: 2026-12-18}
+  - {url: "https://status.rentvine.com/", reporter: "Rentvine status page", date: 2026-12-19}
+  - {url: "https://forethreat.com/news/csg-forte-security-outage-dec-2026/", reporter: "ForeThreat (quotes CSG updates)", date: 2026-12-19}
+  - {url: "https://isitahack.com/incidents/2026-12-csg-forte-payments-security-incident.html", reporter: "isitahack (quotes CSG updates)", date: 2026-12-19}
+  - {url: "https://www.csgi.com/csg-service-update", reporter: "CSG service update (not read)", date: 2026-12-19}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. CSG's own update page and any SEC filing were not read; its statements are taken from outlets quoting them. A feed lists a Falcon ransomware claim against CSG Systems in late November; nothing public links it to this outage. Recheck restoration, data impact and attribution."

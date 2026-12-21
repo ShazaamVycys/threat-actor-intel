@@ -1,0 +1,22 @@
+id: thredd-bybit-card-2026
+name: "Thredd (card payment processor) breach exposes Bybit Card holders' contact details"
+category: breach
+status: ongoing
+activity: "2026-12 (intrusion date not disclosed)"
+disclosed: 2026-12-16
+updated: 2026-12-17
+victims: "Thredd and current and former Bybit Card holders (names, email addresses, mobile numbers, postal addresses); number not disclosed"
+sectors: ["Financial Services"]
+countries: []
+watch: true
+keywords: ["Thredd", "Bybit Card"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "FinanceFeeds (17 Dec 2026): Bybit emailed card customers about a data breach at third-party processor Thredd, made public on 16 Dec when recipients shared the notice. Names, email addresses, mobile numbers and postal addresses used for card delivery were exposed. Bybit says exchange credentials, user IDs, trading records and balances were never shared with Thredd and customer crypto is secure. Neither company has disclosed the number affected, intrusion date, method or actor."
+cves: []
+techniques: []
+sources:
+  - {url: "https://financefeeds.com/bybit-card-payment-processor-thredd-suffers-data-breach-exposing-customers-personal-information/", reporter: "FinanceFeeds", date: 2026-12-17}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Single secondary source read; neither the Bybit email nor a Thredd statement was read. Watch for other Thredd card-programme clients."

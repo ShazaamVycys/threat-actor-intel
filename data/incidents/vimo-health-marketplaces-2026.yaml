@@ -1,0 +1,23 @@
+id: vimo-health-marketplaces-2026
+name: "Vimo breach disrupts nine US state health insurance marketplaces; Illinois and Nevada enrollee data accessed"
+category: breach
+status: ongoing
+activity: "2026-12-10"
+disclosed: 2026-12-10
+updated: 2026-12-18
+victims: "Vimo Inc. (enrollment platform vendor) and nine state-based marketplaces; data of 63,126 Get Covered Illinois customers and about 41,000 Nevada Health Link consumers (preliminary)"
+sectors: ["Healthcare", "Government", "Technology"]
+countries: ["United States"]
+watch: true
+keywords: ["Vimo", "GetInsured", "Nevada Health Link", "Get Covered Illinois"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "Nevada Health Authority (17 Dec 2026): an unauthorized party accessed and obtained personal information from the enrollment system on 10 Dec; vendor Vimo puts the preliminary number at about 41,000 Nevada Health Link consumers. Get Covered Illinois (16 Dec, via ForeThreat) reports 63,126 customers and says the Vimo issue affected nine state-based marketplaces. The platform was taken offline on 10 Dec; Illinois was restored on 13 Dec and Nevada on 14 Dec, and Nevada extended open enrollment to 31 Jan 2027. Data categories, access method and actor are not disclosed, and other states may be affected."
+cves: []
+techniques: []
+sources:
+  - {url: "https://nevadahealthlink.com/wp-content/uploads/2026/12/NVHA_NVHL_PR-Incident_Update12.17.26.pdf", reporter: "Nevada Health Authority", date: 2026-12-17}
+  - {url: "https://forethreat.com/news/vimo-multistate-health-insurance-exchange-breach-illinois-nevada/", reporter: "ForeThreat (citing state releases)", date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Illinois releases not read directly. Watch for the other seven states, data categories and a total."

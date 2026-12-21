@@ -1,0 +1,23 @@
+id: research-council-norway-outsystems-2026
+name: "Research Council of Norway grant-application data stolen from backups held by supplier OutSystems"
+category: data-theft
+status: ongoing
+activity: "2026-12 (intrusion date not disclosed; supplier notified the Council on 13 Dec)"
+disclosed: 2026-12-15
+updated: 2026-12-18
+victims: "Research Council of Norway: about 28,000 people; project information and personal data"
+sectors: ["Government", "Education"]
+countries: ["Norway"]
+watch: true
+keywords: ["OutSystems", "Research Council of Norway", "Forskningsradet"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "Research Council of Norway (15 Dec 2026, updated 18 Dec): large amounts of data, including project information and personal data of around 28,000 people, were stolen from backup files held by supplier OutSystems that should have been deleted in September 2026 after the Council moved off the OutSystems cloud. \"There has been no breach of the Research Council's own systems\"; its new application system was shut as a precaution, and the theft was reported to police. OutSystems (to VG, via MACCUS) called it an isolated incident with no other customer affected. MACCUS, citing recipients of the warning email, says national identity numbers were included; the Council's page does not mention these. No actor named."
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.forskningsradet.no/en/news/2026/data-breach-supplier/", reporter: "Research Council of Norway", date: 2026-12-18}
+  - {url: "https://maccus.fr/en/outsystems-norway-grant-data-breach/", reporter: "MACCUS (citing VG)", date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Access method not disclosed. Watch for other OutSystems customers."

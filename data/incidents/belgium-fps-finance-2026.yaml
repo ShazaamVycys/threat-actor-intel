@@ -1,0 +1,24 @@
+id: belgium-fps-finance-2026
+name: "Belgian Federal Public Service Finance cyberattack; personal data of about 600,000 people stolen"
+category: data-theft
+status: contained
+activity: "2026-12 (\"in recent days\" before 18 Dec)"
+disclosed: 2026-12-18
+updated: 2026-12-18
+victims: "Belgian FPS Finance (SPF Finances / FOD Financien): about 600,000 people (name and postcode); address and bank account number for about 27,000"
+sectors: ["Government"]
+countries: ["Belgium"]
+watch: true
+keywords: ["SPF Finances", "FOD Financien", "FPS Finance"]
+attribution: UNATTRIBUTED
+actors: []
+summary: "FPS Finance statement, 18 Dec 2026 (via Belga, RTBF, BX1 and Anadolu): personal data was stolen in a cyberattack in recent days. Every affected file involved name and postcode; for about 27,000 people also an address and bank account number. For many files the attackers already held the national register number or the name. The department says further transfer was stopped immediately and that the stolen data alone does not give access to bank or itsme accounts. The Belgian cybersecurity centre (CCB), the data protection authority and the federal police were notified; individual notices were due from Monday 21 Dec. No actor, access method or ransom demand disclosed."
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.rtbf.be/article/le-spf-finances-victime-d-une-cyberattaque-des-donnees-a-caractere-personnel-derobees-11832429", reporter: "RTBF (Belga)", date: 2026-12-18}
+  - {url: "https://bx1.be/categories/news/le-spf-finances-victime-dune-cyberattaque/", reporter: "BX1 (Belga)", date: 2026-12-18}
+  - {url: "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125", reporter: "Anadolu Agency", date: 2026-12-18}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. RTBF attributes the 600,000 figure to the administration; ForeThreat says it came from VRT NWS. The department's own page was not read. Status \"contained\" rests on its statement that data transfer was stopped."

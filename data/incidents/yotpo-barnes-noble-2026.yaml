@@ -4,15 +4,15 @@ category: breach
 status: ongoing
 activity: 2026-12 (intrusion dates not disclosed)
 disclosed: 2026-12-14
-updated: 2026-12-15   # BleepingComputer 12-15 and Cybernews 12-15 read 2026-12-17
+updated: 2026-12-19   # PlayCISO Yotpo index 12-19 read 2026-12-21; The Record 12-18 and ABC News 12-19 not read (fetch blocked)
 victims: >
   Yotpo (serves ~200,000 businesses per Cybernews) and its clients' customers; Barnes & Noble notified customers of bn.com and
   papersource.com on 14 Dec. Data shared with Yotpo: "first name, last name, email address and, in some cases, phone number"
   (Barnes & Noble); Cybernews also lists order details. Payment data not included. Number affected not disclosed.
 sectors: [Retail, Technology]
-countries: [United States]
+countries: [United States, Australia, New Zealand, United Kingdom]
 watch: true
-keywords: [Yotpo, Barnes & Noble, Paper Source]
+keywords: [Yotpo, Kathmandu, Rip Curl, Barnes & Noble, Paper Source]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -20,9 +20,15 @@ summary: >
   breach" (BleepingComputer, 15 Dec). Cybernews (15 Dec): the provider is Yotpo, which confirmed "an unauthorized third party
   accessed one of its internal systems and downloaded data belonging to its customers". Initial access, intrusion dates, number of
   affected people and other Yotpo clients not disclosed; no group has claimed it. Barnes & Noble also took down its Press site.
+  PlayCISO tracker (19 Dec 2026, citing company notices and press): Yotpo's notice says "a third party obtained unauthorized access to
+  Yotpo data"; it may include shopper names, email addresses, phone numbers, and order and product details. Yotpo gives no record count
+  and names no attacker. Client brands reported to have told customers include Kathmandu, Rip Curl, Sportscraft, Decjuba, Purebaby,
+  Antler, David Jones, LSKD, Quad Lock, Alpha-H and Bonds (Australia / New Zealand) and TM Lewin, Ann Summers and Fenwick (UK).
+  Merchants quoted say no payment data or passwords. IKEA France confirmed an incident at a reviews provider without naming Yotpo.
 cves: []
 techniques: []
 sources:
+  - {url: "https://playciso.com/breach-index/yotpo", reporter: "PlayCISO (tracker citing Yotpo, SBS, SmartCompany, RNZ, The Record)", date: 2026-12-19}
   - {url: "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/", reporter: BleepingComputer, date: 2026-12-15}
   - {url: "https://cybernews.com/security/barnes-noble-data-breach/", reporter: Cybernews, date: 2026-12-15}
 ioc_feeds: []
