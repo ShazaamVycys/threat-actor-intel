@@ -4,7 +4,7 @@ category: other
 status: ongoing
 activity: 2026-12-17
 disclosed: 2026-12-18
-updated: 2026-12-20   # FreshBooks status page and FAQ (stored copies 12-20) read 2026-12-21; BleepingComputer 12-18 read 2026-12-19
+updated: 2026-12-21   # iPCRIME 12-21 (citing the status page) read 2026-12-21; FreshBooks status page and FAQ (stored copies 12-20) read 2026-12-21; BleepingComputer 12-18 read 2026-12-19
 victims: >
   FreshBooks (cloud accounting and invoicing platform); multi-day outage of accounting, payment processing, payroll, mobile apps,
   billing and support for its customers. No customer data impact confirmed so far.
@@ -23,8 +23,11 @@ summary: >
   "no indication that information on your account was impacted" while the review continues. No actor named.
   Update 20 Dec (FreshBooks status page and FAQ): customers can log in again and the incident is in "Monitoring"; some features remain
   off. FreshBooks repeats it has no indication that account information was impacted; the investigation continues.
+  Update 21 Dec (iPCRIME, citing the status page): the main incident was marked resolved at 5:53 p.m. on 20 Dec; the MCP component was
+  still listed offline and the investigation continues.
 cves: []
 sources:
+  - {url: "https://www.ipcrime.com/2026/12/21/underground-briefing-december-21-2026", reporter: "iPCRIME (citing FreshBooks status page)", date: 2026-12-21}
   - {url: "https://support.freshbooks.com/hc/en-us/articles/51288418846861-December-2026-Incident-Frequently-Asked-Questions-FAQ", reporter: "FreshBooks FAQ", date: 2026-12-20}
   - {url: "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/", reporter: BleepingComputer, date: 2026-12-18}
   - {url: "https://status.freshbooks.com/incidents/dt5v35rvyq3f", reporter: "FreshBooks status page (not read)", date: 2026-12-17}

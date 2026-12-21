@@ -4,15 +4,15 @@ category: breach
 status: ongoing
 activity: 2026-12 (intrusion dates not disclosed)
 disclosed: 2026-12-14
-updated: 2026-12-19   # PlayCISO Yotpo index 12-19 read 2026-12-21; The Record 12-18 and ABC News 12-19 not read (fetch blocked)
+updated: 2026-12-20   # iPCRIME 12-20 (Canadian retailers) and PlayCISO December tracker read 2026-12-21; PlayCISO Yotpo index 12-19 read 2026-12-21; The Record 12-18 and ABC News 12-19 not read (fetch blocked)
 victims: >
   Yotpo (serves ~200,000 businesses per Cybernews) and its clients' customers; Barnes & Noble notified customers of bn.com and
   papersource.com on 14 Dec. Data shared with Yotpo: "first name, last name, email address and, in some cases, phone number"
   (Barnes & Noble); Cybernews also lists order details. Payment data not included. Number affected not disclosed.
 sectors: [Retail, Technology]
-countries: [United States, Australia, New Zealand, United Kingdom]
+countries: [United States, Canada, Australia, New Zealand, United Kingdom]
 watch: true
-keywords: [Yotpo, Kathmandu, Rip Curl, Barnes & Noble, Paper Source]
+keywords: [Yotpo, Indigo, Kmart Australia, Kathmandu, Rip Curl, Barnes & Noble, Paper Source]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -25,9 +25,14 @@ summary: >
   and names no attacker. Client brands reported to have told customers include Kathmandu, Rip Curl, Sportscraft, Decjuba, Purebaby,
   Antler, David Jones, LSKD, Quad Lock, Alpha-H and Bonds (Australia / New Zealand) and TM Lewin, Ann Summers and Fenwick (UK).
   Merchants quoted say no payment data or passwords. IKEA France confirmed an incident at a reviews provider without naming Yotpo.
+  iPCRIME (20 Dec, citing Yotpo's 14 Dec notice, Global News, Agence QMI and MobileSyrup): Canadian retailers Indigo, Trevi, Endy and
+  Casper notified customers on 15-18 Dec; contact and order details, no payment data or passwords; Yotpo recommends merchants rotate
+  their API keys. Kmart Australia also told customers on 19 Dec (ABC, via PlayCISO): names, emails, order numbers and products.
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.ipcrime.com/2026/12/20/canada-yotpo-indigo-trevi-endy-casper-customer-data-breach-december-2026/", reporter: "iPCRIME (citing Yotpo, Global News, Agence QMI, MobileSyrup)", date: 2026-12-20}
+  - {url: "https://playciso.com/blog/confirmed-data-breaches-december-2026", reporter: "PlayCISO (citing ABC News)", date: 2026-12-20}
   - {url: "https://playciso.com/breach-index/yotpo", reporter: "PlayCISO (tracker citing Yotpo, SBS, SmartCompany, RNZ, The Record)", date: 2026-12-19}
   - {url: "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/", reporter: BleepingComputer, date: 2026-12-15}
   - {url: "https://cybernews.com/security/barnes-noble-data-breach/", reporter: Cybernews, date: 2026-12-15}

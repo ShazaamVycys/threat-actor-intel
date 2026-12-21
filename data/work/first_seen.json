@@ -620,6 +620,11 @@
 "first": "2026-11-23",
 "hash": "a97bb86f9c159d00"
 },
+"Lazarus Group|https://ti.qianxin.com/blog/articles/lazarus--peration-goldpan-en|1": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "758ce91bc9ece237"
+},
 "Lazarus Group|https://www.cyfirma.com/research/cyfirma-threat-advisory-suspected-dprk-campaign-staging-php2shell-targeting-against-global-php-infrastructure|1": {
 "changed": "2026-11-22",
 "first": "2026-11-22",
@@ -1020,6 +1025,11 @@
 "first": "2026-11-20",
 "hash": "5dafa94a6987a117"
 },
+"TraderTraitor|https://www.ic3.gov/PSA/2026/PSA261217|1": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "6d0ccfbd4dbcef5b"
+},
 "Turla|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1219,6 +1229,11 @@
 "changed": "2026-12-02",
 "first": "2026-12-02",
 "hash": "c1d50f67e008340b"
+},
+"WageMole|https://radar.securityalliance.org/tracing-contagious-interviews-git-and-clickfix-attacks-to-the-same-ottercandy-infrastructure/|1": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "0b8857b449255810"
 },
 "WageMole|https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html|1": {
 "changed": "2026-12-01",
@@ -1449,6 +1464,12 @@
 "hash": "d7b41e318bc5ed6a",
 "updated": "2026-12-17"
 },
+"bpost-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "35aa7c6658e58aec",
+"updated": "2026-12-21"
+},
 "bred-banque-populaire-2026": {
 "changed": "2026-12-03",
 "first": "2026-12-03",
@@ -1466,6 +1487,12 @@
 "first": "2026-12-12",
 "hash": "6c9445b2f26987f6",
 "updated": "2026-12-09"
+},
+"catdv-cve-2026-156441": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "cc7ffbda02a4b5ac",
+"updated": "2026-12-21"
 },
 "cgi-advantage-states-2026": {
 "changed": "2026-12-13",
@@ -1644,8 +1671,8 @@
 "eurostar-supplier-app-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
-"hash": "ea639d45949a9fd0",
-"updated": "2026-12-20"
+"hash": "f5215b272d8bd502",
+"updated": "2026-12-21"
 },
 "eve-online-fenris-2026": {
 "changed": "2026-12-12",
@@ -1734,8 +1761,8 @@
 "freshbooks-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-19",
-"hash": "cf207a534961bd65",
-"updated": "2026-12-20"
+"hash": "7e26b73b10d593e2",
+"updated": "2026-12-21"
 },
 "ghana-banking-agent-swarm-2026": {
 "changed": "2026-12-06",
@@ -1867,6 +1894,12 @@
 "changed": "2026-12-21",
 "first": "2026-12-21",
 "hash": "958b70c30e403c1c",
+"updated": "2026-12-20"
+},
+"khnp-hrd-korea-2026": {
+"changed": "2026-12-21",
+"first": "2026-12-21",
+"hash": "3283f5b7737aeace",
 "updated": "2026-12-20"
 },
 "kmex-imss-mexico-2026": {
@@ -2460,8 +2493,8 @@
 "yotpo-barnes-noble-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-17",
-"hash": "9e81a7ea71176a9e",
-"updated": "2026-12-19"
+"hash": "84020077e8904b8c",
+"updated": "2026-12-20"
 }
 }
 }

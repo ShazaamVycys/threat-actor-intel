@@ -4,7 +4,7 @@ category: breach
 status: ongoing
 activity: 2026-12-17
 disclosed: 2026-12-20
-updated: 2026-12-20   # Reuters (via Arab News and Free Malaysia Today) and Deep Arrival 12-20 read 2026-12-21
+updated: 2026-12-21   # BleepingComputer 12-21 read 2026-12-21; Reuters (via Arab News and Free Malaysia Today) and Deep Arrival 12-20 read 2026-12-21
 victims: >
   Eurostar (cross-Channel rail operator) customers; number not disclosed. The supplier and app are not named.
 sectors: [Transportation, Travel]
@@ -19,9 +19,12 @@ summary: >
   opened an investigation with its cybersecurity team. Deep Arrival (secondary, citing press coverage of the customer notice): data that may
   have been exposed includes names, email addresses, phone numbers, dates of birth, travel dates and routes, booking references,
   seat numbers and assistance requests; the app was used by Eurostar operational teams. No attacker named, no count of customers.
+  BleepingComputer (21 Dec): Eurostar has not said how many customers are affected and has not attributed the attack; no extortion group
+  or ransomware operation has claimed it.
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/", reporter: BleepingComputer, date: 2026-12-21}
   - {url: "https://www.arabnews.com/world/eurostar-reports-data-security-incident-involving-supplier-app-3017210", reporter: "Reuters (via Arab News)", date: 2026-12-20}
   - {url: "https://www.freemalaysiatoday.com/category/business/2026/12/21/eurostar-reports-data-security-incident-involving-supplier-app", reporter: "Reuters (via Free Malaysia Today)", date: 2026-12-21}
   - {url: "https://deeparrival.com/news/eurostar-cyberattack-customer-data-december-2026/", reporter: "Deep Arrival (secondary)", date: 2026-12-20}

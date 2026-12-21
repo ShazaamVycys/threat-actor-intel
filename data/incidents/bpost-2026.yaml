@@ -1,0 +1,32 @@
+id: bpost-2026
+name: bpost (Belgian postal operator) cyberattack disrupts webshop shipping labels before Christmas; bol cuts its connection
+category: other
+status: ongoing
+activity: 2026-12-19
+disclosed: 2026-12-19
+updated: 2026-12-21   # iPCRIME 12-21, Linformatique 12-20 and News Minimalist/NewsAgent summaries of HLN 12-20 read 2026-12-21
+victims: >
+  bpost: Shipping Manager (webshop label creation), online shop and Mobile Postcard offline; about a quarter of forecast parcel
+  volumes affected (bpost spokesperson via HLN). Webshops including bol affected downstream.
+sectors: [Transportation, Retail]
+countries: [Belgium]
+watch: true
+keywords: [bpost, Shipping Manager]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  bpost confirmed that unauthorised persons accessed several of its IT systems; HLN dates the attack to Saturday 19 Dec 2026 and
+  Linformatique to the night of 18-19 Dec. Shipping Manager, the online shop and Mobile Postcard were still down on 20 Dec; post offices,
+  parcel lockers and parcels already in the network are not affected. bol cut its digital links with bpost as a precaution and moved
+  some volume to PostNL Belgium. bpost is investigating whether personal data was taken and has notified the Centre for Cybersecurity
+  Belgium. No ransom demand, claim or actor reported, and no restoration time given.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.linformatique.org/cyberattaque-bpost-belgique-shipping-manager-colis-noel/", reporter: "Linformatique (citing RTL Today, bpost)", date: 2026-12-20}
+  - {url: "https://www.newsminimalist.com/articles/bpost-cyberattack-disrupts-quarter-of-parcels-in-belgium-29b71687", reporter: "News Minimalist (summary of HLN)", date: 2026-12-20}
+  - {url: "https://www.ipcrime.com/2026/12/21/bpost-belgium-shipping-manager-cyberattack-december-2026/", reporter: "iPCRIME (citing Belga, bol)", date: 2026-12-21}
+  - {url: "https://www.brusselstimes.com/belgium-news/2457763/bpost-unable-to-create-shipping-labels-after-cyberattack", reporter: "Brussels Times / Belga (not read - fetch blocked)", date: 2026-12-19}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Facts come from secondary coverage of bpost statements; bpost's own statement not read. Coverage notes no technical link to the FPS Finance breach the same week."

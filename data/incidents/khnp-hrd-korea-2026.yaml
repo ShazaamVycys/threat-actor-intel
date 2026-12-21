@@ -1,0 +1,33 @@
+id: khnp-hrd-korea-2026
+name: Korea Hydro & Nuclear Power (KHNP) and HRD Korea website breaches expose data of about 98,000 people
+category: breach
+status: ongoing
+activity: 2026-12-17 to 2026-12-18
+disclosed: 2026-12-20
+updated: 2026-12-20   # Korea Times (Yonhap) and two Seoul Economic Daily articles 12-20 read 2026-12-21
+victims: >
+  Korea Hydro & Nuclear Power (state nuclear operator): about 17,000 employees (names, employee IDs, departments). HRD Korea (Human
+  Resources Development Service): 80,839 confirmed so far, three to nine items each (user ID, name, gender, birth date, email, address,
+  phone, mobile, job title).
+sectors: [Energy, Government]
+countries: [South Korea]
+watch: true
+keywords: [KHNP, "Korea Hydro & Nuclear Power", HRD Korea]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  KHNP said on 20 Dec 2026 that an outside hacker viewed employee information through a flaw in user authentication on an
+  internet-connected web page, identified by the Korea Times (Yonhap) as its electronic procurement website. It says the plant control
+  network is isolated and unaffected and partner-company data was not compromised; it blocked the attacking IP, suspended the service and
+  reported to the authorities. Seoul Economic Daily: HRD Korea detected abnormal access to personal information on its National
+  Competency Standards and Job Competency Bank websites at about 9:42 a.m. on 18 Dec; resident registration numbers were not leaked.
+  No actor named, and no source says the two intrusions are linked.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.koreatimes.co.kr/business/companies/20261220/personal-info-of-khnp-employees-leaked-but-data-on-nuclear-power-plants-secure", reporter: "Korea Times (Yonhap)", date: 2026-12-20}
+  - {url: "https://en.sedaily.com/economy/2026/12/20/korea-hydro-nuclear-power-hacked-17000-employees-data-leaked", reporter: Seoul Economic Daily, date: 2026-12-20}
+  - {url: "https://en.sedaily.com/society/2026/12/20/korea-hydro-hack-followed-by-hrd-korea-breach-98000-affected", reporter: Seoul Economic Daily, date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. KHNP date conflict: Seoul Economic Daily gives about 7:50 p.m. on 17 Dec for the intrusion; the Korea Times key facts say the leak occurred at 8:43 a.m. on 12 Dec and was detected on 17 Dec. Recorded together because the press reported them together, not because a link is established."

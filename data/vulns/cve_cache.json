@@ -1815,6 +1815,21 @@
 "title": "A sandbox bypass vulnerability exists in Jenkins Script Security Plugin 1.50 and earlier in src/main/java/org/jenkinsci/plugins/scriptsecurity/sandbox/groovy/SecureGroovyScript.java that allows \u2026",
 "vendor": "Jenkins project"
 },
+"CVE-2019-1003029": {
+"assigner": "jenkins",
+"cvss": 9.9,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Jenkins Script Security Plugin",
+"published": "2019-03-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A sandbox bypass vulnerability exists in Jenkins Script Security Plugin 1.53 and earlier in src/main/java/org/jenkinsci/plugins/scriptsecurity/sandbox/groovy/GroovySandbox.java, \u2026",
+"vendor": "Jenkins project"
+},
 "CVE-2019-10097": {
 "assigner": "apache",
 "fetched": "2026-12-15",
@@ -5941,6 +5956,21 @@
 "state": "PUBLISHED",
 "title": "runc container escape via \"masked path\" abuse due to mount race conditions",
 "vendor": "opencontainers"
+},
+"CVE-2025-32432": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "cms",
+"published": "2025-04-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Craft CMS Allows Remote Code Execution",
+"vendor": "craftcms"
 },
 "CVE-2025-32463": {
 "assigner": "mitre",
@@ -10675,7 +10705,7 @@
 "assigner": "GitHub_M",
 "cvss": 8.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-05",
+"fetched": "2026-12-21",
 "found": true,
 "product": "geoserver",
 "published": "2026-11-30",
@@ -20215,6 +20245,21 @@
 "title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host \u2026",
 "vendor": "Dropbear SSH Project"
 },
+"CVE-2026-146477": {
+"assigner": "checkpoint",
+"cvss": 8.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Quantum Security Management",
+"published": "2026-12-15",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Certificate enrollment exposure enables attackers to steal valid certificates and impersonate legitimate users via Remote Access VPN or Mobile Access.",
+"vendor": "checkpoint"
+},
 "CVE-2026-146593": {
 "assigner": "VulnCheck",
 "cvss": 3.1,
@@ -21474,6 +21519,16 @@
 "title": "remix-run/data-table before 1.1.0 SQL Injection via sql Tagged Template",
 "vendor": "remix-run"
 },
+"CVE-2026-154815": {
+"assigner": "apache",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Apache IoTDB MCP Server",
+"published": "2026-12-17",
+"state": "PUBLISHED",
+"title": "Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2026-155111": {
 "assigner": "mitre",
 "cvss": 8.1,
@@ -21585,6 +21640,32 @@
 "state": "PUBLISHED",
 "title": "Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing",
 "vendor": "grokability"
+},
+"CVE-2026-156441": {
+"assigner": "mitre",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "CatDV",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain \u2026",
+"vendor": "Quantum"
+},
+"CVE-2026-156442": {
+"assigner": "mitre",
+"cvss": 7.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "CatDV",
+"published": "2026-12-21",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named \u2026",
+"vendor": "Quantum"
 },
 "CVE-2026-15723": {
 "assigner": "GitLab",
@@ -24436,6 +24517,21 @@
 "title": "Next.js: Middleware / Proxy bypass in Pages Router applications using i18n",
 "vendor": "vercel"
 },
+"CVE-2026-44578": {
+"assigner": "GitHub_M",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-21",
+"found": true,
+"product": "next.js",
+"published": "2026-05-13",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Next.js: Server-side request forgery in applications using WebSocket upgrades",
+"vendor": "vercel"
+},
 "CVE-2026-4480": {
 "assigner": "redhat",
 "cvss": 9.0,
@@ -27097,6 +27193,16 @@
 "title": "Unauthenticated SQL Injection in dotCMS Publish Audit API",
 "vendor": "dotCMS"
 },
+"CVE-2026-80775": {
+"assigner": "Linux",
+"fetched": "2026-12-21",
+"found": true,
+"product": "Linux",
+"published": "2026-09-04",
+"state": "PUBLISHED",
+"title": "futex: Fix race on the initial mm->futex.phash.ref allocation",
+"vendor": "Linux"
+},
 "CVE-2026-81578": {
 "assigner": "PaperCut",
 "cvss": 8.8,
@@ -28296,7 +28402,7 @@
 },
 "CVE-2026-98232": {
 "assigner": "Linux",
-"fetched": "2026-12-18",
+"fetched": "2026-12-21",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
@@ -28308,7 +28414,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
