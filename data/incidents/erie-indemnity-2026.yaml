@@ -1,0 +1,29 @@
+id: erie-indemnity-2026
+name: Erie Indemnity / Erie Insurance network intrusion with theft of insurance policy and claims data (SEC filing)
+category: data-theft
+status: ongoing
+activity: 2026-12 (earliest event reported 16 Dec 2026)
+disclosed: 2026-12-21
+updated: 2026-12-21   # Erie 8-K and Reuters (via WHTC) read 2026-12-22
+victims: Erie Indemnity Company (US; manages Erie Insurance Exchange); policy and claims information of Erie Insurance Exchange and subsidiaries possibly exposed; scope not yet known
+sectors: [Insurance, Financial services]
+countries: [United States]
+watch: true
+keywords: [Erie Indemnity, Erie Insurance]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Erie Indemnity 8-K (Item 8.01, signed 21 Dec 2026; earliest event 16 Dec 2026): the company "recently learned of unauthorized
+  activity involving its computer network and data"; certain information "was accessed and exfiltrated" by "an unauthorized
+  third-party threat actor", including some information that may be private and/or confidential related to Erie Insurance
+  Exchange's and its subsidiaries' insurance policies and claims. Incident response activated, containment measures implemented,
+  third-party experts retained, law enforcement engaged; "only minor interruptions" to business operations so far; materiality
+  not yet determined. Reuters (21 Dec) places it in a wave of US financial-services incidents alongside Allstate, MetLife and
+  Athene. No actor named. (Separate from Erie's June 2025 "information security event".)
+cves: []
+sources:
+  - {url: "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm", reporter: Erie Indemnity (SEC 8-K), date: 2026-12-21}
+  - {url: "https://whtc.com/2026/12/21/erie-indemnity-says-unauthorized-party-stole-insurance-policy-claims-data/", reporter: Reuters, date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. No actor or ransomware claim reported as of 22 Dec 2026."
