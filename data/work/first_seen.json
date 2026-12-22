@@ -1020,6 +1020,11 @@
 "first": "baseline",
 "hash": "7107d730f012e37a"
 },
+"TraderTraitor|https://therecord.media/crypto-thefts-hit-record-ten-billion|1": {
+"changed": "2026-12-22",
+"first": "2026-12-22",
+"hash": "5acf571142c9c891"
+},
 "TraderTraitor|https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack|1": {
 "changed": "2026-11-20",
 "first": "2026-11-20",
@@ -2537,6 +2542,12 @@
 "first": "2026-11-21",
 "hash": "b0c3b7781a49d50a",
 "updated": "2026-12-04"
+},
+"usps-the-cabal-2026": {
+"changed": "2026-12-22",
+"first": "2026-12-22",
+"hash": "3c2f2127eaad2d0f",
+"updated": "2026-12-22"
 },
 "vcenter-armory-castle-cve-2026-123890": {
 "changed": "2026-12-18",

@@ -2969,6 +2969,7 @@ UAC-0154,UAC-0154,primary,MISP
 UAC-0180,RomCom,alias,ETDA
 UAC-0184,UAC-0184,primary,MISP
 UAC-0185,UAC-0185,primary,MISP
+UAC-0188,UAC-0188,primary,MISP
 UAC-0190,Void Blizzard,alias,MISP
 UAC-0194,UAC-0194,primary,MISP
 UAC-0215,UAC-0215,primary,MISP
@@ -3310,6 +3311,7 @@ YoroTrooper,YoroTrooper,primary,MISP + ETDA
 YTTRIUM,APT29,alias,MISP + ETDA + MITRE
 Z-Pentest,Z-Pentest Alliance,alias,MISP
 Z-Pentest Alliance,Z-Pentest Alliance,primary,MISP
+Z-Team,UAC-0118,alias,MISP
 Zarya,Zarya,primary,MISP
 ZaWoo,ZaWoo,primary,MISP
 Zeff Security,ZeffSec,alias,MISP

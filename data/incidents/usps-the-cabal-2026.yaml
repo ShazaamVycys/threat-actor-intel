@@ -1,0 +1,34 @@
+id: usps-the-cabal-2026
+name: "U.S. Postal Service investigates cyber incident after \"The Cabal\" extortion group claims theft of PostalOne databases"
+category: extortion
+status: ongoing
+activity: 2026-12 (claim posted 2026-12-19)
+disclosed: 2026-12-19
+updated: 2026-12-22   # CyberSecurityNews 12-22 (citing Reuters 12-21) read 2026-12-22
+victims: >
+  United States Postal Service (USPS); the group claims internal databases tied to PostalOne (business mailing program).
+  Scale unverified.
+sectors: [Government, Logistics]
+countries: [United States]
+watch: true
+keywords: [USPS, Postal Service, PostalOne, The Cabal]
+attribution: CRIMINAL
+actors:
+  - name: The Cabal
+    attribution: "Self-claimed on its leak site; described as \"a new extortion group\" (CyberSecurityNews). No state attribution."
+summary: >
+  CyberSecurityNews (22 Dec 2026, citing Reuters 21 Dec): an extortion group calling itself "The Cabal" claimed on 19 Dec that it
+  stole USPS internal databases related to PostalOne, including customer business location IDs, an employee directory, corporate
+  locations, postage transactions, check payments and user sign-in details, and claims at least 5,700 passwords stored in readable
+  form. No samples published; Reuters could not verify the claim. USPS told Reuters it knew about the incident and moved to
+  investigate, contain and fix the activity; a spokesperson said there was no sign of a widespread attack on the enterprise and
+  systems remain available, and did not say whether data was stolen. Data theft not confirmed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://cybersecuritynews.com/usps-cyberattack-data-breach/", reporter: CyberSecurityNews, date: 2026-12-22}
+  - {url: "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/", reporter: Reuters, date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  Reuters article not read directly (cited via CyberSecurityNews). No IOCs or CVEs published; initial access unknown.

@@ -3267,7 +3267,7 @@
 "assigner": "redhat",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-22",
 "found": true,
 "product": "kernel",
 "published": "2022-03-07",
@@ -3533,6 +3533,21 @@
 "state": "PUBLISHED",
 "title": "$_COOKIE names string replacement (. -> _): cookie integrity vulnerabilities",
 "vendor": "PHP Group"
+},
+"CVE-2022-32793": {
+"assigner": "apple",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "macOS",
+"published": "2022-08-24",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to \u2026",
+"vendor": "Apple"
 },
 "CVE-2022-35918": {
 "assigner": "GitHub_M",
@@ -4637,6 +4652,21 @@
 "title": "The issue was addressed with improved memory handling. This issue is fixed in iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Monterey 12.7.5, macOS Ventura 13.6.7, tvOS 17.5, visionOS \u2026",
 "vendor": "Apple"
 },
+"CVE-2024-28752": {
+"assigner": "apache",
+"cvss": 9.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Apache CXF",
+"published": "2024-03-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache CXF SSRF Vulnerability using the Aegis databinding",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2024-28988": {
 "assigner": "SolarWinds",
 "cvss": 9.8,
@@ -4821,13 +4851,13 @@
 "assigner": "apache",
 "cvss": 8.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2024-07-01",
 "severity": "HIGH",
 "ssvc_automatable": "no",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "Apache HTTP Server weakness with encoded question marks in backreferences",
 "vendor": "Apache Software Foundation"
@@ -5931,7 +5961,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-22",
 "found": true,
 "product": "next.js",
 "published": "2025-03-21",
@@ -6021,7 +6051,7 @@
 "assigner": "mitre",
 "cvss": 9.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Sudo",
 "published": "2025-06-30",
@@ -6859,6 +6889,21 @@
 "title": "Langflow exec_globals Inclusion of Functionality from Untrusted Control Sphere Remote Code Execution Vulnerability",
 "vendor": "Langflow"
 },
+"CVE-2026-0920": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "LA-Studio Element Kit for Elementor",
+"published": "2026-01-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "LA-Studio Element Kit for Elementor <= 1.5.6.3 - Unauthenticated Privilege Escalation via Backdoor to Administrative User Creation via lakit_bkrole parameter",
+"vendor": "choijun"
+},
 "CVE-2026-100397": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -6933,6 +6978,21 @@
 "state": "PUBLISHED",
 "title": "Security Advisory for offline recovery of Symantec GSS 3.3 RU11 stored domain credentials",
 "vendor": "Broadcom"
+},
+"CVE-2026-101767": {
+"assigner": "oracle",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Oracle Application Object Library",
+"published": "2026-10-20",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vulnerability in the Oracle Application Object Library product of Oracle E-Business Suite (component: Core). Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability \u2026",
+"vendor": "Oracle Corporation"
 },
 "CVE-2026-101862": {
 "assigner": "VulnCheck",
@@ -7508,7 +7568,7 @@
 "assigner": "ivanti",
 "cvss": 8.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Connect Secure",
 "published": "2026-10-13",
@@ -9593,6 +9653,21 @@
 "title": "Low privilege condition filter escapes Twig sandbox, recovers \"securityKey\" and reaches RCE",
 "vendor": "craftcms"
 },
+"CVE-2026-115972": {
+"assigner": "VulDB",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Faveo Helpdesk",
+"published": "2026-10-24",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "FaveoSuite Faveo Helpdesk UnAuthController.php UnAuthController.resolve authorization",
+"vendor": "FaveoSuite"
+},
 "CVE-2026-116006": {
 "assigner": "VulDB",
 "cvss": 7.3,
@@ -10761,6 +10836,21 @@
 "title": "Mang Board <= 2.4.7 - Missing Authorization to Unauthenticated Arbitrary Content Deletion via 'mode' / 'comment_pid' / 'board_pid' Parameter Confusion",
 "vendor": "kitae-park"
 },
+"CVE-2026-120701": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "geoserver",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
+"vendor": "geoserver"
+},
 "CVE-2026-120705": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -10774,6 +10864,21 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
+"vendor": "geoserver"
+},
+"CVE-2026-120706": {
+"assigner": "GitHub_M",
+"cvss": 8.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "geoserver",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
 "vendor": "geoserver"
 },
 "CVE-2026-120777": {
@@ -13784,7 +13889,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
 "published": "2026-12-16",
@@ -14728,6 +14833,21 @@
 "state": "PUBLISHED",
 "title": "Prompt Injection and Credential Exposure via Untrusted Analytics Data in Kong Konnect MCP",
 "vendor": "KongHQ"
+},
+"CVE-2026-133410": {
+"assigner": "Wordfence",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Majestic Support \u2013 The Leading-Edge Help Desk & Customer Support Plugin",
+"published": "2026-12-09",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Majestic Support <= 1.2.5 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'mjsupport_message' Parameter",
+"vendor": "ahmadmj"
 },
 "CVE-2026-133430": {
 "assigner": "redhat",
@@ -19483,7 +19603,7 @@
 "assigner": "fortinet",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-22",
 "found": true,
 "product": "FortiWeb",
 "published": "2026-12-09",
@@ -19756,7 +19876,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Linux",
 "published": "2026-12-03",
@@ -19779,7 +19899,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Linux",
 "published": "2026-12-07",
@@ -21917,11 +22037,13 @@
 "assigner": "mitre",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "found": true,
 "product": "CatDV",
 "published": "2026-12-21",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain \u2026",
 "vendor": "Quantum"
@@ -21954,6 +22076,21 @@
 "title": "Daptin before 0.13.85 Authentication Bypass via Unauthenticated Olric Cache Listener",
 "vendor": "daptin"
 },
+"CVE-2026-156569": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "webmin",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field Injection",
+"vendor": "webmin"
+},
 "CVE-2026-156781": {
 "assigner": "VulnCheck",
 "cvss": 9.1,
@@ -21972,6 +22109,32 @@
 "CVE-2026-156840": {
 "fetched": "2026-12-22",
 "found": false
+},
+"CVE-2026-156964": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "khoj",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service",
+"vendor": "khoj-ai"
+},
+"CVE-2026-157031": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "redis-commander",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Redis Commander 0.7.0 before 1.0.2 Missing Authentication via SSO-Only Configuration",
+"vendor": "joeferner"
 },
 "CVE-2026-15723": {
 "assigner": "GitLab",
@@ -24722,7 +24885,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -25390,7 +25553,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Microsoft SharePoint Enterprise Server 2016",
 "published": "2026-07-14",
@@ -26193,6 +26356,10 @@
 "state": "PUBLISHED",
 "title": "vCenter directory-traversal vulnerability",
 "vendor": "VMware"
+},
+"CVE-2026-59490": {
+"fetched": "2026-12-22",
+"found": false
 },
 "CVE-2026-59509": {
 "assigner": "CIRCL",
