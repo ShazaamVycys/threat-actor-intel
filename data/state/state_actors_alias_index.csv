@@ -39,6 +39,7 @@ APT 45,Silent Chollima,alias,ETDA
 APT 8,APT20,alias,ETDA
 APT 9,Nightshade Panda,alias,ETDA
 APT-C-00,APT32,alias,MISP + ETDA + MITRE
+APT-C-01,GreenSpot,alias,MISP
 APT-C-06,DarkHotel,alias,MISP + ETDA
 APT-C-07,Infy,alias,ETDA
 APT-C-08,HAZY TIGER,alias,MISP
@@ -118,6 +119,7 @@ ARCHIPELAGO,Kimsuky,alias,ETDA
 AridViper,AridViper,primary,MISP
 Armageddon,Gamaredon Group,alias,ETDA + MITRE
 ARMORY CASTLE,UTA0178,alias,MISP
+ASD,Australian Signals Directorate,alias,MISP
 Asnarök,Asnarök,primary,MISP
 ATK 117,Bluenoroff,alias,ETDA
 ATK 120,LYCEUM,alias,ETDA
@@ -157,6 +159,7 @@ ATK91,TEMP.Veles,alias,MISP + ETDA
 ATK92,The Gorgon Group,alias,MISP + ETDA
 AURORA PANDA,APT17,alias,MISP
 Aurora Panda,Hidden Lynx,alias,ETDA
+Australian Signals Directorate,Australian Signals Directorate,primary,MISP
 Avivore,Avivore,primary,MISP + ETDA
 Axiom,APT17,alias,MISP
 Axiom,Axiom,primary,ETDA + MITRE
@@ -282,7 +285,8 @@ Bronze Sterling,APT30,alias,ETDA
 BRONZE STERLING,Naikon,alias,MISP
 BRONZE UNION,APT27,alias,MISP + ETDA + MITRE
 BRONZE UNIVERSITY,Earth Lusca,alias,MISP + ETDA
-BRONZE VAPOR,BRONZE VAPOR,primary,MISP + ETDA
+BRONZE VAPOR,BRONZE VAPOR,primary,MISP
+Bronze Vapor,Red Charon,alias,ETDA
 BRONZE VINEWOOD,APT31,alias,MISP + ETDA
 BRONZE WALKER,Mofang,alias,MISP + ETDA
 BRONZE WOODLAND,Roaming Tiger,alias,MISP + ETDA
@@ -340,7 +344,7 @@ CharmingCypress,APT35,alias,ETDA
 CharmingCypress,Charming Kitten,alias,MISP
 Checkered Typhoon,APT19,alias,MISP + ETDA
 Chernovite,Chernovite,primary,MISP
-Chimera,BRONZE VAPOR,alias,ETDA + MITRE
+Chimera,Red Charon,alias,MISP + ETDA + MITRE
 Chinastrats,QUILTED TIGER,alias,MISP + ETDA + MITRE
 CHROMIUM,Earth Lusca,alias,MISP + ETDA + MITRE
 Chrono Kitten,LYCEUM,alias,MISP
@@ -813,6 +817,7 @@ ISLAND CASTLE,APT40,alias,MISP
 ISLANDDREAMS,APT40,alias,MISP + ETDA
 isoon,Houndstooth Typhoon,alias,MISP
 ISTHMUS CASTLE,APT30,alias,MISP
+IT Army of Ukraine,Ukrainian IT Army,alias,MISP
 ITG01,APT10,alias,ETDA
 ITG03,Lazarus Group,alias,ETDA
 ITG05,APT28,alias,MISP + ETDA
@@ -838,7 +843,9 @@ Jade Sleet,TraderTraitor,alias,MISP
 Jasper Sleet,WageMole,alias,ETDA
 JerseyMikes,APT26,alias,MISP + ETDA
 Jewelbug,REF7707,alias,MISP
+Jiangsu Province Ministry of State Security,Jiangsu Province Ministry of State Security,primary,MISP
 Jingle Thief,Jingle Thief,primary,MISP
+JSSD,Jiangsu Province Ministry of State Security,alias,MISP
 JUDGMENT PANDA,APT31,alias,MISP + ETDA
 Jumper Taurus,APT40,alias,ETDA
 Jumpy Pisces,Silent Chollima,alias,ETDA
@@ -850,7 +857,10 @@ Karmabelow80,Void Manticore,alias,MITRE
 Ke3chang,APT15,alias,MISP + ETDA + MITRE
 KeyBoy,APT23,alias,MISP + ETDA + MITRE
 Keyhole Panda,APT5,alias,MISP + ETDA + MITRE
+KilllSomeOne,KillSomeOne,alias,MISP
+KillSomeOne,KillSomeOne,primary,MISP
 Kimsuky,Kimsuky,primary,MISP + ETDA + MITRE
+KINGDOM,KINGDOM,primary,MISP
 Koala Team,ENERGETIC BEAR,alias,MISP + ETDA
 Konni,Opal Sleet,alias,MISP
 Krypton,Turla,alias,MISP + ETDA + MITRE
@@ -1010,7 +1020,7 @@ NobleBaron,APT29,alias,ETDA + MITRE
 Nodaria,SaintBear,alias,MISP + ETDA
 NOMAD PANDA,NOMAD PANDA,primary,MISP + ETDA
 Nomadic Octopus,DustSquad,alias,MISP + ETDA + MITRE
-Nuclear Taurus,BRONZE VAPOR,alias,ETDA
+Nuclear Taurus,Red Charon,alias,ETDA
 Numbered Panda,APT12,alias,MISP + ETDA + MITRE
 Nylon Typhoon,APT15,alias,MISP + ETDA + MITRE
 Obscure Serpens,DarkHydrus,alias,MISP + ETDA
@@ -1207,7 +1217,7 @@ Operation “Sharpshooter”,Lazarus Group,alias,ETDA
 Operation “Shrouded Crossbow”,BlackTech,alias,ETDA
 Operation “SHROUDED#SLEEP”,APT37,alias,ETDA
 Operation “Siesta”,APT1,alias,ETDA
-Operation “Skeleton Key”,BRONZE VAPOR,alias,ETDA
+Operation “Skeleton Key”,Red Charon,alias,ETDA
 Operation “Skipper Turla”,Turla,alias,ETDA
 Operation “SMN”,Axiom,alias,ETDA
 Operation “SMN”,Hidden Lynx,alias,ETDA
@@ -1294,7 +1304,7 @@ Pirpi,APT3,alias,MITRE
 Pistachio Tempest,WIZARD SPIDER,alias,MISP + MITRE
 PITTY PANDA,APT24,alias,MISP + ETDA
 PittyTiger,APT24,alias,ETDA + MITRE
-PKPLUG,MUSTANG PANDA,alias,ETDA
+PKPLUG,MUSTANG PANDA,alias,MISP + ETDA
 PKPLUG,PKPLUG,primary,ETDA
 PLA Navy,APT18,alias,MISP
 PLA Navy,APT4,alias,MISP
@@ -1315,6 +1325,7 @@ Playful Taurus,APT15,alias,ETDA
 PlushDaemon,PlushDaemon,primary,MISP + ETDA
 PLUTONIUM,Silent Chollima,alias,MISP + ETDA + MITRE
 POISON CARP,POISON CARP,primary,MISP + ETDA
+Poison Ivy Group,GreenSpot,alias,MISP
 Poisoned Flight,APT5,alias,MISP + ETDA
 Poisonous Panda,Poisonous Panda,primary,ETDA
 POISONUS PANDA,POISONUS PANDA,primary,MISP
@@ -1370,7 +1381,7 @@ Razor Tiger,SideWinder,alias,ETDA
 Reaper,APT37,alias,MISP + ETDA + MITRE
 Red Apollo,APT10,alias,MISP + ETDA + MITRE
 Red Beifang,Tonto Team,alias,MISP
-Red Charon,BRONZE VAPOR,alias,ETDA
+Red Charon,Red Charon,primary,MISP + ETDA
 Red Chimera,WET PANDA,alias,MISP
 Red Dev 10,Earth Lusca,alias,MISP + ETDA
 Red Dev 13,HAFNIUM,alias,MISP + ETDA
@@ -1817,7 +1828,7 @@ The Rocra,Inception Framework,alias,ETDA
 The White Company,The White Company,primary,ETDA + MITRE
 TheWizards,TheWizards,primary,MISP + ETDA
 Thirsty Gemini,QUILTED TIGER,alias,MISP + ETDA
-THORIUM,BRONZE VAPOR,alias,ETDA
+THORIUM,Red Charon,alias,ETDA
 Threat Group 2889,Cleaver,alias,MITRE
 Threat Group-0110,APT3,alias,MITRE
 Threat Group-0416,APT18,alias,MITRE
@@ -1854,7 +1865,7 @@ Tropic Trooper,APT23,alias,MISP + ETDA + MITRE
 Tropical Scorpius,RomCom,alias,ETDA
 Tsar Team,APT28,alias,MISP + ETDA + MITRE
 Tstark,Tstark,primary,MISP
-Tumbleweed Typhoon,BRONZE VAPOR,alias,ETDA
+Tumbleweed Typhoon,Red Charon,alias,ETDA
 TUNGSTEN BRIDGE,DarkHotel,alias,MISP + ETDA
 TunnelSnake,TunnelSnake,primary,MISP
 TunnelVision,APT35,alias,MISP + ETDA
@@ -1867,6 +1878,7 @@ Twisted Panda,Twisted Panda,primary,ETDA
 Two-tailed Scorpion,AridViper,alias,MISP
 TwoForOne,PLATINUM,alias,MISP + ETDA
 TwoSail Junk,TwoSail Junk,primary,MISP + ETDA
+U.S. Cyber Command,U.S. Cyber Command,primary,MISP
 UAC-0001,APT28,alias,MISP
 UAC-0003,Turla,alias,MISP
 UAC-0010,Gamaredon Group,alias,MISP + ETDA
@@ -1908,6 +1920,7 @@ UAT-9244,UAT-9244,primary,MISP
 UAT-9686,UAT-9686,primary,MISP
 UAT4356,Storm-1849,alias,MISP
 Ugly Face,Careto,alias,MISP + ETDA
+Ukrainian IT Army,Ukrainian IT Army,primary,MISP
 UNC1088,UNC1088,primary,MISP
 UNC1151,Ghostwriter,alias,MISP + ETDA
 UNC1326,Sea Turtle,alias,MISP + ETDA
@@ -1980,6 +1993,7 @@ Unfading Sea Haze,Unfading Sea Haze,primary,MISP + ETDA
 UNION PANDA,UNION PANDA,primary,MISP + ETDA
 Unit 121,Lazarus Group,alias,MISP
 Unit 8200,Unit 8200,primary,MISP
+United States Cyber Command,U.S. Cyber Command,alias,MISP
 UNK_AcademicFlare,UNK_AcademicFlare,primary,MISP
 UNK_RemoteRogue,UNK_RemoteRogue,primary,MISP
 UNK_SteadySplit,MUSTANG PANDA,alias,MISP
@@ -1988,6 +2002,7 @@ UnsolicitedBooker,UnsolicitedBooker,primary,MISP
 UPS Team,APT3,alias,MISP + ETDA + MITRE
 Uroburos,Turla,alias,MISP
 Urpage,Urpage,primary,MISP + ETDA
+USCYBERCOM,U.S. Cyber Command,alias,MISP
 UTA0178,UTA0178,primary,MISP + ETDA
 UTA0218,UTA0218,primary,MISP
 UTA0352,UTA0352,primary,MISP
@@ -1997,7 +2012,7 @@ Uteus,UNC5174,alias,MISP
 Vanguard Panda,Volt Typhoon,alias,MISP + ETDA + MITRE
 Vapor Panda,Vapor Panda,primary,MISP
 Vedalia,Opal Sleet,alias,MISP
-Velvet Ant,Velvet Ant,primary,ETDA + MITRE
+Velvet Ant,Velvet Ant,primary,MISP + ETDA + MITRE
 Velvet Chollima,Kimsuky,alias,MISP + ETDA + MITRE
 Vendetta,TA2719,alias,ETDA
 VENGEFUL KITTEN,MosesStaff,alias,MISP + ETDA

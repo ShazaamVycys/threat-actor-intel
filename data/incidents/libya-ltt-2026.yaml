@@ -1,0 +1,33 @@
+id: libya-ltt-2026
+name: "Cyberattack on state-owned Libya Telecom and Technology (LTT) servers disrupts government websites"
+category: other
+status: ongoing
+activity: 2026-12-19 onward
+disclosed: 2026-12-20
+updated: 2026-12-21   # Al Jazeera/Reuters 12-21 and The Record 12-21 read 2026-12-22
+victims: >
+  Libya Telecom and Technology (LTT), the Tripoli-based state-owned telecom and hosting provider; several Libyan government
+  websites hosted on its servers were partially inaccessible
+sectors: [Telecommunications, Government]
+countries: [Libya]
+watch: true
+keywords: [Libya Telecom and Technology, LTT, LY-CERT, NISSA]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Al Jazeera / Reuters (21 Dec 2026): a cyberattack on Saturday (19 Dec) on servers run by state-owned LTT partially disrupted
+  access to several government websites and triggered an emergency response plan, per a joint statement by the General Authority
+  for Communications and Informatics, the National Information Security and Safety Authority (NISSA) and LTT. Authorities "began
+  joint coordination to contain the attack and analyse its source and nature"; perpetrators and full extent remain unknown.
+  The Record (21 Dec): officials did not name the affected sites or say whether government data was compromised; LY-CERT and LTT
+  staff are working to contain it. A parliamentary security committee warned of a national-security threat if it is linked to a
+  separate civil-registry database intrusion (identity records manipulated; registry employees detained), but no link is
+  publicly confirmed. No threat actor identified.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services", reporter: "Al Jazeera / Reuters", date: 2026-12-21}
+  - {url: "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted", reporter: The Record, date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or CVEs published. Attack type (DDoS, intrusion, destructive) not stated by the sources read."

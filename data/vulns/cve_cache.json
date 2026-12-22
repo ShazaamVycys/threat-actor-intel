@@ -93,7 +93,7 @@
 },
 "CVE-2007-2447": {
 "assigner": "redhat",
-"fetched": "2026-12-12",
+"fetched": "2026-12-22",
 "found": true,
 "product": "n/a",
 "published": "2007-05-14",
@@ -1455,6 +1455,21 @@
 "state": "PUBLISHED",
 "title": "The Microsoft Malware Protection Engine running on Microsoft Forefront and Microsoft Defender on Microsoft Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and \u2026",
 "vendor": "Microsoft Corporation"
+},
+"CVE-2017-9248": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "n/a",
+"published": "2017-07-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Telerik.Web.UI.dll in Progress Telerik UI for ASP.NET AJAX before R2 2017 SP1 and Sitefinity before 10.0.6412.0 does not properly protect Telerik.Web.UI.DialogParametersEncryptionKey or the \u2026",
+"vendor": "n/a"
 },
 "CVE-2017-9757": {
 "assigner": "mitre",
@@ -4881,7 +4896,7 @@
 "assigner": "mozilla",
 "cvss": 5.6,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-11",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Firefox",
 "published": "2024-05-14",
@@ -7133,7 +7148,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2026-12-22",
 "found": true,
 "product": "gpustack",
 "published": "2026-11-04",
@@ -15211,6 +15226,21 @@
 "title": "ArcadeDB 26.8.1 before 26.11.1 Native-Image Read-Only Bypass via Nested SELECT Writes",
 "vendor": "ArcadeData"
 },
+"CVE-2026-134352": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "rclone",
+"published": "2026-11-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Rclone 1.51.0 before 1.76.0 Authentication Bypass via serve sftp Auth-Proxy Cache",
+"vendor": "rclone"
+},
 "CVE-2026-134367": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -19685,7 +19715,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -20216,7 +20246,7 @@
 "assigner": "microsoft",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Windows 10 Version 1809",
 "published": "2026-12-08",
@@ -21133,6 +21163,21 @@
 "title": "CESNET libnetconf2 2.0.1 through 4.6.4 Type Confusion via NETCONF Hello Handling",
 "vendor": "CESNET"
 },
+"CVE-2026-150222": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Kavita",
+"published": "2026-12-14",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Kavita through 0.9.1.4 Missing Authorization in Reader Bookmark Endpoints",
+"vendor": "Kareadita"
+},
 "CVE-2026-150232": {
 "assigner": "VulnCheck",
 "cvss": 7.2,
@@ -21460,6 +21505,21 @@
 "title": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 Missing Authorization via Omitted VACM Module",
 "vendor": "net-snmp"
 },
+"CVE-2026-151977": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "readeck",
+"published": "2026-12-14",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Readeck through 0.23.6 Server-Side Request Forgery via Wallabag Importer",
+"vendor": "readeck"
+},
 "CVE-2026-152070": {
 "assigner": "Acronis",
 "cvss": 8.8,
@@ -21547,6 +21607,21 @@
 "state": "PUBLISHED",
 "title": "Neovim 0.10.0 before 0.13.0 Stack-based Buffer Overflow via grid_line Cell in TUI",
 "vendor": "neovim"
+},
+"CVE-2026-152920": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Stump",
+"published": "2026-12-15",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Stump before 0.1.15 Missing Authorization via GraphQL Library.series Resolver",
+"vendor": "stumpapp"
 },
 "CVE-2026-152932": {
 "assigner": "VulnCheck",
@@ -21743,6 +21818,19 @@
 "title": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands \u2026",
 "vendor": "Mitel"
 },
+"CVE-2026-155420": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Pingvin Share",
+"published": "2026-12-18",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Pingvin Share 1.13.0 and prior Missing Authorization via FileSecurityGuard",
+"vendor": "stonith404"
+},
 "CVE-2026-155441": {
 "assigner": "mitre",
 "cvss": 9.9,
@@ -21795,6 +21883,21 @@
 "title": "Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing",
 "vendor": "grokability"
 },
+"CVE-2026-156280": {
+"assigner": "VulDB",
+"cvss": 4.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "TRCC",
+"published": "2026-12-21",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "rmalright TRCC Web Background os command injection",
+"vendor": "rmalright"
+},
 "CVE-2026-156317": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -21835,6 +21938,40 @@
 "state": "PUBLISHED",
 "title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named \u2026",
 "vendor": "Quantum"
+},
+"CVE-2026-156554": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "daptin",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Daptin before 0.13.85 Authentication Bypass via Unauthenticated Olric Cache Listener",
+"vendor": "daptin"
+},
+"CVE-2026-156781": {
+"assigner": "VulnCheck",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "joserfc",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Authlib joserfc 1.7.7 before 1.8.0 Signature Forgery via Prefixed Public Key as oct Key",
+"vendor": "authlib"
+},
+"CVE-2026-156840": {
+"fetched": "2026-12-22",
+"found": false
 },
 "CVE-2026-15723": {
 "assigner": "GitLab",

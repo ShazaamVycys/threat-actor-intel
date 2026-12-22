@@ -1,0 +1,36 @@
+id: omaha-douglas-county-dotcomm-2026
+name: "Cyberattack on DOTComm takes down City of Omaha and Douglas County (Nebraska) IT systems"
+category: other
+status: ongoing
+activity: 2026-12-13 onward
+disclosed: 2026-12-15
+updated: 2026-12-16   # Nebraska Public Media 12-15 and The Record 12-16 read 2026-12-22
+victims: >
+  DOTComm (Douglas Omaha Technology Commission), the IT provider for about 70 City of Omaha and Douglas County entities, including
+  the Omaha Police Department and the Mayor's Office
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: [DOTComm, Douglas Omaha Technology Commission, Omaha, Douglas County]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Nebraska Public Media (15 Dec 2026): officials said a "prolonged outage" of city and county IT services was caused by a
+  cyberattack on DOTComm, discovered on Sunday morning (13 Dec). Phones at city and county offices were unavailable, the county
+  Health Department closed, websites were not being updated, and back-end police reports were done by hand; 911 and emergency
+  services stayed operational. DOTComm's CIO said restoration could take "days or even weeks for certain services" and declined to
+  say what type of attack it was or whether there was a ransom demand. The FBI, Nebraska State Patrol, Omaha Police and the
+  Douglas County Sheriff's Office are investigating. The Record (16 Dec): offices including the Health Department, General
+  Assistance and Veterans Service were closed, jurors told not to report, police booking by pen and paper; described as an
+  "active criminal investigation". No data theft reported and no actor named or claim seen.
+cves: []
+techniques: []
+sources:
+  - {url: "https://nebraskapublicmedia.org/en/news/news-articles/fbi-investigating-cyberattack-on-omaha-douglas-county-it-systems/", reporter: Nebraska Public Media, date: 2026-12-15}
+  - {url: "https://therecord.media/omaha-and-county-offices-closed-cyberattack", reporter: The Record, date: 2026-12-16}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs or CVEs published. A Nebraska Public Media follow-up ("Omaha officials say system vulnerability allowed attackers into
+  city, county networks") could not be read this run; the vulnerability/product it names is not captured yet. The city's own
+  statement page (mayors-office.cityofomaha.org) could not be fetched.
