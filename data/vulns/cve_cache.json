@@ -3352,7 +3352,7 @@
 "assigner": "vmware",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Spring Framework",
 "published": "2022-04-01",
@@ -4297,6 +4297,21 @@
 "state": "PUBLISHED",
 "title": "WordPress Piotnet Forms Plugin <= 1.0.25 is vulnerable to Arbitrary File Upload",
 "vendor": "Piotnet"
+},
+"CVE-2023-51595": {
+"assigner": "zdi",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "ViewPower Pro",
+"published": "2024-05-03",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Voltronic Power ViewPower Pro selectDeviceListBy SQL Injection Remote Code Execution Vulnerability",
+"vendor": "Voltronic Power"
 },
 "CVE-2023-54357": {
 "assigner": "VulnCheck",
@@ -6242,6 +6257,21 @@
 "title": "Authentication Bypass",
 "vendor": "Ivanti"
 },
+"CVE-2025-46337": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "ADOdb",
+"published": "2025-05-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method",
+"vendor": "ADOdb"
+},
 "CVE-2025-47269": {
 "assigner": "GitHub_M",
 "cvss": 8.3,
@@ -6621,6 +6651,21 @@
 "title": "Windows Server Update Service (WSUS) Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2025-61622": {
+"assigner": "apache",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Apache Fory",
+"published": "2025-10-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache Fory, Apache Fory: Python RCE via unguarded pickle fallback serializer in pyfory",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2025-64163": {
 "assigner": "GitHub_M",
 "cvss": 8.9,
@@ -6680,6 +6725,21 @@
 "state": "PUBLISHED",
 "title": "PrivateBin's template-switching feature allows arbitrary local file inclusion through path traversal",
 "vendor": "PrivateBin"
+},
+"CVE-2025-65015": {
+"assigner": "GitHub_M",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "joserfc",
+"published": "2025-11-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "joserfc has Possible Uncontrolled Resource Consumption Vulnerability Triggered by Logging Arbitrarily Large JWT Token Payloads",
+"vendor": "authlib"
 },
 "CVE-2025-65715": {
 "assigner": "mitre",
@@ -11590,7 +11650,7 @@
 "assigner": "mitre",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-22",
 "found": true,
 "product": "OpenSSH",
 "published": "2026-11-05",
@@ -13003,6 +13063,21 @@
 "CVE-2026-127750": {
 "fetched": "2026-12-02",
 "found": false
+},
+"CVE-2026-128050": {
+"assigner": "icscert",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Mirth Connect",
+"published": "2026-12-01",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NextGen Healthcare Mirth Connect Use of Default Credentials",
+"vendor": "Nextgen Healthcare"
 },
 "CVE-2026-128064": {
 "assigner": "php",
@@ -18269,6 +18344,21 @@
 "title": "OpenResty stream-lua-nginx-module before 0.0.20rc4 Use-After-Free via cosocket receiveuntil()",
 "vendor": "openresty"
 },
+"CVE-2026-136453": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "browser-use",
+"published": "2026-11-24",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "browser-use before 1.0.0 Allowlist Bypass via _is_url_match",
+"vendor": "browser-use"
+},
 "CVE-2026-136716": {
 "assigner": "drupal",
 "cvss": 9.8,
@@ -18828,6 +18918,21 @@
 "state": "PUBLISHED",
 "title": "Tuned: local privilege escalation through untrusted mount table parsing in the spindown-disk profile",
 "vendor": "Red Hat"
+},
+"CVE-2026-138046": {
+"assigner": "apache",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Apache Tomcat",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-138092": {
 "assigner": "VulDB",
@@ -21670,6 +21775,19 @@
 "title": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
 "vendor": "Acronis"
 },
+"CVE-2026-152556": {
+"assigner": "Patchstack",
+"cvss": 4.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Majestic Support",
+"published": "2026-12-22",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "WordPress Majestic Support plugin < 1.2.8 - Broken Access Control vulnerability",
+"vendor": "Ahmad"
+},
 "CVE-2026-152634": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -22136,6 +22254,34 @@
 "title": "Redis Commander 0.7.0 before 1.0.2 Missing Authentication via SSO-Only Configuration",
 "vendor": "joeferner"
 },
+"CVE-2026-157032": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "OpenSign",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenSign before 3.3.1 Account Takeover via Brute-Forceable OTP in AuthLoginAsMail",
+"vendor": "OpenSignLabs"
+},
+"CVE-2026-157075": {
+"assigner": "VulDB",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-22",
+"found": true,
+"product": "MAX1500G",
+"published": "2026-12-22",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Mercury MAX1500G dms Service null pointer dereference",
+"vendor": "Mercury"
+},
 "CVE-2026-15723": {
 "assigner": "GitLab",
 "cvss": 8.2,
@@ -22483,7 +22629,7 @@
 "assigner": "redhat",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Red Hat build of Keycloak 26.4",
 "published": "2026-08-18",
@@ -24675,7 +24821,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-10",
+"fetched": "2026-12-22",
 "found": true,
 "product": "cPanel",
 "published": "2026-04-29",
@@ -25533,6 +25679,21 @@
 "state": "PUBLISHED",
 "title": "Rclone: Unauthenticated command execution in `rclone rcd --rc-serve` via inline remote instantiation, bypassing CVE-2026-41179 fix",
 "vendor": "rclone"
+},
+"CVE-2026-5006": {
+"assigner": "HashiCorp",
+"cvss": 6.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-22",
+"found": true,
+"product": "Vault",
+"published": "2026-08-24",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vault Vulnerable to Privilege Escalation via Slash Injection in Templated Policy Paths",
+"vendor": "HashiCorp"
 },
 "CVE-2026-50160": {
 "assigner": "GitHub_M",
@@ -29003,7 +29164,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

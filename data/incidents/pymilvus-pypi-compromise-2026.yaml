@@ -1,0 +1,29 @@
+id: pymilvus-pypi-compromise-2026
+name: "PyMilvus 3.0.6 supply-chain compromise: malicious PyPI release via project automation account steals cloud, Git and AI-agent credentials"
+category: supply-chain
+status: ongoing
+activity: "2026-12-22 (malicious release published 07:24:24 UTC)"
+disclosed: 2026-12-22
+updated: 2026-12-22
+victims: "Users of the pymilvus Python package (Milvus vector-database SDK; >800,000 weekly downloads for the package overall); downloads of the malicious release and confirmed victims not reported"
+sectors: [Technology]
+countries: []
+watch: true
+keywords: ["pymilvus", "PyMilvus", "Milvus", "sre-ci-robot"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Socket (as reported by CyberSecurityNews, 22 Dec 2026): pymilvus 3.0.6 was published to PyPI on 22 Dec 2026 at 07:24:24 UTC after a
+  commit by the project's sre-ci-robot automation account added 163 lines to pymilvus/__init__.py; the GitHub Actions workflow then
+  released it through PyPI Trusted Publishing. 3.0.5 is clean. The payload runs on import in a background thread and targets AWS
+  credentials, Git / Git Credential Manager data, GitLab and HashiCorp Vault tokens, shell histories and config for Claude Code,
+  OpenAI Codex, Gemini CLI, OpenCode and OpenClaw. A programming error blocked exfiltration and Socket "did not confirm any
+  successful credential theft". How the automation account was compromised is unconfirmed; Socket did not link it to GhostAction.
+cves: []
+techniques: []
+sources:
+  - {url: "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/", reporter: "CyberSecurityNews (citing Socket)", date: 2026-12-22}
+  - {url: "https://socket.dev/blog/pymilvus-compromise", reporter: "Socket (not read - fetch blocked)", date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "Socket's primary report could not be fetched, so no IOCs keyed in. CyberSecurityNews reproduces an IOC list (file SHA-256, exfiltration IP and URL, malicious commit); capture from Socket's own table in a later run."

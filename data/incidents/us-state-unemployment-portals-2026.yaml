@@ -4,7 +4,7 @@ category: other
 status: ongoing
 activity: 2026-12-04 onward
 disclosed: 2026-12-09
-updated: 2026-12-19   # AP (via JC Post) 12-19 read 2026-12-21; AP via SecurityWeek 12-14 read 2026-12-15
+updated: 2026-12-22   # StateScoop 12-22 read 2026-12-22; AP (via JC Post) 12-19 read 2026-12-21; AP via SecurityWeek 12-14 read 2026-12-15
 victims: >
   State workforce agency unemployment insurance (UI) portals in at least 17 US states (AP); at least seven to nine states took
   portals offline or posted notices, including Kansas, Maryland (BEACON), Missouri, New Jersey, Pennsylvania, South Carolina,
@@ -32,6 +32,9 @@ summary: >
   Connecticut, Georgia, Maryland, Mississippi, Texas). Maryland and Missouri declared states of emergency; Maryland and Virginia
   are calling in National Guard online security specialists. The Social Security Administration did not say whether any state
   connections were restored. Still no attribution, and it is unclear whether other government-site attacks are related.
+  StateScoop (22 Dec): Kansas, Maryland and Missouri have declared states of emergency; Kansas Gov. Laura Kelly's 21 Dec disaster
+  declaration says "the public facing side of the unemployment system has not yet been securely restored." A separate Wyoming
+  incident involving AI-assisted exploitation has not been linked by officials ([[wyoming-state-2026]]).
 cves: []
 techniques: []
 sources:
@@ -40,6 +43,8 @@ sources:
   - {url: "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/", reporter: Nextgov/FCW (Route Fifty), date: 2026-12-10}
   - {url: "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/", reporter: "AP (via SecurityWeek)", date: 2026-12-14}
   - {url: "https://jcpost.com/posts/7525f8b9-f21a-4c15-81d8-bd34cdff9aec", reporter: "AP (via JC Post)", date: 2026-12-19}
+  - {url: "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/", reporter: StateScoop, date: 2026-12-22}
+  - {url: "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905563/December%202026%20KDOL%20UI%20Cyberattack%20Disaster%20Declaration.pdf", reporter: "Kansas Governor (as quoted by StateScoop)", date: 2026-12-21}
 ioc_feeds: []
 iocs: []
 notes: "No IOCs or CVEs published. Attack mechanism (credential stuffing, account takeover, bot claims) not stated by any source read."

@@ -12,7 +12,7 @@
 "sweetpotatohack"
 ],
 "edb_max": 52705,
-"epss_date": "2026-12-21",
+"epss_date": "2026-12-22",
 "epss_hi": [
 "CVE-1999-0016",
 "CVE-1999-0046",
@@ -2218,7 +2218,6 @@
 "CVE-2019-12347",
 "CVE-2019-12518",
 "CVE-2019-1252",
-"CVE-2019-12527",
 "CVE-2019-12630",
 "CVE-2019-12725",
 "CVE-2019-12780",
@@ -3842,6 +3841,7 @@
 "CVE-2023-51448",
 "CVE-2023-51467",
 "CVE-2023-5151",
+"CVE-2023-51595",
 "CVE-2023-52163",
 "CVE-2023-5222",
 "CVE-2023-52251",
@@ -4330,6 +4330,7 @@
 "CVE-2025-59718",
 "CVE-2025-60021",
 "CVE-2025-6023",
+"CVE-2025-61622",
 "CVE-2025-61757",
 "CVE-2025-61882",
 "CVE-2025-61884",
@@ -4379,9 +4380,11 @@
 "CVE-2026-115560",
 "CVE-2026-116606",
 "CVE-2026-119977",
+"CVE-2026-120705",
 "CVE-2026-123007",
 "CVE-2026-123158",
 "CVE-2026-123903",
+"CVE-2026-127507",
 "CVE-2026-1281",
 "CVE-2026-129289",
 "CVE-2026-129448",
@@ -4517,7 +4520,7 @@
 "CVE-2026-97229",
 "CVE-2026-98432"
 ],
-"last_run": "2026-12-22T12:16Z",
+"last_run": "2026-12-22T18:50Z",
 "msf": [
 "auxiliary/admin/2wire/xslt_password_reset",
 "auxiliary/admin/android/google_play_store_uxss_xframe_rce",
@@ -4567,6 +4570,7 @@
 "auxiliary/admin/http/joomla_registration_privesc",
 "auxiliary/admin/http/kaseya_master_admin",
 "auxiliary/admin/http/katello_satellite_priv_esc",
+"auxiliary/admin/http/keycloak_reset_credentials_ato",
 "auxiliary/admin/http/limesurvey_file_download",
 "auxiliary/admin/http/linksys_e1500_e2500_exec",
 "auxiliary/admin/http/linksys_tmunblock_admin_reset_bof",
@@ -4867,6 +4871,7 @@
 "auxiliary/gather/trackit_sql_domain_creds",
 "auxiliary/gather/twonky_authbypass_logleak",
 "auxiliary/gather/upsmon_traversal",
+"auxiliary/gather/vault_approle_metadata_slash_injection",
 "auxiliary/gather/vbulletin_getindexablecontent_sqli",
 "auxiliary/gather/vbulletin_vote_sqli",
 "auxiliary/gather/vmware_vcenter_vmdir_ldap",
@@ -15495,7 +15500,19 @@
 "1506621172": "2026-12-22",
 "1506636701": "2026-12-22",
 "1506643288": "2026-12-22",
-"1506690486": "2026-12-22"
+"1506690486": "2026-12-22",
+"1506743473": "2026-12-22",
+"1506753892": "2026-12-22",
+"1506777207": "2026-12-22",
+"1506783794": "2026-12-22",
+"1506851506": "2026-12-22",
+"1506947182": "2026-12-22",
+"1506952458": "2026-12-22",
+"1507032328": "2026-12-22",
+"1507063433": "2026-12-22",
+"1507067128": "2026-12-22",
+"1507097034": "2026-12-22",
+"1507140175": "2026-12-22"
 },
-"poc_watermark": "2026-12-22T12:16Z"
+"poc_watermark": "2026-12-22T18:50Z"
 }

@@ -1,0 +1,27 @@
+id: wyoming-state-2026
+name: "State of Wyoming cyberattack using AI-assisted exploitation of web applications and servers takes state websites offline"
+category: exploitation
+status: ongoing
+activity: "2026-12-20 (detected early Sunday) onward"
+disclosed: 2026-12-21
+updated: 2026-12-22
+victims: "State of Wyoming (Wyoming Enterprise Technology Services); several state government websites and servers offline; whether personal data was accessed is under investigation"
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: ["Wyoming", "Wyoming Enterprise Technology Services", "WETS"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  StateScoop (22 Dec 2026): Wyoming's monitoring "detected unauthorized activity early Sunday"; the state isolated affected servers
+  and took them offline, disrupting several state websites, with phased restoration and no timeline. The attack involved
+  "automated, artificial intelligence-assisted tools used to identify and exploit weaknesses in web applications and servers";
+  WETS: "Preliminary forensic findings indicate the attackers used AI to probe state systems." No vulnerability, actor or data theft
+  named. Officials have not connected it to the attacks on state unemployment systems ([[us-state-unemployment-portals-2026]]).
+cves: []
+techniques: []
+sources:
+  - {url: "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/", reporter: StateScoop, date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or CVEs published. No Wyoming state release read; 'Sunday' taken as 20 Dec 2026."

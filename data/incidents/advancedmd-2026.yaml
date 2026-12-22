@@ -1,0 +1,33 @@
+id: advancedmd-2026
+name: "AdvancedMD shuts down cloud healthcare platform used by 65,000+ US practitioners after unauthorized activity"
+category: other
+status: ongoing
+activity: "2026-12-17 onward"
+disclosed: 2026-12-17
+updated: 2026-12-22
+victims: >
+  AdvancedMD (Utah healthcare software provider): cloud platform serving more than 65,000 practitioners at more than 14,000 medical
+  practices and more than 900 billing firms offline since 17 Dec (records, scheduling, e-prescribing, telehealth, billing).
+  Customers reporting outages include Northern Neurology (Alaska) and The Affinity Center (Ohio).
+sectors: [Healthcare, Technology]
+countries: [United States]
+watch: true
+keywords: ["AdvancedMD"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (22 Dec 2026, citing AdvancedMD's status page and security incident notice): AdvancedMD shut down its entire platform
+  on 17 Dec after discovering unauthorized activity; the platform was expected to stay offline on 22 Dec, e-prescribing and
+  third-party integrations stay unavailable in the first recovery stage, and all users must change passwords. AdvancedMD: "The
+  service interruption was the result of this proactive security measure, not the intrusion itself," and it "currently does not
+  believe the incident involved customer or patient personal or protected health information." The nature of the attack is not
+  disclosed and no group has claimed it. A proposed class action on behalf of affected providers was filed in federal court in Utah.
+  WellSky took systems offline the same week; no connection established (see [[wellsky-2026]]).
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/", reporter: SecurityWeek, date: 2026-12-22}
+  - {url: "https://info.advancedmd.com/security-incident-response-resource-center.html", reporter: "AdvancedMD (not read directly)", date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. AdvancedMD notice and status page not read directly."

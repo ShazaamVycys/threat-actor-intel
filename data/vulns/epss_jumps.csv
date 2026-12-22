@@ -1,4 +1,5 @@
 First Added,CVE,Priority,EPSS,EPSS Percentile,CVSS,Severity,CISA Exploitation,Vendor,Product,Title,PoCs,Tracked Actors,Tracked Incidents,CVE Record
+2026-12-22,CVE-2026-127507,HIGHLIGHT,0.5064,0.990,9.8,CRITICAL,none,Oracle Corporation,Oracle Database Server,"Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows …","GitHub 12, Nuclei 1",,,https://www.cve.org/CVERecord?id=CVE-2026-127507
 2026-12-21,CVE-2026-123007,HIGHLIGHT,0.9065,0.998,9.2,CRITICAL,none,F5,NGINX Plus,NGINX ngx_http_v2_module vulnerability,GitHub 45,,,https://www.cve.org/CVERecord?id=CVE-2026-123007
 2026-12-16,CVE-2026-4408,HIGHLIGHT,0.5640,0.991,9.0,CRITICAL,none,Red Hat,Red Hat Enterprise Linux 10,Samba: remote code execution in samr,GitHub 1,,,https://www.cve.org/CVERecord?id=CVE-2026-4408
 2026-12-15,CVE-2026-110264,HIGHLIGHT,0.5405,0.990,10.0,CRITICAL,none,GitLab,GitLab,Integer Overflow or Wraparound in GitLab,GitHub 12,,,https://www.cve.org/CVERecord?id=CVE-2026-110264
