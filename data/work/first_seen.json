@@ -1175,6 +1175,11 @@
 "first": "baseline",
 "hash": "48fad516cc638ffa"
 },
+"Void Arachne|https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html|1": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "037aa4f675b64487"
+},
 "Void Blizzard|https://documents.trendmicro.com/assets/pdf/APT_Activity_Roundup_2026.pdf|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -2238,10 +2243,10 @@
 "updated": "2026-12-21"
 },
 "optimizely-2026": {
-"changed": "2026-11-25",
+"changed": "2026-12-23",
 "first": "2026-11-22",
-"hash": "08dd4b6f4e741b84",
-"updated": "2026-11-24"
+"hash": "b504558d8b7dd177",
+"updated": "2026-12-23"
 },
 "origin-1bill-2026": {
 "changed": "2026-12-14",
@@ -2434,6 +2439,12 @@
 "first": "2026-12-21",
 "hash": "3cabb5028d4628f6",
 "updated": "2026-12-20"
+},
+"scylla-cloud-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "b218920d5f297c51",
+"updated": "2026-12-23"
 },
 "servicenow-cve-2026-138442": {
 "changed": "2026-12-19",

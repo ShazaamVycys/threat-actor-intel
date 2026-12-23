@@ -4,7 +4,7 @@ category: supply-chain
 status: contained
 activity: 2026-11-16 (injection from ~04:21 UTC; cleaned by ~23:11 UTC)
 disclosed: 2026-11-16
-updated: 2026-11-24   # CISA KEV entry for CVE-2026-132224 added 2026-11-24; Zscaler ThreatLabz report read 2026-11-23; Socket (11-18) and CSO Online (11-17) read 2026-11-24
+updated: 2026-12-23   # The Hacker News on iVerify news-site campaign (12-23) read 2026-12-23; CISA KEV entry for CVE-2026-132224 added 2026-11-24; Zscaler ThreatLabz report read 2026-11-23; Socket (11-18) and CSO Online (11-17) read 2026-11-24
 victims: >
   188 Optimizely JavaScript files belonging to 178 organizations (Report URI), including Zoom, CNN, Fox News, BBC, Salesforce,
   GitLab, KLM, Air France, HSBC Insurance, Bitly, Smartsheet, Change.org and UNICEF USA; their site visitors were exposed. Zscaler ThreatLabz saw more than 450 unique domains and more than
@@ -24,6 +24,11 @@ summary: >
   About $7,000 had reached the attacker wallets by 16 Nov (Helme). Salesforce disabled Optimizely scripts across its instances.
   Zscaler ThreatLabz (18 Nov) describes unauthorized write access to the Project JavaScript (projectJS) field across multiple
   customer projects via the signup-flow flaw, a hidden iframe to eil786npto9u5bq[.]icu and iOS exploit-kit entry paths. No actor named.
+  iVerify (via The Hacker News, 23 Dec 2026): a related campaign injected the DarkSword/Coruna iOS exploit kits and a JavaScript
+  stealer (messages, keychain, crypto wallets) into nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia,
+  including a Khaleej Times CDN injection from 28 Nov to 10 Dec 2026; iVerify assesses "with moderate confidence" that it draws on
+  the same toolset as the Optimizely attack (same loader), and attributes the activity "with moderate confidence" to a
+  financially motivated, primarily Chinese-speaking ecosystem in which several affiliates share one kit.
 cves: [CVE-2026-132224]
 techniques: []
 sources:
@@ -36,6 +41,8 @@ sources:
   - {url: "https://www.csoonline.com/article/4249925/optimizely-confirms-massive-cyberattack-on-customer-websites-injected-stealer-malware.html", reporter: CSO Online (quotes Optimizely customer email and Report URI), date: 2026-11-17}
   - {url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", reporter: CISA KEV (CVE-2026-132224), date: 2026-11-24}
   - {url: "https://www.sophos.com/en-us/blog/hijacked-optimizely-snippets-served-malicious-code", reporter: Sophos X-Ops, date: 2026-11-17}
+  - {url: "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html", reporter: The Hacker News (on iVerify research), date: 2026-12-23}
+  - {url: "https://www.iverify.com/blog/ios-exploit-kits-global-news-sites", reporter: iVerify, date: 2026-12-23}
 ioc_feeds: []
 iocs:
   # BleepingComputer IOC table
@@ -67,3 +74,4 @@ notes: >
   /track.js, /boot.js, page marker window._k7) are already listed or not a supported type. ReversingLabs' OptimJack post
   could not be read (body not extracted). CSO Online quotes Report URI's Scott Helme: attackers "almost certainly coming from
   China" ("They are either Chinese or they really want us to think that they are Chinese"); he considers state actors unlikely.
+  iVerify's news-site report was not read directly (blocked); details via The Hacker News. No IOCs keyed in from it.

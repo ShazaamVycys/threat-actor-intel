@@ -13147,7 +13147,7 @@
 "assigner": "icscert",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Mirth Connect",
 "published": "2026-12-01",
@@ -20019,7 +20019,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -20479,13 +20479,13 @@
 "assigner": "apple",
 "cvss": 7.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "found": true,
 "product": "iOS and iPadOS",
 "published": "2026-12-21",
 "severity": "HIGH",
 "ssvc_automatable": "no",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite \u2026",
 "vendor": "Apple"
@@ -22081,7 +22081,7 @@
 "assigner": "drupal",
 "cvss": 5.3,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Drupal core",
 "published": "2026-12-17",
@@ -22509,6 +22509,19 @@
 "title": "WGDashboard Remote Code Execution vulnerability",
 "vendor": "WGDashboard"
 },
+"CVE-2026-157914": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Lucee",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 Unauthenticated RCE via Admin.cfc invoke()",
+"vendor": "lucee"
+},
 "CVE-2026-1581": {
 "assigner": "Wordfence",
 "cvss": 7.5,
@@ -22524,6 +22537,19 @@
 "title": "wpForo Forum <= 2.4.14 - Unauthenticated Time-Based SQL Injection",
 "vendor": "tomdever"
 },
+"CVE-2026-158251": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "libpve-network-api-perl",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Proxmox VE libpve-network-api-perl before 1.6.16 OS Command Injection via SDN Subnet",
+"vendor": "Proxmox Server Solutions GmbH"
+},
 "CVE-2026-15826": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -22538,6 +22564,19 @@
 "state": "PUBLISHED",
 "title": "User Profile Builder <= 3.16.4 - Unauthenticated Authentication Bypass via Type Confusion to Administrator Account Takeover via 'username' Parameter",
 "vendor": "cozmoslabs"
+},
+"CVE-2026-158336": {
+"assigner": "VulnCheck",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "twenty",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Twenty before 2.74.0 Invitation Takeover via Unverified Email Registration",
+"vendor": "twentyhq"
 },
 "CVE-2026-15976": {
 "assigner": "certcc",
@@ -29349,6 +29388,16 @@
 "title": "DNS rebinding vulnerability in rojo serve HTTP API",
 "vendor": "rojo-rbx"
 },
+"CVE-2026-97935": {
+"assigner": "Linux",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Linux",
+"published": "2026-09-25",
+"state": "PUBLISHED",
+"title": "tracing: Set the trace clock before registering the histogram trigger",
+"vendor": "Linux"
+},
 "CVE-2026-98232": {
 "assigner": "Linux",
 "fetched": "2026-12-21",
@@ -29363,7 +29412,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",

@@ -1,0 +1,38 @@
+id: scylla-cloud-2026
+name: "Scylla Cloud (ScyllaDB) platform breach via zero-day in internal build-monitoring service; customer cluster passwords read"
+category: breach
+status: contained
+activity: 2026-12-16 to 2026-12-19
+disclosed: 2026-12-19
+updated: 2026-12-23   # crypto.news and PANews (both 12-23, on the NebuSec post-incident review) read 2026-12-23
+victims: >
+  ScyllaDB (Scylla Cloud managed database service); 11 customers notified (ScyllaDB update of 20 Dec, per crypto.news);
+  database passwords of some customer clusters read, with read activity consistent with exfiltration in a small number of clusters.
+sectors: [Technology, Cloud]
+countries: []
+watch: true
+keywords: [ScyllaDB, Scylla Cloud, NebuSec, Jenkins]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  NebuSec post-incident review (via crypto.news and PANews, 23 Dec 2026): between 16 and 19 Dec 2026 an unnamed attacker exploited a
+  previously undisclosed vulnerability in an internet-accessible internal build-monitoring service to obtain Jenkins administrator
+  credentials, stole CI/CD credentials, reached private GitHub repositories and cloud environments, and moved into production within
+  about 17 hours, reaching the Scylla Cloud control plane and some customer database clusters. Compromised systems held database
+  passwords, cloud configuration records, customer infrastructure information and employee authentication tokens. ScyllaDB declared
+  an incident and engaged NebuSec on 18 Dec; the attacker tried again on 19 Dec (last confirmed access 18:52 UTC) before the affected
+  AWS role's trust policy was locked down; credentials were rotated and public access to affected resources shut by 20 Dec. ScyllaDB
+  CEO Dor Laor: network metrics show data left the cluster for a small number of clusters; no evidence customer data was modified,
+  deleted or encrypted. No attribution.
+cves: []
+techniques: []
+sources:
+  - {url: "https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/", reporter: crypto.news, date: 2026-12-23}
+  - {url: "https://panews.io/articles/01a2a226-93fd-775c-9fb0-0830b1b897d0", reporter: PANews, date: 2026-12-23}
+  - {url: "https://nebusec.ai/research/scylladb-security-incident/", reporter: NebuSec, date: 2026-12-22}
+  - {url: "https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/", reporter: ScyllaDB, date: 2026-12-19}
+ioc_feeds: []
+iocs: []
+notes: >
+  NebuSec report and ScyllaDB CEO letter not read directly (cited via crypto.news and PANews). PANews says the NebuSec report lists
+  the attacker's IP addresses; they were not read, so none are keyed in. The exploited vulnerability has no CVE yet.
