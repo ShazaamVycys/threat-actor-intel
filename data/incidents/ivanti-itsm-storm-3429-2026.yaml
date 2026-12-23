@@ -1,0 +1,39 @@
+id: ivanti-itsm-storm-3429-2026
+name: Ivanti cloud ITSM breach; stolen customer integration credentials abused against Microsoft 365 tenants (Microsoft "Storm-3429")
+category: supply-chain
+status: ongoing
+activity: 2026-12-17 to 2026-12
+disclosed: 2026-12-21
+updated: 2026-12-22
+victims: >
+  Ivanti cloud-hosted IT Service Management (WAZ environments), suspended for all customers; Ivanti: "We are only aware of a
+  handful of customers whose data may have been impacted." Stolen integration credentials were used against a limited number of
+  customer environments, including Microsoft 365 / Entra ID tenants.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [Ivanti, ITSM, Ivanti Neurons, Storm-3429, ARTEX, service principal, Entra ID, Microsoft Graph, agentic offensive framework]
+attribution: UNATTRIBUTED
+actors:
+  - name: Storm-3429
+    attribution: "Microsoft: Storm-3429, suspected AI-assisted campaign using an agentic offensive framework (AOF); no nation-state attribution published (SOCRadar: sources do not link it to Storm-0940)"
+summary: >
+  SOCRadar and The Hacker News (22 Dec 2026), citing Ivanti's advisory and Microsoft: suspicious activity began 17 Dec in Ivanti's
+  WAZ cloud environment with logins from Hong Kong, China and Singapore; Ivanti disabled VPN, BIDS and anonymous-user services,
+  then suspended all cloud-hosted ITSM environments on 20-21 Dec. SOCRadar says the attackers reached a database holding
+  integration credentials customers had shared (Exchange OAuth secrets, Entra ID client secrets, SAML/ADFS certificates, LDAP
+  bind passwords); Ivanti has not said how they got in and says there is no evidence of a zero-day. Microsoft says the actor it
+  tracks as Storm-3429 has targeted Ivanti service principals in Entra ID tenants since 19 Dec, with "unauthorized access and use
+  of application credentials used to access Microsoft Graph" (mailbox search, persistence), assessed as AI-assisted; Ivanti
+  corroborated automated tooling including ARTEX. Customers should rotate every credential shared with Ivanti cloud ITSM and
+  review service-principal sign-ins and Graph activity.
+cves: []
+techniques: [T1199, T1078.004, T1528, T1114.002]
+sources:
+  - {url: "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US", reporter: "Ivanti (not read)", date: 2026-12-21}
+  - {url: "https://x.com/MsftSecIntel/status/2135135786915807389", reporter: "Microsoft Threat Intelligence (not read)", date: 2026-12-21}
+  - {url: "https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/", reporter: SOCRadar, date: 2026-12-22}
+  - {url: "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html", reporter: The Hacker News, date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "Ivanti published 23 suspected malicious IP addresses in its advisory (not fetched this run; capture them verbatim from the advisory). SOCRadar mentions CVE-2026-126124 (ITSM deserialization, 8 Dec) but says nothing connects it to the breach, so it is not listed in cves:."

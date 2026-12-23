@@ -1,0 +1,33 @@
+id: clickdimensions-2026
+name: Click (ClickDimensions) marketing platform taken offline after abuse of customer Entra ID application secrets across 18+ tenants
+category: supply-chain
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-22
+updated: 2026-12-22
+victims: >
+  Click (formerly ClickDimensions), marketing automation for Microsoft Dynamics, took its platform offline. Huntress saw the
+  customer application secret abused in 18 Microsoft 365 or Google Workspace tenants it monitors; Click's total is not stated.
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [ClickDimensions, Click, application secret, Entra ID, Dataverse, Microsoft Graph, service principal]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Hacker News (22 Dec 2026), citing Click and Huntress: Click "temporarily taken our platform offline" while investigating
+  "unusual activity." Huntress reported a "pattern of unauthorized abuse of ClickDimensions customer application secrets": the
+  secret was used to obtain tokens for Dataverse, Azure Resource Manager and Microsoft Graph, and in one tenant the attacker took
+  over the app owner's password-only identity and added six new secrets across three apps. Click told online customers to remove
+  the client secret in Entra ID and not replace it until further notice, and on-premises customers to change the service-account
+  password. No actor named. Similar pattern to the Ivanti cloud ITSM / Storm-3429 credential abuse the same week
+  ([[ivanti-itsm-storm-3429-2026]]), but no source links the two.
+cves: []
+techniques: [T1199, T1078.004, T1098.001]
+sources:
+  - {url: "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html", reporter: The Hacker News, date: 2026-12-22}
+  - {url: "https://x.com/HuntressLabs/status/2135095973110235579", reporter: "Huntress (not read)", date: 2026-12-22}
+  - {url: "https://status.clickdimensions.com/", reporter: "Click status page (not read)", date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "THN lists source ranges 38.179.74[.]0/24, 149.126.93[.]0/24, 154.64.155[.]0/24 and user agents Python-urllib/3.12 and python-requests/2.34.2, sourced to a Reddit r/msp post rather than a vendor IOC table; not keyed into iocs: (CIDR ranges, secondary source, generic user agents). Add vendor IOCs if Huntress publishes a report."

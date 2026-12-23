@@ -92,6 +92,8 @@ MISPT={'ip-dst':'ip','ip-src':'ip','domain':'domain','hostname':'domain','url':'
 NOTMAL=re.compile(r'(?i)\b(legitimate|benign|clean file|decoy|signed by microsoft|not malicious)\b')
 NOTHASH=re.compile(r'(?i)\b(ja3s?|ja4s?|jarm|tls (client |server )?fingerprint)\b')   # TLS fingerprints that look like md5 hashes
 KEYCTX=re.compile(r'(?i)\b(key|password|passphrase|token|salt|iv|secret|nonce)\b[^0-9A-Fa-f]{0,12}$')
+IDCTX=re.compile(r'(?i)^\s*[-–:]?\s*\([^()]{0,80}\b(id|identifier|token|key|secret|password)\b')
+NOTNET=re.compile(r'(?i)\b(do not block|benign service|legitimate service)\b')
 NOTIP=re.compile(r'(?i)\b(version|ver|build|v|cis|benchmark|rule|control|section)\.?\s*[:#]?\s*$')
 def from_text(txt):
     head=''
@@ -107,13 +109,20 @@ def from_text(txt):
             for tld in m.group(2).split('|'): yield 'domain',m.group(1)+'.'+tld,ctx(m.group(0))
         for m in re.finditer(r'(?<![0-9A-Fa-f])([0-9A-Fa-f]{64}|[0-9A-Fa-f]{40}|[0-9A-Fa-f]{32})(?![0-9A-Fa-f])',s):
             if KEYCTX.search(s[:m.start()]): continue                                           # an encryption key / token, not a file hash
+            if len(m.group(1))==32 and IDCTX.search(s[m.end():]): continue                     # an ID/token labelled after the value, not an MD5
             yield 'hash',m.group(1),ctx(m.group(1))
         for m in re.finditer(r'(?<![\w.])(\d{1,3}(?:\[?\.\]?\d{1,3}){3})(?![\w.]|\[\.\])',s):   # not inside names like App_1.0.7.0_x64 or v1.4.2.0
             if NOTIP.search(s[:m.start()]): continue                                            # version numbers, benchmark IDs (CIS 18.10.65.1)
+            if re.search(r'[A-Za-z]/$',s[:m.start()]) or NOTNET.search(s): continue            # product/version (Chrome/159.0.0.0); source says do not block
             yield 'ip',m.group(1),ctx(m.group(1))
-        for m in re.finditer(r'(?i)\bhxxps?\[?:\]?//\S+',s): yield 'url',m.group(0).rstrip('.,);'),ctx(m.group(0))
-        for m in re.finditer(r'(?i)(?<![\w@/.\[])((?:[a-z0-9-]+(?:\[\.\]|\.))+?[a-z0-9-]+\[\.\][a-z]{2,24})(?![\w(\[])',s):
+        for m in re.finditer(r'(?i)\bhxxps?\[?:\]?//\S+',s):
+            if NOTNET.search(s): continue
+            yield 'url',m.group(0).rstrip('.,);'),ctx(m.group(0))
+        for m in re.finditer(r'(?i)(?<![\w@/.\[\]-])((?:[a-z0-9-]+(?:\[\.\]|\.))+?[a-z0-9-]+\[\.\][a-z]{2,24})(?![\w(\[])',s):
+            if NOTNET.search(s): continue
             if '@' not in s[max(0,m.start()-1):m.start()] : yield 'domain',m.group(1),ctx(m.group(1))
+        m=re.match(r'(?i)^[-*•]\s+([a-z0-9][a-z0-9-]{0,62}\[\.\][a-z]{2,24})(?=\s|$)',s)   # 2-label name[.]tld only as the first item of an indicator-list bullet
+        if m and not NOTNET.search(s): yield 'domain',m.group(1),ctx(m.group(1))
         for m in re.finditer(r'(?i)\b([\w.+-]+\[@\][\w.-]+(?:\[\.\][a-z]{2,})+)',s): yield 'email',m.group(1),ctx(m.group(1))
 def from_stix(d):
     rep=next((clean(o.get('name','')) for o in d.get('objects',[]) if o.get('type')=='report'),'')
