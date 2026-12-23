@@ -1283,6 +1283,7 @@ Hunt3r Kill3rs,Hunt3r Kill3rs,primary,MISP
 Hunter Serpens,COBALT KATANA,alias,MISP + ETDA
 HURRICANE PANDA,HURRICANE PANDA,primary,MISP + ETDA
 Hyadina,Hyadina,primary,MISP
+HYDRO KITTEN,Cyber Av3ngers,alias,MITRE
 Hydrochasma,Hydrochasma,primary,ETDA
 IAmNotAVillain,IAmNotAVillain,primary,MISP
 IAmTheKing,IAmTheKing,primary,ETDA
@@ -2454,7 +2455,7 @@ Solar Phoenix,UNC2452,alias,MISP
 SOLAR SPIDER,SOLAR SPIDER,primary,MISP + ETDA
 SolarStorm,APT29,alias,ETDA + MITRE
 SolarStorm,UNC2452,alias,ETDA
-Soldiers of Soloman,Cyber Av3ngers,alias,MITRE
+Soldiers of Solomon,Cyber Av3ngers,alias,MITRE
 Solntsepek,Solntsepek,primary,MISP
 SongXY,SongXY,primary,MISP
 SOURGUM,Caramel Tsunami,alias,MISP
@@ -2537,6 +2538,7 @@ Storm-0558,Storm-0558,primary,MISP + ETDA
 Storm-0569,DEV-0569,alias,MISP
 Storm-0587,SaintBear,alias,MISP + ETDA + MITRE
 Storm-0671,RomCom,alias,ETDA
+Storm-0784,Cyber Av3ngers,alias,MITRE
 Storm-0826,Storm-0826,primary,MISP
 Storm-0829,Storm-0829,primary,MISP
 Storm-0835,Storm-0835,primary,MISP
@@ -2841,6 +2843,7 @@ TG2003,FIN13,alias,MISP
 TG2729,Luna Moth,alias,MISP
 TGR-STA-0043,CL-STA-0043,alias,MISP + ETDA
 TGR-STA-1030,UNC6619,alias,MISP
+TGR-STA-1128,Cyber Av3ngers,alias,MITRE
 TH-157,Hagga,alias,MISP
 TH-163,TA554,alias,MISP + ETDA
 TH-239,LightBasin,alias,ETDA
@@ -3093,6 +3096,7 @@ UNC5356,CryptoChameleon,alias,MISP
 UNC5454,Earth Lamia,alias,MISP
 UNC5537,UNC5537,primary,MISP + ETDA
 UNC5669,BREEZE COMET,alias,MISP
+UNC5691,Cyber Av3ngers,alias,MITRE
 UNC577,Lazarus Group,alias,ETDA
 UNC5820,UNC5820,primary,MISP
 UNC6032,UNC6032,primary,MISP
@@ -3163,7 +3167,7 @@ V0idix,V0idix,primary,MISP
 Vanguard Panda,Volt Typhoon,alias,MISP + ETDA + MITRE
 Vanilla Tempest,Vanilla Tempest,primary,MISP
 VantaCore,VantaCore,primary,MISP
-Vapor Panda,Vapor Panda,primary,MISP
+Vapor Panda,Vapor Panda,primary,MISP + MITRE
 Vedalia,Opal Sleet,alias,MISP
 Velvet Ant,Velvet Ant,primary,MISP + ETDA + MITRE
 Velvet Chollima,Kimsuky,alias,MISP + ETDA + MITRE

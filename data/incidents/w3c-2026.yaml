@@ -1,0 +1,37 @@
+id: w3c-2026
+name: W3C systems breached via Nu HTML Checker RCE; member data, internal mail and password hashes stolen
+category: breach
+status: contained
+activity: 2026-12-19 to 2026-12-20
+disclosed: 2026-12-23
+updated: 2026-12-23
+victims: >
+  World Wide Web Consortium (W3C): W3C account password hashes, internal databases with member and participant records,
+  staff and board email, internal documents and support tickets (including restricted member and board documents), source
+  code, system configurations and internal communication credentials. Number of affected individuals not disclosed.
+sectors: [Technology, Non-profit]
+countries: []
+watch: true
+keywords: [W3C, Nu HTML Checker, vnu, validator.w3.org, Schematron, Saxon, GHSA-h42g-x9f9-rgvr]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer, citing W3C's incident post (23 Dec 2026): an attacker exploited a critical RCE in the Nu HTML Checker
+  (the engine behind W3C's HTML validation service), which accepted arbitrary schema URLs via its schema/preset parameters;
+  malicious Schematron schemas abused Java extension functions in the bundled Saxon components to run commands and read files.
+  Compromised SSH keys and account passwords were then used to move laterally through backup and configuration-management
+  systems for about 32 hours (19-20 Dec). W3C detected it on 20 Dec after an alert about an unauthorized access token, cut off
+  access the same day and reports no activity since 16:40 UTC on 20 Dec. W3C says published specifications were not modified.
+  W3C: the attacker "searched through the stolen mail for payment, banking and cryptocurrency terms, which suggests a financial
+  motive." All W3C account passwords were reset, SSH keys/tokens/sessions revoked and servers rebuilt. Nu HTML Checker before
+  26.12.22 is affected (fix restricts to preloaded schemas and removes Schematron support); no CVE assigned. Operators of
+  self-hosted Nu HTML Checker instances should upgrade and rotate credentials the checker could reach.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/", reporter: BleepingComputer, date: 2026-12-23}
+  - {url: "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/", reporter: "W3C (not read: fetch blocked)", date: 2026-12-23}
+  - {url: "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr", reporter: "Nu HTML Checker GitHub advisory (not read)", date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published in the BleepingComputer article. W3C blog and GHSA advisory could not be fetched this run; W3C promised a fuller incident report - check it for IOCs."

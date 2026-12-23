@@ -2,19 +2,19 @@
  "source": "MITRE ATT&CK attack-stix-data",
  "versions": {
   "enterprise": [
-   "20.1",
-   "2026-11-05T15:11:27.678Z",
-   26699
+   "20.2",
+   "2026-12-23T17:20:18.575Z",
+   26875
   ],
   "mobile": [
-   "20.1",
-   "2026-11-05T05:02:21.441Z",
+   "20.2",
+   "2026-12-23T17:22:15.722Z",
    2706
   ],
   "ics": [
-   "20.1",
-   "2026-11-05T05:00:37.128Z",
-   2570
+   "20.2",
+   "2026-12-23T17:21:46.466Z",
+   2562
   ]
  },
  "groups": [
@@ -1809,14 +1809,14 @@
   {
    "mitre_id": "G1027",
    "actor": "CyberAv3ngers",
-   "alias_count": 1,
-   "aliases": "Soldiers of Soloman",
-   "domains": "ics",
+   "alias_count": 5,
+   "aliases": "Soldiers of Solomon; HYDRO KITTEN; UNC5691; Storm-0784; TGR-STA-1128",
+   "domains": "enterprise, ics",
    "created": "2024-03-25",
-   "last_modified": "2026-10-07",
-   "attack_version": "1.1",
+   "last_modified": "2026-12-23",
+   "attack_version": "1.2",
    "url": "https://attack.mitre.org/groups/G1027",
-   "description": "The [CyberAv3ngers](https://attack.mitre.org/groups/G1027) are a suspected Iranian Government Islamic Revolutionary Guard Corps (IRGC)-affiliated APT group. The [CyberAv3ngers](https://attack.mitre.org/groups/G1027) have been known to be active since at least 2020, with disputed and false claims of critical infrastructure compromises in Israel. In 2023, the [CyberAv3ngers](https://attack.mitre.org/groups/G1027) engaged in a global targeting and hacking of the Unitronics [Programmable Logic Controller (PLC)](https://attack.mitre.org/assets/A0003) with [Human-Machine Interface (HMI)](https://attack.mitre.org/assets/A0002). This PLC can be found in multiple sectors, including water and wastewater, energy, food and beverage manufacturing, and healthcare. The most notable feature of this attack was the defacement of the devices user interface."
+   "description": "[CyberAv3ngers](https://attack.mitre.org/groups/G1027) is an Iranian threat group that has been attributed to the Islamic Revolutionary Guard Corps Cyber-Electronic Command (IRGC-CEC). [CyberAv3ngers](https://attack.mitre.org/groups/G1027) reportedly operates as a public-facing persona of Shahid Kaveh, an offensive cyber unit of the IRGC-CEC. [CyberAv3ngers](https://attack.mitre.org/groups/G1027) has been active since at least 2020, with several early claims targeting critical infrastructure later shown false. Senior IRGC-CEC officials have been sanctioned in connection with the Unitronics [Programmable Logic Controller (PLC)](https://attack.mitre.org/assets/A0003) targeting. In 2023, [CyberAv3ngers](https://attack.mitre.org/groups/G1027) conducted a global campaign defacing the interface of internet-exposed Unitronics [Programmable Logic Controller (PLC)](https://attack.mitre.org/assets/A0003) and [Human-Machine Interface (HMI)](https://attack.mitre.org/assets/A0002) across the water and wastewater, energy, food and beverage, and healthcare sectors. [CyberAv3ngers](https://attack.mitre.org/groups/G1027) has been linked to IOCONTROL, a modular Linux implant used against OT and IoT devices. From 2025 into 2026, [CyberAv3ngers](https://attack.mitre.org/groups/G1027) reportedly shifted from [Human-Machine Interface (HMI)](https://attack.mitre.org/assets/A0002) defacement toward manipulation of control and safety logic on internet-exposed [Programmable Logic Controller (PLC)](https://attack.mitre.org/assets/A0003) from multiple vendors, targeting water and wastewater utilities in the United States and energy organizations in the United Kingdom."
   },
   {
    "mitre_id": "G1028",
@@ -2201,6 +2201,18 @@
    "attack_version": "1.0",
    "url": "https://attack.mitre.org/groups/G1059",
    "description": "[NIMBUS MANTICORE](https://attack.mitre.org/groups/G1059) is a State Sponsored cyber espionage group associated with the Iranian Regime specifically the Iranian Revolutionary Guard Corps (IRGC). [NIMBUS MANTICORE](https://attack.mitre.org/groups/G1059) has employed social engineering attacks to include HR related themes and has leveraged custom malware against its victims. [NIMBUS MANTICORE](https://attack.mitre.org/groups/G1059) has sought sensitive information in victims’ environments to include network/IT documentation, intellectual property and emails. [NIMBUS MANTICORE](https://attack.mitre.org/groups/G1059) has also leveraged compromised organizations as pivot points to access other organizations of interest. [NIMBUS MANTICORE](https://attack.mitre.org/groups/G1059) has been active since 2021 and has targeted critical infrastructure organizations to include aviation, aerospace, telecommunications and defense and information technology related organizations within the United States, Australia, Midde East and Europe."
+  },
+  {
+   "mitre_id": "G1060",
+   "actor": "VAPOR PANDA",
+   "alias_count": 0,
+   "aliases": "",
+   "domains": "enterprise",
+   "created": "2026-12-18",
+   "last_modified": "2026-12-22",
+   "attack_version": "1.0",
+   "url": "https://attack.mitre.org/groups/G1060",
+   "description": "[VAPOR PANDA](https://attack.mitre.org/groups/G1060) is a China-nexus threat group that has been active since at least 2021. [VAPOR PANDA](https://attack.mitre.org/groups/G1060) has primarily targeted government, think tank, energy, and extractive organizations across Europe, North America, Oceania, and the United Kingdom to develop long-term access. Since October 2026, [VAPOR PANDA](https://attack.mitre.org/groups/G1060) has used the agentic offensive framework [ARTEX](https://attack.mitre.org/software/S9069) to target foreign ministries and the pharmaceutical, semiconductor, nuclear, and defense sectors in new regions, in addition to its prior targets. [VAPOR PANDA](https://attack.mitre.org/groups/G1060) has selectively deployed BLOODALCHEMY malware alongside [ARTEX](https://attack.mitre.org/software/S9069) operations and has staged additional malware, including Pressgang and Graphode."
   }
  ]
 }

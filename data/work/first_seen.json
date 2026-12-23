@@ -2290,6 +2290,12 @@
 "hash": "1aff8640f041d9ea",
 "updated": "2026-12-03"
 },
+"pentestcode-download-sites-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "38fc4e59c6731cce",
+"updated": "2026-12-23"
+},
 "perplexity-cairn-2026": {
 "changed": "2026-12-03",
 "first": "2026-12-03",
@@ -2457,6 +2463,12 @@
 "first": "2026-12-23",
 "hash": "0a5072ee37136393",
 "updated": "2026-12-18"
+},
+"skills-sh-leaderboardcoup-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "7d270cd3b43408e0",
+"updated": "2026-12-22"
 },
 "softwareok-qdir-desktopok-2026": {
 "changed": "2026-11-30",
@@ -2643,6 +2655,12 @@
 "first": "2026-12-13",
 "hash": "725d988e469da07b",
 "updated": "2026-12-14"
+},
+"w3c-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "316a4059781cd551",
+"updated": "2026-12-23"
 },
 "weavelotus-redops-2026": {
 "changed": "2026-11-27",

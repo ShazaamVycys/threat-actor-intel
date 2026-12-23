@@ -268,6 +268,21 @@
 "title": "The SSL protocol, as used in certain configurations in Microsoft Windows and Microsoft Internet Explorer, Mozilla Firefox, Google Chrome, Opera, and other products, encrypts data by using CBC mode \u2026",
 "vendor": "n/a"
 },
+"CVE-2012-1823": {
+"assigner": "certcc",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "n/a",
+"published": "2012-05-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "sapi/cgi/cgi_main.c in PHP before 5.3.12 and 5.4.x before 5.4.2, when configured as a CGI script (aka php-cgi), does not properly handle query strings that lack an = (equals sign) character, which \u2026",
+"vendor": "n/a"
+},
 "CVE-2012-2982": {
 "assigner": "certcc",
 "fetched": "2026-12-02",
@@ -1330,7 +1345,7 @@
 "assigner": "apache",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Apache Struts",
 "published": "2017-03-11",
@@ -2072,6 +2087,21 @@
 "state": "PUBLISHED",
 "title": "Included in Log4j 1.2 is a SocketServer class that is vulnerable to deserialization of untrusted data which can be exploited to remotely execute arbitrary code when combined with a deserialization \u2026",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2019-18935": {
+"assigner": "mitre",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "n/a",
+"published": "2019-12-11",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Progress Telerik UI for ASP.NET AJAX through 2019.3.1023 contains a .NET deserialization vulnerability in the RadAsyncUpload function. This is exploitable when the encryption keys are known due to \u2026",
+"vendor": "n/a"
 },
 "CVE-2019-18952": {
 "assigner": "mitre",
@@ -3069,7 +3099,7 @@
 "assigner": "apache",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-16",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2021-10-05",
@@ -3262,6 +3292,16 @@
 "state": "PUBLISHED",
 "title": "http-server-spa 1.0.0 through 1.3.0 Unauthenticated Path Traversal via server.js",
 "vendor": "lukejacksonn"
+},
+"CVE-2022-0434": {
+"assigner": "WPScan",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Page View Count",
+"published": "2022-03-07",
+"state": "PUBLISHED",
+"title": "Page Views Count < 2.4.15 - Unauthenticated SQL Injection",
+"vendor": "Unknown"
 },
 "CVE-2022-0847": {
 "assigner": "redhat",
@@ -4906,6 +4946,21 @@
 "state": "PUBLISHED",
 "title": "An issue in pyload-ng v0.5.0b3.dev85 running under python3.11 or below allows attackers to execute arbitrary code via a crafted HTTP request.",
 "vendor": "n/a"
+},
+"CVE-2024-39363": {
+"assigner": "talos",
+"cvss": 9.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Wavlink AC3000",
+"published": "2025-01-14",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A cross-site scripting (xss) vulnerability exists in the login.cgi set_lang_CountryCode() functionality of Wavlink AC3000 M33A8.V5030.210505. A specially crafted HTTP request can lead to a disclosure \u2026",
+"vendor": "Wavlink"
 },
 "CVE-2024-39931": {
 "assigner": "mitre",
@@ -10979,6 +11034,21 @@
 "title": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
 "vendor": "geoserver"
 },
+"CVE-2026-120704": {
+"assigner": "GitHub_M",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "geoserver",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Configuration",
+"vendor": "geoserver"
+},
 "CVE-2026-120705": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -14043,7 +14113,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
 "published": "2026-12-16",
@@ -14407,6 +14477,21 @@
 "title": "Apache Camel: Camel-FTP FTPS endpoints trust any server certificate within its validity dates when no trust material is configured",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-132852": {
+"assigner": "TR-CERT",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Yordam Medya Ar\u015fiv Y\u00f6netim Otomasyonu",
+"published": "2026-12-23",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Path Traversal Allows Sensitive File Disclosure in Yordam Informatics's Yordam Media Archive Management Automation",
+"vendor": "Yordam Bili\u015fim Teknoloji Dan. E\u011fit. ve Elekt. Sist. San. \u2026"
+},
 "CVE-2026-133005": {
 "assigner": "apache",
 "cvss": 8.8,
@@ -14421,6 +14506,21 @@
 "state": "PUBLISHED",
 "title": "Apache Camel: Camel-Redis RedisAggregationRepository deserializes Redis values with Redisson's default Kryo5Codec without a class filter",
 "vendor": "Apache Software Foundation"
+},
+"CVE-2026-133008": {
+"assigner": "TR-CERT",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Yordam Medya Ar\u015fiv Y\u00f6netim Otomasyonu",
+"published": "2026-12-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated File Upload Leads to Remote Code Execution in Yordam Informatics's Yordam Media Archive Management Automation",
+"vendor": "Yordam Bili\u015fim Teknoloji Dan. E\u011fit. ve Elekt. Sist. San. \u2026"
 },
 "CVE-2026-133113": {
 "assigner": "VulnCheck",
@@ -15122,6 +15222,21 @@
 "state": "PUBLISHED",
 "title": "Code execution via the :log option of forged DBConnection.Stream structs in db_connection",
 "vendor": "elixir-ecto"
+},
+"CVE-2026-133614": {
+"assigner": "TR-CERT",
+"cvss": 8.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Yordam Medya Ar\u015fiv Y\u00f6netim Otomasyonu",
+"published": "2026-12-23",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Missing Authentication Allows Unauthorized Database Read and Write Access in Yordam Informatics's Yordam Media Archive Management Automation",
+"vendor": "Yordam Bili\u015fim Teknoloji Dan. E\u011fit. ve Elekt. Sist. San. \u2026"
 },
 "CVE-2026-133632": {
 "assigner": "GitLab",
@@ -18955,6 +19070,36 @@
 "title": "Openfind\uff5cMail2000 - OS Command Injection",
 "vendor": "Openfind"
 },
+"CVE-2026-137819": {
+"assigner": "TR-CERT",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Yordam K\u00fct\u00fcphane Otomasyonu",
+"published": "2026-12-22",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Missing Authentication Allows Sensitive Configuration Disclosure in Yordam Informatics's Yordam Library Automation",
+"vendor": "Yordam Bili\u015fim Teknoloji Dan. E\u011fit. ve Elekt. Sist. San. \u2026"
+},
+"CVE-2026-137824": {
+"assigner": "TR-CERT",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Yordam K\u00fct\u00fcphane Otomasyonu",
+"published": "2026-12-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated Server-Side Request Forgery in Yordam Informatics's Yordam Library Automation",
+"vendor": "Yordam Bili\u015fim Teknoloji Dan. E\u011fit. ve Elekt. Sist. San. \u2026"
+},
 "CVE-2026-137827": {
 "assigner": "apache",
 "cvss": 9.8,
@@ -20103,6 +20248,16 @@
 "severity": "HIGH",
 "state": "PUBLISHED",
 "title": "tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket",
+"vendor": "Linux"
+},
+"CVE-2026-143665": {
+"assigner": "Linux",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Linux",
+"published": "2026-12-07",
+"state": "PUBLISHED",
+"title": "block: fix BLKSECDISCARD zero-length range causing page cache invalidation",
 "vendor": "Linux"
 },
 "CVE-2026-143945": {
@@ -22536,6 +22691,21 @@
 "state": "PUBLISHED",
 "title": "wpForo Forum <= 2.4.14 - Unauthenticated Time-Based SQL Injection",
 "vendor": "tomdever"
+},
+"CVE-2026-158243": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "kodbox",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Kodbox before 1.71.04 Authentication Bypass via Host Header in KodSSO",
+"vendor": "kalcaddle"
 },
 "CVE-2026-158251": {
 "assigner": "VulnCheck",
@@ -26852,6 +27022,21 @@
 "fetched": "2026-12-20",
 "found": false
 },
+"CVE-2026-59890": {
+"assigner": "GitHub_M",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "setuptools",
+"published": "2026-07-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+",
+"vendor": "pypa"
+},
 "CVE-2026-60004": {
 "assigner": "mitre",
 "cvss": 9.8,
@@ -28564,6 +28749,21 @@
 "title": "Stirling-PDF: Remote Code Execution via H2",
 "vendor": "Stirling-Tools"
 },
+"CVE-2026-86060": {
+"assigner": "CERT-PL",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "RouterOS",
+"published": "2026-09-05",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "SSH session privilege manipulation via a crafted username in Mikrotik RouterOS",
+"vendor": "Mikrotik"
+},
 "CVE-2026-86206": {
 "assigner": "N-able",
 "cvss": 6.9,
@@ -28979,6 +29179,51 @@
 "state": "PUBLISHED",
 "title": "Directory Traversal and File upload allows execution of arbitrary script on the Management Server",
 "vendor": "checkpoint"
+},
+"CVE-2026-93627": {
+"assigner": "rapid7",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Zimbra Collaboration Suite",
+"published": "2026-10-23",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Zimbra Collaboration Suite Calendar Processing Authentication Bypass via Forged iCalendar CANCEL/REQUEST Organizer",
+"vendor": "Zimbra"
+},
+"CVE-2026-93628": {
+"assigner": "rapid7",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Zimbra Collaboration Suite",
+"published": "2026-10-23",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Zimbra Collaboration Suite Calendar Processing Authentication Bypass via Forged iCalendar REPLY Attendee Response",
+"vendor": "Zimbra"
+},
+"CVE-2026-93629": {
+"assigner": "rapid7",
+"cvss": 5.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Zimbra Collaboration Suite",
+"published": "2026-10-23",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Zimbra Collaboration Suite Calendar Processing Authentication Bypass via Forged iCalendar REQUEST Organizer Identity",
+"vendor": "Zimbra"
 },
 "CVE-2026-93674": {
 "assigner": "ibm",

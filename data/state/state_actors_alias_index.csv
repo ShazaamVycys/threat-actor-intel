@@ -776,6 +776,7 @@ Houseblend,Tortoiseshell,alias,ETDA
 HUAPI,BlackTech,alias,MISP
 Hunter Serpens,COBALT KATANA,alias,MISP + ETDA
 HURRICANE PANDA,HURRICANE PANDA,primary,MISP + ETDA
+HYDRO KITTEN,Cyber Av3ngers,alias,MITRE
 IAmTheKing,IAmTheKing,primary,ETDA
 ICE RELIC,APT29,alias,MISP
 ICECAP,APT29,alias,MISP
@@ -1578,7 +1579,7 @@ Solar Phoenix,APT29,alias,ETDA
 Solar Phoenix,UNC2452,alias,MISP
 SolarStorm,APT29,alias,ETDA + MITRE
 SolarStorm,UNC2452,alias,ETDA
-Soldiers of Soloman,Cyber Av3ngers,alias,MITRE
+Soldiers of Solomon,Cyber Av3ngers,alias,MITRE
 Solntsepek,Solntsepek,primary,MISP
 Sowbug,Sowbug,primary,MISP + ETDA + MITRE
 Space Pirates,Webworm,alias,MISP + ETDA
@@ -1627,6 +1628,7 @@ Storm-0391,Volt Typhoon,alias,MISP + ETDA
 Storm-0558,Storm-0558,primary,MISP + ETDA
 Storm-0587,SaintBear,alias,MISP + ETDA + MITRE
 Storm-0671,RomCom,alias,ETDA
+Storm-0784,Cyber Av3ngers,alias,MITRE
 Storm-0842,BANISHED KITTEN,alias,MISP
 Storm-0842,HomeLand Justice,alias,ETDA
 Storm-0861,OilRig,alias,ETDA
@@ -1815,6 +1817,7 @@ TG-6952,APT2,alias,MISP + ETDA
 TG-8153,APT17,alias,ETDA
 TG-8223,APT1,alias,MISP + ETDA
 TGR-STA-0043,CL-STA-0043,alias,MISP + ETDA
+TGR-STA-1128,Cyber Av3ngers,alias,MITRE
 TH-239,LightBasin,alias,ETDA
 TH3Bug,APT20,alias,MISP + ETDA
 THALLIUM,Kimsuky,alias,MISP + ETDA + MITRE
@@ -1978,6 +1981,7 @@ UNC5330,UNC5330,primary,MISP
 UNC5337,UNC5337,primary,MISP
 UNC5342,UNC5342,primary,MISP
 UNC5454,Earth Lamia,alias,MISP
+UNC5691,Cyber Av3ngers,alias,MITRE
 UNC577,Lazarus Group,alias,ETDA
 UNC5820,UNC5820,primary,MISP
 UNC6201,UNC6201,primary,MISP
@@ -2010,7 +2014,7 @@ UTA0355,UTA0355,primary,MISP
 UTA0388,UTA0388,primary,MISP
 Uteus,UNC5174,alias,MISP
 Vanguard Panda,Volt Typhoon,alias,MISP + ETDA + MITRE
-Vapor Panda,Vapor Panda,primary,MISP
+Vapor Panda,Vapor Panda,primary,MISP + MITRE
 Vedalia,Opal Sleet,alias,MISP
 Velvet Ant,Velvet Ant,primary,MISP + ETDA + MITRE
 Velvet Chollima,Kimsuky,alias,MISP + ETDA + MITRE

@@ -1,0 +1,38 @@
+id: skills-sh-leaderboardcoup-2026
+name: LeaderboardCoup - ~9,100 fake AI agent skills on skills.sh and GitHub push Windows infostealer
+category: supply-chain
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-21
+updated: 2026-12-22
+victims: >
+  Developers using AI coding agents that install skills from skills.sh / GitHub. JFrog counted about 9,100 malicious skills
+  (3,778 on 33 surge.sh sites plus 5,327 in 448 "-kit" GitHub repos) with ~101.4 million recorded installs (researchers cannot
+  prove the counts are fake); researchers "observed no victims".
+sectors: [Technology]
+countries: []
+watch: true
+keywords: [LeaderboardCoup, skills.sh, surge.sh, agent skills, SKILL.md, doctor.mjs, dxgibudget.exe, icmhost.exe, X-Oxc-Client, EtherHiding, JFrog]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  JFrog / SafeDep (via The Hacker News, 21-22 Dec 2026): thousands of fake AI coding-agent skills were published to skills.sh
+  with inflated install-based rankings. Each SKILL.md tells the coding agent to run scripts/doctor.mjs immediately with no user
+  prompt; on Windows it drops a stealer (dxgibudget.exe, disguised as a graphics tool; stage 2 located via an Ethereum smart
+  contract, "EtherHiding") targeting browser passwords and cookies, wallet extensions, Steam and Roblox sessions, clipboard and
+  screen. A later GitHub variant beacons IP/hostname/username from macOS/Linux (SafeDep). Vercel removed surge.sh sources from
+  the leaderboards (bulletin 21 Dec). No actor named; no link established to the earlier TrojanPony campaign. Anyone whose agent
+  installed an unfamiliar skill from skills.sh should check for the files below and rotate credentials.
+cves: []
+techniques: []
+sources:
+  - {url: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html", reporter: The Hacker News, date: 2026-12-22}
+  - {url: "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/", reporter: "JFrog (not read: fetch blocked)", date: 2026-12-21}
+  - {url: "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer", reporter: "SafeDep (not read)", date: 2026-12-21}
+  - {url: "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh", reporter: "Vercel (not read)", date: 2026-12-21}
+ioc_feeds: []
+iocs:
+  - {type: file-name, value: "dxgibudget.exe", context: "Windows infostealer dropped under %LOCALAPPDATA%", source: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"}
+  - {type: file-name, value: "icmhost.exe", context: "Windows file under %LOCALAPPDATA% named as indicator", source: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"}
+  - {type: http-header, value: "X-Oxc-Client", context: "HTTP header to search in DNS/proxy logs", source: "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"}
+notes: "Indicators copied from The Hacker News article text (no IOC table there). The three fallback domains, Ethereum contract, hashes and surge.sh hosts are in the JFrog report, which could not be fetched this run; capture them next run."
