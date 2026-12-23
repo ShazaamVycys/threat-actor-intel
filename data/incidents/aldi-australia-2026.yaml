@@ -1,0 +1,23 @@
+id: aldi-australia-2026
+name: Aldi Australia security incident affecting internal applications and supplier systems
+category: other
+status: ongoing
+activity: 2026-12 (dates not disclosed)
+disclosed: 2026-12-19
+updated: 2026-12-21   # iTnews 12-21 read 2026-12-23; SBS News (AAP) 12-19 read 2026-12-23
+victims: "Aldi Australia (supermarket chain), internal applications and some supplier systems; Aldi says no customer data affected"
+sectors: [Retail]
+countries: [Australia]
+watch: true
+keywords: [Aldi, Aldi Australia]
+attribution: UNATTRIBUTED
+summary: >
+  SBS News (AAP, 19 Dec 2026): Aldi said internal applications and "some supplier systems" were impacted by a "security incident";
+  teams are working to restore access; supply chains not disrupted and customer data not affected; Aldi "declined to provide further
+  details". iTnews (21 Dec, with Reuters quotes) repeats this. Part of a wave of Australian retail and finance incidents in
+  December 2026 (Woolworths, Kmart via Yotpo, AMP Bank via Simpology); no technical link to them has been reported. The PM said the
+  government was probing whether criminal groups were behind the wave. No actor named; no IOCs.
+sources:
+  - {url: "https://sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8", reporter: SBS News (AAP), date: 2026-12-19}
+  - {url: "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219", reporter: iTnews, date: 2026-12-21}
+notes: "No IOCs, CVEs or initial-access details published. See [[woolworths-2026]], [[yotpo-barnes-noble-2026]], [[simpology-amp-bank-2026]]."

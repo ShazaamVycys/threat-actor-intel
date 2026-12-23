@@ -1,0 +1,23 @@
+id: coles-2026
+name: Coles Group (Australia) cyber security incident
+category: other
+status: ongoing
+activity: 2026-11 (discovery date not disclosed)
+disclosed: 2026-11-16
+updated: 2026-11-16   # BleepingComputer 11-16 and SBS News (AAP) 11-16 read 2026-12-23
+victims: Coles Group (Australian supermarket group, ~1,800 outlets) - no evidence of customer, team or supplier data compromise per Coles
+sectors: [Retail]
+countries: [Australia]
+watch: true
+keywords: [Coles, Coles Group, Liquorland, Flybuys]
+attribution: UNATTRIBUTED
+summary: >
+  BleepingComputer (16 Nov 2026): Coles is investigating a "cyber security incident" that has not affected stores, working with
+  external experts and "working with the Australian Cyber Security Centre". Coles has "not identified any evidence" that customer,
+  team or supplier data was compromised or removed. Stores, online shopping, Flybuys and Coles Plus unaffected; Liquorland
+  click-and-collect issues for "a small number of customers". No group has claimed it; ransom not disclosed. Precedes the
+  December 2026 wave of Australian retail incidents (see [[woolworths-2026]]).
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/", reporter: BleepingComputer, date: 2026-11-16}
+  - {url: "https://www.sbs.com.au/news/article/what-coles-shoppers-need-to-know-about-the-cyber-attack-on-the-retailer/0vctk8em4", reporter: SBS News (AAP), date: 2026-11-16}
+notes: "No IOCs published. Coles' own updates page (colesgroup.com.au/updates) not read. Added late (missed by earlier runs)."

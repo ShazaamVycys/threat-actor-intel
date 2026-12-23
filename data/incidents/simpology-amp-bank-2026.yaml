@@ -1,0 +1,30 @@
+id: simpology-amp-bank-2026
+name: Simpology Loanapp mortgage platform breach exposing AMP Bank home-loan applicant data; broker platform suspended
+category: supply-chain
+status: ongoing
+activity: 2026-12-17
+disclosed: 2026-12-18
+updated: 2026-12-18   # AMP statement 12-18, iTnews 12-18 and The Adviser 12-18 read 2026-12-23
+victims: >
+  Simpology (Australian mortgage application/lodgement platform, Loanapp; >70 partner businesses); AMP Bank: information of
+  approximately 4,950 individuals accessed (identity documents incl. driver's licences, passports, Medicare cards; personal details;
+  mortgage application records). Broker access for other lenders (e.g. Granite) suspended.
+sectors: [Financial Services, Technology]
+countries: [Australia]
+watch: true
+keywords: [Simpology, Loanapp, AMP Bank, Granite]
+attribution: UNATTRIBUTED
+summary: >
+  AMP (18 Dec 2026): AMP Bank was notified of a breach at Simpology, a third-party provider supporting its mortgage lending, which
+  "resulted in unauthorised access to a subset of AMP Bank home loan customer information"; Simpology's preliminary investigation
+  indicates information on "approximately 4,950 individuals" was accessed. The Adviser (18 Dec): Simpology detected "unauthorised
+  activity" on Loanapp on 17 Dec and closed the access route that morning; it "temporarily took some application services offline"
+  and suspended broker access with no restoration date; Simpology says "data relating to one lender customer was retrieved" and
+  "No other customers' data was retrieved". Other Simpology lender partners named by The Adviser (Teachers Mutual Bank and others)
+  are not reported as affected. No actor named. Part of a run of Australian mortgage-sector incidents (AFG BrokerEngine, see
+  [[origin-1bill-2026]]); APRA and ASIC held an emergency cyber roundtable on 10 Dec.
+sources:
+  - {url: "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update", reporter: AMP, date: 2026-12-18}
+  - {url: "https://itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200", reporter: iTnews, date: 2026-12-18}
+  - {url: "https://www.theadviser.com.au/lender/49434-major-broker-lending-platform-suspended-amid-cyber-security-incident", reporter: The Adviser, date: 2026-12-18}
+notes: "No IOCs published. Simpology's own statement (simpology.com.au/update-on-the-recent-cyber-incident) not read."

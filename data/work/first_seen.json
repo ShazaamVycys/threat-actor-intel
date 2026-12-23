@@ -1343,6 +1343,12 @@
 "hash": "2d87e1eb23985077",
 "updated": "2026-12-16"
 },
+"aldi-australia-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "2a32458f7dd1fc45",
+"updated": "2026-12-21"
+},
 "allstate-2026": {
 "changed": "2026-12-16",
 "first": "2026-12-16",
@@ -1589,6 +1595,12 @@
 "hash": "9e654e3c5b657384",
 "updated": "2026-12-21"
 },
+"coles-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "fed584fc2f796fff",
+"updated": "2026-11-16"
+},
 "college-board-2026": {
 "changed": "2026-11-29",
 "first": "2026-11-29",
@@ -1648,6 +1660,12 @@
 "first": "2026-12-15",
 "hash": "ae2495cb685b7701",
 "updated": "2026-12-14"
+},
+"dicker-data-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "55dd66450c133811",
+"updated": "2026-12-23"
 },
 "dod-dmdc-personnel-2026": {
 "changed": "2026-11-29",
@@ -2421,6 +2439,12 @@
 "changed": "2026-12-19",
 "first": "2026-12-19",
 "hash": "00c22a4575d4b39b",
+"updated": "2026-12-18"
+},
+"simpology-amp-bank-2026": {
+"changed": "2026-12-23",
+"first": "2026-12-23",
+"hash": "0a5072ee37136393",
 "updated": "2026-12-18"
 },
 "softwareok-qdir-desktopok-2026": {

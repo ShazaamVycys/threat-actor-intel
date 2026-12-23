@@ -248,7 +248,7 @@
 },
 "CVE-2011-2523": {
 "assigner": "redhat",
-"fetched": "2026-12-05",
+"fetched": "2026-12-23",
 "found": true,
 "product": "vsftpd",
 "published": "2019-11-27",
@@ -5485,6 +5485,36 @@
 "title": "Out of bounds memory access in ANGLE in Google Chrome on Mac prior to 143.0.7499.110 allowed a remote attacker to perform out of bounds memory access via a crafted HTML page. (Chromium security \u2026",
 "vendor": "Google"
 },
+"CVE-2025-14436": {
+"assigner": "Wordfence",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Brevo for WooCommerce",
+"published": "2026-01-08",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Brevo for WooCommerce <= 4.0.49 - Unauthenticated Stored Cross-Site Scripting",
+"vendor": "neeraj_slit"
+},
+"CVE-2025-14736": {
+"assigner": "Wordfence",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Frontend Admin by DynamiApps",
+"published": "2026-01-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Frontend Admin by DynamiApps <= 3.28.29 - Unauthenticated Privilege Escalation to Administrator via Role Form Field",
+"vendor": "shabti"
+},
 "CVE-2025-15030": {
 "assigner": "WPScan",
 "cvss": 9.8,
@@ -6972,6 +7002,21 @@
 "title": "LA-Studio Element Kit for Elementor <= 1.5.6.3 - Unauthenticated Privilege Escalation via Backdoor to Administrative User Creation via lakit_bkrole parameter",
 "vendor": "choijun"
 },
+"CVE-2026-100382": {
+"assigner": "wikimedia-foundation",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Mediawiki - ExternalData Extension",
+"published": "2026-09-25",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Unauthenticated remote code execution through wikitext in ExternalData",
+"vendor": "Wikimedia Foundation"
+},
 "CVE-2026-100397": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -7995,6 +8040,21 @@
 "state": "PUBLISHED",
 "title": "Use-After-Free in PEM_X509_INFO_read_bio_ex() when appending to a caller-supplied stack fails",
 "vendor": "OpenSSL"
+},
+"CVE-2026-10750": {
+"assigner": "WPScan",
+"cvss": 8.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Royal MCP",
+"published": "2026-07-01",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Royal MCP < 1.4.26 - Subscriber+ Insufficient Authorization in MCP Tools",
+"vendor": "Unknown"
 },
 "CVE-2026-107505": {
 "assigner": "apache",
@@ -20000,7 +20060,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "found": true,
 "product": "Linux",
 "published": "2026-12-03",
@@ -20995,6 +21055,21 @@
 "title": "AREC\uff5cCI-T10 Auto-Tracking PTZ Conferencing Camera - Initialization of a Resource with an Insecure Default",
 "vendor": "AREC"
 },
+"CVE-2026-14849": {
+"assigner": "WPScan",
+"cvss": 3.7,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Paid Membership Subscriptions",
+"published": "2026-07-31",
+"severity": "LOW",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Paid Member Subscriptions < 3.0.7 - Unauthenticated Sensitive Information Exposure via Residual Export Files",
+"vendor": "Unknown"
+},
 "CVE-2026-148826": {
 "fetched": "2026-12-19",
 "found": false
@@ -21938,6 +22013,21 @@
 "title": "mcp-atlassian 0.22.0 before 0.24.1 JQL/CQL Injection Bypasses Project/Space Allowlist",
 "vendor": "sooperset"
 },
+"CVE-2026-152979": {
+"assigner": "VulnCheck",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "mcp-atlassian",
+"published": "2026-12-15",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "mcp-atlassian 0.22.0 before 0.23.1 Authentication Bypass via SSE Transport",
+"vendor": "sooperset"
+},
 "CVE-2026-15347": {
 "assigner": "Wordfence",
 "cvss": 7.5,
@@ -22288,6 +22378,19 @@
 "title": "Authlib joserfc 1.7.7 before 1.8.0 Signature Forgery via Prefixed Public Key as oct Key",
 "vendor": "authlib"
 },
+"CVE-2026-156799": {
+"assigner": "VulDB",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "CMS",
+"published": "2026-12-22",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Anchor CMS Admin Extend Metadata template.php __construct path traversal",
+"vendor": "Anchor"
+},
 "CVE-2026-156840": {
 "fetched": "2026-12-22",
 "found": false
@@ -22360,6 +22463,21 @@
 "state": "PUBLISHED",
 "title": "Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection') in GitLab",
 "vendor": "GitLab"
+},
+"CVE-2026-157272": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "cmssw",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CMSSW through CMSSW_20_0_0_patch2 OS Command Injection via ECAL CondDB plot.php",
+"vendor": "cms-sw"
 },
 "CVE-2026-157312": {
 "assigner": "VulnCheck",
@@ -22747,6 +22865,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Tutor LMS < 4.0.6 - Unauthenticated Arbitrary Zero-Argument Function Invocation via Template Variable Shadowing",
+"vendor": "Unknown"
+},
+"CVE-2026-19251": {
+"assigner": "WPScan",
+"cvss": 5.3,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Ultimate Member",
+"published": "2026-09-02",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ultimate Member < 2.13.0 - Unauthenticated Unapproved Comment Disclosure via Profile Activity",
 "vendor": "Unknown"
 },
 "CVE-2026-19264": {
@@ -27276,6 +27409,21 @@
 "title": "SiYuan before v3.7.3 SQL Injection via searchDocs",
 "vendor": "siyuan-note"
 },
+"CVE-2026-69157": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "atomic-server",
+"published": "2026-11-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Atomic Server: Unauthenticated `/setup` invite grants write access to the entire Drive",
+"vendor": "ontola"
+},
 "CVE-2026-69180": {
 "assigner": "GitHub_M",
 "cvss": 8.6,
@@ -27695,6 +27843,19 @@
 "state": "PUBLISHED",
 "title": "langflow-ai langflow LambdaFilterComponent lambda_filter.py eval code injection",
 "vendor": "langflow-ai"
+},
+"CVE-2026-77229": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "Camunda 8",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Camunda 8 Insecure Deserialization via Cluster Transport Kryo JavaSerializer",
+"vendor": "Camunda"
 },
 "CVE-2026-77295": {
 "assigner": "GitHub_M",
@@ -28750,6 +28911,21 @@
 "title": "WordPress Core <= 7.1 - Cross Site Scripting (XSS) vulnerability",
 "vendor": "Automattic"
 },
+"CVE-2026-93603": {
+"assigner": "VulnCheck",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-23",
+"found": true,
+"product": "vm2",
+"published": "2026-09-18",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "vm2 before 3.12.1 Sandbox Escape RCE via Non-Strict Host Function",
+"vendor": "patriksimek"
+},
 "CVE-2026-93616": {
 "assigner": "checkpoint",
 "cvss": 9.8,
@@ -29157,6 +29333,21 @@
 "state": "PUBLISHED",
 "title": "NGINX ngx_http_ssl_module vulnerability",
 "vendor": "F5"
+},
+"CVE-2026-97875": {
+"assigner": "redhat-cnalr",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-23",
+"found": true,
+"product": "rojo",
+"published": "2026-09-25",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "DNS rebinding vulnerability in rojo serve HTTP API",
+"vendor": "rojo-rbx"
 },
 "CVE-2026-98232": {
 "assigner": "Linux",

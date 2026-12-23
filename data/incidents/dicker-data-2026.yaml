@@ -1,0 +1,35 @@
+id: dicker-data-2026
+name: Dicker Data Microsoft CSP admin environment compromise reaching partner Microsoft tenancies (stolen credentials, Temporary Access Passes)
+category: supply-chain
+status: contained
+activity: 2026-12-19 to 2026-12-20
+disclosed: 2026-12-21
+updated: 2026-12-23   # Dicker Data NZ advisory 12-21 read 2026-12-23; TipRanks (filing summary) 12-22 and Windows Report 12-23 read 2026-12-23
+victims: >
+  Dicker Data (Australian/NZ technology distributor and Microsoft Cloud Solution Provider): its partner-administration environments;
+  62 Microsoft tenancies managed by 53 partners targeted, "several" accessed (company advisory); TipRanks, summarising the company
+  filing, reports 57 tenancies across 48 partners and their end customers (under 0.1% of more than 77,000 managed tenancies).
+sectors: [Technology, IT Services]
+countries: [Australia, New Zealand]
+watch: true
+keywords: [Dicker Data, Temporary Access Pass, GDAP, Microsoft CSP, delegated admin]
+attribution: UNATTRIBUTED
+summary: >
+  Dicker Data advisory (21 Dec 2026): "The unauthorised party used stolen credentials to sign in to the environments we use to
+  administer our partners' Microsoft services", bypassed MFA "by using Temporary Access Passes", then used Dicker Data's delegated
+  administrative access to create user accounts, assign administrator privileges and reset user passwords in partner tenancies on
+  19-20 Dec 2026. No evidence so far of data theft or loss; internal systems, billing platform and website not accessed; no NZ
+  partners or end users identified as impacted. Dicker Data warned the intruder "may have established independent means of access"
+  (extra admin accounts or app registrations). Containment: sessions revoked, attacker accounts and integrations removed, keys,
+  passwords and tokens rotated, TAP creation disabled, conditional access tightened, admin access restricted to approved network
+  locations, and default Microsoft GDAP access to partner tenancies being removed. TipRanks (AI summary of the filing) says ASD's ACSC
+  was notified and Microsoft engaged, and describes "compromised application credentials". No actor named.
+techniques: [T1078, T1098, T1136, T1199]
+sources:
+  - {url: "https://www.dickerdata.co.nz/blog/cyber-security-incident-update", reporter: Dicker Data, date: 2026-12-21}
+  - {url: "https://www.tipranks.com/news/company-announcements/dicker-data-reports-unauthorised-access-to-57-microsoft-tenancies-on-dec-19-20-2026", reporter: TipRanks (summary of company filing), date: 2026-12-22}
+  - {url: "https://windowsreport.com/microsoft-cloud-partner-dicker-data-hit-by-cyberattack-62-microsoft-tenancies-targeted/", reporter: Windows Report, date: 2026-12-23}
+notes: >
+  No IOCs published; Dicker Data gave only behavioural checks (accounts created on 19 or 20 Dec 2026, admin role changes, password and
+  MFA resets, unauthorised app registrations). 62/53 (targeted) vs 57/48 (accessed, per filing summary) not reconciled from the filing
+  itself. Australian advisory at dickerdata.com.au could not be fetched.
