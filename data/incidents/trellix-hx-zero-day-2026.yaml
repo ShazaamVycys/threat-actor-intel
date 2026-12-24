@@ -4,7 +4,7 @@ category: exploitation
 status: ongoing
 activity: 2026-12 (Trellix Threat Research confirmed exploitation 5 Dec 2026 after customer reports)
 disclosed: 2026-12-08
-updated: 2026-12-16   # Trellix advisory (last updated 12-16) and SecurityOnline CVE Watchtower read 2026-12-18; Trellix KB 000015975 not read
+updated: 2026-12-23   # SecurityWeek 12-23 read 2026-12-24; Trellix advisory (last updated 12-16) and SecurityOnline CVE Watchtower read 2026-12-18; Trellix KB 000015975, CCCS AV26-1293 and NCSC-NL NCSC-2026-0568 not read (fetch refused)
 victims: >
   No victims named. Trellix had "reports of exploitation from a small number of HX customers". Affects HX Primary 10.0.5, 10.0.4,
   10.0.2, 10.0.1, 5.3.3-5.3.0 and HX-DMZ 10.0.5, 10.0.4.
@@ -21,13 +21,20 @@ summary: >
   CVE-2026-107101 issued 14 Dec, HX-DMZ hotfix and security content 999.110/999.210 on 16 Dec with updated IOCs. Trellix does not
   say which CVE was exploited. CVE-2026-13403 is an unauthenticated SSRF in the HX Console PDF-generation endpoint leading to
   command execution (CVSS 4.0 10.0 per the CVE record). Fixed by security content 999.108/999.208 or later (999.109/999.209 for
-  5.3.0-5.3.2; 999.110/999.210 for HX-DMZ).
+  5.3.0-5.3.2; 999.110/999.210 for HX-DMZ). SecurityWeek (23 Dec) reports the Canadian Centre for Cyber Security issued advisory
+  AV26-1293, the Dutch NCSC reportedly said on 15 Dec that multiple vulnerabilities had been exploited, and ENISA added all three
+  HX CVEs to its exploited-vulnerabilities catalog; CISA had not added them. Trellix has not said who is behind the attacks or
+  how many customers were affected. Trellix separately patched two unspecified flaws in NX/EX/FX/AX/VX/CMS appliances (no known
+  exploitation).
 cves: [CVE-2026-13403, CVE-2026-107105, CVE-2026-107101]
 techniques: [T1190]
 sources:
   - {url: "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/", reporter: Trellix, date: 2026-12-16}
   - {url: "https://securityonline.info/cve-watchtower/cve-2026-13403/", reporter: SecurityOnline CVE Watchtower, date: 2026-12-17}
+  - {url: "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/", reporter: SecurityWeek, date: 2026-12-23}
+  - {url: "https://www.cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293", reporter: "Canadian Centre for Cyber Security (not read)", date: 2026-12-22}
+  - {url: "https://advisories.ncsc.nl/2026/ncsc-2026-0568.html", reporter: "NCSC-NL (not read)", date: 2026-12-15}
   - {url: "https://support.trellix.com/s/article/000015975", reporter: "Trellix KB (not read)", date: 2026-12-14}
 ioc_feeds: []
 iocs: []
-notes: "Trellix shares IOCs with customers on request only; none public. Not on CISA KEV as of 2026-12-17."
+notes: "Trellix shares IOCs with customers on request only; none public. Not on CISA KEV as of 2026-12-23 (KEV 2026.12.23); on ENISA EUVD exploited list per SecurityWeek."

@@ -4025,6 +4025,21 @@
 "title": "SolarView Compact <= 6.0 is vulnerable to Insecure Permissions. Any file on the server can be read or modified because texteditor.php is not restricted.",
 "vendor": "n/a"
 },
+"CVE-2023-31059": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "n/a",
+"published": "2023-04-24",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Repetier Server through 1.4.10 allows ..%5c directory traversal for reading files that contain credentials, as demonstrated by connectionLost.php.",
+"vendor": "n/a"
+},
 "CVE-2023-31102": {
 "assigner": "mitre",
 "cvss": 7.8,
@@ -6121,6 +6136,21 @@
 "title": "Use After Free in Graphics",
 "vendor": "Qualcomm, Inc."
 },
+"CVE-2025-27209": {
+"assigner": "hackerone",
+"cvss": 7.5,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "node",
+"published": "2025-07-18",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the \u2026",
+"vendor": "nodejs"
+},
 "CVE-2025-29927": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -6406,6 +6436,21 @@
 "title": "Authentication Bypass",
 "vendor": "Ivanti"
 },
+"CVE-2025-46279": {
+"assigner": "apple",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2025-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A permissions issue was addressed with additional restrictions. This issue is fixed in iOS 18.7.3 and iPadOS 18.7.3, iOS 26.2 and iPadOS 26.2, macOS Tahoe 26.2, tvOS 26.2, visionOS 26.2, watchOS \u2026",
+"vendor": "Apple"
+},
 "CVE-2025-46337": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -6465,6 +6510,21 @@
 "state": "PUBLISHED",
 "title": "CWP (aka Control Web Panel or CentOS Web Panel) before 0.9.8.1205 allows unauthenticated remote code execution via shell metacharacters in the t_total parameter in a filemanager changePerm request. A \u2026",
 "vendor": "centos-webpanel"
+},
+"CVE-2025-48815": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Windows 10 Version 1507",
+"published": "2025-07-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows Simple Search and Discovery Protocol (SSDP) Service Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2025-48957": {
 "assigner": "GitHub_M",
@@ -20276,6 +20336,21 @@
 "title": ".NET Framework Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-14284": {
+"assigner": "@huntr_ai",
+"cvss": 9.8,
+"cvss_src": "CNA v3.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "keras-team/keras",
+"published": "2026-12-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Arbitrary Code Execution in keras-team/keras",
+"vendor": "keras-team"
+},
 "CVE-2026-143147": {
 "assigner": "Linux",
 "cvss": 7.8,
@@ -22449,6 +22524,21 @@
 "title": "Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-155101": {
+"assigner": "mongodb",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Ops Manager",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A case-fold twin's reset token sets the Global Owner's password",
+"vendor": "MongoDB"
+},
 "CVE-2026-155111": {
 "assigner": "mitre",
 "cvss": 8.1,
@@ -22547,6 +22637,19 @@
 "state": "PUBLISHED",
 "title": "phpxmlrpc before 4.11.7 PHP Code Injection via Wrapper::buildWrapMethodSource",
 "vendor": "gggeek"
+},
+"CVE-2026-155832": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "NocoBase",
+"published": "2026-12-23",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "NocoBase plugin-block-template prior to 2.2.59 Privilege Escalation via blockTemplates:link",
+"vendor": "NocoBase"
 },
 "CVE-2026-155908": {
 "assigner": "VulnCheck",
@@ -27712,6 +27815,21 @@
 "state": "PUBLISHED",
 "title": "Flyto2 Core: Arbitrary file write via image.download (and other file-writing modules)",
 "vendor": "flytohub"
+},
+"CVE-2026-67467": {
+"assigner": "nvidia",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Dynamo",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code \u2026",
+"vendor": "NVIDIA"
 },
 "CVE-2026-67532": {
 "assigner": "GitHub_M",

@@ -2555,10 +2555,10 @@
 "updated": "2026-12-08"
 },
 "trellix-hx-zero-day-2026": {
-"changed": "2026-12-18",
+"changed": "2026-12-24",
 "first": "2026-12-18",
-"hash": "74edcf9c66ea1a2e",
-"updated": "2026-12-16"
+"hash": "f743ea1bfbe5e088",
+"updated": "2026-12-23"
 },
 "tsmc-employee-data-2026": {
 "changed": "2026-11-27",
