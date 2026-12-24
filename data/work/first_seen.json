@@ -1523,10 +1523,10 @@
 "updated": "2026-12-09"
 },
 "catdv-cve-2026-156441": {
-"changed": "2026-12-21",
+"changed": "2026-12-24",
 "first": "2026-12-21",
-"hash": "cc7ffbda02a4b5ac",
-"updated": "2026-12-21"
+"hash": "a7ada1f2d9373bce",
+"updated": "2026-12-23"
 },
 "cgi-advantage-states-2026": {
 "changed": "2026-12-13",
@@ -2133,6 +2133,12 @@
 "first": "2026-12-07",
 "hash": "95e127e44b94ab5d",
 "updated": "2026-12-04"
+},
+"movable-type-cve-2026-125615": {
+"changed": "2026-12-24",
+"first": "2026-12-24",
+"hash": "7a8ba6798c36a560",
+"updated": "2026-12-23"
 },
 "munich-re-2026": {
 "changed": "2026-12-10",
