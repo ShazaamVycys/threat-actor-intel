@@ -1,0 +1,31 @@
+id: cegid-crb-csb-2026
+name: Cegid bank-connection platforms (CRB/CSB) cyberattack with downstream account testing
+category: supply-chain
+status: ongoing
+activity: 2026-12-20
+disclosed: 2026-12-22
+updated: 2026-12-23   # The Record 12-23 read 2026-12-24
+victims: >
+  Cegid (Lyon-based accounting and payroll software maker; ~750,000 customers in 130 countries); its CRB (Cegid Relations Bancaires)
+  and CSB (Cegid Serveur Bancaire) bank-connection services taken offline. Downstream: Qonto (~3% of customers, roughly 22,000, lost
+  the connection; "low-value testing attempts" on a very limited number of accounts). Thémis Banque suspended online banking after an
+  incident at an unnamed provider (link to Cegid not confirmed).
+sectors: [Technology, Financial Services]
+countries: [France]
+watch: true
+keywords: [Cegid, Cegid Relations Bancaires, Cegid Serveur Bancaire, Qonto, Thémis Banque]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (23 Dec 2026): Cegid announced on 22 Dec it was "investigating a security problem affecting our CRB ... and CSB ...
+  services" and took both bank-connection platforms offline as a precaution. Qonto said Cegid detected the incident on 20 Dec, that it
+  saw "low-value testing attempts" on a "very limited" number of customer accounts "through the connection with Cegid", and that its
+  own systems were not compromised; Qonto would not say whether any attempt succeeded. No restoration date. The Record says there is
+  "no indication" of a link to the BRED or Crédit Mutuel Arkéa incidents. No actor, CVE or IOCs reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm", reporter: The Record, date: 2026-12-23}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Cegid and Qonto statements relayed via The Record only; French press (linformatique.org, frenchbreaches.com) not read. See also [[bred-banque-populaire-2026]], [[credit-mutuel-arkea-2026]]."

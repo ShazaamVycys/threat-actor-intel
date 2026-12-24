@@ -1342,6 +1342,12 @@
 "hash": "16b6fb986f4912f7",
 "updated": "2026-11-22"
 },
+"akamai-guardicore-2026": {
+"changed": "2026-12-24",
+"first": "2026-12-24",
+"hash": "ea194e928413fad3",
+"updated": "2026-12-20"
+},
 "alberta-government-azur-2026": {
 "changed": "2026-12-17",
 "first": "2026-12-17",
@@ -1526,6 +1532,12 @@
 "changed": "2026-12-24",
 "first": "2026-12-21",
 "hash": "a7ada1f2d9373bce",
+"updated": "2026-12-23"
+},
+"cegid-crb-csb-2026": {
+"changed": "2026-12-24",
+"first": "2026-12-24",
+"hash": "3792350e2111b6e6",
 "updated": "2026-12-23"
 },
 "cgi-advantage-states-2026": {
@@ -1996,6 +2008,12 @@
 "hash": "958b70c30e403c1c",
 "updated": "2026-12-20"
 },
+"kfc-japan-2026": {
+"changed": "2026-12-24",
+"first": "2026-12-24",
+"hash": "9fde84bca02833df",
+"updated": "2026-12-24"
+},
 "khnp-hrd-korea-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
@@ -2367,6 +2385,12 @@
 "first": "2026-12-19",
 "hash": "0c8571286698b25b",
 "updated": "2026-12-18"
+},
+"quickfetch-skimmer-supply-chain-2026": {
+"changed": "2026-12-24",
+"first": "2026-12-24",
+"hash": "5b24d5aae39e610d",
+"updated": "2026-12-23"
 },
 "rackspace-spot-2026": {
 "changed": "2026-11-24",

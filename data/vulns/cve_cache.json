@@ -1961,6 +1961,16 @@
 "title": "In Pulse Secure Pulse Connect Secure version 9.0RX before 9.0R3.4, 8.3RX before 8.3R7.1, 8.2RX before 8.2R12.1, and 8.1RX before 8.1R15.1 and Pulse Policy Secure version 9.0RX before 9.0R3.2, 5.4RX \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-11932": {
+"assigner": "facebook",
+"fetched": "2026-12-24",
+"found": true,
+"product": "android-gif-drawable",
+"published": "2019-10-03",
+"state": "PUBLISHED",
+"title": "A double free vulnerability in the DDGifSlurp function in decoding.c in the android-gif-drawable library before version 1.2.18, as used in WhatsApp for Android before version 2.19.244 and many other \u2026",
+"vendor": "koral--"
+},
 "CVE-2019-12181": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -6270,7 +6280,7 @@
 "assigner": "mitre",
 "cvss": 9.3,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Sudo",
 "published": "2025-06-30",
@@ -7167,6 +7177,21 @@
 "state": "PUBLISHED",
 "title": "In approvalLevelForDomainInternal of DomainVerificationService.java, there is a possible way to hijack an arbitrary app link due to a logic error in the code. This could lead to local escalation of \u2026",
 "vendor": "Google"
+},
+"CVE-2026-0257": {
+"assigner": "palo_alto",
+"cvss": 7.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Cloud NGFW",
+"published": "2026-05-13",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "PAN-OS: GlobalProtect Authentication Bypass Vulnerabilities",
+"vendor": "Palo Alto Networks"
 },
 "CVE-2026-0322": {
 "assigner": "palo_alto",
@@ -13199,6 +13224,21 @@
 "state": "PUBLISHED",
 "title": "Philips Hue Bridge hap_pair_setup_handler Heap-based Buffer Overflow Remote Code Execution Vulnerability",
 "vendor": "Philips"
+},
+"CVE-2026-126983": {
+"assigner": "redhat",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Samba",
+"published": "2026-12-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Samba: smb3_11 aes-128-gmac signing reuses nonces on session binds (multichannel), revealing the ghash key and allowing forged signatures on all channels of the session",
+"vendor": "Samba"
 },
 "CVE-2026-126997": {
 "assigner": "VulDB",
@@ -20258,6 +20298,21 @@
 "title": "Laravel: Denial of service via crafted JSON request body",
 "vendor": "laravel"
 },
+"CVE-2026-142621": {
+"assigner": "GRAFANA",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Grafana OSS",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "RCE in SQL Expressions via Memory Corruption",
+"vendor": "Grafana"
+},
 "CVE-2026-142640": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -20979,7 +21034,7 @@
 "assigner": "f5",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-24",
 "found": true,
 "product": "BIG-IP",
 "published": "2026-12-09",
@@ -22491,7 +22546,7 @@
 "assigner": "sonicwall",
 "cvss": 10.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-24",
 "found": true,
 "product": "SMA1000",
 "published": "2026-07-14",
@@ -22568,6 +22623,21 @@
 "state": "PUBLISHED",
 "title": "remix-run/data-table before 1.1.0 SQL Injection via sql Tagged Template",
 "vendor": "remix-run"
+},
+"CVE-2026-154740": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "SQLite",
+"published": "2026-12-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "SQLite through 3.55.0 Heap Buffer Overflow via FTS5 fts5MergePrefixLists()",
+"vendor": "SQLite"
 },
 "CVE-2026-154815": {
 "assigner": "apache",
@@ -22666,6 +22736,21 @@
 "state": "PUBLISHED",
 "title": "Pingvin Share 1.13.0 and prior Missing Authorization via FileSecurityGuard",
 "vendor": "stonith404"
+},
+"CVE-2026-155421": {
+"assigner": "twcert",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "AXWIO64.sys",
+"published": "2026-12-21",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Axiomtek\uff5cAXWIO64.sys - Exposed IOCTL with Insufficient Access Control",
+"vendor": "Axiomtek"
 },
 "CVE-2026-155441": {
 "assigner": "mitre",
@@ -25836,7 +25921,7 @@
 "assigner": "Linux",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Linux",
 "published": "2026-05-08",
@@ -25851,7 +25936,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-23",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Linux",
 "published": "2026-05-21",
@@ -28135,6 +28220,21 @@
 "title": "Unbounded Memory Allocation in VQLResponse Result-Set Writer",
 "vendor": "Rapid7"
 },
+"CVE-2026-6952": {
+"assigner": "Zyxel",
+"cvss": 7.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "AX7501-B1 firmware",
+"published": "2026-07-21",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A post-authentication command injection vulnerability in the \"LogServer\" field of the syslog component in Zyxel AX7501-B1 firmware versions through 5.17(ABPC.7.2)C0 could allow an authenticated \u2026",
+"vendor": "Zyxel"
+},
 "CVE-2026-71203": {
 "assigner": "TuranSec",
 "cvss": 5.3,
@@ -28834,6 +28934,21 @@
 "state": "PUBLISHED",
 "title": "Improper Case Sensitivity Handling in MongoDB Server Configuration Validation May Cause Authorization to Remain Disabled at Startup",
 "vendor": "MongoDB"
+},
+"CVE-2026-82104": {
+"assigner": "tlt_net",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "RUT",
+"published": "2026-10-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "API permission bypass via logic bug",
+"vendor": "Teltonika Networks"
 },
 "CVE-2026-82222": {
 "assigner": "Patchstack",

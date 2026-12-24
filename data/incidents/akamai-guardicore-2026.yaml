@@ -1,0 +1,26 @@
+id: akamai-guardicore-2026
+name: Akamai Guardicore environment unauthorized access
+category: breach
+status: ongoing
+disclosed: 2026-12-20
+updated: 2026-12-20   # Calcalist/CTech 12-20 read 2026-12-24
+victims: >
+  Akamai's Guardicore environment (micro-segmentation business acquired in 2021); Guardicore customers notified. Akamai says no evidence
+  of access to any customer environment or other Akamai services.
+sectors: [Technology, Cybersecurity]
+countries: [United States, Israel]
+watch: true
+keywords: [Akamai, Guardicore]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Calcalist/CTech (20 Dec 2026): Akamai is "investigating a limited, unauthorized access to the Akamai Guardicore environment" and has
+  contacted Guardicore customers; there is "no evidence of unauthorized access to any customer environment, or that any other Akamai
+  services are involved." No intrusion dates, data types, attribution, CVEs or IOCs disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.calcalistech.com/ctechnews/article/qf4am6zc5", reporter: "Calcalist (CTech)", date: 2026-12-20}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Watch for an Akamai statement or advisory with scope and indicators."

@@ -1,0 +1,34 @@
+id: quickfetch-skimmer-supply-chain-2026
+name: QuickFetch card-skimmer supply-chain attacks via third-party scripts (DigiCert, Barnes & Noble)
+category: supply-chain
+status: ongoing
+activity: 2026-06 to 2026-12
+disclosed: 2026-12-23
+updated: 2026-12-23   # GBHackers 12-23 (relaying Sansec) read 2026-12-24; Sansec report not read (fetch not permitted)
+victims: >
+  DigiCert online storefront (via OneLink translation service run by TransPerfect; working skimmer detected 22 Dec); Barnes & Noble
+  (SparkNotes, Paper Source), Music & Arts and Musician's Friend (via a Clarip-hosted script modified 21 Dec); venue sites via a
+  SeatEngine loader; earlier ~72 small PrestaShop/OpenCart stores. Number of affected shoppers not established.
+sectors: [Retail, Technology, E-commerce]
+countries: [United States, United Kingdom]
+watch: true
+keywords: [QuickFetch, Sansec, DigiCert, OneLink, TransPerfect, Clarip, SeatEngine, selusogrowh, Magecart, WebRTC skimmer]
+attribution: CRIMINAL
+actors:
+  - name: QuickFetch
+    attribution: "Sansec (via GBHackers): 'The QuickFetch threat group'; DigiCert link rests on a reused RSA key and shared infrastructure"
+summary: >
+  GBHackers (23 Dec 2026), relaying Sansec's analysis: the QuickFetch group, first seen on a small British store on 5 Jun, moved in
+  October to compromising vendor-hosted JavaScript. Sansec found a working skimmer on DigiCert's cart loaded via OneLink (TransPerfect),
+  able to collect card number, expiry, security code, name, address, phone and email, and a modified Clarip-hosted script on Barnes &
+  Noble (SparkNotes, Paper Source), Music & Arts and Musician's Friend sites (21 Dec, cleaned the same day). Exfiltration uses a WebRTC
+  data channel. Sansec linked Barnes & Noble to QuickFetch via domains registered in the same batch; the findings "do not establish how
+  many shoppers were affected or confirm card theft at Barnes & Noble." Separate from the Yotpo breach ([[yotpo-barnes-noble-2026]]).
+cves: []
+techniques: []
+sources:
+  - {url: "https://gbhackers.com/quickfetch-supply-chain-attacks", reporter: "GBHackers (relaying Sansec)", date: 2026-12-23}
+  - {url: "https://sansec.io/research/quickfetch-supply-chain-attacks", reporter: "Sansec (not read)", date: 2026-12-23}
+ioc_feeds: []
+iocs: []
+notes: "Sansec's report has an IOC table (loader/control domains, S3 loader buckets, RSA key fingerprint, WebRTC paths). It could not be fetched this run, and GBHackers is a secondary copy, so no IOCs were keyed in; capture them verbatim from the Sansec page in the next run."

@@ -1,0 +1,31 @@
+id: kfc-japan-2026
+name: KFC Japan customer data breach via third-party analytics service
+category: breach
+status: ongoing
+activity: 2026-12-18
+disclosed: 2026-12-24
+updated: 2026-12-24   # BleepingComputer 12-24 read 2026-12-24; KFC Japan release 8208 not read (fetch not permitted)
+victims: >
+  KFC Japan (Kentucky Fried Chicken Japan, Ltd., Yum! Brands master franchisee) customers and employees; up to 17.45 million app users
+  potentially affected (impacted count not yet determined). The analytics vendor is not named.
+sectors: [Retail, Food and Beverage]
+countries: [Japan]
+watch: true
+keywords: [KFC Japan, Kentucky Fried Chicken Japan]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (24 Dec 2026), citing KFC Japan's notice: hackers breached a third-party cloud-based data analytics service used by
+  KFC Japan; "On December 18, 2026, it was discovered that unauthorized access by a third party occurred to the service in question"
+  after the partner spotted unauthorized data extraction. Up to 17.45 million customers and employees may be affected. Data:
+  membership numbers, full names, phone numbers, dates of birth, email addresses, KFC card numbers, personal identification numbers and
+  information linking accounts to external services. No credit card numbers or passwords exposed per the company. KFC Japan blocked the
+  access route, suspended some prepaid card functions and reported to the Personal Information Protection Commission. No actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/", reporter: BleepingComputer, date: 2026-12-24}
+  - {url: "https://japan.kfc.co.jp/news_release/8208", reporter: "KFC Japan (not read)", date: 2026-12-24}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Company release not read directly; vendor name and final count pending."
