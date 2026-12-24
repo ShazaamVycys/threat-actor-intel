@@ -4,7 +4,7 @@ category: tool-abuse
 status: ongoing
 activity: 2026-09 to 2026-11
 disclosed: 2026-10-07
-updated: 2026-12-21   # Unit 42 timely-threat-intel 12-21, Help Net Security 12-21 (CrowdStrike, Okta) and Okta O-UNC-103 blog 12-17 (first part verbatim, no IOC table) read 2026-12-21; Sophos CTU 'Backstage at an ARTEX financial campaign' (stored copy, truncated; SecurityOnline 12-04 date) and Vectra 12-02 read 2026-12-19; Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
+updated: 2026-12-24   # Security Affairs 12-22 on Hunt.io defense/aerospace ARTEX servers read 2026-12-24 (Hunt.io report not read; IOCs not checked); Unit 42 timely-threat-intel 12-21, Help Net Security 12-21 (CrowdStrike, Okta) and Okta O-UNC-103 blog 12-17 (first part verbatim, no IOC table) read 2026-12-21; Sophos CTU 'Backstage at an ARTEX financial campaign' (stored copy, truncated; SecurityOnline 12-04 date) and Vectra 12-02 read 2026-12-19; Unit 42 timely-threat-intel 12-15 (ARTEX used by CL-CRI-1331 / Inception extortion brand) read 2026-12-15; CrowdStrike 12-10 'New Details' VAPOR PANDA blog read 2026-12-13 (~290 orgs, ~60 countries; no IOC table); FBI IC3 PSA261205 (via Data Phoenix 12-05; ic3.gov page not read) read 2026-12-06; NYT 12-04 report (via TNND / Interesting Engineering) that US officials suspect China-linked ARTEX use at CIA, FBI NCIC and USDA read 2026-12-05; Greek ministries breach (AFP/ProtoThema 12-01..02) and BleepingComputer on CrowdStrike VAPOR PANDA report read 2026-12-02 (CrowdStrike page not read); CISA alert 11-30 on agentic offensive frameworks found 2026-12-01 (title only, page not read); College Board breach (Reuters via Fox/LiveNOW 11-28) read 2026-11-29; Wiz 11-23 blog + IOC CSV (wiz-sec-public/wiz-research-iocs) read 2026-11-28; Help Net Security / Infosecurity / The Register / TNW 11-26..27 on Microsoft's 11-25 blog (Microsoft page not read directly); The Record 11-25; Talos page modified; FBI FLASH 2026-11-13, SentinelOne 2026-11-13 (mod. 11-17)
 victims: >
   Hundreds of organizations; South Korean banks (loan-inquiry and employee mobile systems); IT and software vendors and their
   downstream Microsoft 365 tenants via ConnectWise multi-tenant app credentials; exposed web APIs and identity providers;
@@ -91,9 +91,17 @@ summary: >
   and similar frameworks mainly against US semiconductor and media organizations with already compromised high-privilege
   credentials, as "likely aligned with the interests of the People's Republic of China (PRC)"; Help Net Security says some
   techniques and infrastructure resemble Vapor Panda, but Okta does not attribute it to a specific entity.
-cves: []
+  Hunt.io (reported 22 Dec 2026, via Security Affairs; Hunt.io report not read directly): four exposed operator servers (files
+  mid-October to late November 2026; earliest Artifactory scans 30-31 July) ran ARTEX and a Hermes agent pipeline (DeepSeek and Grok
+  via a third-party service) against defense, aerospace and research organizations in the US and Europe: one node listed 130
+  defense and aerospace suppliers; 320 JFrog Artifactory targets tested with admin access on 138; a strike ledger (19 Oct to 20 Nov)
+  of 6,225 hosts, 386 tied to a specific CVE exploitation run. Simplified Chinese scripts, but Hunt "hasn't attributed the
+  operation to a specific threat actor or country". Patch targets named: CVE-2024-3400, CVE-2022-1388, CVE-2024-47575,
+  CVE-2026-12795 and CVE-2026-59822 (LiteLLM).
+cves: [CVE-2024-3400, CVE-2022-1388, CVE-2024-47575, CVE-2026-12795, CVE-2026-59822]
 techniques: [T1583.003, T1588.007, T1090]
 sources:
+  - {url: "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html", reporter: "Security Affairs (Hunt.io research; Hunt.io report not read)", date: 2026-12-22}
   - {url: "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-ARTEX-agent-prompts-and-attacks.txt", reporter: "Palo Alto Networks Unit 42", date: 2026-12-21}
   - {url: "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/", reporter: "Help Net Security (CrowdStrike, Okta)", date: 2026-12-21}
   - {url: "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/", reporter: "Okta Threat Intelligence (IOCs only for Okta customers)", date: 2026-12-17}

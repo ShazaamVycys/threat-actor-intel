@@ -1105,6 +1105,16 @@
 "title": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are affected are 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and \u2026",
 "vendor": "Oracle Corporation"
 },
+"CVE-2017-10951": {
+"assigner": "zdi",
+"fetched": "2026-12-24",
+"found": true,
+"product": "Foxit Reader",
+"published": "2017-08-29",
+"state": "PUBLISHED",
+"title": "This vulnerability allows remote attackers to execute arbitrary code on vulnerable installations of Foxit Reader 8.3.0.14878. User interaction is required to exploit this vulnerability in that the \u2026",
+"vendor": "Zero Day Initiative"
+},
 "CVE-2017-11467": {
 "assigner": "mitre",
 "fetched": "2026-12-05",
@@ -3363,7 +3373,7 @@
 "assigner": "f5",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-24",
 "found": true,
 "product": "BIG-IP",
 "published": "2022-05-05",
@@ -4902,7 +4912,7 @@
 "assigner": "palo_alto",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-24",
 "found": true,
 "product": "PAN-OS",
 "published": "2024-04-12",
@@ -5126,6 +5136,21 @@
 "state": "PUBLISHED",
 "title": "The web server of affected devices does not properly validate input that is used for a user redirection. This could allow an attacker to make the server redirect the legitimate user to an \u2026",
 "vendor": "Siemens"
+},
+"CVE-2024-47575": {
+"assigner": "fortinet",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "FortiManager",
+"published": "2024-10-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A missing authentication for critical function in FortiManager 7.6.0, FortiManager 7.4.0 through 7.4.4, FortiManager 7.2.0 through 7.2.7, FortiManager 7.0.0 through 7.0.12, FortiManager 6.4.0 through \u2026",
+"vendor": "Fortinet"
 },
 "CVE-2024-47769": {
 "assigner": "GitHub_M",
@@ -8331,6 +8356,21 @@
 "state": "PUBLISHED",
 "title": "tarfile extraction filters accept drive-relative paths on Windows",
 "vendor": "Python Software Foundation"
+},
+"CVE-2026-107846": {
+"assigner": "GitHub_M",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "bitcoinjs-lib",
+"published": "2026-11-04",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "bitcoinjs-lib: Undetected merkle node duplication in block root computation validates a forged transaction list",
+"vendor": "bitcoinjs"
 },
 "CVE-2026-107904": {
 "assigner": "Joomla",
@@ -13359,6 +13399,21 @@
 "fetched": "2026-12-02",
 "found": false
 },
+"CVE-2026-12795": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "litellm",
+"published": "2026-06-21",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "BerriAI litellm SSO Debug Flow ui_sso.py json.dumps missing authentication",
+"vendor": "BerriAI"
+},
 "CVE-2026-128050": {
 "assigner": "icscert",
 "cvss": 9.8,
@@ -14259,7 +14314,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-23",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
 "published": "2026-12-16",
@@ -19973,7 +20028,7 @@
 "assigner": "ivanti",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Virtual Traffic Manager",
 "published": "2026-12-08",
@@ -23023,6 +23078,19 @@
 "title": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 Missing Authentication via /management/config/alter",
 "vendor": "milvus-io"
 },
+"CVE-2026-158826": {
+"assigner": "VulnCheck",
+"cvss": 5.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-24",
+"found": true,
+"product": "flextype",
+"published": "2026-12-23",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Flextype CMS through 1.0.0-alpha.3 Incorrect Authorization via Entries REST API",
+"vendor": "flextype"
+},
 "CVE-2026-158941": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -23035,6 +23103,19 @@
 "state": "PUBLISHED",
 "title": "Janus WebRTC Server before 0.16.6 and 1.4.6 Heap Buffer Overflow via AudioBridge RNNoise Denoising",
 "vendor": "Meetecho"
+},
+"CVE-2026-159159": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "libopenapi-validator",
+"published": "2026-12-23",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "libopenapi-validator before 0.16.3 Security Requirement Bypass via Percent-Encoded Path Segments",
+"vendor": "pb33f"
 },
 "CVE-2026-15976": {
 "assigner": "certcc",
@@ -25121,6 +25202,21 @@
 "title": "Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2026-35628": {
+"assigner": "VulnCheck",
+"cvss": 6.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "OpenClaw",
+"published": "2026-04-09",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OpenClaw < 2026.3.25 - Brute-Force Attack via Missing Telegram Webhook Rate Limiting",
+"vendor": "OpenClaw"
+},
 "CVE-2026-3584": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -26558,7 +26654,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Linux",
 "published": "2026-06-19",
@@ -27320,6 +27416,21 @@
 "state": "PUBLISHED",
 "title": "Gitea Org-mode file disclosure and code execution",
 "vendor": "Gitea"
+},
+"CVE-2026-59822": {
+"assigner": "GitHub_M",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-24",
+"found": true,
+"product": "litellm",
+"published": "2026-07-08",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "LiteLLM: MCP Authentication Bypass via OAuth2 Passthrough Fallback",
+"vendor": "BerriAI"
 },
 "CVE-2026-59872": {
 "fetched": "2026-12-20",
@@ -30001,11 +30112,13 @@
 "assigner": "Linux",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Linux",
 "published": "2026-10-15",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "ipv4: free inet_opt and ireq_opt after an RCU grace period",
 "vendor": "Linux"
@@ -30071,7 +30184,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-22",
+"fetched": "2026-12-24",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
