@@ -2,4 +2,4 @@
 # The daily refresh researches each line, writes data/incidents/<id>.yaml, and removes the line from this file.
 # Example:
 #   Example Corp breach | https://vendor.example/report | include the IOC table
-PromptLayer breach, customers' AI API keys stolen, company shut down | https://promptlayer.com | lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and customers told to revoke all stored API keys, but does not confirm key theft or a shutdown - recheck the primary
+PromptLayer breach, customers' AI API keys stolen, company shut down | https://promptlayer.com | lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and customers told to revoke all stored API keys, but does not confirm key theft or a shutdown - recheck the primary; incident watch 12-25 18:40: promptlayer.com and status.promptlayer.com could not be fetched unattended, no newer reliable reporting found - still unverified

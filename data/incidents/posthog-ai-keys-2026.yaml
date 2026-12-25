@@ -1,0 +1,37 @@
+id: posthog-ai-keys-2026
+name: PostHog internal-systems intrusion via chained product bugs; 329 customers' AI provider keys stolen from LLM traces
+category: data-theft
+status: contained
+activity: 2026-12-06 to 2026-12-08
+disclosed: 2026-12-11
+updated: 2026-12-11   # PostHog's own post-incident blog read 2026-12-25
+victims: >
+  PostHog (product-analytics SaaS) and its customers: 329 third-party AI provider keys taken from plain-text data (Google 250,
+  OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3); names and email addresses of 321 customers viewed; PostHog says
+  fewer than 0.5% of organizations using PostHog were affected and no evidence analytics events or session recordings were
+  downloaded. 2,365 owners/admins who saved AI provider keys in AI Observability settings were told to replace them.
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [PostHog, PostHog MCP, AI Observability, LLM traces, AI provider keys]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  PostHog (11 Dec): between 6 and 8 December an attacker "chained several bugs in PostHog to get into our internal systems",
+  having "read our public source code to find vulnerabilities". A bug in the MCP server was used to send requests to internal
+  services and read internal metrics and logs; a deprecated internal endpoint with a SQL injection bug was used to run 32
+  queries against the US database and gain elevated account access; a validation-logic bug elevated access further. The
+  attacker then searched 14 days of data-warehouse query logs and internal AI traces for secrets, apparently seeking AI
+  inference keys. PostHog blocked MCP access to internal systems, closed the endpoint, rotated passwords, signed out all
+  US/EU users, blocked attacker IPs and revoked connected-app tokens on 8 December. PostHog says the attack "was focused on
+  accessing AI provider keys"; no actor named.
+cves: []
+techniques: [T1190, T1552]
+sources:
+  - {url: "https://posthog.com/blog/posthog-attack-dec-2026", reporter: PostHog, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: >
+  Created by the incident watch on 2026-12-25. PostHog's post mentions blocking the attacker's network addresses but publishes
+  no IOC list; no CVE IDs assigned to the bugs at the time of reading. Possibly related to other AI-key thefts from LLM tooling
+  vendors in December (PromptLayer, queued) - no source links them; do not merge without a source.
