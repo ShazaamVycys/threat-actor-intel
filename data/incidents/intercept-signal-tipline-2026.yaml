@@ -1,0 +1,36 @@
+id: intercept-signal-tipline-2026
+name: The Intercept's Signal tip-line username hijacked and used to solicit lawmakers and officials (suspected China state-affiliated)
+category: espionage
+status: contained
+activity: 2026-02 to 2026-06
+disclosed: 2026-07-08
+updated: 2026-12-21   # The Intercept and Drop Site News 12-21 and FPF 07-08 read 2026-12-25; Hewa article not read
+victims: >
+  The Intercept (US news outlet): its old Signal tip-line username was taken over and used to impersonate the outlet and solicit
+  sources; the impersonator contacted lawmakers and federal officials roughly 100 times between April and May 2026.
+sectors: [Media, Government]
+countries: [United States]
+watch: true
+keywords: [The Intercept, Signal, tip line, Hewa]
+attribution: UNATTRIBUTED
+actors:
+  - name: unnamed (suspected Chinese state-affiliated)
+    attribution: "The Intercept, relaying Hewa: evidence 'strongly suggests a Chinese state-affiliated attacker' (not independently verified by The Intercept)"
+summary: >
+  The Intercept (21 Dec) says it "updated our Signal tipline in June after discovering a breach of unknown origin". Drop Site News
+  (21 Dec) reports the impersonation ran "since at least February" (per FPF), that the operators were "likely Chinese intelligence
+  operatives" according to Hewa's reporting, and that The Intercept's General Counsel told staff a third-party report concluded a
+  state actor was responsible. FPF (8 Jul) describes the username takeover and the ~100 contacts with lawmakers and federal
+  officials in April-May; a new username was posted on 30 Jun. No government attribution, CVEs or IOCs published.
+cves: []
+techniques: [T1656]
+sources:
+  - {url: "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/", reporter: The Intercept, date: 2026-12-21}
+  - {url: "https://www.dropsitenews.com/p/intercept-signal-tips-china-breach", reporter: Drop Site News, date: 2026-12-21}
+  - {url: "https://freedom.press/digisec/blog/lessons-from-the-intercepts-signal-tipline-username-breach/", reporter: Freedom of the Press Foundation, date: 2026-07-08}
+  - {url: "https://hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html", reporter: "Hewa (not read)", date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: >
+  Created by the daily refresh on 2026-12-25 from queue.txt. Whether other journalists or outlets were targeted (Hewa's headline
+  says "US journalists") is not confirmed by the pages read; check Hewa's article and follow-ups.

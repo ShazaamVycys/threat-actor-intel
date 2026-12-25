@@ -2,8 +2,4 @@
 # The daily refresh researches each line, writes data/incidents/<id>.yaml, and removes the line from this file.
 # Example:
 #   Example Corp breach | https://vendor.example/report | include the IOC table
-Yodeck digital-signage cloud hacked to push malware to players (Screenly also targeted) | https://status.yodeck.com/incidents | lead from THN ThreatsDay 2026-12-24; also https://trust.screenly.io/advisories/SCREENLY-SA-2026-0001/ ; incident watch 12-25 could not fetch primaries (fetch permission not granted unattended)
-Anaconda build infrastructure breach via stolen developer key | https://www.anaconda.com/blog/anaconda-security-incident | lead from THN ThreatsDay 2026-12-24 (Edublocks, Outerbounds data also mentioned; no exfil evidence per THN); primary not fetched 12-25
-PromptLayer breach, customers' AI API keys stolen, company shut down | https://promptlayer.com | lead from THN ThreatsDay 2026-12-24; primary not fetched 12-25
-pyxcp PyPI/GitHub supply-chain compromise | https://socket.dev/blog/pyxcp-compromise | lead from THN ThreatsDay 2026-12-24; check downstream scale and Socket IOC table; primary not fetched 12-25
-The Intercept Signal tip line hijacked, suspected China state-affiliated | https://hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html | lead from THN ThreatsDay 2026-12-24; check if other journalists/outlets targeted (major only if campaign-scale); primary not fetched 12-25
+PromptLayer breach, customers' AI API keys stolen, company shut down | https://promptlayer.com | lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and customers told to revoke all stored API keys, but does not confirm key theft or a shutdown - recheck the primary

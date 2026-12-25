@@ -1,0 +1,30 @@
+id: anaconda-build-infra-2026
+name: Anaconda build infrastructure breach via a developer's stolen access key (anaconda.com/.org, Edublocks, Outerbounds user records accessed)
+category: breach
+status: contained
+activity: 2026-11-23
+disclosed: 2026-12-22
+updated: 2026-12-22   # Anaconda blog 12-22 read 2026-12-25
+victims: >
+  Anaconda (Python/conda distribution vendor); internal records of users and customers of anaconda.com, anaconda.org, Edublocks
+  and Outerbounds accessed (user names, email addresses, for some users web addresses). No count published; no evidence of
+  exfiltration or of tampered artifacts per Anaconda.
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [Anaconda, anaconda.org, conda, Edublocks, Outerbounds]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Anaconda (CEO David DeSanto, 22 Dec): "On November 23, Anaconda's security team identified an unauthorized user accessing
+  Anaconda systems." The attacker used a developer's stolen access key to enter the software build infrastructure, harvested
+  further credentials and used them on other systems; containment was "completed within a few hours". Internal records were
+  accessed; "We have no evidence this data was exfiltrated." Anaconda manually reviewed more than 3,000 artifacts and found no
+  evidence that artifacts or repositories were affected, and rotated or revoked all anaconda.org user API tokens. No attacker named.
+cves: []
+techniques: [T1078, T1552]
+sources:
+  - {url: "https://www.anaconda.com/blog/anaconda-security-incident", reporter: Anaconda, date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "Created by the daily refresh on 2026-12-25 from queue.txt. No IOCs published."

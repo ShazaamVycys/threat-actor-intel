@@ -2298,6 +2298,16 @@
 "title": "An attacker could send a specifically crafted payload to the XML-RPC invocation script and trigger the unserialize() call on the \"what\" parameter in the \"openads.spc\" RPC method. Such vulnerability \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-8341": {
+"assigner": "mitre",
+"fetched": "2026-12-25",
+"found": true,
+"product": "n/a",
+"published": "2019-02-15",
+"state": "PUBLISHED",
+"title": "An issue was discovered in Jinja2 2.10. The from_string function is prone to Server Side Template Injection (SSTI) where it takes the \"source\" parameter as a template object, renders it, and then \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-8442": {
 "assigner": "atlassian",
 "fetched": "2026-12-15",
@@ -6221,6 +6231,21 @@
 "title": "The V8 release used in Node.js v24.0.0 has changed how string hashes are computed using rapidhash. This implementation re-introduces the HashDoS vulnerability as an attacker who can control the \u2026",
 "vendor": "nodejs"
 },
+"CVE-2025-29891": {
+"assigner": "apache",
+"cvss": 4.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "Apache Camel",
+"published": "2025-03-12",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Apache Camel: Camel Message Header Injection through request parameters",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2025-29927": {
 "assigner": "GitHub_M",
 "cvss": 9.1,
@@ -9516,7 +9541,7 @@
 "assigner": "apple",
 "cvss": 8.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-24",
+"fetched": "2026-12-25",
 "found": true,
 "product": "HomePod",
 "published": "2026-12-21",
@@ -10799,6 +10824,21 @@
 "state": "PUBLISHED",
 "title": "ELEX WordPress HelpDesk & Customer Ticketing System <= 3.3.9 - Unauthenticated PHP Object Injection to Remote Code Execution via 'form' Parameter",
 "vendor": "elextensions"
+},
+"CVE-2026-119155": {
+"assigner": "Wordfence",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "wpForo Forum",
+"published": "2026-11-07",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "wpForo Forum <= 3.2.2 - Unauthenticated SQL Injection via 'href[locale]' Parameter",
+"vendor": "tomdever"
 },
 "CVE-2026-119179": {
 "assigner": "mongodb",
@@ -13444,7 +13484,7 @@
 "assigner": "redhat",
 "cvss": 9.6,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-25",
 "found": true,
 "product": "Red Hat build of Keycloak 26.4",
 "published": "2026-12-15",
@@ -19528,13 +19568,13 @@
 "assigner": "SN",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "found": true,
 "product": "ServiceNow AI Platform",
 "published": "2026-12-17",
 "severity": "CRITICAL",
 "ssvc_automatable": "yes",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
 "vendor": "ServiceNow"
@@ -20485,7 +20525,7 @@
 "assigner": "@huntr_ai",
 "cvss": 9.8,
 "cvss_src": "CNA v3.0",
-"fetched": "2026-12-24",
+"fetched": "2026-12-25",
 "found": true,
 "product": "keras-team/keras",
 "published": "2026-12-23",
@@ -22954,7 +22994,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "found": true,
 "product": "webmin",
 "published": "2026-12-21",
@@ -23297,6 +23337,45 @@
 "state": "PUBLISHED",
 "title": "Convex Auth before 0.0.99 Account Takeover via Phone Sign-in Provider",
 "vendor": "convex"
+},
+"CVE-2026-159430": {
+"assigner": "VulnCheck",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-25",
+"found": true,
+"product": "phpRedisAdmin",
+"published": "2026-12-24",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "phpRedisAdmin through 1.29.0 Redis Command Injection via export.php",
+"vendor": "erikdubbelboer"
+},
+"CVE-2026-159580": {
+"assigner": "VulnCheck",
+"cvss": 9.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-25",
+"found": true,
+"product": "argo-cd",
+"published": "2026-12-24",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Argo CD 2.8.0 before 2.10.0 Secret Exfiltration via ApplicationSet Pull Request Generator",
+"vendor": "argoproj"
+},
+"CVE-2026-159640": {
+"assigner": "VulnCheck",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "dokploy",
+"published": "2026-12-25",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Dokploy 0.28.0 before 0.31.0 OS Command Injection via Patch filePath",
+"vendor": "Dokploy"
 },
 "CVE-2026-159651": {
 "assigner": "mitre",
@@ -25261,6 +25340,21 @@
 "title": "NocoBase Affected by Sandbox Escape to RCE via console._stdout Prototype Chain Traversal in Workflow Script Node",
 "vendor": "nocobase"
 },
+"CVE-2026-34182": {
+"assigner": "openssl",
+"cvss": 9.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "OpenSSL",
+"published": "2026-06-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "CMS AuthEnvelopedData Processing May Accept Forged Messages",
+"vendor": "OpenSSL"
+},
 "CVE-2026-34197": {
 "assigner": "apache",
 "cvss": 8.8,
@@ -26195,7 +26289,7 @@
 "assigner": "GitHub_M",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2026-12-25",
 "found": true,
 "product": "next.js",
 "published": "2026-05-13",
@@ -27992,7 +28086,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-25",
 "found": true,
 "product": "versitygw",
 "published": "2026-12-07",
@@ -29003,6 +29097,16 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated SQL Injection in dotCMS Publish Audit API",
 "vendor": "dotCMS"
+},
+"CVE-2026-80770": {
+"assigner": "Linux",
+"fetched": "2026-12-25",
+"found": true,
+"product": "Linux",
+"published": "2026-09-04",
+"state": "PUBLISHED",
+"title": "HID: nintendo: stop device IO before hid_hw_stop on probe failure",
+"vendor": "Linux"
 },
 "CVE-2026-80775": {
 "assigner": "Linux",
@@ -30071,6 +30175,21 @@
 "title": "NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
 "vendor": "nukeviet"
 },
+"CVE-2026-94599": {
+"assigner": "GitHub_M",
+"cvss": 6.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "nukeviet",
+"published": "2026-11-20",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
+"vendor": "nukeviet"
+},
 "CVE-2026-94794": {
 "fetched": "2026-12-10",
 "found": false
@@ -30140,7 +30259,7 @@
 "assigner": "GitHub_M",
 "cvss": 9.0,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-12",
+"fetched": "2026-12-25",
 "found": true,
 "product": "mcp-server-circleci",
 "published": "2026-12-09",

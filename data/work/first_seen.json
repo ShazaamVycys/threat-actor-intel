@@ -630,6 +630,11 @@
 "first": "2026-11-22",
 "hash": "65ce390820a2518c"
 },
+"Lazarus Group|https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain|1": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "ba5779868119d539"
+},
 "Lazarus Group|https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2025-q3-2025/|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1200,6 +1205,11 @@
 "first": "baseline",
 "hash": "f508c70b26011b8d"
 },
+"Void Manticore|https://www.tbsnews.net/world/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-1623106|1": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "7b2657ea77de8b30"
+},
 "Volt Typhoon|https://cloud.google.com/blog/topics/threat-intelligence/threats-to-defense-industrial-base|1": {
 "changed": "baseline",
 "first": "baseline",
@@ -1371,6 +1381,12 @@
 "first": "2026-12-21",
 "hash": "259068310eb5efc3",
 "updated": "2026-12-18"
+},
+"anaconda-build-infra-2026": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "6df8a79f2d2051d5",
+"updated": "2026-12-22"
 },
 "apereo-cas-llm-campaign-2026": {
 "changed": "2026-12-08",
@@ -1972,6 +1988,12 @@
 "hash": "9d474a0eeb9739c8",
 "updated": "2026-12-02"
 },
+"intercept-signal-tipline-2026": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "c62b11b33cbdba67",
+"updated": "2026-12-21"
+},
 "ios-mobilebackup-cve-2026-145459": {
 "changed": "2026-12-22",
 "first": "2026-12-22",
@@ -2374,6 +2396,12 @@
 "hash": "35174b66b69adfe3",
 "updated": "2026-12-22"
 },
+"pyxcp-supply-chain-2026": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "d2bcd378d3d4875d",
+"updated": "2026-12-23"
+},
 "qubole-aws-2026": {
 "changed": "2026-11-22",
 "first": "2026-11-20",
@@ -2597,10 +2625,10 @@
 "updated": "2026-11-24"
 },
 "uk-christmas-breach-wave-2026": {
-"changed": "2026-12-18",
+"changed": "2026-12-25",
 "first": "2026-12-18",
-"hash": "7b3ba880f38cbf47",
-"updated": "2026-12-18"
+"hash": "952cc937c59d9b45",
+"updated": "2026-12-23"
 },
 "uk-dwp-2026": {
 "changed": "2026-12-07",
@@ -2637,6 +2665,12 @@
 "first": "2026-12-10",
 "hash": "bb0491d425152d31",
 "updated": "2026-12-10"
+},
+"us-jails-prodigy-handala-2026": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "e5f61c50a3a04ab0",
+"updated": "2026-12-04"
 },
 "us-state-unemployment-portals-2026": {
 "changed": "2026-12-22",
@@ -2733,6 +2767,12 @@
 "first": "2026-12-04",
 "hash": "604ec6be9a182e16",
 "updated": "2026-12-04"
+},
+"yodeck-cloud-2026": {
+"changed": "2026-12-25",
+"first": "2026-12-25",
+"hash": "4b31e4e1ad9a49b4",
+"updated": "2026-12-22"
 },
 "yotpo-barnes-noble-2026": {
 "changed": "2026-12-21",

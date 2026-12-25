@@ -1,0 +1,31 @@
+id: us-jails-prodigy-handala-2026
+name: Handala (Iran-linked) steals ~130 GB of US jail data via supplier Prodigy Solutions and posts bomb threats on inmate tablets
+category: data-theft
+status: contained
+activity: 2026-11
+disclosed: 2026-12-04
+updated: 2026-12-04   # Reuters (via The Business Standard) read 2026-12-25
+victims: >
+  US county jails in Texas (Zapata County Regional Jail), Oklahoma (Canadian County Jail; Beckham County data referenced) and Iowa
+  (Wapello County Sheriff's Office and Jail) via jail-technology supplier Prodigy Solutions (New Jersey); about 130 GB of inmate
+  and jail data shared as proof; bomb threats displayed on inmate tablets.
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: [Handala, Prodigy Solutions, inmate tablets, jail]
+attribution: STATE_ALIGNED
+actors:
+  - name: Handala Hack
+    attribution: "Reuters: a hacking persona 'the US government and cybersecurity researchers have previously linked ... to Iran's Ministry of Intelligence and Security'"
+summary: >
+  Reuters (4 Dec): Handala Team emailed Reuters on 16 Nov claiming the hack; Prodigy Solutions told jail officials of an incident
+  the same day. Officials in Texas, Iowa and Oklahoma confirmed inmate tablets were accessed to display bomb threats. Reuters
+  reviewed the stolen data (some communications from mid-November, others years old). FBI declined comment. No malware or CVEs named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.tbsnews.net/world/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-1623106", reporter: "Reuters (via The Business Standard)", date: 2026-12-04}
+  - {url: "https://cyprus-mail.com/2026/12/04/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-to-jails", reporter: "Reuters (via Cyprus Mail, not read)", date: 2026-12-04}
+ioc_feeds: []
+iocs: []
+notes: "Created by the daily refresh on 2026-12-25 (found in the actor sweep; not previously in the dataset). No IOCs published."

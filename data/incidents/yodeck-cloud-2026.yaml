@@ -1,0 +1,35 @@
+id: yodeck-cloud-2026
+name: Yodeck digital-signage cloud breach used to push code (reportedly a browser cryptominer) to customers' screen players
+category: supply-chain
+status: contained
+activity: 2026-12-19 to 2026-12-22
+disclosed: 2026-12-20
+updated: 2026-12-22   # Help Net Security 12-22 read 2026-12-25; Yodeck status page and Screenly advisory not read
+victims: >
+  Yodeck (cloud digital-signage platform) and its customers: extra code was sent to Yodeck Players, leaving screens blank or
+  misbehaving; account contact data exposed (names, email addresses, phone numbers, billing/shipping addresses, device location
+  details; not payment details). No customer or device count published.
+sectors: [Technology, Retail]
+countries: []
+watch: true
+keywords: [Yodeck, Yodeck Player, digital signage, Screenly, SCREENLY-SA-2026-0001, cryptominer]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Help Net Security (22 Dec), from Yodeck's notices: "On Saturday, December 19, an unauthorized party gained access to Yodeck's
+  cloud infrastructure" and sent additional code to customers' Yodeck Players; content and account data "may also have been
+  accessed". The dashboard was restored on 22 Dec from a 19 Dec backup. A support reply posted on Reddit says the code mined
+  cryptocurrency in the player's browser (not verified by the article). Yodeck published a list of attacker domains and IP
+  addresses (not reproduced in the article). Screenly published a related advisory (SCREENLY-SA-2026-0001); a briefing
+  describes a campaign against several signage CMS platforms since 16 Dec (not verified from a primary source).
+cves: []
+techniques: [T1195.002]
+sources:
+  - {url: "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed", reporter: Help Net Security, date: 2026-12-22}
+  - {url: "https://status.yodeck.com/incidents", reporter: "Yodeck (not read)", date: 2026-12-20}
+  - {url: "https://trust.screenly.io/advisories/SCREENLY-SA-2026-0001/", reporter: "Screenly (not read)", date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: >
+  Created by the daily refresh on 2026-12-25 from queue.txt. Yodeck's domain/IP list is on its status page, which could not be
+  fetched unattended; key it in verbatim when read. Check the Screenly advisory for other affected signage platforms.

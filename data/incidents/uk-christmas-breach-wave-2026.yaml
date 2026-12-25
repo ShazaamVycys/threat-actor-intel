@@ -4,17 +4,19 @@ category: breach
 status: ongoing
 activity: 2026-12 (at least 22 brands in 10 days to 2026-12-18)
 disclosed: 2026-12-18
-updated: 2026-12-18   # The Record 12-18 read 2026-12-18
+updated: 2026-12-23   # The Record 12-18 read 2026-12-18; The Record 12-23 (Fidelity) read 2026-12-25
 victims: >
   At least 22 UK brands (The Record). Via Yotpo: TM Lewin, Liverpool FC, The Wimbledon Shop, Ann Summers. Via Apexx: Ryanair, Jet2,
   Virgin Atlantic (~575,000 passengers). Via Runa gift cards: Sainsbury's, John Lewis, Marks & Spencer. Gatherwell (council and
   charity lotteries). No shared vendor stated: Sainsbury's (Food to Order site; names, contact details, home addresses), The Range
   (CDS Superstores), New Look, Tesco, Lakeland, HyperJar, Nobody's Child, Odd Muse, Boots (Online Doctor; prescriptions and
-  consultation outcomes), Hargreaves Lansdown, AJ Bell, Travelodge, Gumtree, Travis Perkins.
+  consultation outcomes), Hargreaves Lansdown, AJ Bell, Fidelity International UK personal investing (names, email
+  addresses, dates of birth, postcodes via a customer-email platform; 1.7 million UK customers in total, affected number not given),
+  Travelodge, Gumtree, Travis Perkins.
 sectors: [Retail, Travel, Financial Services, Healthcare]
 countries: [United Kingdom]
 watch: true
-keywords: [Yotpo, Apexx, Runa, Gatherwell, Sainsbury's, The Range, CDS Superstores, Lakeland, Boots Online Doctor, Travelodge, Gumtree, Travis Perkins, HyperJar]
+keywords: [Yotpo, Apexx, Runa, Gatherwell, Sainsbury's, The Range, CDS Superstores, Lakeland, Boots Online Doctor, Fidelity International, Travelodge, Gumtree, Travis Perkins, HyperJar]
 attribution: MIXED
 actors: []
 summary: >
@@ -23,10 +25,13 @@ summary: >
   payment platform Apexx and gift-card provider Runa; others cite undisclosed technology suppliers. The Record says "there is no
   suggestion that the wave incidents are linked in a single campaign" and the nature of the breaches is "not yet clear". The ICO is
   assessing reports from Sainsbury's, CDS Superstores and New Look; NCSC declined to discuss individual cases. Individually tracked:
-  [[yotpo-barnes-noble-2026]], [[ryanair-apexx-2026]], [[gift-card-platforms-2026]], [[new-look-2026]], [[hargreaves-lansdown-2026]].
+  [[yotpo-barnes-noble-2026]], [[ryanair-apexx-2026]], [[gift-card-platforms-2026]], [[new-look-2026]], [[hargreaves-lansdown-2026]]. The Record (23 Dec): Fidelity
+  International is "the third major U.K. investment platform to report a data breach this month" after Hargreaves Lansdown and AJ
+  Bell; data was "obtained through a platform used to email our customers" (internal or third-party not stated; no common supplier stated).
 cves: []
 sources:
   - {url: "https://therecord.media/british-brands-report-wave-of-christmas-breaches", reporter: The Record, date: 2026-12-18}
+  - {url: "https://therecord.media/fidelity-uk-investment-platform-data-breach", reporter: The Record, date: 2026-12-23}
 ioc_feeds: []
 iocs: []
 notes: "Umbrella entry for the UK wave; vendor-specific incidents have their own files. No IOCs published."
