@@ -1,6 +1,6 @@
 # What's new — last 7 days (2026-12-19 to 2026-12-25)
 
-Built 2026-12-25 00:50 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-25 06:41 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
@@ -12,12 +12,14 @@ Built 2026-12-25 00:50 UTC. Newest first. "New" = first added to this dataset in
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 8 |
 | Leads waiting in the incident queue | 5 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **33** |
-| Other critical CVEs with new PoCs/exploits | 61 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **34** |
+| Other critical CVEs with new PoCs/exploits | 62 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 2 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-25` **[CVE-2026-63030](https://www.cve.org/CVERecord?id=CVE-2026-63030)** WordPress WordPress — WordPress < 7.0.2 - REST API batch-route confusion and SQL injection issue leading to Remote Code Execution · CVSS 9.8 · EPSS 0.9626 · _CISA KEV 2026-07-21; CISA ADP: exploitation active_ — [GitHub](https://github.com/mghayti/Wp2shell_DFIR)
+- `2026-12-25` **[CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618)** PHP Group PHP — RCE via OOM corruption · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/jakeloai/jlf-php2shell) · [GitHub](https://github.com/hazartaspinar/PHP-Exploit-Pack)
 - `2026-12-24` **[CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910)** Linux Linux — bpf: Free reuseport cBPF prog after RCU grace period. · CVSS 7.8 · EPSS 0.0067 · _incident: apereo-cas-llm-campaign-2026; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/FuckYourAndroid/CVE-2026-52910)
 - `2026-12-24` **[CVE-2026-15409](https://www.cve.org/CVERecord?id=CVE-2026-15409)** SonicWall SMA1000 — A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place … · CVSS 10.0 · EPSS 0.9148 · _incident: sonicwall-sma1000-cve-2026-152654; CISA KEV 2026-07-14 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Keller-EC/CVE-2026-15409)
 - `2026-12-24` **[CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717)** F5 BIG-IP — BIG-IP APM vulnerability · CVSS 9.8 · EPSS 0.1386 · _incident: f5-bigip-apm-cve-2026-145717; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
@@ -41,7 +43,6 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-21` **[CVE-2026-125812](https://www.cve.org/CVERecord?id=CVE-2026-125812)** WP Media WP Rocket — WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability · CVSS 9.8 · EPSS 0.4722 · _incident: wp-rocket-cve-2026-125812_ — [GitHub](https://github.com/alsoftspoken/CVE-2026-125812)
 - `2026-12-21` **[CVE-2026-120017](https://www.cve.org/CVERecord?id=CVE-2026-120017)** SAP_SE SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) — Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) · CVSS 10.0 · EPSS 0.0130 · _incident: sap-netweaver-cve-2026-120017; CISA KEV 2026-12-16; CISA ADP: exploitation active_ — [GitHub](https://github.com/helixml/sap-saml-ebpf-shield)
 - `2026-12-21` **[CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619)** PHP Group PHP — RCE via stale global state · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/yakeworld/php2shell)
-- `2026-12-21` **[CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618)** PHP Group PHP — RCE via OOM corruption · CVSS 9.2 · EPSS 1.0000 · _CISA KEV 2026-10-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/hazartaspinar/PHP-Exploit-Pack)
 - `2026-12-21` **[CVE-2020-1472](https://www.cve.org/CVERecord?id=CVE-2020-1472)** Microsoft Windows Server version 2004 — Netlogon Elevation of Privilege Vulnerability · CVSS 5.5 · EPSS 0.9939 · _state actor: Vapor Panda; CISA KEV 2021-11-03 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Extenedi/ZeroLogon-PoC-DC-Pwn)
 - `2026-12-20` **[CVE-2026-24061](https://www.cve.org/CVERecord?id=CVE-2026-24061)** GNU Inetutils — telnetd in GNU Inetutils through 2.7 allows remote authentication bypass via a "-f root" value for the USER … · CVSS 9.8 · EPSS 0.9925 · _CISA KEV 2026-01-26; CISA ADP: exploitation active_ — [GitHub](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE)
 - `2026-12-20` **[CVE-2026-152654](https://www.cve.org/CVERecord?id=CVE-2026-152654)** SonicWall SMA1000 — The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has … · CVSS 9.8 · EPSS 0.0090 · _incident: sonicwall-sma1000-cve-2026-152654_ — [GitHub](https://github.com/0x45dd/CVE-2026-152654)
@@ -186,6 +187,7 @@ _No new malware hashes._
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
 - `2026-12-25` **[CVE-2026-159417](https://www.cve.org/CVERecord?id=CVE-2026-159417)** convex convex-auth — Convex Auth before 0.0.99 Account Takeover via Phone Sign-in Provider · CVSS 9.3 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-159417)
+- `2026-12-25` **[CVE-2026-159278](https://www.cve.org/CVERecord?id=CVE-2026-159278)** Lookyloo PlaywrightCapture — Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope · CVSS 9.2 · EPSS 0.0064 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-159278)
 - `2026-12-24` **[CVE-2026-98432](https://www.cve.org/CVERecord?id=CVE-2026-98432)** Linux Linux — ipv4: free inet_opt and ireq_opt after an RCU grace period · CVSS 9.8 · EPSS 0.8511 — [GitHub](https://github.com/Jamlee/oppo_r17pro_su) · [GitHub](https://github.com/cyberpanda/CVE-2026-98432-checker)
 - `2026-12-24` **[CVE-2026-82104](https://www.cve.org/CVERecord?id=CVE-2026-82104)** Teltonika Networks RUT — API permission bypass via logic bug · CVSS 9.4 · EPSS 0.0049 — [GitHub](https://github.com/Christbowel/CVE-2026-82104-POC)
 - `2026-12-24` **[CVE-2026-67467](https://www.cve.org/CVERecord?id=CVE-2026-67467)** NVIDIA Dynamo — NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated … · CVSS 9.8 · EPSS 0.0085 — [GitHub](https://github.com/Dannners/CVE-2026-67467_POC)
@@ -244,8 +246,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-19` **[CVE-2026-155908](https://www.cve.org/CVERecord?id=CVE-2026-155908)** Agenta-AI agenta — Agenta before 0.133.2 Default Credentials via AGENTA_AUTH_KEY replace-me … · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-155908)
 - `2026-12-19` **[CVE-2026-155645](https://www.cve.org/CVERecord?id=CVE-2026-155645)** gggeek phpxmlrpc — phpxmlrpc before 4.11.7 PHP Code Injection via Wrapper::buildWrapMethodSource · CVSS 9.2 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-155645)
 - `2026-12-19` **[CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988)** PHP Group PHP — Shell escaping bypass with legacy charsets can lead to command injection · CVSS 9.2 · EPSS 0.0116 — [GitHub](https://github.com/achrafzaryouh/CVE-2026-128988)
-- `2026-12-19` **[CVE-2026-127507](https://www.cve.org/CVERecord?id=CVE-2026-127507)** Oracle Corporation Oracle Database Server — Vulnerability in the XML Database component of Oracle Database Server. … · CVSS 9.8 · EPSS 0.0648 — [GitHub](https://github.com/l3tchupkt/Oracle24Shell-CVE-2026-127507)
-- …and 1 more (see `vulnerabilities.xlsx`)
+- …and 2 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._

@@ -916,6 +916,16 @@
 "title": "Microsoft Office 2007 SP3, 2010 SP2, 2013 SP1, 2013 RT SP1, and 2016, Word 2016 for Mac, and Word Viewer allow remote attackers to execute arbitrary code via a crafted file, aka \"Microsoft Office \u2026",
 "vendor": "n/a"
 },
+"CVE-2016-4323": {
+"assigner": "certcc",
+"fetched": "2026-12-25",
+"found": true,
+"product": "Pidgin",
+"published": "2017-01-06",
+"state": "PUBLISHED",
+"title": "A directory traversal exists in the handling of the MXIT protocol in Pidgin. Specially crafted MXIT data sent from the server could potentially result in an overwrite of files. A malicious server or \u2026",
+"vendor": "Pidgin"
+},
 "CVE-2016-4437": {
 "assigner": "redhat",
 "cvss": 9.8,
@@ -8694,7 +8704,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-21",
+"fetched": "2026-12-25",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -23262,6 +23272,19 @@
 "title": "libopenapi-validator before 0.16.3 Security Requirement Bypass via Percent-Encoded Path Segments",
 "vendor": "pb33f"
 },
+"CVE-2026-159278": {
+"assigner": "CIRCL",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-25",
+"found": true,
+"product": "PlaywrightCapture",
+"published": "2026-12-24",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope",
+"vendor": "Lookyloo"
+},
 "CVE-2026-159417": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -23274,6 +23297,19 @@
 "state": "PUBLISHED",
 "title": "Convex Auth before 0.0.99 Account Takeover via Phone Sign-in Provider",
 "vendor": "convex"
+},
+"CVE-2026-159651": {
+"assigner": "mitre",
+"cvss": 7.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "Anacron",
+"published": "2026-12-24",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific \u2026",
+"vendor": "itzur"
 },
 "CVE-2026-15976": {
 "assigner": "certcc",
@@ -24406,6 +24442,21 @@
 "state": "PUBLISHED",
 "title": "OpenClaw (aka clawdbot or Moltbot) before 2026.1.29 obtains a gatewayUrl value from a query string and automatically makes a WebSocket connection without prompting, sending a token value.",
 "vendor": "OpenClaw"
+},
+"CVE-2026-25262": {
+"assigner": "qualcomm",
+"cvss": 6.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-25",
+"found": true,
+"product": "Snapdragon",
+"published": "2026-09-22",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Write-what-where Condition in Primary Bootloader",
+"vendor": "Qualcomm, Inc."
 },
 "CVE-2026-25512": {
 "assigner": "GitHub_M",
@@ -27836,7 +27887,7 @@
 "assigner": "WPScan",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-25",
 "found": true,
 "product": "WordPress",
 "published": "2026-07-17",
