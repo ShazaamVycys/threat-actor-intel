@@ -1628,6 +1628,12 @@
 "hash": "9e654e3c5b657384",
 "updated": "2026-12-21"
 },
+"coinbase-deposit-bug-2026": {
+"changed": "2026-12-26",
+"first": "2026-12-26",
+"hash": "cde507e1e6e5d10c",
+"updated": "2026-12-26"
+},
 "coles-2026": {
 "changed": "2026-12-23",
 "first": "2026-12-23",
