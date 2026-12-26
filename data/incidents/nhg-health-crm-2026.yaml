@@ -1,0 +1,35 @@
+id: nhg-health-crm-2026
+name: NHG Health (Singapore) CRM breach exposing personal data of about 1.1 million residents
+category: breach
+status: ongoing
+activity: 2026-08 to 2026-09 (three unauthorised accesses; detected 22 Dec 2026)
+disclosed: 2026-12-24
+updated: 2026-12-24
+victims: NHG Health (Singapore public healthcare cluster) and Synapxe (national health-tech agency); about 1.1 million people whose names, contact details, NRIC numbers, ages and chronic-disease administrative codes were in the CRM
+sectors: [Healthcare, Government]
+countries: [Singapore]
+watch: true
+keywords: [NHG Health, National Healthcare Group, Synapxe]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  NHG Health and Synapxe said in a joint statement on 24 Dec 2026 that NHG Health's customer relationship management (CRM)
+  system, hosted in an external cloud environment, was accessed without authorisation on three occasions in August and
+  September 2026; the activity was found on 22 Dec during a cybersecurity threat check and a review of historical logs.
+  Access came through a feedback/customer-experience survey application, involving "an application weakness associated
+  and the misuse of a session key" (BleepingComputer). About 1.1 million people's names, contact details, NRIC numbers,
+  ages and administrative codes for chronic diseases may have been accessed; medical records and financial data are held in
+  separate systems and were not accessed. Health Minister Ong Ye Kung said it "may have been yet another opportunistic
+  attack using AI tools to exploit vulnerabilities" and that investigators found no evidence the data was modified or
+  exfiltrated and no ransom demand; no further access was seen after a security update in October. Vendors named by the
+  minister as involved with the application: NTT, Avanade, Microsoft, Sitecore and Vercel (which one had the weakness was not
+  said). The account was disabled, the surveys taken offline, and the incident reported to CSA, PDPC and the police.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/", reporter: BleepingComputer, date: 2026-12-24}
+  - {url: "https://technode.global/2026/12/24/singapores-nhg-health-crm-data-breach-exposes-personal-information-of-1-1-million-individuals/", reporter: TNGlobal (NHG Health / Synapxe statement), date: 2026-12-24}
+  - {url: "https://scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed", reporter: Reuters via SCMP, date: 2026-12-24}
+ioc_feeds: []
+iocs: []
+notes: No IOCs or CVE published. No attacker named; the AI-tools remark is the minister's suggestion, not an attribution. Primary NHG Health / Synapxe statement (Synapxe Facebook) not fetched directly.
