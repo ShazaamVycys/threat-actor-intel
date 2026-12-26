@@ -2175,10 +2175,10 @@
 "updated": "2026-12-04"
 },
 "movable-type-cve-2026-125615": {
-"changed": "2026-12-24",
+"changed": "2026-12-26",
 "first": "2026-12-24",
-"hash": "7a8ba6798c36a560",
-"updated": "2026-12-23"
+"hash": "009acd01aa59cbf6",
+"updated": "2026-12-24"
 },
 "munich-re-2026": {
 "changed": "2026-12-10",
@@ -2517,10 +2517,10 @@
 "updated": "2026-12-23"
 },
 "servicenow-cve-2026-138442": {
-"changed": "2026-12-19",
+"changed": "2026-12-26",
 "first": "2026-12-19",
-"hash": "00c22a4575d4b39b",
-"updated": "2026-12-18"
+"hash": "c5213aeeee27979a",
+"updated": "2026-12-24"
 },
 "simpology-amp-bank-2026": {
 "changed": "2026-12-23",
