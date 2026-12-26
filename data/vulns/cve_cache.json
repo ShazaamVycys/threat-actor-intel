@@ -3817,6 +3817,19 @@
 "title": "A race condition was addressed with additional validation. This issue is fixed in tvOS 16.2, macOS Monterey 12.6.2, macOS Ventura 13.1, macOS Big Sur 11.7.2, iOS 15.7.2 and iPadOS 15.7.2, iOS 16.2 \u2026",
 "vendor": "Apple"
 },
+"CVE-2022-51037": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-26",
+"found": true,
+"product": "node-fetch",
+"published": "2026-12-25",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "node-fetch 3.0.0 through 3.3.2 Denial of Service via Redirect Handling",
+"vendor": "node-fetch"
+},
 "CVE-2023-0286": {
 "assigner": "openssl",
 "cvss": 7.4,
@@ -4514,6 +4527,19 @@
 "title": "nginxWebUI 3.0.0 < 3.5.8 Authentication Bypass RCE via runCmd",
 "vendor": "cym1102"
 },
+"CVE-2023-54429": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-26",
+"found": true,
+"product": "http-proxy",
+"published": "2026-12-25",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "http-proxy 0.5.10 through 1.18.1 Denial of Service via Trailer Request Header",
+"vendor": "http-party"
+},
 "CVE-2023-5822": {
 "assigner": "Wordfence",
 "cvss": 8.1,
@@ -4539,6 +4565,21 @@
 "state": "PUBLISHED",
 "title": "MLflow Arbitrary File Write",
 "vendor": "mlflow"
+},
+"CVE-2023-6241": {
+"assigner": "Arm",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-26",
+"found": true,
+"product": "Midgard GPU Kernel Driver",
+"published": "2024-03-04",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Mali GPU Kernel Driver allows improper GPU memory processing operations",
+"vendor": "Arm Ltd"
 },
 "CVE-2023-6623": {
 "assigner": "WPScan",
@@ -9581,7 +9622,7 @@
 "assigner": "apple",
 "cvss": 8.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-25",
+"fetched": "2026-12-26",
 "found": true,
 "product": "HomePod",
 "published": "2026-12-21",
@@ -10564,7 +10605,7 @@
 "assigner": "apache",
 "cvss": 9.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-26",
 "found": true,
 "product": "Apache Tomcat",
 "published": "2026-11-19",
@@ -13573,7 +13614,7 @@
 "assigner": "icscert",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-23",
+"fetched": "2026-12-26",
 "found": true,
 "product": "Mirth Connect",
 "published": "2026-12-01",
@@ -21078,7 +21119,7 @@
 "assigner": "apple",
 "cvss": 7.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-24",
+"fetched": "2026-12-26",
 "found": true,
 "product": "iOS and iPadOS",
 "published": "2026-12-21",
@@ -21285,6 +21326,16 @@
 "ssvc_exploitation": "poc",
 "state": "PUBLISHED",
 "title": "tls: set the copy cursor before cloning plaintext",
+"vendor": "Linux"
+},
+"CVE-2026-146294": {
+"assigner": "Linux",
+"fetched": "2026-12-26",
+"found": true,
+"product": "Linux",
+"published": "2026-12-22",
+"state": "PUBLISHED",
+"title": "perf/core: Fix UAF from remove_on_exec with perf_event_open()",
 "vendor": "Linux"
 },
 "CVE-2026-146388": {
@@ -23464,7 +23515,7 @@
 "assigner": "mitre",
 "cvss": 7.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-25",
+"fetched": "2026-12-26",
 "found": true,
 "product": "Anacron",
 "published": "2026-12-24",
@@ -23500,6 +23551,19 @@
 "state": "PUBLISHED",
 "title": "CVE-2026-15976",
 "vendor": "SGLang"
+},
+"CVE-2026-160087": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-26",
+"found": true,
+"product": "authentik",
+"published": "2026-12-26",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Federated JWT Username Matching",
+"vendor": "goauthentik"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -30004,6 +30068,21 @@
 "state": "PUBLISHED",
 "title": "F\u00b4: File size bounds bypass in Svc::FileUplink via unsigned integer overflow in DATA packet validation",
 "vendor": "nasa"
+},
+"CVE-2026-92543": {
+"assigner": "Docker",
+"cvss": 7.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-26",
+"found": true,
+"product": "Docker Engine",
+"published": "2026-10-07",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Docker Engine insecure-registry fallback via malicious DNS responses",
+"vendor": "Docker"
 },
 "CVE-2026-92574": {
 "assigner": "redhat",

@@ -4,7 +4,7 @@ category: crypto-theft
 status: contained
 activity: 2026-12-25
 disclosed: 2026-12-25
-updated: 2026-12-26   # Bitcoin.com News 12-25 21:00 UTC, StockAnalysis 12-25 17:11 UTC (citing CoinDesk), GBHackers 12-26 06:07 UTC read 2026-12-26; Coinbase X posts quoted via these articles, not read directly
+updated: 2026-12-26   # CoinGape 12-26 10:10 UTC and ETHNews 12-26 10:15 UTC (Salus / Darcy trace, Bybit freeze) read 2026-12-26 daily refresh; Bitcoin.com News 12-25 21:00 UTC, StockAnalysis 12-25 17:11 UTC (citing CoinDesk), GBHackers 12-26 06:07 UTC read 2026-12-26; Coinbase X posts quoted via these articles, not read directly
 victims: Coinbase (US cryptocurrency exchange); corporate cash only, ~$80-86M per on-chain trackers (Coinbase gave no figure, says "a small amount")
 sectors: [Cryptocurrency]
 countries: [United States]
@@ -21,7 +21,11 @@ summary: >
   Coinbase did not give an amount or say which control failed. On-chain trackers (not confirmed by Coinbase): ~$80M (CoinDesk,
   per StockAnalysis); Lookonchain ~$85.6-86M, 42,454 ETH and 18.68M DAI, ~40 potentially connected wallets; MLM Onchain
   (via Bitcoin.com) >$84.6M withdrawn incl. 115.5 cbBTC (~$5.76M) and >80M USDC, swapped into 41,791 ETH and 18.68M DAI;
-  PeckShield ~38,192 ETH and 18.7M DAI across intermediary addresses (via GBHackers). No attribution has been made.
+  PeckShield ~38,192 ETH and 18.7M DAI across intermediary addresses (via GBHackers). On 26 Dec Salus on-chain investigator
+  Darcy (@DarcyAri, endorsed by @salus_sec) traced ~604,095 USDC from attacker-linked wallets to six Bybit deposit addresses
+  (17 transactions on Ethereum, Base, Arbitrum and Optimism; 552,977 USDC to two of them), which Bybit reportedly froze
+  (not confirmed by Bybit or Coinbase, per ETHNews); the trace suggests preparation of more than two months before the attack.
+  No attribution has been made.
 cves: []
 techniques: []
 sources:
@@ -31,10 +35,12 @@ sources:
   - {url: "https://x.com/JLunglhofer/status/2136448524996812950", reporter: Coinbase CSO Jeff Lunglhofer on X (not read directly), date: 2026-12-25}
   - {url: "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million", reporter: CoinDesk (not read), date: 2026-12-25}
   - {url: "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/", reporter: GBHackers (Lookonchain, PeckShield), date: 2026-12-26}
+  - {url: "https://ethnews.com/coinbase-exploit-probe-traces-553000-to-two-bybit-addresses/", reporter: ETHNews (Salus / Darcy trace), date: 2026-12-26}
+  - {url: "https://coingape.com/bybit-freezes-604095-usdc-linked-to-coinbase-exploit/", reporter: CoinGape (Salus / Darcy trace), date: 2026-12-26}
 ioc_feeds: []
 iocs: []
 notes: >
   No attacker wallet addresses or transaction hashes were published in the articles read; CoinDesk and Lookonchain
-  (https://lookonchain.com/feeds/87680) could not be fetched unattended, so no addresses are recorded. Amount estimates
+  (https://lookonchain.com/feeds/87680) could not be fetched unattended, so no addresses are recorded; ETHNews 12-26 prints the six Bybit deposit addresses only truncated (Darcy's X post not read), so none are recorded. Amount estimates
   differ between trackers and should not be added together. Bitcoin.com quotes ZachXBT comparing the activity to a bank heist
   in France in November; that is not an attribution. Watch for a Coinbase post-mortem, attribution and published addresses.

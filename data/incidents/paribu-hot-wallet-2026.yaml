@@ -1,0 +1,36 @@
+id: paribu-hot-wallet-2026
+name: Paribu (Turkish crypto exchange) hot-wallet theft (~$13.6M)
+category: crypto-theft
+status: contained
+activity: 2026-12-22
+disclosed: 2026-12-23
+updated: 2026-12-26   # TokenPost 12-26 11:22 UTC, Cointelegraph 12-23 and Bitcoin.com News 12-23 read 2026-12-26; Paribu's own statement not read directly
+victims: Paribu (Turkey's largest cryptocurrency exchange); ~$13.6M from hot wallets, customer funds covered by Paribu
+sectors: [Cryptocurrency]
+countries: [Turkey]
+watch: true
+keywords: [Paribu]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  On 22 Dec 2026 (on-chain activity ~19:24-19:36 UTC) an attacker drained about $13.6M (TokenPost: $13.58M) from Paribu hot
+  wallets in 39 transactions over 12 minutes, per CEO Yasin Oral, across Ethereum, Arbitrum, Chiliz, Base, Avalanche and BNB
+  Chain (USDT0, ETH, CHZ and fan tokens; Chiliz said its chain was not compromised). Oral called it "small-scale": "User funds
+  are safe. The vast majority of assets are already held in Paribu Custody cold wallets." Paribu pledged to cover all losses;
+  withdrawals resumed from 23 Dec. About $9.9M remained unmoved in 17 Ethereum addresses. On 26 Dec TokenPost reported Paribu's
+  preliminary findings: the attacker got into an employee's GitHub session through a vulnerability (SQL injection) in a
+  third-party security product and stole deployment keys; customer account access and custody private keys were not affected;
+  Paribu has replaced more than half of the missing assets and a prosecutor's investigation is under way (single source).
+  No attribution has been made.
+cves: []
+techniques: []
+sources:
+  - {url: "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals", reporter: Cointelegraph, date: 2026-12-23}
+  - {url: "https://news.bitcoin.com/security/turkish-crypto-exchange-paribu-13-6-million-hot-wallet-breach/", reporter: Bitcoin.com News, date: 2026-12-23}
+  - {url: "https://www.tokenpost.com/news/technology/82487", reporter: TokenPost (Paribu preliminary investigation), date: 2026-12-26}
+ioc_feeds: []
+iocs: []
+notes: >
+  No attacker addresses were printed in the articles read, so none are recorded. The entry point (GitHub session, deployment
+  keys, third-party product SQL injection) comes from TokenPost only; the third-party product is not named. Watch for Paribu's
+  promised detailed report and any attribution.

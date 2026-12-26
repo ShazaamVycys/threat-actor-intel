@@ -186,9 +186,9 @@
 "hash": "05d80513ed93b30e"
 },
 "Bluenoroff|https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme|1": {
-"changed": "2026-11-20",
+"changed": "2026-12-26",
 "first": "2026-11-20",
-"hash": "4493cd40dd3e6799"
+"hash": "cc19f1b8aacaf167"
 },
 "Bluenoroff|https://www.trendaisecurity.com/pt/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai|1": {
 "changed": "baseline",
@@ -1631,7 +1631,7 @@
 "coinbase-deposit-bug-2026": {
 "changed": "2026-12-26",
 "first": "2026-12-26",
-"hash": "cde507e1e6e5d10c",
+"hash": "361fb835f1707ec6",
 "updated": "2026-12-26"
 },
 "coles-2026": {
@@ -2228,6 +2228,12 @@
 "hash": "96998345cf6fedf3",
 "updated": "2026-12-16"
 },
+"nexi-card-data-2026": {
+"changed": "2026-12-26",
+"first": "2026-12-26",
+"hash": "36556b757e016c0d",
+"updated": "2026-12-26"
+},
 "nhk-culture-2026": {
 "changed": "2026-12-06",
 "first": "2026-12-06",
@@ -2335,6 +2341,12 @@
 "first": "2026-12-07",
 "hash": "b8aecf57537045cf",
 "updated": "2026-11-22"
+},
+"paribu-hot-wallet-2026": {
+"changed": "2026-12-26",
+"first": "2026-12-26",
+"hash": "bfcf206990d41069",
+"updated": "2026-12-26"
 },
 "pcloud-pass-2026": {
 "changed": "2026-12-04",
