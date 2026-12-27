@@ -2066,6 +2066,16 @@
 "title": "HAProxy through 2.0.2 allows attackers to cause a denial of service (ha_panic) via vectors related to htx_manage_client_side_cookies in proto_htx.c.",
 "vendor": "n/a"
 },
+"CVE-2019-14287": {
+"assigner": "mitre",
+"fetched": "2026-12-27",
+"found": true,
+"product": "n/a",
+"published": "2019-10-17",
+"state": "PUBLISHED",
+"title": "In Sudo before 1.8.28, an attacker with access to a Runas ALL sudoer account can bypass certain policy blacklists and session PAM modules, and can cause incorrect logging, by invoking sudo with a \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-15226": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -3132,7 +3142,7 @@
 "assigner": "redhat",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-27",
 "found": true,
 "product": "polkit",
 "published": "2022-01-28",
@@ -4610,7 +4620,7 @@
 "assigner": "Arm",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "found": true,
 "product": "Midgard GPU Kernel Driver",
 "published": "2024-03-04",
@@ -6411,6 +6421,21 @@
 "state": "PUBLISHED",
 "title": "runc container escape via \"masked path\" abuse due to mount race conditions",
 "vendor": "opencontainers"
+},
+"CVE-2025-31207": {
+"assigner": "apple",
+"cvss": 7.7,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "iOS and iPadOS",
+"published": "2025-05-12",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A logic issue was addressed with improved checks. This issue is fixed in iOS 18.5 and iPadOS 18.5. An app may be able to enumerate a user's installed apps.",
+"vendor": "Apple"
 },
 "CVE-2025-32432": {
 "assigner": "GitHub_M",
@@ -12534,6 +12559,21 @@
 "title": "Orphans <= 3.4.5 - Unauthenticated Stored Cross-Site Scripting via Comment Content",
 "vendor": "iworks"
 },
+"CVE-2026-124237": {
+"assigner": "microsoft",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Microsoft SQL Server 2022 (GDR)",
+"published": "2026-12-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2026-124283": {
 "assigner": "EEF",
 "cvss": 8.9,
@@ -14868,6 +14908,21 @@
 "state": "PUBLISHED",
 "title": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive \u2026",
 "vendor": "Apple"
+},
+"CVE-2026-132566": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-12-08",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows Kerberos Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-132658": {
 "assigner": "EDB",
@@ -22837,7 +22892,7 @@
 "assigner": "sonicwall",
 "cvss": 10.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-24",
+"fetched": "2026-12-27",
 "found": true,
 "product": "SMA1000",
 "published": "2026-07-14",
@@ -26322,7 +26377,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-22",
+"fetched": "2026-12-27",
 "found": true,
 "product": "cPanel",
 "published": "2026-04-29",
@@ -27365,7 +27420,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-18",
+"fetched": "2026-12-27",
 "found": true,
 "product": "Linux",
 "published": "2026-07-04",
@@ -30957,7 +31012,7 @@
 },
 "CVE-2026-99490": {
 "assigner": "Linux",
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

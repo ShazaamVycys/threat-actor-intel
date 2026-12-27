@@ -1,0 +1,32 @@
+id: korea-customs-service-2026
+name: Korea Customs Service traveller customs-declaration website breached in suspected AI-assisted hack, data of ~860,000 travellers exposed
+category: breach
+status: ongoing
+activity: 2026-12-22
+disclosed: 2026-12-25
+updated: 2026-12-27
+victims: Korea Customs Service (South Korea) online customs declaration system for travellers; ~860,000 people (records dating back to the site's 2021 launch)
+sectors: [Government]
+countries: [South Korea]
+watch: true
+keywords: [Korea Customs Service, KCS, customs declaration]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Reuters (25 Dec 2026): the Korea Customs Service "detected abnormal access on Tuesday" (22 Dec) to its online declaration system for
+  travellers in "a suspected AI-powered hack" and blocked it; an estimated 860,000 people's names, dates of birth, the first three
+  characters of passport numbers, customs declaration details, number of accompanying family members and crew member status may be
+  exposed. The agency did not identify suspects or explain why it believed AI had been used. Korea JoongAng Daily (27 Dec): records date
+  back to the site's 2021 launch; affected people were notified by mobile message on 25 Dec; an emergency response team was formed and
+  the agency will cooperate with the National Intelligence Service and KISA. Reuters places it amid a wave of attacks in South Korea on
+  banks and financial firms, the state utility and the justice ministry (see [[korea-k-eta-2026]], [[khnp-hrd-korea-2026]]). No
+  attribution, attack vector or CVE disclosed.
+cves: []
+sources:
+  - {url: "https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers", reporter: Reuters (via The Kathmandu Post), date: 2026-12-25}
+  - {url: "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers", reporter: Reuters (via SCMP), date: 2026-12-25}
+  - {url: "https://www.asiae.co.kr/en/article/2026122514591631231", reporter: The Asia Business Daily (quoting KCS press release), date: 2026-12-25}
+  - {url: "https://www.koreajoongangdaily.com/korea/korea-customs-service-suffers-suspected-aiassisted-breach-affecting-860000-travelers/13041109", reporter: Korea JoongAng Daily, date: 2026-12-27}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs, attack vector or CVE published. KCS press release not read directly (quoted by Asiae)."
