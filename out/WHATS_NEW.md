@@ -1,6 +1,6 @@
 # What's new — last 7 days (2026-12-21 to 2026-12-27)
 
-Built 2026-12-27 12:21 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-27 18:41 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
@@ -12,15 +12,17 @@ Built 2026-12-27 12:21 UTC. Newest first. "New" = first added to this dataset in
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 7 |
 | Leads waiting in the incident queue | 2 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **29** |
-| Other critical CVEs with new PoCs/exploits | 69 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **31** |
+| Other critical CVEs with new PoCs/exploits | 70 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 3 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
 - `2026-12-27` **[CVE-2026-41940](https://www.cve.org/CVERecord?id=CVE-2026-41940)** WebPros cPanel — WebPros cPanel and WHM Authentication Bypass via Login Flow · CVSS 9.8 · EPSS 0.9891 · _CISA KEV 2026-04-30 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Keller-EC/CP-41940) · [GitHub](https://github.com/Keller-EC/CVE-2026-41940)
+- `2026-12-27` **[CVE-2026-39987](https://www.cve.org/CVERecord?id=CVE-2026-39987)** marimo-team marimo — marimo Affected by Pre-Auth Remote Code Execution via Terminal WebSocket Authentication Bypass · CVSS 9.3 · EPSS 0.9980 · _CISA KEV 2026-04-23; CISA ADP: exploitation active_ — [GitHub](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE)
 - `2026-12-27` **[CVE-2026-15409](https://www.cve.org/CVERecord?id=CVE-2026-15409)** SonicWall SMA1000 — A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place … · CVSS 10.0 · EPSS 0.9148 · _incident: sonicwall-sma1000-cve-2026-152654; CISA KEV 2026-07-14 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Keller-EC/SMA-15409) · [GitHub](https://github.com/Keller-EC/CVE-2026-15409)
 - `2026-12-27` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9984 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/shakiba-cp/CVE-2026-142748) · [GitHub](https://github.com/Keller-EC/NemesIIS) · [GitHub](https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE) +10
+- `2026-12-27` **[CVE-2025-55182](https://www.cve.org/CVERecord?id=CVE-2025-55182)** Meta react-server-dom-webpack — A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, … · CVSS 10.0 · EPSS 0.9973 · _incident: react2keys-2026; CISA KEV 2025-12-05 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/chadzaid/CVE-2025-55182-PoC)
 - `2026-12-27` **[CVE-2021-4034](https://www.cve.org/CVERecord?id=CVE-2021-4034)** polkit — A local privilege escalation vulnerability was found on polkit's pkexec utility. The pkexec application is a … · CVSS 7.8 · EPSS 0.9492 · _incident: operation-snowball-broadworks-2026; CISA KEV 2022-06-27 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Kelnor/CVE-2021-4034_Verification) · [GitHub](https://github.com/MarcelloMorettoni/CVE-2021-4034)
 - `2026-12-26` **[CVE-2026-63077](https://www.cve.org/CVERecord?id=CVE-2026-63077)** JetBrains TeamCity — In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the … · CVSS 9.8 · EPSS 0.9702 · _incident: teamcity-cve-2026-136858; CISA KEV 2026-08-05 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC)
 - `2026-12-26` **[CVE-2026-52910](https://www.cve.org/CVERecord?id=CVE-2026-52910)** Linux Linux — bpf: Free reuseport cBPF prog after RCU grace period. · CVSS 7.8 · EPSS 0.0067 · _incident: apereo-cas-llm-campaign-2026; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/stripesvr/quest3s-root-4183210031400610) · [GitHub](https://github.com/FuckYourAndroid/CVE-2026-52910)
@@ -208,6 +210,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-27` **[CVE-2026-132566](https://www.cve.org/CVERecord?id=CVE-2026-132566)** Microsoft Windows 10 Version 1607 — Windows Kerberos Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.0296 — [GitHub](https://github.com/Dannners/CVE-2026-132566_POC)
 - `2026-12-27` **[CVE-2026-115547](https://www.cve.org/CVERecord?id=CVE-2026-115547)** Okta Okta Access Gateway — Command Execution via Admin Console Input in Okta Access Gateway · CVSS 9.1 · EPSS 0.0054 — [GitHub](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone)
 - `2026-12-27` **[CVE-2026-0124](https://www.cve.org/CVERecord?id=CVE-2026-0124)** Google Android — There is a possible out of bounds write due to a missing bounds check. This … · CVSS 10.0 · EPSS 0.0015 — [GitHub](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
+- `2026-12-27` **[CVE-2025-69212](https://www.cve.org/CVERecord?id=CVE-2025-69212)** devcode-it openstamanager — OpenSTAManager has an OS Command Injection in P7M File Processing · CVSS 9.4 · EPSS 0.0192 — [GitHub](https://github.com/Amoru-Bek/CVE-2025-69212-POC)
 - `2026-12-26` **[CVE-2026-93603](https://www.cve.org/CVERecord?id=CVE-2026-93603)** patriksimek vm2 — vm2 before 3.12.1 Sandbox Escape RCE via Non-Strict Host Function · CVSS 10.0 · EPSS 0.0053 — [GitHub](https://github.com/olise-j/CVE-2026-93603) · [GitHub](https://github.com/googlesky/CVE-2026-93603)
 - `2026-12-26` **[CVE-2026-160093](https://www.cve.org/CVERecord?id=CVE-2026-160093)** OpenSignLabs OpenSign — OpenSign before 3.3.1 Account Takeover via Client-Writable defaultdata_Otp Codes · CVSS 9.3 · EPSS 0.0050 — [GitHub](https://github.com/superslop/CVE-2026-160093)
 - `2026-12-26` **[CVE-2026-160088](https://www.cve.org/CVERecord?id=CVE-2026-160088)** teableio teable — Teable before 2026-11-26T23-38-15Z.4093 Account Takeover via Apple Sign-In … · CVSS 9.2 · EPSS 0.0070 — [GitHub](https://github.com/superslop/CVE-2026-160088)
@@ -258,8 +261,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-22` **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** PHP Group PHP — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection · CVSS 9.3 · EPSS 0.0149 — [GitHub](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)
 - `2026-12-22` **[CVE-2026-138046](https://www.cve.org/CVERecord?id=CVE-2026-138046)** Apache Software Foundation Apache Tomcat — Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses … · CVSS 9.8 · EPSS 0.0100 — [GitHub](https://github.com/Xeyalm/CVE-2026-138046)
 - `2026-12-22` **[CVE-2026-134352](https://www.cve.org/CVERecord?id=CVE-2026-134352)** rclone rclone — Rclone 1.51.0 before 1.76.0 Authentication Bypass via serve sftp Auth-Proxy … · CVSS 9.2 · EPSS 0.0049 — [GitHub](https://github.com/Saku0512/CVE-2026-134352-poc)
-- `2026-12-22` **[CVE-2026-132058](https://www.cve.org/CVERecord?id=CVE-2026-132058)** Perfex Perfex CRM — Remote Code Execution via Insecure Deserialization in Perfex CRM · CVSS 10.0 · EPSS 0.0203 — [GitHub](https://github.com/YongSheng109/CVE-2026-132058)
-- …and 9 more (see `vulnerabilities.xlsx`)
+- …and 10 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
