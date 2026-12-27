@@ -1,0 +1,25 @@
+id: china-payment-institutions-2026
+name: Attacks on 50+ Chinese third-party payment institutions via ERP/OA systems, unauthorized payment instructions sent to banks
+category: crypto-theft
+status: ongoing
+activity: 2026-12-24 (evening)
+disclosed: 2026-12-26
+updated: 2026-12-27
+victims: Settlement accounts linked to more than 50 third-party payment institutions in mainland China; at least one lost several million yuan
+sectors: [Financial Services]
+countries: [China]
+watch: true
+keywords: [third-party payment institutions, Caixin, ERP, OA system]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Caixin, via Bloomberg (27 Dec 2026): settlement accounts linked to "more than 50 third-party payment institutions were hit" and
+  "one company lost several million yuan"; attackers, reportedly using AI tools, exploited vulnerabilities to infiltrate ERP and
+  office-automation systems, modified code and sent unauthorized payment instructions to banks. Caixin calls it one of the first reported
+  mainland cases in a wave of AI-assisted attacks on financial systems since late September. Attackers unidentified; no CVEs named.
+cves: []
+sources:
+  - {url: "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html", reporter: Bloomberg citing Caixin (Business Standard), date: 2026-12-27}
+ioc_feeds: []
+iocs: []
+notes: "Caixin original not read directly. Category crypto-theft used for financial theft (template has no generic theft category). The 24 Dec date comes from Daily Jagran (not a listed source)."

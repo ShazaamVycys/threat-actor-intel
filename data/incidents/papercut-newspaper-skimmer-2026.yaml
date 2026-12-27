@@ -1,15 +1,15 @@
 id: papercut-newspaper-skimmer-2026
 name: '"PaperCut" card skimmer injected into Payway hosted card form used by ~80 US newspaper checkouts (Naviga platform)'
 category: supply-chain
-status: contained
+status: ongoing
 activity: 2026-11-13 to 2026-11-19
 disclosed: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-24
 victims: About 80 US newspaper subscription checkouts (incl. Boston Herald, Denver Post, New York Daily News, Orange County Register, Mercury News, Sacramento Bee, Newsday, Orlando Sentinel) and their paying readers
 sectors: [Media, Financial Services]
 countries: [United States]
 watch: true
-keywords: [PaperCut, Payway, Naviga, paywayws, fs82g9omml, WebRTC skimmer]
+keywords: [PartyLine, PaperCut, Payway, Naviga, paywayws, fs82g9omml, WebRTC skimmer]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -18,9 +18,15 @@ summary: >
   jsDelivr/GitHub. The loader opened a WebRTC connection to an attacker server that sent a card skimmer stealing card numbers
   plus email, phone and address. jsDelivr recorded 102,749 downloads of the loader from 13 to 19 Nov, when the line was removed
   after Guardio's report. Guardio found no link to earlier WebRTC skimming campaigns and names no actor.
+  Update (Guardio via The Hacker News, 24 Dec 2026): Guardio now ties PaperCut to a crew it codenames "PartyLine", whose loaders sit on
+  more than 300 payment pages in eight countries (parking-fine, utility, county property-tax, social-security and prison-phone portals,
+  ticketing, and a platform behind 220+ furniture stores); Guardio counted more than 1.69 million loader requests from 10 Nov to 18 Dec 2026.
+  Guardio says PartyLine and Sansec's QuickFetch are "two distinct threat clusters".
 cves: []
 sources:
   - {url: "https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer", reporter: Guardio Labs, date: 2026-11-22}
+  - {url: "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages", reporter: Guardio Labs, date: 2026-12-24}
+  - {url: "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html", reporter: The Hacker News, date: 2026-12-24}
   - {url: "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html", reporter: The Hacker News, date: 2026-12-07}
 ioc_feeds: []
 iocs:
@@ -36,3 +42,4 @@ notes: >
   IOCs copied from Guardio's Indicators section. Not keyed in: DTLS certificate fingerprints, JavaScript global names, and the
   tampered-form path on Payway's legitimate domains (paywayws[.]net/.com /PaywayWSHosted/HostedFormLoad.jsp containing
   fs82g9omml), which is victim infrastructure. Guardio's appendix lists all 80 affected checkout hostnames.
+  The Guardio PartyLine report (24 Dec) could not be fetched unattended; PartyLine facts are from The Hacker News, and its IOCs are not yet keyed in.

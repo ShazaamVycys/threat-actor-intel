@@ -1,0 +1,27 @@
+id: japan-post-bank-remittance-2026
+name: Japan Post Bank "Yucho International Remittance" website unauthorized access, remitter and recipient data leaked
+category: breach
+status: ongoing
+activity: 2026-12-20 to 2026-12-21
+disclosed: 2026-12-25
+updated: 2026-12-25
+victims: Japan Post Bank international remittance web service (~45,000 registered users); leaks confirmed so far for 379 remitters and 360 recipients
+sectors: [Financial Services]
+countries: [Japan]
+watch: true
+keywords: [Japan Post Bank, Yucho, ゆうちょの国際送金]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Japan Post Bank (press release, 25 Dec 2026): unauthorized access to the "Yucho International Remittance" website on 20-21 Dec 2026,
+  found on 24 Dec, when the bank cut external connections and suspended the service. Possibly leaked: remitters' names, addresses,
+  account and phone numbers; recipients' names, addresses, receiving banks, remittance purposes and account numbers. Confirmed so far:
+  379 remitters and 360 recipients (the service has about 45,000 registered users). Balances, PINs and passwords not confirmed leaked;
+  no unauthorized remittances confirmed. Reported to authorities and police consulted; cause under investigation; no attacker named.
+cves: []
+sources:
+  - {url: "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf", reporter: Japan Post Bank, date: 2026-12-25}
+  - {url: "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html", reporter: Bloomberg (Business Standard), date: 2026-12-27}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Bloomberg's 'as many as 45,000 customers' is the registered-user total, not a confirmed count."

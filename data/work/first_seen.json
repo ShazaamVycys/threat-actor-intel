@@ -1580,6 +1580,12 @@
 "hash": "962f8c3e369757bd",
 "updated": "2026-11-30"
 },
+"china-payment-institutions-2026": {
+"changed": "2026-12-27",
+"first": "2026-12-27",
+"hash": "b02ee122da8c9adc",
+"updated": "2026-12-27"
+},
 "chu-bordeaux-2026": {
 "changed": "2026-11-30",
 "first": "2026-11-30",
@@ -1681,6 +1687,12 @@
 "first": "2026-12-11",
 "hash": "b3457da86a2c5e67",
 "updated": "2026-12-11"
+},
+"debian-anacron-backdoor-2026": {
+"changed": "2026-12-27",
+"first": "2026-12-27",
+"hash": "d859b5e65ef444c1",
+"updated": "2026-12-25"
 },
 "deloitte-payroll-2026": {
 "changed": "2026-12-18",
@@ -2024,6 +2036,18 @@
 "hash": "a5e956374e513a50",
 "updated": "2026-11-30"
 },
+"japan-mynaportal-2026": {
+"changed": "2026-12-27",
+"first": "2026-12-27",
+"hash": "8f1db6dda72ac74f",
+"updated": "2026-12-25"
+},
+"japan-post-bank-remittance-2026": {
+"changed": "2026-12-27",
+"first": "2026-12-27",
+"hash": "5165323028d946e1",
+"updated": "2026-12-25"
+},
 "jera-2026": {
 "changed": "2026-12-01",
 "first": "2026-12-01",
@@ -2288,6 +2312,12 @@
 "hash": "d197faf5b3cf40e8",
 "updated": "2026-12-07"
 },
+"nz-police-vendor-system-2026": {
+"changed": "2026-12-27",
+"first": "2026-12-27",
+"hash": "6bf0fa92cedf9a87",
+"updated": "2026-12-27"
+},
 "omaha-douglas-county-dotcomm-2026": {
 "changed": "2026-12-22",
 "first": "2026-12-22",
@@ -2361,10 +2391,10 @@
 "updated": "2026-12-04"
 },
 "papercut-newspaper-skimmer-2026": {
-"changed": "2026-12-07",
+"changed": "2026-12-27",
 "first": "2026-12-07",
-"hash": "b8aecf57537045cf",
-"updated": "2026-11-22"
+"hash": "8d4f683f5fb1b3e2",
+"updated": "2026-12-24"
 },
 "papercut-ngmf-zero-days-dec-2026": {
 "changed": "2026-12-27",

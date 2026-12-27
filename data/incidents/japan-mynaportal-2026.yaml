@@ -1,0 +1,27 @@
+id: japan-mynaportal-2026
+name: Japan Digital Agency Mynaportal (My Number portal) unauthorized access, data of ~300,000 people may have leaked
+category: breach
+status: ongoing
+activity: 2026-12 (errors on the Saturday before 25 Dec; services suspended the same day)
+disclosed: 2026-12-25
+updated: 2026-12-25
+victims: Japan Digital Agency Mynaportal; names and addresses of ~300,000 people, My Numbers of ~9,000 and bank account numbers of ~11,000 may have leaked
+sectors: [Government]
+countries: [Japan]
+watch: true
+keywords: [Mynaportal, My Number portal, Digital Agency]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Jiji Press / Bloomberg (25 Dec 2026): the Digital Agency said unauthorized access to Mynaportal, the My Number ID system's online
+  administrative portal, may have compromised the names and addresses of 300,000 people, the My Numbers of 9,000 and the bank account
+  numbers of 11,000; data from incomplete applications filed with local governments is believed to have been breached. The agency found the
+  breach after errors "last Saturday", suspended services as a precaution and aims to restore them in January. Minister Toshiharu
+  Furukawa: "We take the incident very seriously." No secondary misuse confirmed; no attacker named.
+cves: []
+sources:
+  - {url: "https://www.nippon.com/en/articles/-/59548", reporter: Jiji Press (nippon.com), date: 2026-12-25}
+  - {url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/japan-national-id-site-hack-exposes-personal-data-of-thousands", reporter: Bloomberg (The Star), date: 2026-12-25}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Digital Agency statement not read directly."

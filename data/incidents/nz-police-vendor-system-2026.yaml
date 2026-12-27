@@ -1,0 +1,27 @@
+id: nz-police-vendor-system-2026
+name: New Zealand Police externally provided system hacked on Christmas Eve, some information retrieved
+category: breach
+status: contained
+activity: 2026-12-24
+disclosed: 2026-12-27
+updated: 2026-12-27
+victims: New Zealand Police (one of its externally provided systems; vendor not named); nature and volume of data retrieved not yet known
+sectors: [Government, Law Enforcement]
+countries: [New Zealand]
+watch: true
+keywords: [New Zealand Police, NZ Police]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  RNZ (27 Dec 2026): suspicious activity was noticed on Christmas Eve on "one of the force's externally provided systems". Police CIO Matt
+  Winter: "The vendor, in conjunction with our Cyber Security Centre, shut down the target system and contained the attack" and "We believe
+  we stopped this attack early but that the attackers managed to retrieve some information in that time." Core operational systems were
+  not affected; police are working to understand the nature of the information. No attacker named. Latest in a series of NZ attacks
+  (government agencies, media, health groups, Bunnings, the three supermarket chains).
+cves: []
+sources:
+  - {url: "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system", reporter: RNZ, date: 2026-12-27}
+  - {url: "https://www.1news.co.nz/2026/12/27/hackers-retrieve-information-in-attack-on-police-system/", reporter: 1News (RNZ), date: 2026-12-27}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. RNZ read via the 1News republication."

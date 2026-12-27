@@ -2498,6 +2498,21 @@
 "title": "Netlogon Elevation of Privilege Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2020-14871": {
+"assigner": "oracle",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Solaris Operating System",
+"published": "2020-10-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Vulnerability in the Oracle Solaris product of Oracle Systems (component: Pluggable authentication module). Supported versions that are affected are 10 and 11. Easily exploitable vulnerability allows \u2026",
+"vendor": "Oracle Corporation"
+},
 "CVE-2020-17136": {
 "assigner": "microsoft",
 "cvss": 7.8,
@@ -4650,7 +4665,7 @@
 "assigner": "Google",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2026-12-27",
 "found": true,
 "product": "Linux Kernel",
 "published": "2023-12-19",
@@ -10117,6 +10132,21 @@
 "state": "PUBLISHED",
 "title": "Server-Side Request Forgery and Arbitrary Sandbox Code Execution in Google Cloud CLI Remote MCP Server",
 "vendor": "Google Cloud"
+},
+"CVE-2026-115547": {
+"assigner": "Okta",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Okta Access Gateway",
+"published": "2026-10-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Command Execution via Admin Console Input in Okta Access Gateway",
+"vendor": "Okta"
 },
 "CVE-2026-115560": {
 "assigner": "php",
@@ -23598,6 +23628,19 @@
 "title": "libopenapi-validator before 0.16.3 Security Requirement Bypass via Percent-Encoded Path Segments",
 "vendor": "pb33f"
 },
+"CVE-2026-159194": {
+"assigner": "mitre",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Forgejo",
+"published": "2026-12-24",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be \u2026",
+"vendor": "Forgejo"
+},
 "CVE-2026-159278": {
 "assigner": "CIRCL",
 "cvss": 9.2,
@@ -23734,7 +23777,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "found": true,
 "product": "authentik",
 "published": "2026-12-26",
@@ -23807,6 +23850,32 @@
 "state": "PUBLISHED",
 "title": "MySqlConnector 2.4.0 before 3.1.0 Authentication Relay via Deferred TLS Validation",
 "vendor": "mysql-net"
+},
+"CVE-2026-160415": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-27",
+"found": true,
+"product": "Volumio",
+"published": "2026-12-26",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Volumio before 4.264 Unauthenticated OS Command Injection via Socket.IO callMethod",
+"vendor": "volumio"
+},
+"CVE-2026-160417": {
+"assigner": "VulnCheck",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-27",
+"found": true,
+"product": "xmlseclibs",
+"published": "2026-12-26",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC Key",
+"vendor": "robrichards"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -31022,7 +31091,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

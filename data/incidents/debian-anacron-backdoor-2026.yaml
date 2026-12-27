@@ -1,0 +1,31 @@
+id: debian-anacron-backdoor-2026
+name: Backdoor planted in Debian anacron package (CVE-2026-159651) shipped in Debian testing/unstable, Ubuntu 26.10 and Kali for a year
+category: supply-chain
+status: contained
+activity: 2025-12 to 2026-12-24
+disclosed: 2026-12-24
+updated: 2026-12-25
+victims: Users of anacron 2.3-46 through 2.3-53 (Debian unstable/testing/experimental, Kali rolling, Ubuntu 26.10 2.3-50ubuntu1); Debian 13 stable (2.3-43) and Ubuntu LTS not affected
+sectors: [Technology]
+countries: [Global]
+watch: true
+keywords: [anacron, CVE-2026-159651, readtab.c, USN-9926-1, Debian backdoor]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Google (Charlie Schaezlein, oss-security 24 Dec 2026): during an audit of Debian packages Google "discovered a backdoor in anacron
+  affecting versions 2.3-46 through 2.3-53". A December 2025 commit by the same contributor who filed the matching bug report added a
+  "hash of job scripts" option; hidden code in readtab.c checks for a 4 KB file in /tmp (anacron-XXXXXXX) whose SHA-256 matches a hash
+  concealed in a Base64 error string, and runs it as root through the e-mail notification path. The payload is unknown (presumably a
+  stager). Google disclosed privately to the Debian Security Team on 23 Dec; Debian reverted the code in 2.3-53.1 on 24 Dec, Ubuntu fixed
+  it in 2.3-50ubuntu1.1 (USN-9926-1, 25 Dec) and Kali imported the fix on 25 Dec. No in-the-wild use reported; "It is currently unclear
+  whether the backdoor was ever used in attacks" (BleepingComputer). No attribution.
+cves: [CVE-2026-159651]
+sources:
+  - {url: "https://www.openwall.com/lists/oss-security/2026/12/24/12", reporter: Google (oss-security), date: 2026-12-24}
+  - {url: "https://ubuntu.com/security/notices/USN-9926-1", reporter: Canonical, date: 2026-12-25}
+  - {url: "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux", reporter: BleepingComputer, date: 2026-12-25}
+  - {url: "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html", reporter: The Hacker News, date: 2026-12-25}
+ioc_feeds: []
+iocs: []
+notes: "Primary oss-security post read via BleepingComputer/THN, not directly. The payload SHA-256 appears in the articles' code blocks only (no IOC table), so it was not keyed in. Commit dates differ between sources (16 vs 18 Dec 2025)."

@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-21 to 2026-12-27)
 
-Built 2026-12-27 06:45 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-27 12:21 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 7 / 1 |
-| Incidents — new / updated | 72 / 15 |
+| Incidents — new / updated | 77 / 16 |
 | Actor IOCs (vendor reports) | 5 |
 | Malware hashes (named custom malware) | 0 |
 | Incident IOCs | 93 |
@@ -13,7 +13,7 @@ Built 2026-12-27 06:45 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 7 |
 | Leads waiting in the incident queue | 2 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **29** |
-| Other critical CVEs with new PoCs/exploits | 65 |
+| Other critical CVEs with new PoCs/exploits | 69 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 3 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -67,7 +67,12 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-27` **Attacks on 50+ Chinese third-party payment institutions via ERP/OA systems, unauthorized payment instructions sent to banks** (`china-payment-institutions-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-27 — [business-standard.com](https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html)
 - `2026-12-27` **Korea Customs Service traveller customs-declaration website breached in suspected AI-assisted hack, data of ~860,000 travellers exposed** (`korea-customs-service-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-27 — [kathmandupost.com](https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers)
+- `2026-12-27` **New Zealand Police externally provided system hacked on Christmas Eve, some information retrieved** (`nz-police-vendor-system-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-27, updated 2026-12-27 — [rnz.co.nz](https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system)
+- `2026-12-27` **Backdoor planted in Debian anacron package (CVE-2026-159651) shipped in Debian testing/unstable, Ubuntu 26.10 and Kali for a year** (`debian-anacron-backdoor-2026`) — UNATTRIBUTED; supply-chain, contained; no IOCs yet; reported 2026-12-24, updated 2026-12-25 — [openwall.com](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+- `2026-12-27` **Japan Digital Agency Mynaportal (My Number portal) unauthorized access, data of ~300,000 people may have leaked** (`japan-mynaportal-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-25 — [nippon.com](https://www.nippon.com/en/articles/-/59548)
+- `2026-12-27` **Japan Post Bank "Yucho International Remittance" website unauthorized access, remitter and recipient data leaked** (`japan-post-bank-remittance-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-25 — [jp-bank.japanpost.jp](https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf)
 - `2026-12-27` **Bank of India suspends internet banking and QR payments amid cyberattack attempts; CSB Bank unauthorized transactions; SBI Life security event (Dec 2026)** (`india-banks-cyber-incidents-dec-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-24, updated 2026-12-24 — [theweek.in](https://www.theweek.in/wire-updates/business/2026/12/24/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats0.html)
 - `2026-12-27` **PaperCut NG/MF unpatched zero-days exploited in targeted, AI-assisted attacks on internet-facing servers (Dec 2026)** (`papercut-ngmf-zero-days-dec-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-24, updated 2026-12-24 — [papercut.com](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/)
 - `2026-12-27` **South Korea K-ETA travel-authorization site hacked, data of ~12,000 foreign nationals possibly exposed; visa portal and HiKorea also attacked** (`korea-k-eta-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-14, updated 2026-12-22 — [koreajoongangdaily.com](https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832)
@@ -141,6 +146,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-21` **Thredd (card payment processor) breach exposes Bybit Card holders' contact details** (`thredd-bybit-card-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-16, updated 2026-12-17 — [financefeeds.com](https://financefeeds.com/bybit-card-payment-processor-thredd-suffers-data-breach-exposing-customers-personal-information/)
 
 **Updated**
+- `2026-12-27` **"PaperCut" card skimmer injected into Payway hosted card form used by ~80 US newspaper checkouts (Naviga platform)** (`papercut-newspaper-skimmer-2026`) — UNATTRIBUTED; supply-chain, ongoing; 6 IOCs (sha256 3, ipv4 2, email 1); reported 2026-11-22, updated 2026-12-24 — [guard.io](https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer)
 - `2026-12-26` **ServiceNow AI Platform unauthenticated sandbox-escape RCE (CVE-2026-138442) exploited** (`servicenow-cve-2026-138442`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-18, updated 2026-12-24 — [techzine.com](https://www.techzine.com/news/security/146815/critical-vulnerability-in-servicenows-ai-platform-actively-exploited/)
 - `2026-12-25` **Wave of breaches at 20+ British consumer brands in December 2026 (Yotpo, Apexx, Runa and undisclosed suppliers)** (`uk-christmas-breach-wave-2026`) — MIXED; breach, ongoing; no IOCs yet; reported 2026-12-18, updated 2026-12-23 — [therecord.media](https://therecord.media/british-brands-report-wave-of-christmas-breaches)
 - `2026-12-24` **ARTEX agentic AI penetration-testing framework abused in intrusions** (`artex-2026`) — MIXED, Storm-0940; Vapor Panda; GhostEmperor; Silent Chollima; Pearl Sleet; Inception Framework; Storm-3358; tool-abuse, ongoing; 2688 IOCs (sha256 1, ipv4 2663, domain 6, user-agent 9, http-header 1, docker-image 3, app-id 3, other 2); reported 2026-10-07, updated 2026-12-24 — [securityaffairs.com](https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html)
@@ -193,15 +199,19 @@ _No new malware hashes._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-27` **[CVE-2026-160417](https://www.cve.org/CVERecord?id=CVE-2026-160417)** robrichards xmlseclibs — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC … · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160417)
+- `2026-12-27` **[CVE-2026-160415](https://www.cve.org/CVERecord?id=CVE-2026-160415)** volumio Volumio — Volumio before 4.264 Unauthenticated OS Command Injection via Socket.IO … · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160415)
 - `2026-12-27` **[CVE-2026-160212](https://www.cve.org/CVERecord?id=CVE-2026-160212)** mysql-net MySqlConnector — MySqlConnector 2.4.0 before 3.1.0 Authentication Relay via Deferred TLS … · CVSS 9.1 — [GitHub](https://github.com/superslop/CVE-2026-160212)
+- `2026-12-27` **[CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086)** goauthentik authentik — authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Nginx … · CVSS 9.3 · EPSS 0.0081 — [GitHub](https://github.com/Dannners/CVE-2026-160086_POC) · [GitHub](https://github.com/superslop/CVE-2026-160086)
 - `2026-12-27` **[CVE-2026-160082](https://www.cve.org/CVERecord?id=CVE-2026-160082)** jackc pgx — jackc pgx 5.0.0 before 5.14.0 Improper Certificate Host Validation via … · CVSS 9.1 · EPSS 0.0039 — [GitHub](https://github.com/googlesky/CVE-2026-160082) · [GitHub](https://github.com/superslop/CVE-2026-160082)
+- `2026-12-27` **[CVE-2026-159194](https://www.cve.org/CVERecord?id=CVE-2026-159194)** Forgejo Forgejo — Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an … · CVSS 9.9 · EPSS 0.0092 · _bulk-generated PoC only_ — [GitHub](https://github.com/foxcornlab/forgejo-scanner)
 - `2026-12-27` **[CVE-2026-132566](https://www.cve.org/CVERecord?id=CVE-2026-132566)** Microsoft Windows 10 Version 1607 — Windows Kerberos Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.0296 — [GitHub](https://github.com/Dannners/CVE-2026-132566_POC)
+- `2026-12-27` **[CVE-2026-115547](https://www.cve.org/CVERecord?id=CVE-2026-115547)** Okta Okta Access Gateway — Command Execution via Admin Console Input in Okta Access Gateway · CVSS 9.1 · EPSS 0.0054 — [GitHub](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone)
 - `2026-12-27` **[CVE-2026-0124](https://www.cve.org/CVERecord?id=CVE-2026-0124)** Google Android — There is a possible out of bounds write due to a missing bounds check. This … · CVSS 10.0 · EPSS 0.0015 — [GitHub](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
 - `2026-12-26` **[CVE-2026-93603](https://www.cve.org/CVERecord?id=CVE-2026-93603)** patriksimek vm2 — vm2 before 3.12.1 Sandbox Escape RCE via Non-Strict Host Function · CVSS 10.0 · EPSS 0.0053 — [GitHub](https://github.com/olise-j/CVE-2026-93603) · [GitHub](https://github.com/googlesky/CVE-2026-93603)
 - `2026-12-26` **[CVE-2026-160093](https://www.cve.org/CVERecord?id=CVE-2026-160093)** OpenSignLabs OpenSign — OpenSign before 3.3.1 Account Takeover via Client-Writable defaultdata_Otp Codes · CVSS 9.3 · EPSS 0.0050 — [GitHub](https://github.com/superslop/CVE-2026-160093)
 - `2026-12-26` **[CVE-2026-160088](https://www.cve.org/CVERecord?id=CVE-2026-160088)** teableio teable — Teable before 2026-11-26T23-38-15Z.4093 Account Takeover via Apple Sign-In … · CVSS 9.2 · EPSS 0.0070 — [GitHub](https://github.com/superslop/CVE-2026-160088)
 - `2026-12-26` **[CVE-2026-160087](https://www.cve.org/CVERecord?id=CVE-2026-160087)** goauthentik authentik — authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Federated JWT … · CVSS 9.4 · EPSS 0.0076 — [GitHub](https://github.com/superslop/CVE-2026-160087) · [GitHub](https://github.com/googlesky/CVE-2026-160087)
-- `2026-12-26` **[CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086)** goauthentik authentik — authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Nginx … · CVSS 9.3 · EPSS 0.0081 — [GitHub](https://github.com/superslop/CVE-2026-160086)
 - `2026-12-26` **[CVE-2026-157312](https://www.cve.org/CVERecord?id=CVE-2026-157312)** Proxmox Server Solutions GmbH spiceterm — Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG … · CVSS 9.9 · EPSS 0.0147 — [GitHub](https://github.com/momika233/CVE-2026-157312) · [GitHub](https://github.com/raikoit/proxmox-console-cve-2026-157312-check) · [GitHub](https://github.com/googlesky/CVE-2026-157312)
 - `2026-12-26` **[CVE-2026-147724](https://www.cve.org/CVERecord?id=CVE-2026-147724)** Bricksforge Bricksforge — Bricksforge <= 4.1.0 - Unauthenticated Arbitrary File Upload to Remote Code … · CVSS 9.8 · EPSS 0.0104 — [GitHub](https://github.com/im0xfay/CVE-2026-147724)
 - `2026-12-26` **[CVE-2026-127507](https://www.cve.org/CVERecord?id=CVE-2026-127507)** Oracle Corporation Oracle Database Server — Vulnerability in the XML Database component of Oracle Database Server. … · CVSS 9.8 · EPSS 0.5064 — [GitHub](https://github.com/Skidware-osint-dc/CVE-2026-127507)
@@ -249,11 +259,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-22` **[CVE-2026-138046](https://www.cve.org/CVERecord?id=CVE-2026-138046)** Apache Software Foundation Apache Tomcat — Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses … · CVSS 9.8 · EPSS 0.0100 — [GitHub](https://github.com/Xeyalm/CVE-2026-138046)
 - `2026-12-22` **[CVE-2026-134352](https://www.cve.org/CVERecord?id=CVE-2026-134352)** rclone rclone — Rclone 1.51.0 before 1.76.0 Authentication Bypass via serve sftp Auth-Proxy … · CVSS 9.2 · EPSS 0.0049 — [GitHub](https://github.com/Saku0512/CVE-2026-134352-poc)
 - `2026-12-22` **[CVE-2026-132058](https://www.cve.org/CVERecord?id=CVE-2026-132058)** Perfex Perfex CRM — Remote Code Execution via Insecure Deserialization in Perfex CRM · CVSS 10.0 · EPSS 0.0203 — [GitHub](https://github.com/YongSheng109/CVE-2026-132058)
-- `2026-12-22` **[CVE-2026-101767](https://www.cve.org/CVERecord?id=CVE-2026-101767)** Oracle Corporation Oracle Application Object Library — Vulnerability in the Oracle Application Object Library product of Oracle … · CVSS 9.8 · EPSS 0.0257 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-101767.yaml)
-- `2026-12-22` **[CVE-2026-0920](https://www.cve.org/CVERecord?id=CVE-2026-0920)** choijun LA-Studio Element Kit for Elementor — LA-Studio Element Kit for Elementor <= 1.5.6.3 - Unauthenticated Privilege … · CVSS 9.8 · EPSS 0.0111 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-0920.yaml)
-- `2026-12-21` **[CVE-2026-33186](https://www.cve.org/CVERecord?id=CVE-2026-33186)** grpc grpc-go — gRPC-Go has an authorization bypass via missing leading slash in :path · CVSS 9.1 · EPSS 0.0195 — [GitHub](https://github.com/LanYangYangCN/grpcproof)
-- `2026-12-21` **[CVE-2026-27604](https://www.cve.org/CVERecord?id=CVE-2026-27604)** FOSSBilling FOSSBilling — FOSSBilling: Improper API Role Validation (system) Enables Unauthenticated … · CVSS 10.0 · EPSS 0.0101 — [GitHub](https://github.com/daveningfr/FOSSBilling-v0.7.2-unauth-rce-chain)
-- …and 5 more (see `vulnerabilities.xlsx`)
+- …and 9 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
