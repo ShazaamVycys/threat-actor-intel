@@ -1,0 +1,27 @@
+id: korea-k-eta-2026
+name: South Korea K-ETA travel-authorization site hacked, data of ~12,000 foreign nationals possibly exposed; visa portal and HiKorea also attacked
+category: breach
+status: ongoing
+activity: 2026-12-13
+disclosed: 2026-12-14
+updated: 2026-12-22
+victims: Korea Justice Ministry / Korea Immigration Service K-ETA system (~12,000 foreign nationals' personal data possibly leaked); visa portal for foreign nationals and HiKorea hit by the same type of attack (exposure not yet determined)
+sectors: [Government]
+countries: [South Korea]
+watch: true
+keywords: [K-ETA, HiKorea, Korea Immigration Service, Korea Electronic Travel Authorization]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Korea JoongAng Daily (14 Dec 2026, modified 22 Dec): an attack around 3:50 p.m. on Sunday (13 Dec) on the Justice Ministry's K-ETA
+  website "may have leaked the personal information of some 12,000 foreign nationals"; hackers "exploited a security flaw on the
+  K-ETA website" (not specified). The visa portal for foreign nationals and HiKorea were hit with the same type of attack; whether
+  data was exposed there is still being determined. The ministry formed a rapid-response team under Korea Immigration Service
+  commissioner Cha Yong-ho, will notify affected people, report to the Personal Information Protection Commission and ask police to
+  investigate. No attribution.
+cves: []
+sources:
+  - {url: "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832", reporter: Korea JoongAng Daily, date: 2026-12-14}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Article is a generative-AI translation of Korean-language reporting; ministry statement not read directly."

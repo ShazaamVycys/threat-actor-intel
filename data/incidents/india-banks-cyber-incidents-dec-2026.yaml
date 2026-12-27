@@ -1,0 +1,33 @@
+id: india-banks-cyber-incidents-dec-2026
+name: Bank of India suspends internet banking and QR payments amid cyberattack attempts; CSB Bank unauthorized transactions; SBI Life security event (Dec 2026)
+category: breach
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-24
+updated: 2026-12-24
+victims: >
+  Bank of India (public-sector lender; Omni Retail and Omni Biz internet banking suspended, Omni Neo app view-only, QR payments
+  suspended; Uganda subsidiary suspended mobile banking days earlier after an "unauthorised access attempt"); CSB Bank (Thrissur;
+  unauthorized transactions in certain customer accounts); SBI Life (suspected security event on an internet-facing app)
+sectors: [Financial Services]
+countries: [India]
+watch: true
+keywords: [Bank of India, CSB Bank, SBI Life, Omni Neo]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  PTI (24 Dec 2026, via The Week): Bank of India "temporarily suspended several digital banking services as a precautionary security
+  measure amid persistent cyberattack attempts": Omni Retail Internet Banking and Omni Biz Corporate Internet Banking unavailable
+  "until further notice", the Omni Neo app limited to viewing, QR payments suspended; the bank says there is no material impact on
+  domestic operations. Days earlier its Uganda subsidiary suspended mobile banking after an unauthorised access attempt. The same
+  report says SBI Life detected a "suspected security event" on an internet-facing app and blocked the identified IP addresses, and
+  CSB Bank disclosed "unauthorised transactions in certain customer accounts". Inc42 (24 Dec): CSB Bank's filing says its assessment
+  indicated the transactions may have resulted from a cyber incident; it temporarily suspended certain digital services (since
+  restored); number of accounts and amounts not disclosed. No reporting links the three events to one actor; no attribution.
+cves: []
+sources:
+  - {url: "https://www.theweek.in/wire-updates/business/2026/12/24/bank-of-india-temporarily-suspends-digital-banking-services-amid-cyberattack-threats0.html", reporter: "PTI via The Week", date: 2026-12-24}
+  - {url: "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/", reporter: Inc42, date: 2026-12-24}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published; SBI Life's blocked IP addresses were not disclosed. Bank stock-exchange filings not read directly."

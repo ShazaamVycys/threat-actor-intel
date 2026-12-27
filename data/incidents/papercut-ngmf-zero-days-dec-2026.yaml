@@ -1,0 +1,37 @@
+id: papercut-ngmf-zero-days-dec-2026
+name: PaperCut NG/MF unpatched zero-days exploited in targeted, AI-assisted attacks on internet-facing servers (Dec 2026)
+category: exploitation
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-24
+updated: 2026-12-24
+victims: Organizations running internet-facing PaperCut NG/MF print-management servers (26.0.7, 25.0.14 and earlier); number of compromised servers not disclosed
+sectors: [Multiple, Education]
+countries: []
+watch: true
+keywords: [PaperCut, PaperCut NG, PaperCut MF, NG/MF, 26.0.8, 25.0.15]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  PaperCut advance notice (24 Dec 2026, via BleepingComputer and The Hacker News): PaperCut is "aware of targeted exploitation of
+  servers" and says "complex AI generated multi-step attacks are currently being developed and used" against internet-facing
+  PaperCut NG/MF servers. CVE identifiers and technical details not yet disclosed. PaperCut received private reports from security
+  intelligence groups and Anthropic about the flaws. Fixes are due in 26.0.8 and 25.0.15 on 28 Dec 2026 23:00 UTC; 26.0.7 and
+  25.0.14 are affected and version 24 and earlier will not be fixed (upgrade to 26). Until patched, PaperCut says to block all public
+  internet access to the servers (including via reverse proxies) and check for compromise. Hive, Pocket, Mobility Print and Print
+  Deploy are not affected. PaperCut says the attacks were likely timed to year-end staffing. No attacker named; THN says it is unclear
+  whether this is linked to the Aug-Sep 2026 PaperCut zero-day campaign (CVE-2026-81578 / CVE-2026-82078, on CISA KEV 31 Aug).
+  Separate from the 10 Dec 2026 PaperCut bulletin (CVE-2026-94182 and others, not known exploited at the time).
+cves: []
+sources:
+  - {url: "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/", reporter: "PaperCut (advance notice, not read directly)", date: 2026-12-24}
+  - {url: "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/", reporter: BleepingComputer, date: 2026-12-24}
+  - {url: "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html", reporter: The Hacker News, date: 2026-12-24}
+ioc_feeds: []
+iocs: []
+notes: >
+  No network IOCs published. PaperCut lists behavioural indicators only (unknown admin/user accounts, unexpected admin-rights or
+  configuration changes, accounts created then deleted, suspicious Scan actions or Site Servers, unexpected plugins in
+  [install dir]/server/lib-ext/, missing/truncated/edited server.log, unexplained service restarts, outbound connections from the
+  Application Server to unfamiliar addresses). Add CVE IDs to cves: once PaperCut publishes them with the 28 Dec release.
+  The Aug 2026 PaperCut zero-day campaign (CVE-2026-81578, CVE-2026-82078) is not tracked as a separate incident.
