@@ -657,6 +657,7 @@ Cuboid Sandstorm,Tortoiseshell,alias,MISP + ETDA
 Cuckoo Spear,APT10,alias,ETDA
 Curious Gorge,Curious Gorge,primary,MISP + ETDA
 Curious Serpens,APT33,alias,ETDA
+Curious Worm,Curious Worm,primary,MISP
 CURIUM,Tortoiseshell,alias,MISP + ETDA + MITRE
 Curly COMrades,Curly COMrades,primary,MISP
 CURLY SPIDER,UNC4393,alias,MISP
@@ -957,6 +958,7 @@ FlowerLady,Nightshade Panda,alias,ETDA
 FlowerShow,Nightshade Panda,alias,ETDA
 FlowerStorm,FlowerStorm,primary,MISP
 FlowingFrog,Witchetty,alias,ETDA
+Fluffy Wolf,VasyGrek,alias,MISP
 Flyfox,Flyfox,primary,ETDA
 Flying Kitten,Flying Kitten,primary,MISP + ETDA + MITRE
 FlyingYeti,FlyingYeti,primary,MISP
@@ -1177,6 +1179,7 @@ GTG-17001,GTG-17001,primary,MISP
 GTG-17002,GTG-17002,primary,MISP
 GTG-17003,GTG-17003,primary,MISP
 GTG-20006,GTG-20006,primary,MISP
+GTG-2002,GTG-2002,primary,MISP
 GTG-24015,GTG-24015,primary,MISP
 GTG-27005,GTG-27005,primary,MISP
 GTG-27006,GTG-27006,primary,MISP
@@ -1189,6 +1192,7 @@ GTG-50014,GTG-50014,primary,MISP
 GTG-50020,GTG-50020,primary,MISP
 GTG-50027,GTG-50027,primary,MISP
 GTG-50029,GTG-50029,primary,MISP
+GTG-5004,GTG-5004,primary,MISP
 GTG-54002,GTG-54002,primary,MISP
 GTG-54004,GTG-54004,primary,MISP
 GTG-54006,GTG-54006,primary,MISP
@@ -2851,6 +2855,7 @@ TH3Bug,APT20,alias,MISP + ETDA
 THALLIUM,Kimsuky,alias,MISP + ETDA + MITRE
 Thamar Reservoir,Rocket Kitten,alias,MISP
 The Big Bang,The Big Bang,primary,MISP + ETDA
+The Curious Worm,Curious Worm,alias,MISP
 The Dark Overlord,OVERLORD SPIDER,alias,ETDA
 The Dukes,APT29,alias,MISP + ETDA + MITRE
 The Gentlemen,The Gentlemen,primary,MISP + MITRE
@@ -3168,6 +3173,7 @@ Vanguard Panda,Volt Typhoon,alias,MISP + ETDA + MITRE
 Vanilla Tempest,Vanilla Tempest,primary,MISP
 VantaCore,VantaCore,primary,MISP
 Vapor Panda,Vapor Panda,primary,MISP + MITRE
+VasyGrek,VasyGrek,primary,MISP
 Vedalia,Opal Sleet,alias,MISP
 Velvet Ant,Velvet Ant,primary,MISP + ETDA + MITRE
 Velvet Chollima,Kimsuky,alias,MISP + ETDA + MITRE

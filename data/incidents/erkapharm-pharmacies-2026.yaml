@@ -1,0 +1,36 @@
+id: erkapharm-pharmacies-2026
+name: "Suspected cyberattack shuts Erkapharm pharmacy chains in Russia (Ozerki, Doctor Stoletov, Samson-Pharma, Superapteka)"
+category: other
+status: ongoing
+activity: 2026-12-21 onward
+disclosed: 2026-12-21
+updated: 2026-12-22   # The Record 12-22, Meduza 12-22, Kommersant 12-22 read 2026-12-28 incident watch
+victims: >
+  Erkapharm Group (owned by distributor Katren), one of Russia's largest pharmacy operators: chains Ozerki, Doctor Stoletov,
+  Samson-Pharma and Superapteka; stores, websites, mobile apps and hotlines down, at least in Moscow and St. Petersburg
+sectors: [Healthcare, Retail]
+countries: [Russia]
+watch: true
+keywords: [Erkapharm, Erkafarm, Ozerki, Doctor Stoletov, Doktor Stoletov, Samson-Pharma, Superapteka, Katren]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (22 Dec 2026): from Monday morning (first reported in St. Petersburg) pharmacies of four Erkapharm chains stopped
+  serving customers and their websites, apps and customer support went offline; Erkapharm's corporate site was also down.
+  The chains' identical notices blamed "technical issues"; sources close to Erkapharm told Vademecum it was a cyberattack.
+  Erkapharm "has not publicly confirmed that it suffered a cyberattack and no hacking group has been identified as responsible."
+  Meduza (22 Dec): the chains stopped operating 21 Dec; per Vademecum sources a large-scale hacker attack hit both websites and
+  physical stores; the four chains operate more than 1,000 pharmacies. Kommersant (22 Dec): most of the company's outlets were
+  not working on the second day, in Moscow, St. Petersburg and other cities; the company cites technical problems and gives no
+  details; DSM Group estimates minimum losses of about 170 million rubles (Moscow and St. Petersburg, two days) and says the
+  possible attack appears to have hit only part of the company's servers. Tabletka.ru, initially reported as affected, denied
+  a cyberattack (website maintenance only).
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/russia-pharmacies-cyberattack-outage", reporter: The Record, date: 2026-12-22}
+  - {url: "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day", reporter: Meduza, date: 2026-12-22}
+  - {url: "https://www.kommersant.ru/doc/9206334", reporter: Kommersant, date: 2026-12-22}
+ioc_feeds: []
+iocs: []
+notes: "Cyberattack not confirmed by Erkapharm; based on Vademecum sources. No IOCs, CVEs or claim of responsibility published. Restoration status after 22 Dec not yet checked. Found 2026-12-28 while checking The Record items from 12-22 not yet tracked."
