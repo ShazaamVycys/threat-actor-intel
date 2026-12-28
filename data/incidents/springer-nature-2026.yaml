@@ -1,0 +1,31 @@
+id: springer-nature-2026
+name: Springer Nature cyberattack shuts down Nature, Springer Nature Link and BioMed Central platforms
+category: other
+status: ongoing
+activity: 2026-12-24
+disclosed: 2026-12-28
+updated: 2026-12-28   # BleepingComputer 12-28 read 2026-12-28; Springer Nature IR notice and LinkedIn statement not read
+victims: >
+  Springer Nature (academic publisher, Germany/UK): Nature, Springer Nature Link, BioMed Central and SNAPP platforms shut down as a
+  precaution (503 errors). Customer data not accessed per the company.
+sectors: [Media, Education]
+countries: [Germany, United Kingdom]
+watch: true
+keywords: ["Springer Nature", "BioMed Central", "Springer Nature Link"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (28 Dec 2026), citing Springer Nature's notice and LinkedIn statement: the publisher uncovered evidence of a
+  cyberattack on 24 Dec and shut down systems and platforms as a precaution, including Nature, Springer Nature Link, BioMed Central
+  and SNAPP. Phased restoration to begin "in the coming week" with no firm timeline. The company says attackers did not access
+  customer data and research records were not impacted, but has not said what was accessed or whether data was stolen. No ransomware
+  group or extortion claim at time of reporting. No IOCs.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/", reporter: BleepingComputer, date: 2026-12-28}
+  - {url: "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592", reporter: "Springer Nature (not read - fetch refused)", date: 2026-12}
+ioc_feeds: []
+iocs: []
+notes: >
+  Lead from incident watch 12-28 18:40. Watch for ransomware claim, data-theft confirmation and restoration.

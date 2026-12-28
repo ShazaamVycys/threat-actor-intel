@@ -1,0 +1,31 @@
+id: rhode-island-judiciary-2026
+name: Rhode Island state courts cyberattack takes Judiciary website, portal and email offline
+category: other
+status: ongoing
+activity: 2026-12-27
+disclosed: 2026-12-28
+updated: 2026-12-28   # Rhode Island Current 12-28 (via Yahoo syndication) read 2026-12-28
+victims: >
+  Rhode Island Judiciary (US state court system): website, public access portal and email for all state courts down. Whether
+  personal data was compromised or other state agencies affected not known.
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: ["Rhode Island Judiciary", "Rhode Island courts"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Rhode Island Current (28 Dec 2026): Judiciary spokesperson Lexi Kriss said a cyberattack identified Sunday 27 Dec, believed to have
+  occurred that day, caused "widespread technology outages"; as of late morning 28 Dec the courts' website (including the public
+  access portal) and email were down and court business was directed to clerks' offices by phone. Rhode Island State Police are
+  investigating. Attacker and any data compromise not known. Third Judiciary email disruption in six weeks, but the earlier ones are
+  not believed related.
+cves: []
+techniques: []
+sources:
+  - {url: "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/", reporter: "Rhode Island Current (read via Yahoo syndication)", date: 2026-12-28}
+  - {url: "https://www.yahoo.com/news/us/articles/ri-courts-website-emails-down-171924427.html", reporter: "Yahoo News (syndication)", date: 2026-12-28}
+ioc_feeds: []
+iocs: []
+notes: >
+  Lead from incident watch 12-28 18:40. Developing; watch for ransomware claim and data impact. No IOCs.

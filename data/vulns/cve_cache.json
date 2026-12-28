@@ -21,6 +21,16 @@
 "title": "Windows NT allows remote attackers to list all users in a domain by obtaining the domain SID with the LsaQueryInformationPolicy policy function via a null session and using the SID to list the users.",
 "vendor": "n/a"
 },
+"CVE-2004-1366": {
+"assigner": "mitre",
+"fetched": "2026-12-28",
+"found": true,
+"product": "n/a",
+"published": "2005-01-19",
+"state": "PUBLISHED",
+"title": "Oracle 10g Database Server stores the password for the SYSMAN account in cleartext in the world-readable emoms.properties file, which could allow local users to gain DBA privileges.",
+"vendor": "n/a"
+},
 "CVE-2005-1513": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -4400,6 +4410,21 @@
 "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2023-36899": {
+"assigner": "microsoft",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Microsoft .NET Framework 2.0 Service Pack 2",
+"published": "2023-08-08",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ASP.NET Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2023-38039": {
 "assigner": "hackerone",
 "cvss": 7.5,
@@ -6026,7 +6051,7 @@
 "assigner": "cisco",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-04",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Cisco Identity Services Engine Software",
 "published": "2025-06-25",
@@ -6990,7 +7015,7 @@
 "assigner": "Meta",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "found": true,
 "product": "react-server-dom-webpack",
 "published": "2025-12-03",
@@ -12807,6 +12832,36 @@
 "state": "PUBLISHED",
 "title": "OpenEMR before 8.3.0 Arbitrary File Read/Write via oe-module-faxsms disposeDocument",
 "vendor": "openemr"
+},
+"CVE-2026-124499": {
+"assigner": "VulDB",
+"cvss": 5.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Feng Office",
+"published": "2026-11-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Fengoffice Feng Office Translation Tool ToolController.class.php write_translations code injection",
+"vendor": "Fengoffice"
+},
+"CVE-2026-124500": {
+"assigner": "VulDB",
+"cvss": 6.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Feng Office",
+"published": "2026-11-08",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Fengoffice Feng Office File FilesController.class.php upload_document_image server-side request forgery",
+"vendor": "Fengoffice"
 },
 "CVE-2026-124559": {
 "assigner": "redhat",
@@ -20759,11 +20814,13 @@
 "assigner": "GitHub_M",
 "cvss": 7.5,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-03",
+"fetched": "2026-12-28",
 "found": true,
 "product": "framework",
 "published": "2026-12-02",
 "severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Laravel: Denial of service via crafted JSON request body",
 "vendor": "laravel"
@@ -22205,6 +22262,16 @@
 "state": "PUBLISHED",
 "title": "BookStack 0.28.0 before 26.12.1 Improper Certificate Validation in SAML2 Metadata Autoload",
 "vendor": "BookStack"
+},
+"CVE-2026-149118": {
+"assigner": "apache",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Apache ActiveMQ HTTP",
+"published": "2026-12-27",
+"state": "PUBLISHED",
+"title": "Apache ActiveMQ HTTP, Apache ActiveMQ OSGi, Apache ActiveMQ All, Apache ActiveMQ: Unauthenticated remote code execution via WebSocket subprotocol handling",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-149132": {
 "assigner": "VulnCheck",
@@ -24022,6 +24089,19 @@
 "title": "MySqlConnector 2.4.0 before 3.1.0 Authentication Relay via Deferred TLS Validation",
 "vendor": "mysql-net"
 },
+"CVE-2026-160414": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "OpenSign",
+"published": "2026-12-26",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OpenSign through 3.3.3 Account Takeover via Email Address Default Password",
+"vendor": "OpenSignLabs"
+},
 "CVE-2026-160415": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -24177,6 +24257,32 @@
 "state": "PUBLISHED",
 "title": "Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
 "vendor": "runatlantis"
+},
+"CVE-2026-160695": {
+"assigner": "mitre",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "vibe-kanban",
+"published": "2026-12-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request \u2026",
+"vendor": "BloopAI"
+},
+"CVE-2026-160697": {
+"assigner": "mitre",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Leed",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke \u2026",
+"vendor": "LeedRSS"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -27238,6 +27344,18 @@
 "title": "Cockpit: cockpit: unauthenticated remote code execution due to ssh command-line argument injection",
 "vendor": ""
 },
+"CVE-2026-46315": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-06-09",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "io_uring/waitid: clear waitid info before copying it to userspace",
+"vendor": "Linux"
+},
 "CVE-2026-46339": {
 "assigner": "GitHub_M",
 "cvss": 10.0,
@@ -28855,6 +28973,21 @@
 "title": "Custom CSS JS PHP <= 2.0.7 - Unauthenticated SQL Injection to RCE",
 "vendor": "Unknown"
 },
+"CVE-2026-64556": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-07-29",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "perf/core: Detach event groups during remove_on_exec",
+"vendor": "Linux"
+},
 "CVE-2026-64638": {
 "assigner": "hackerone",
 "cvss": 8.9,
@@ -29330,6 +29463,16 @@
 "state": "PUBLISHED",
 "title": "Homarr before 2.5.0 Cross-Site Request Forgery in MCP OAuth Authorization Endpoint",
 "vendor": "Homarr Labs"
+},
+"CVE-2026-72402": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-08-15",
+"state": "PUBLISHED",
+"title": "bpf: Mask pseudo pointer values in verifier logs",
+"vendor": "Linux"
 },
 "CVE-2026-72529": {
 "assigner": "Kaspersky",
@@ -30617,6 +30760,19 @@
 "title": "Basel Post Types <= 1.18 - Unauthenticated Authentication Bypass via Forged Opauth Callback Signature with Hardcoded Fallback Salt",
 "vendor": "XTemos"
 },
+"CVE-2026-89746": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-09-11",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "tracing: Fix use-after-free with same-name named triggers",
+"vendor": "Linux"
+},
 "CVE-2026-89791": {
 "assigner": "Linux",
 "cvss": 7.8,
@@ -31390,6 +31546,16 @@
 "published": "2026-10-23",
 "state": "PUBLISHED",
 "title": "perf/core: Check kernel access when kernel callchains are requested",
+"vendor": "Linux"
+},
+"CVE-2026-99223": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-11-02",
+"state": "PUBLISHED",
+"title": "keys: make keyring indexes independent of kernel addresses",
 "vendor": "Linux"
 },
 "CVE-2026-99235": {

@@ -1,17 +1,17 @@
 id: orlando-health-2026
 name: "Orlando Health \"cyber event\" takes hospital electronic systems and phone lines offline"
-category: other
+category: tool-abuse
 status: ongoing
 activity: "2026-12-21"
 disclosed: 2026-12-21
-updated: 2026-12-21   # WESH and HOL 12-21 read 2026-12-21
+updated: 2026-12-24   # Spectrum News 13 12-24, Fox 35 12-24 and HIPAA Journal (mod. 12-28) read 2026-12-28; WESH and HOL 12-21 read 2026-12-21
 victims: >
-  Orlando Health (US hospital system, mainly Florida): several electronic systems and phone lines. Number of facilities and
-  patients affected not stated.
+  Orlando Health (US hospital system, mainly Florida): several electronic systems and phone lines; staff without Epic patient
+  records (Spectrum); HIPAA Journal says sister system Baptist Health (Alabama) is also affected. Number of patients affected not stated.
 sectors: [Healthcare]
 countries: [United States]
 watch: true
-keywords: ["Orlando Health", "Vortex"]
+keywords: ["Orlando Health", "Vortex", "ARTEX", "Baptist Health"]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -20,12 +20,22 @@ summary: >
   whether data was taken, and gave no restoration time. HOL reports that a group called Vortex claimed in November to hold Orlando
   Health data and said on 10 Dec it had published files; Orlando Health has not confirmed that, and nothing links it to this
   outage.
+  Update 24 Dec (spokesman Bill Kallus, via Spectrum News 13 and Fox 35): "We are actively defending select systems against Artex,
+  an AI-enabled hacking tool"; select IT systems were taken offline "out of an abundance of caution"; Orlando Health is working with
+  industry experts, "making progress" and "sharing learnings with other healthcare systems". MyChart restored in a limited capacity
+  (scheduling, bill pay, refills not yet available). Ransomware and data theft not confirmed by Orlando Health; Fox 35 reports two
+  lawsuits alleging a ransomware group stole patient data (the Vortex claim of ~11 GB / 21,000+ files, unverified). See [[artex-2026]].
 cves: []
 techniques: []
 sources:
   - {url: "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425", reporter: "WESH 2 (Orlando Health statement)", date: 2026-12-21}
   - {url: "https://hol.org/blog/orlando-health-cyber-event", reporter: "HOL", date: 2026-12-21}
+  - {url: "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack", reporter: "Spectrum News 13 (Orlando Health statement)", date: 2026-12-24}
+  - {url: "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft", reporter: "Fox 35 Orlando", date: 2026-12-24}
+  - {url: "https://www.hipaajournal.com/orlando-health-cyber-incident/", reporter: "HIPAA Journal", date: 2026-12-23}
 ioc_feeds: []
 iocs: []
 notes: >
-  No IOCs published. Developing; check for ransomware confirmation, patient diversions and data impact.
+  No IOCs published. Orlando Health names the ARTEX tool but no operator; attribution left UNATTRIBUTED. Check Point's 28 Dec weekly
+  report also lists it as an ARTEX attack. HIPAA Journal dates the statement 20 Dec, conflicting with other reports (21/24 Dec).
+  Developing; check for ransomware confirmation, data impact and an HHS filing.
