@@ -1,19 +1,19 @@
 # What's new — last 7 days (2026-12-22 to 2026-12-28)
 
-Built 2026-12-28 06:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-28 12:22 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 4 / 1 |
-| Incidents — new / updated | 47 / 12 |
+| Incidents — new / updated | 49 / 12 |
 | Actor IOCs (vendor reports) | 5 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 84 |
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 5 |
-| Leads waiting in the incident queue | 3 |
+| Leads waiting in the incident queue | 2 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **27** |
-| Other critical CVEs with new PoCs/exploits | 65 |
+| Other critical CVEs with new PoCs/exploits | 68 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 2 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -63,6 +63,8 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 **New**
 - `2026-12-28` **Maybank Singapore web banking (Maybank2u SG) unauthorised transfers, web banking restricted (Dec 2026)** (`maybank-singapore-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-28 — [brecorder.com](https://www.brecorder.com/news/40455606/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack)
 - `2026-12-28` **Rogers Communications intrusion into internet/TV customer-operations system (Dec 2026)** (`rogers-2026-dec`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-28 — [securityweek.com](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
+- `2026-12-28` **Vodafone UK customer-data breach (detected 22 Dec 2026)** (`vodafone-uk-2026-dec`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-28 — [businesstoday.in](https://www.businesstoday.in/technology/news/story/vodafone-data-breach-customer-information-accessed-in-cyberattack-company-confirms-575891-2026-12-28)
+- `2026-12-28` **MSPbots breach - MSP automation vendor's integrations and Microsoft 365 app access abused (Dec 2026)** (`mspbots-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-27 — [community.hudu.com](https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg)
 - `2026-12-28` **Suspected cyberattack shuts Erkapharm pharmacy chains in Russia (Ozerki, Doctor Stoletov, Samson-Pharma, Superapteka)** (`erkapharm-pharmacies-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-22 — [therecord.media](https://therecord.media/russia-pharmacies-cyberattack-outage)
 - `2026-12-27` **Attacks on 50+ Chinese third-party payment institutions via ERP/OA systems, unauthorized payment instructions sent to banks** (`china-payment-institutions-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-27 — [business-standard.com](https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html)
 - `2026-12-27` **Korea Customs Service traveller customs-declaration website breached in suspected AI-assisted hack, data of ~860,000 travellers exposed** (`korea-customs-service-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-27 — [kathmandupost.com](https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers)
@@ -156,6 +158,9 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-28` **[CVE-2026-160651](https://www.cve.org/CVERecord?id=CVE-2026-160651)** tg123 sshpiper — sshpiper before 1.6.4 Authentication Bypass via kubernetes and yaml Plugin … · CVSS 10.0 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160651)
+- `2026-12-28` **[CVE-2026-160639](https://www.cve.org/CVERecord?id=CVE-2026-160639)** skyhook-io radar — Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin · CVSS 9.4 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160639)
+- `2026-12-28` **[CVE-2026-160603](https://www.cve.org/CVERecord?id=CVE-2026-160603)** Mercury MAX1500G — Mercury MAX1500G dms os command injection · CVSS 10.0 — [GitHub](https://github.com/xiaobai718-ab/CVE-2026-160603)
 - `2026-12-28` **[CVE-2026-160567](https://www.cve.org/CVERecord?id=CVE-2026-160567)** Pajand opencoop — OpenCOOP opencode-plugin before 1.15.0 Missing Authentication via MCP Transport · CVSS 9.3 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160567)
 - `2026-12-28` **[CVE-2026-145683](https://www.cve.org/CVERecord?id=CVE-2026-145683)** PgBouncer — PgBouncer releases server connection mid-packet, allowing SQL execution as … · CVSS 9.9 · EPSS 0.0072 — [GitHub](https://github.com/Dannners/CVE-2026-145683_POC)
 - `2026-12-27` **[CVE-2026-160417](https://www.cve.org/CVERecord?id=CVE-2026-160417)** robrichards xmlseclibs — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC … · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160417)
@@ -213,13 +218,9 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-22` **[CVE-2026-157031](https://www.cve.org/CVERecord?id=CVE-2026-157031)** joeferner redis-commander — Redis Commander 0.7.0 before 1.0.2 Missing Authentication via SSO-Only … · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-157031)
 - `2026-12-22` **[CVE-2026-156964](https://www.cve.org/CVERecord?id=CVE-2026-156964)** khoj-ai khoj — Khoj 1.42.0 before 2.0.0 Insecure Default Configuration via Exposed VNC Service · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-156964)
 - `2026-12-22` **[CVE-2026-156781](https://www.cve.org/CVERecord?id=CVE-2026-156781)** authlib joserfc — Authlib joserfc 1.7.7 before 1.8.0 Signature Forgery via Prefixed Public Key as … · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-156781)
-- `2026-12-22` **[CVE-2026-156554](https://www.cve.org/CVERecord?id=CVE-2026-156554)** daptin daptin — Daptin before 0.13.85 Authentication Bypass via Unauthenticated Olric Cache … · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-156554)
-- `2026-12-22` **[CVE-2026-156317](https://www.cve.org/CVERecord?id=CVE-2026-156317)** floci-io floci — Floci 1.5.8 before 2.7.0 Host Filesystem Access via Lambda Hot-Reload S3Key · CVSS 9.8 · EPSS 0.0094 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-156317)
-- `2026-12-22` **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** PHP Group PHP — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection · CVSS 9.3 · EPSS 0.0149 — [GitHub](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)
-- …and 5 more (see `vulnerabilities.xlsx`)
+- …and 8 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
 - **PromptLayer breach, customers' AI API keys stolen, company shut down** — [promptlayer.com](https://promptlayer.com) — lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and …
 - **Electrolux Australia card-skimming attack on five appliance brand websites, online payments suspended** — [channelnews.com.au](https://www.channelnews.com.au/electrolux-australia-hit-by-cyberattack-five-appliance-websites-compromised-as-earlier-ransomware-claims-emerge/) — lead from incident watch 12-27 06:40: only ChannelNews/Beinsure/Gridinsoft found (not listed reliable sources); find Electrolux's own notice or an established outlet (ABC, iTnews) and check whether …
-- **Vodafone UK breach, fewer than 25,000 customers, partial card and bank account details exposed (22 Dec 2026)** — [cybersecuritynews.com](https://cybersecuritynews.com/vodafone-uk-data-breach) — lead from incident watch 12-28 06:40: only Cyber Security News (not a listed source) found; it cites a Vodafone customer notice, a Guardian report and an ICO notification - find Vodafone's notice or …

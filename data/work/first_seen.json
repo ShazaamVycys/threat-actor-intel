@@ -2240,6 +2240,12 @@
 "hash": "009acd01aa59cbf6",
 "updated": "2026-12-24"
 },
+"mspbots-2026": {
+"changed": "2026-12-28",
+"first": "2026-12-28",
+"hash": "baadf790714115b1",
+"updated": "2026-12-27"
+},
 "munich-re-2026": {
 "changed": "2026-12-10",
 "first": "2026-12-10",
@@ -2821,6 +2827,12 @@
 "first": "2026-12-13",
 "hash": "725d988e469da07b",
 "updated": "2026-12-14"
+},
+"vodafone-uk-2026-dec": {
+"changed": "2026-12-28",
+"first": "2026-12-28",
+"hash": "c6afad0438cb8f3b",
+"updated": "2026-12-28"
 },
 "w3c-2026": {
 "changed": "2026-12-23",

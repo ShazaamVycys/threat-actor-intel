@@ -416,7 +416,7 @@
 "assigner": "redhat",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-28",
 "found": true,
 "product": "n/a",
 "published": "2014-04-07",
@@ -531,7 +531,7 @@
 "assigner": "debian",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-28",
 "found": true,
 "product": "n/a",
 "published": "2014-09-24",
@@ -2481,6 +2481,16 @@
 "title": "Apache HTTP Server versions 2.4.20 to 2.4.43 When trace/debug was enabled for the HTTP/2 module and on certain traffic edge patterns, logging statements were made on the wrong connection, causing \u2026",
 "vendor": "n/a"
 },
+"CVE-2020-13151": {
+"assigner": "mitre",
+"fetched": "2026-12-28",
+"found": true,
+"product": "n/a",
+"published": "2020-08-05",
+"state": "PUBLISHED",
+"title": "Aerospike Community Edition 4.9.0.5 allows for unauthenticated submission and execution of user-defined functions (UDFs), written in Lua, as part of a database query. It attempts to restrict code \u2026",
+"vendor": "n/a"
+},
 "CVE-2020-13934": {
 "assigner": "apache",
 "fetched": "2026-12-15",
@@ -3829,7 +3839,7 @@
 "assigner": "Unisoc",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-26",
+"fetched": "2026-12-28",
 "found": true,
 "product": "SC9863A//T310/T610/T618/",
 "published": "2025-09-01",
@@ -8279,6 +8289,10 @@
 "title": "An OS Command Injection vulnerability in Ivanti Sentry before the R10.5.2, R10.6.2 and R10.7.1 versions allows a remote unauthenticated user to achieve root-level remote code execution",
 "vendor": "ivanti"
 },
+"CVE-2026-105478": {
+"fetched": "2026-12-28",
+"found": false
+},
 "CVE-2026-105519": {
 "assigner": "microsoft",
 "cvss": 8.1,
@@ -10057,7 +10071,7 @@
 "assigner": "oracle",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Oracle Java SE",
 "published": "2026-11-17",
@@ -21632,7 +21646,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Linux",
 "published": "2026-12-16",
@@ -21651,6 +21665,16 @@
 "published": "2026-12-22",
 "state": "PUBLISHED",
 "title": "perf/core: Fix UAF from remove_on_exec with perf_event_open()",
+"vendor": "Linux"
+},
+"CVE-2026-146299": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-12-22",
+"state": "PUBLISHED",
+"title": "perf/core: Check perf_allow_kernel() in PERF_EVENT_IOC_SET_FILTER",
 "vendor": "Linux"
 },
 "CVE-2026-146388": {
@@ -24088,6 +24112,71 @@
 "state": "PUBLISHED",
 "title": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can \u2026",
 "vendor": "Vim"
+},
+"CVE-2026-160603": {
+"assigner": "VulDB",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "MAX1500G",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Mercury MAX1500G dms os command injection",
+"vendor": "Mercury"
+},
+"CVE-2026-160639": {
+"assigner": "VulnCheck",
+"cvss": 9.4,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "radar",
+"published": "2026-12-27",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Radar 1.4.4 before 1.21.5 Code Execution via Cluster API Kubeconfig Exec Plugin",
+"vendor": "skyhook-io"
+},
+"CVE-2026-160651": {
+"assigner": "VulnCheck",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "sshpiper",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "sshpiper before 1.6.4 Authentication Bypass via kubernetes and yaml Plugin TestPassword",
+"vendor": "tg123"
+},
+"CVE-2026-160661": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "TREK",
+"published": "2026-12-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "TREK 5.0.0 before 5.2.0 Authentication Bypass via SSO-Link Backfill Migration",
+"vendor": "liketrek"
+},
+"CVE-2026-160662": {
+"assigner": "VulnCheck",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "atlantis",
+"published": "2026-12-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist",
+"vendor": "runatlantis"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -29004,6 +29093,19 @@
 "title": "Rotor CMS before 14.9.0 Server-Side Request Forgery via resolve-image Endpoint",
 "vendor": "visavi"
 },
+"CVE-2026-68458": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-08-15",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "binder: cache secctx size before release zeroes it",
+"vendor": "Linux"
+},
 "CVE-2026-68524": {
 "assigner": "apache",
 "cvss": 7.5,
@@ -29830,6 +29932,16 @@
 "published": "2026-09-04",
 "state": "PUBLISHED",
 "title": "futex: Fix race on the initial mm->futex.phash.ref allocation",
+"vendor": "Linux"
+},
+"CVE-2026-80778": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-09-04",
+"state": "PUBLISHED",
+"title": "futex/pi: Reject cross-mm private futex owners",
 "vendor": "Linux"
 },
 "CVE-2026-81578": {
@@ -31261,13 +31373,23 @@
 "assigner": "Linux",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-20",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Linux",
 "published": "2026-10-18",
 "severity": "HIGH",
 "state": "PUBLISHED",
 "title": "HID: wacom: fix OOB read in wacom_wac_pen_serial_enforce()",
+"vendor": "Linux"
+},
+"CVE-2026-98937": {
+"assigner": "Linux",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Linux",
+"published": "2026-10-23",
+"state": "PUBLISHED",
+"title": "perf/core: Check kernel access when kernel callchains are requested",
 "vendor": "Linux"
 },
 "CVE-2026-99235": {

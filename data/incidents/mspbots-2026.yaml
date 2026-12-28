@@ -1,0 +1,37 @@
+id: mspbots-2026
+name: MSPbots breach - MSP automation vendor's integrations and Microsoft 365 app access abused (Dec 2026)
+category: supply-chain
+status: ongoing
+activity: 2026-12 (Guardz saw MSPbots-app Planner reads in one tenant 2026-12-13 to 2026-12-25; vendor found the breach ~2026-12-24)
+disclosed: 2026-12-25
+updated: 2026-12-27   # Hudu community advisory 12-25 and Guardz blog 12-27 read 2026-12-28; Kaseya status advisory (12-27) and MSPbots' Reddit post not read (fetch refused)
+victims: MSPbots (AI/automation platform for managed service providers) and MSPs/clients that connected it to PSA, documentation and Microsoft 365 tenants; number not disclosed
+sectors: [Technology, Managed Service Providers]
+countries: [Global]
+watch: true
+keywords: [MSPbots, Hudu, Kaseya, HaloPSA, Entra, Microsoft 365]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Hudu (customer advisory, 25 Dec 2026): MSPbots "has disclosed a security breach" and asks customers to revoke API keys and
+  access; its investigation is ongoing and it "has not yet confirmed what was accessed". Hudu advised customers who connected
+  MSPbots to revoke the integration and rotate credentials stored in articles, notes and password records. Kaseya posted a status
+  advisory on 27 Dec urging customers to revoke all MSPbots access, including Microsoft 365 app permissions (advisory not read;
+  per the CIAOPS weekly update). Guardz (27 Dec) observed, in one US MSP customer's Microsoft 365 tenant, a headless scheduler
+  that "rode an administrator's identity" through the consented MSPbots enterprise app for thirteen days (2026-12-13 to
+  2026-12-25), making about 43,600 Planner PlanListRead calls; MSPbots' service principals were removed on 25 Dec; Guardz found no
+  further post-exploitation and could not attribute the activity beyond the MSPbots app. Outside reporting cited by Guardz says
+  Huntress disabled more than 1,000 MSPbots applications as a precaution. No actor named.
+cves: []
+techniques: [T1199, T1528, T1550.001]
+sources:
+  - {url: "https://community.hudu.com/discussions/post/mspbots-security-incident-what-hudu-customers-should-do-now-OoE3U75jzVbArEg", reporter: Hudu, date: 2026-12-25}
+  - {url: "https://guardz.com/blog/mspbots-breach-microsoft-365/", reporter: Guardz, date: 2026-12-27}
+  - {url: "https://status.kaseya.com/incidents/6x02m7929zfy", reporter: "Kaseya status (not read - fetch refused)", date: 2026-12-27}
+  - {url: "https://www.reddit.com/r/msp/comments/1ytelpz/mspbots_data_breach_and_call_to_action_about/", reporter: "MSPbots post (not read; cited by Hudu)", date: 2026-12-25}
+ioc_feeds: []
+iocs: []
+notes: >
+  Guardz publishes a small IOC table (IPs incl. 192.34.22.4, which Guardz itself calls MSPbots' own address, and low-confidence
+  ranges); not keyed in because Guardz is not a listed primary source and the attacker/legitimate split is unclear. No established
+  outlet coverage found yet. Add MSPbots' own findings, scope, actor and IOCs when published.

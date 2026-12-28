@@ -1,0 +1,34 @@
+id: vodafone-uk-2026-dec
+name: Vodafone UK customer-data breach (detected 22 Dec 2026)
+category: breach
+status: ongoing
+activity: 2026-12 (days before Christmas; detected 2026-12-22)
+disclosed: 2026-12-27
+updated: 2026-12-28   # Business Today 12-28 read 2026-12-28 (quotes Vodafone's statement to Reuters and cites The Guardian); Reuters, Guardian and BleepingComputer pages not read (fetch refused/failed)
+victims: Vodafone UK customers; fewer than 25,000 customers per The Guardian (not read directly)
+sectors: [Telecommunications]
+countries: [United Kingdom]
+watch: true
+keywords: [Vodafone, Vodafone UK]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Vodafone (statement emailed to Reuters, via Business Today, 28 Dec 2026): on 22 December Vodafone detected unauthorised access
+  to "certain restricted areas of its digital environment"; "an unauthorised third party had accessed a limited amount of
+  information about some of its customers". Vodafone "immediately disconnected the affected systems", found no further
+  suspicious activity, says communication services were not affected and notified "the relevant UK regulators and
+  authorities". The Guardian reported fewer than 25,000 customers were impacted; BleepingComputer's headline says banking
+  details of some UK customers were exposed (customer notices reportedly list partial card / bank account details - not
+  confirmed from a page read this run). How the attackers got in was not disclosed. No actor or IOCs reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.businesstoday.in/technology/news/story/vodafone-data-breach-customer-information-accessed-in-cyberattack-company-confirms-575891-2026-12-28", reporter: Business Today (quoting Vodafone statement to Reuters), date: 2026-12-28}
+  - {url: "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/", reporter: "Reuters (not read - cited by Business Today)", date: 2026-12-27}
+  - {url: "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack", reporter: "The Guardian (not read - cited by Business Today)", date: 2026-12-27}
+  - {url: "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/", reporter: "BleepingComputer (not read - fetch failed; headline only)", date: 2026-12}
+ioc_feeds: []
+iocs: []
+notes: >
+  From the queue (incident watch 12-28 06:40 lead). Verify data categories (partial card / bank details, phone purchases) and the
+  count against Vodafone's customer notice, the Guardian or BleepingComputer when readable. Add access vector, actor and IOCs if published.
