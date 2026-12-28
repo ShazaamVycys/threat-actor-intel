@@ -1,0 +1,26 @@
+id: maybank-singapore-2026
+name: Maybank Singapore web banking (Maybank2u SG) unauthorised transfers, web banking restricted (Dec 2026)
+category: data-theft
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-27
+updated: 2026-12-28
+victims: Malayan Banking Berhad (Maybank) Singapore customers; ~1,160 customers affected, 138 with unauthorised fund transfers totalling S$227,000
+sectors: [Financial]
+countries: [Singapore, Malaysia]
+watch: true
+keywords: [Maybank, Maybank2u, Maybank2u SG]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Reuters (via Business Recorder, 28 Dec 2026), citing a Maybank statement: Maybank detected "unusual activities and transactions"
+  on some customer accounts on 24 Dec 2026 and has restricted web banking on its Maybank2u SG platform since 25 Dec; mobile banking,
+  payments and card services remain available and transfer limits were temporarily reduced. About 1,160 customers were affected and
+  138 suffered unauthorised fund transfers totalling S$227,000 (about US$174,800), which Maybank says it will reimburse. Maybank is
+  consulting the Monetary Authority of Singapore (MAS), which is investigating. The cause and perpetrators remain unclear.
+cves: []
+sources:
+  - {url: "https://www.brecorder.com/news/40455606/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack", reporter: "Reuters (via Business Recorder)", date: 2026-12-28}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or attack vector published; unclear whether a system compromise or account-takeover fraud. Maybank's own statement not read."

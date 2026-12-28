@@ -1,17 +1,17 @@
 # What's new — last 7 days (2026-12-22 to 2026-12-28)
 
-Built 2026-12-28 00:45 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-28 06:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 4 / 1 |
-| Incidents — new / updated | 45 / 12 |
+| Incidents — new / updated | 47 / 12 |
 | Actor IOCs (vendor reports) | 5 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 84 |
 | CISA KEV additions | 6 |
 | New vendor IOC reports (radar) | 5 |
-| Leads waiting in the incident queue | 2 |
+| Leads waiting in the incident queue | 3 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **27** |
 | Other critical CVEs with new PoCs/exploits | 65 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 2 |
@@ -19,7 +19,7 @@ Built 2026-12-28 00:45 UTC. Newest first. "New" = first added to this dataset in
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
 - `2026-12-28` **[CVE-2026-145717](https://www.cve.org/CVERecord?id=CVE-2026-145717)** F5 BIG-IP — BIG-IP APM vulnerability · CVSS 9.8 · EPSS 0.2149 · _incident: f5-bigip-apm-cve-2026-145717; CISA KEV 2026-12-09; CISA ADP: exploitation active_ — [GitHub](https://github.com/ashrafzaryouh/CVE-2026-145717) · [GitHub](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)
-- `2026-12-28` **[CVE-2026-114015](https://www.cve.org/CVERecord?id=CVE-2026-114015)** Apple HomePod — A certificate validation issue was addressed with improved certificate validation. This issue is fixed in … · CVSS 8.1 · EPSS 0.0153 · _incident: ios-mobilebackup-cve-2026-145459_ — [GitHub](https://github.com/qq8144812/mloc) · [GitHub](https://github.com/HuJK/BoringSuccessVPN) · [GitHub](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64) +19
+- `2026-12-28` **[CVE-2026-114015](https://www.cve.org/CVERecord?id=CVE-2026-114015)** Apple HomePod — A certificate validation issue was addressed with improved certificate validation. This issue is fixed in … · CVSS 8.1 · EPSS 0.0153 · _incident: ios-mobilebackup-cve-2026-145459_ — [GitHub](https://github.com/asisamko/cve-2026-114015-bruce) · [GitHub](https://github.com/qq8144812/mloc) · [GitHub](https://github.com/HuJK/BoringSuccessVPN) +20
 - `2026-12-27` **[CVE-2026-41940](https://www.cve.org/CVERecord?id=CVE-2026-41940)** WebPros cPanel — WebPros cPanel and WHM Authentication Bypass via Login Flow · CVSS 9.8 · EPSS 0.9891 · _CISA KEV 2026-04-30 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Keller-EC/CP-41940) · [GitHub](https://github.com/Keller-EC/CVE-2026-41940)
 - `2026-12-27` **[CVE-2026-39987](https://www.cve.org/CVERecord?id=CVE-2026-39987)** marimo-team marimo — marimo Affected by Pre-Auth Remote Code Execution via Terminal WebSocket Authentication Bypass · CVSS 9.3 · EPSS 0.9980 · _CISA KEV 2026-04-23; CISA ADP: exploitation active_ — [GitHub](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE)
 - `2026-12-27` **[CVE-2026-15409](https://www.cve.org/CVERecord?id=CVE-2026-15409)** SonicWall SMA1000 — A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place … · CVSS 10.0 · EPSS 0.9148 · _incident: sonicwall-sma1000-cve-2026-152654; CISA KEV 2026-07-14 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Keller-EC/SMA-15409) · [GitHub](https://github.com/Keller-EC/CVE-2026-15409)
@@ -61,6 +61,8 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-28` **Maybank Singapore web banking (Maybank2u SG) unauthorised transfers, web banking restricted (Dec 2026)** (`maybank-singapore-2026`) — UNATTRIBUTED; data-theft, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-28 — [brecorder.com](https://www.brecorder.com/news/40455606/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack)
+- `2026-12-28` **Rogers Communications intrusion into internet/TV customer-operations system (Dec 2026)** (`rogers-2026-dec`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-28 — [securityweek.com](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)
 - `2026-12-28` **Suspected cyberattack shuts Erkapharm pharmacy chains in Russia (Ozerki, Doctor Stoletov, Samson-Pharma, Superapteka)** (`erkapharm-pharmacies-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-22 — [therecord.media](https://therecord.media/russia-pharmacies-cyberattack-outage)
 - `2026-12-27` **Attacks on 50+ Chinese third-party payment institutions via ERP/OA systems, unauthorized payment instructions sent to banks** (`china-payment-institutions-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-27 — [business-standard.com](https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html)
 - `2026-12-27` **Korea Customs Service traveller customs-declaration website breached in suspected AI-assisted hack, data of ~860,000 travellers exposed** (`korea-customs-service-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-25, updated 2026-12-27 — [kathmandupost.com](https://kathmandupost.com/world/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers)
@@ -220,3 +222,4 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 _Unverified — keyed in or queued for the next run to research._
 - **PromptLayer breach, customers' AI API keys stolen, company shut down** — [promptlayer.com](https://promptlayer.com) — lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and …
 - **Electrolux Australia card-skimming attack on five appliance brand websites, online payments suspended** — [channelnews.com.au](https://www.channelnews.com.au/electrolux-australia-hit-by-cyberattack-five-appliance-websites-compromised-as-earlier-ransomware-claims-emerge/) — lead from incident watch 12-27 06:40: only ChannelNews/Beinsure/Gridinsoft found (not listed reliable sources); find Electrolux's own notice or an established outlet (ABC, iTnews) and check whether …
+- **Vodafone UK breach, fewer than 25,000 customers, partial card and bank account details exposed (22 Dec 2026)** — [cybersecuritynews.com](https://cybersecuritynews.com/vodafone-uk-data-breach) — lead from incident watch 12-28 06:40: only Cyber Security News (not a listed source) found; it cites a Vodafone customer notice, a Guardian report and an ICO notification - find Vodafone's notice or …

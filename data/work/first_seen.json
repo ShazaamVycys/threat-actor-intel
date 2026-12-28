@@ -2174,6 +2174,12 @@
 "hash": "cbaf9bce4cb16cd5",
 "updated": "2026-12-14"
 },
+"maybank-singapore-2026": {
+"changed": "2026-12-28",
+"first": "2026-12-28",
+"hash": "79b5267413101e33",
+"updated": "2026-12-28"
+},
 "medcom-solutions-2026": {
 "changed": "2026-12-14",
 "first": "2026-12-14",
@@ -2569,6 +2575,12 @@
 "first": "2026-12-04",
 "hash": "9bc4c1f83533a0f9",
 "updated": "2026-12-04"
+},
+"rogers-2026-dec": {
+"changed": "2026-12-28",
+"first": "2026-12-28",
+"hash": "e17adc1772b44960",
+"updated": "2026-12-28"
 },
 "ryanair-apexx-2026": {
 "changed": "2026-12-15",

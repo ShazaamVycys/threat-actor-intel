@@ -1981,6 +1981,21 @@
 "title": "In Pulse Secure Pulse Connect Secure version 9.0RX before 9.0R3.4, 8.3RX before 8.3R7.1, 8.2RX before 8.2R12.1, and 8.1RX before 8.1R15.1 and Pulse Policy Secure version 9.0RX before 9.0R3.2, 5.4RX \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-11687": {
+"assigner": "mitre",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "n/a",
+"published": "2019-05-02",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An issue was discovered in the DICOM Part 10 File Format in the NEMA DICOM Standard 1995 through 2019b and continuing in current implementations. The 128-byte preamble of a DICOM file that complies \u2026",
+"vendor": "n/a"
+},
 "CVE-2019-11932": {
 "assigner": "facebook",
 "fetched": "2026-12-24",
@@ -2242,7 +2257,7 @@
 "assigner": "google_android",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Android",
 "published": "2019-10-11",
@@ -3217,7 +3232,7 @@
 "assigner": "apache",
 "cvss": 7.5,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-23",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Apache HTTP Server",
 "published": "2021-10-05",
@@ -4267,7 +4282,7 @@
 "assigner": "qualcomm",
 "cvss": 8.4,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-17",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Snapdragon",
 "published": "2023-12-05",
@@ -6851,6 +6866,21 @@
 "state": "PUBLISHED",
 "title": "WordPress Beautiful Cookie Consent Banner plugin <= 4.6.1 - Cross Site Scripting (XSS) Vulnerability",
 "vendor": "Nikel"
+},
+"CVE-2025-50165": {
+"assigner": "microsoft",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Windows 11 Version 24H2",
+"published": "2025-08-12",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Windows Graphics Component Remote Code Execution Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2025-52876": {
 "assigner": "JetBrains",
@@ -14992,6 +15022,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. A shortcut may be able to use sensitive \u2026",
+"vendor": "Apple"
+},
+"CVE-2026-132519": {
+"assigner": "apple",
+"cvss": 8.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Safari",
+"published": "2026-12-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. \u2026",
 "vendor": "Apple"
 },
 "CVE-2026-132566": {
@@ -24031,6 +24076,19 @@
 "title": "ECC 1.10.0 before 2.2.2 OS Command Injection via mcp-health-check Hook",
 "vendor": "affaan-m"
 },
+"CVE-2026-160591": {
+"assigner": "Vim",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Vim",
+"published": "2026-12-27",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can \u2026",
+"vendor": "Vim"
+},
 "CVE-2026-16232": {
 "assigner": "checkpoint",
 "cvss": 9.3,
@@ -25176,6 +25234,21 @@
 "ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Write-what-where Condition in Primary Bootloader",
+"vendor": "Qualcomm, Inc."
+},
+"CVE-2026-25302": {
+"assigner": "qualcomm",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-28",
+"found": true,
+"product": "Snapdragon",
+"published": "2026-10-06",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Improper Verification of Cryptographic Signature in Boot",
 "vendor": "Qualcomm, Inc."
 },
 "CVE-2026-25512": {
@@ -31201,7 +31274,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-24",
+"fetched": "2026-12-28",
 "found": true,
 "product": "Linux",
 "published": "2026-11-02",
