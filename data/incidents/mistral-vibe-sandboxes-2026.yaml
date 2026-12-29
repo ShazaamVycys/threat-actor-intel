@@ -1,0 +1,33 @@
+id: mistral-vibe-sandboxes-2026
+name: Mistral AI Vibe cloud-sandbox breach potentially exposing customers' source code, files and session histories
+category: breach
+status: contained
+activity: 2026-11 (sandboxes created 3-4 Nov 2026; access contained within a few hours)
+disclosed: 2026-12-24
+updated: 2026-12-28   # SecurityWeek 12-28 read 2026-12-29; Reddit-hosted customer notice and TV5Monde/AFP not read
+victims: Customers of Mistral AI's Vibe coding and productivity tools whose cloud sandboxes were created on 3-4 Nov 2026 ("limited number"; count not disclosed)
+sectors: [Technology, AI]
+countries: [France]
+watch: true
+keywords: [Mistral, Mistral AI, Mistral Vibe, Vibe sandbox]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (28 Dec 2026, citing Mistral's customer notice and its statement to AFP): Mistral began notifying customers on
+  24 December that an unidentified threat actor gained unauthorized access to a "limited number" of cloud sandboxes used by Vibe;
+  the affected sandboxes were created on 3 and 4 November and were active during the attack. Potentially exposed: source code
+  (GitHub repositories), files uploaded to Vibe and Vibe session content and history; Mistral told customers it "cannot confirm
+  precisely which data was present in each sandbox or what was actually copied". Data submitted after 4 November was not exposed.
+  Access was contained within a few hours; Mistral revoked stolen system credentials and decommissioned the affected sandboxes.
+  Access method, detection date and number of affected customers not disclosed. Separate from the May 2026 Mini Shai-Hulud
+  supply-chain intrusion into some Mistral code repositories.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/", reporter: SecurityWeek, date: 2026-12-28}
+  - {url: "https://www.reddit.com/r/MistralAI/comments/1yso4l0/security_issue/", reporter: "Mistral AI customer notice (Reddit copy, not read)", date: 2026-12-24}
+  - {url: "https://information.tv5monde.com/economie/incident-de-securite-en-novembre-chez-mistral-qui-depuis-renforce-sa-plateforme-2850529", reporter: "TV5Monde / AFP (not read)", date: 2026-12-28}
+ioc_feeds: []
+iocs: []
+notes: >
+  New in incident watch 12-29 06:40 (SecurityWeek lead). No IOCs published. Add access vector, customer count and any IOCs if Mistral publishes more.

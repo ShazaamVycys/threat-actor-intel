@@ -1,0 +1,36 @@
+id: blackboard-lms-2026
+name: Blackboard LMS breach via SSO configuration issue triggers global learning-platform shutdown (Dec 2026)
+category: breach
+status: ongoing
+activity: 2026-12 (LMS shut down early 26 Dec 2026; restoration began evening of 27 Dec)
+disclosed: 2026-12-26
+updated: 2026-12-28   # SecurityWeek 12-28 read 2026-12-29; Blackboard outage page and status page not read (fetch refused)
+victims: >
+  Blackboard (education-technology company) LMS customers worldwide (Americas, EMEA, APAC and the US government cloud) hit by the
+  shutdown; LMS environments of a "limited number" of customers accessed, with some institutions' data possibly compromised.
+  Universities posting notices include Boston University, Syracuse University, KU Leuven and the University of Antwerp.
+sectors: [Education, Technology]
+countries: [United States, Belgium]
+watch: true
+keywords: [Blackboard, Blackboard Learn, Anthology]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (28 Dec 2026, citing Blackboard CEO Matthew Pittinsky's letter and status page): Blackboard began shutting down its
+  learning management system early on 26 December and began restoration on the evening of 27 December, expecting most customers
+  back within 24-36 hours (some must change configuration to regain access). Per Blackboard, hackers accessed the LMS environments
+  of a "limited number" of customers via a single sign-on (SSO) configuration issue, and data of some educational institutions
+  "may have been compromised"; "Outside of these directly impacted institutions, no unauthorized access to data occurred". Data
+  types not stated. SecurityWeek: "It's unclear who is behind the attack ... No known cybercrime group appears to have taken credit".
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/", reporter: SecurityWeek, date: 2026-12-28}
+  - {url: "https://www.blackboard.com/outage-updates", reporter: "Blackboard CEO letter (not read - fetch refused)", date: 2026-12-27}
+  - {url: "https://status.blackboard.com/incidents/c35ypdd8l8zq", reporter: "Blackboard status page (not read)", date: 2026-12-26}
+  - {url: "https://www.bu.edu/tech/2026/12/26/blackboard-is-down/", reporter: "Boston University IT (not read)", date: 2026-12-26}
+ioc_feeds: []
+iocs: []
+notes: >
+  New in incident watch 12-29 06:40 (SecurityWeek lead). No IOCs published. Check Blackboard's outage page for affected-institution
+  count, data types and any IOCs; BleepingComputer has a "Blackboard confirms security breach behind global LMS outage" story (not read).

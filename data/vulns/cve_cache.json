@@ -176,6 +176,16 @@
 "title": "Multiple PHP remote file inclusion vulnerabilities in Qt quickteam 2 allow remote attackers to execute arbitrary PHP code via a URL in the (1) qte_web_path parameter to qte_web.php and the (2) \u2026",
 "vendor": "n/a"
 },
+"CVE-2009-3103": {
+"assigner": "microsoft",
+"fetched": "2026-12-29",
+"found": true,
+"product": "n/a",
+"published": "2009-09-08",
+"state": "PUBLISHED",
+"title": "Array index error in the SMBv2 protocol implementation in srv2.sys in Microsoft Windows Vista Gold, SP1, and SP2, Windows Server 2008 Gold and SP2, and Windows 7 RC allows remote attackers to execute \u2026",
+"vendor": "n/a"
+},
 "CVE-2009-4444": {
 "assigner": "mitre",
 "fetched": "2026-12-15",
@@ -2353,6 +2363,21 @@
 "title": "An issue was discovered in Jinja2 2.10. The from_string function is prone to Server Side Template Injection (SSTI) where it takes the \"source\" parameter as a template object, renders it, and then \u2026",
 "vendor": "n/a"
 },
+"CVE-2019-8394": {
+"assigner": "mitre",
+"cvss": 7.5,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "n/a",
+"published": "2019-02-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Zoho ManageEngine ServiceDesk Plus (SDP) before 10.0 build 10012 allows remote attackers to upload arbitrary files via login page customization.",
+"vendor": "n/a"
+},
 "CVE-2019-8442": {
 "assigner": "atlassian",
 "fetched": "2026-12-15",
@@ -2786,7 +2811,7 @@
 "assigner": "qualcomm",
 "cvss": 8.4,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-25",
+"fetched": "2026-12-29",
 "found": true,
 "product": "Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon \u2026",
 "published": "2021-05-07",
@@ -4764,6 +4789,21 @@
 "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab",
 "vendor": "GitLab"
 },
+"CVE-2024-0044": {
+"assigner": "google_android",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "Android",
+"published": "2024-03-11",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "In createSessionInternal of PackageInstallerService.java, there is a possible run-as any app due to improper input validation. This could lead to local escalation of privilege with no additional \u2026",
+"vendor": "Google"
+},
 "CVE-2024-0582": {
 "assigner": "redhat",
 "cvss": 7.8,
@@ -6212,6 +6252,21 @@
 "title": "Remote code execution in Wazuh server",
 "vendor": "wazuh"
 },
+"CVE-2025-24071": {
+"assigner": "microsoft",
+"cvss": 6.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "Windows 10 Version 1507",
+"published": "2025-03-11",
+"severity": "MEDIUM",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Microsoft Windows File Explorer Spoofing Vulnerability",
+"vendor": "Microsoft"
+},
 "CVE-2025-24472": {
 "assigner": "fortinet",
 "cvss": 8.1,
@@ -7030,7 +7085,7 @@
 "assigner": "Meta",
 "cvss": 10.0,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "found": true,
 "product": "react-server-dom-webpack",
 "published": "2025-12-03",
@@ -7893,6 +7948,21 @@
 "state": "PUBLISHED",
 "title": "Freeipa: ipa: freeipa: anonymous vlv proxy aci and delegated cn=config add permission allow unauthenticated ldap client to assume the admin identity",
 "vendor": "Red Hat"
+},
+"CVE-2026-102738": {
+"assigner": "GitHub_M",
+"cvss": 10.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "NPMplus",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "NPMplus: Unauthenticated path traversal exposes application secrets",
+"vendor": "ZoeyVid"
 },
 "CVE-2026-102764": {
 "assigner": "BT",
@@ -8801,6 +8871,21 @@
 "state": "PUBLISHED",
 "title": "Freeipa: idm: freeipa: krbprincipalmatch uniqueness bypass via whitespace-padded kerberos principal names (incomplete fix of cve-2025-4404 / cve-2025-7493)",
 "vendor": "Red Hat"
+},
+"CVE-2026-108107": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "phpnuxbill",
+"published": "2026-10-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "PHPNuxBill through 2025.3.20 Unauthenticated SQL Injection via radius.php",
+"vendor": "hotspotbilling"
 },
 "CVE-2026-108122": {
 "assigner": "redhat",
@@ -9814,7 +9899,7 @@
 "assigner": "microsoft",
 "cvss": 9.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-02",
+"fetched": "2026-12-29",
 "found": true,
 "product": "Microsoft Clarity",
 "published": "2026-11-23",
@@ -10111,7 +10196,7 @@
 "assigner": "oracle",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "found": true,
 "product": "Oracle Java SE",
 "published": "2026-11-17",
@@ -11260,6 +11345,21 @@
 "title": "Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-11964": {
+"assigner": "WPScan",
+"cvss": 9.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "User Registration & Membership",
+"published": "2026-07-13",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "User Registration & Membership < 5.2.2 - Unauthenticated PayPal Webhook Signature Verification Bypass Leading to Membership Activation",
+"vendor": "Unknown"
+},
 "CVE-2026-119741": {
 "assigner": "VulnCheck",
 "cvss": 8.7,
@@ -11379,6 +11479,32 @@
 "state": "PUBLISHED",
 "title": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
 "vendor": "SAP_SE"
+},
+"CVE-2026-120028": {
+"assigner": "zephyr",
+"cvss": 7.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "zephyr",
+"published": "2026-12-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "eSPI syscall verifiers validate the live user packet instead of the kernel copy, allowing user-mode kernel memory writes",
+"vendor": "zephyrproject"
+},
+"CVE-2026-120029": {
+"assigner": "zephyr",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "zephyr",
+"published": "2026-12-28",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "Kernel out-of-bounds read/write via oversized buffer_size in k_pipe_init syscall",
+"vendor": "zephyrproject"
 },
 "CVE-2026-120201": {
 "assigner": "VulnCheck",
@@ -13719,6 +13845,21 @@
 "state": "PUBLISHED",
 "title": "JeecgBoot flow-run Endpoint a.class RestTemplate.exchange server-side request forgery",
 "vendor": "n/a"
+},
+"CVE-2026-127006": {
+"assigner": "WPScan",
+"cvss": 7.1,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "Nexi XPay",
+"published": "2026-12-09",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Nexi XPay < 8.5.0 - Reflected XSS via 'id' Parameter",
+"vendor": "Unknown"
 },
 "CVE-2026-127027": {
 "assigner": "CERT-PL",
@@ -20604,6 +20745,21 @@
 "title": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access \u2026",
 "vendor": "Ivanti"
 },
+"CVE-2026-141323": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-29",
+"found": true,
+"product": "better-auth",
+"published": "2026-12-01",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "better-auth 1.2.6-beta.8 before 1.7.16 Authentication Bypass via Phone-Number Plugin Verification",
+"vendor": "better-auth"
+},
 "CVE-2026-141380": {
 "fetched": "2026-12-04",
 "found": false
@@ -22621,6 +22777,10 @@
 "title": "CESNET libnetconf2 2.0.1 through 4.6.4 Type Confusion via NETCONF Hello Handling",
 "vendor": "CESNET"
 },
+"CVE-2026-150156": {
+"fetched": "2026-12-29",
+"found": false
+},
 "CVE-2026-150222": {
 "assigner": "VulnCheck",
 "cvss": 5.3,
@@ -23344,6 +23504,21 @@
 "title": "Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-154827": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "monoscope",
+"published": "2026-12-17",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Monoscope before 0.6.32 SQL Injection via chart_data_shot query_sql Parameter",
+"vendor": "monoscope-tech"
+},
 "CVE-2026-155101": {
 "assigner": "mongodb",
 "cvss": 9.8,
@@ -23518,11 +23693,13 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "found": true,
 "product": "snipe-it",
 "published": "2026-12-19",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Snipe-IT before 8.8.1 Authentication Bypass via Remote User Header Spoofing",
 "vendor": "grokability"
@@ -23910,6 +24087,21 @@
 "state": "PUBLISHED",
 "title": "Janus WebRTC Server before 0.16.6 and 1.4.6 Heap Buffer Overflow via AudioBridge RNNoise Denoising",
 "vendor": "Meetecho"
+},
+"CVE-2026-159153": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "platypush",
+"published": "2026-12-23",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Platypush before 1.4.2 Unauthenticated Path Traversal via /resources/ Route",
+"vendor": "blacklight"
 },
 "CVE-2026-159159": {
 "assigner": "VulnCheck",
@@ -24341,6 +24533,51 @@
 "state": "PUBLISHED",
 "title": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke \u2026",
 "vendor": "LeedRSS"
+},
+"CVE-2026-160840": {
+"assigner": "VulnCheck",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "FS PBX",
+"published": "2026-12-28",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "FS PBX before 2.4.0 Missing Authorization via /api/domains/bulk-delete",
+"vendor": "nemerald-voip"
+},
+"CVE-2026-160967": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-29",
+"found": true,
+"product": "TestLink",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "TestLink version 1.9.20 and prior code injection vulnerability",
+"vendor": "TestLinkOpenSourceTRMS"
+},
+"CVE-2026-161211": {
+"assigner": "GitHub_M",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "validator",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+"vendor": "validator"
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -27121,7 +27358,7 @@
 "assigner": "Linux",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-24",
+"fetched": "2026-12-29",
 "found": true,
 "product": "Linux",
 "published": "2026-05-08",
@@ -30399,6 +30636,21 @@
 "state": "PUBLISHED",
 "title": "Netdata: Local Root via ndsudo Arbitrary socket_path \u2192 fail2ban-client Pickle RCE",
 "vendor": "netdata"
+},
+"CVE-2026-84255": {
+"assigner": "WPScan",
+"cvss": 9.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-29",
+"found": true,
+"product": "PrivateContent Free",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "PrivateContent Free < 1.6.0 and PrivateContent 7.0 - 9.3.9 - Unauthenticated Account Takeover",
+"vendor": "Unknown"
 },
 "CVE-2026-84434": {
 "assigner": "Wordfence",

@@ -1,0 +1,39 @@
+id: china-payment-firms-erp-2026
+name: AI-assisted attacks on settlement accounts of 50+ Chinese third-party payment firms via Kingdee/Yonyou ERP bank-direct-connect links
+category: crypto-theft
+status: ongoing
+activity: late 2026; latest wave on the night of 24 Dec 2026
+disclosed: 2026-12-26
+updated: 2026-12-28   # SiliconANGLE 12-27 (upd. 12-28) and SCMP 12-27 read 2026-12-29; Caixin and Bloomberg not read
+victims: >
+  Settlement accounts tied to direct bank-enterprise payment services at more than 50 third-party payment providers in mainland
+  China; at least one company lost "several million yuan". Most affected firms used Kingdee or Yonyou ERP systems connected to banks.
+sectors: [Financial Services]
+countries: [China]
+watch: true
+keywords: [Kingdee, Yonyou, bank-enterprise direct connection, China UnionPay, third-party payment]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Caixin (26 Dec 2026, via SiliconANGLE 27 Dec and South China Morning Post 27 Dec; Caixin not read directly): attackers using AI
+  tools hit settlement accounts linked to more than 50 Chinese third-party payment firms, the latest wave on Christmas Eve. Per
+  SiliconANGLE, attackers exploited weaknesses on the corporate side to enter ERP and office-automation systems (mostly Kingdee and
+  Yonyou), then modified system code to send transfer orders to banks through the bank-enterprise direct connection; in one case
+  the weak point was a fourth-party provider's interface (an agent of a Shanghai-based payment company), which a China UnionPay
+  source confirmed was compromised. Kingdee and Yonyou issued warnings on 25 December (Kingdee reportedly told customers to suspend
+  direct bank payments); banks urged clients to add approval steps. SCMP calls it the first reported mainland case in a wave of
+  AI-assisted attacks on financial institutions since late September. SiliconANGLE: "Missing from the Caixin report are details on
+  which AI tools were used in the attacks and who might be behind them."
+cves: []
+techniques: []
+sources:
+  - {url: "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/", reporter: SiliconANGLE (citing Caixin), date: 2026-12-27}
+  - {url: "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report", reporter: South China Morning Post (citing Caixin), date: 2026-12-27}
+  - {url: "https://finance.caixin.com/2026-12-26/102519369.html", reporter: "Caixin (primary, not read)", date: 2026-12-26}
+  - {url: "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin", reporter: "Bloomberg (not read)", date: 2026-12-27}
+ioc_feeds: []
+iocs: []
+notes: >
+  New in incident watch 12-29 06:40 (lead from news digest; Reuters also syndicated "AI-powered hack hits over 50 Chinese payment
+  firms, Caixin reports"). Category crypto-theft is used for fund theft (fiat). No IOCs, CVEs or named actor published. Possible
+  link to the wider ARTEX-related wave of AI-assisted bank intrusions (see [[artex-2026]]) is context from SiliconANGLE, not an attribution.

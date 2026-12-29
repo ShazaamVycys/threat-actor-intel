@@ -1,0 +1,44 @@
+id: wfx-loot-github-2026
+name: wfx-loot campaign - 4,837 compromised GitHub accounts probe 61,764 repositories and push a CI secret stealer via GitHub Actions and npm hooks
+category: supply-chain
+status: contained
+activity: 2026-11-10 to 2026-11-12
+disclosed: 2026-11-12
+updated: 2026-11-13   # BleepingComputer 11-12 and HackRead 11-13 read 2026-12-29; Aikido, StepSecurity and OX Security reports not read
+victims: >
+  Public GitHub repositories and their CI secrets: secrets stolen from at least 1,835 repositories (Aikido); compromised accounts
+  included ones belonging to Fortune 100 organizations, the US General Services Administration, the French government, Nextcloud
+  and WebdriverIO; Fly.io customers had a GitHub App token exposed through apps deployed from GitHub. About 50 accounts had
+  publishing rights on npm, PyPI, Go, crates or Packagist.
+sectors: [Technology, Software Development]
+countries: []
+watch: false
+keywords: [wfx-loot, wfx-docs, wfx-phantom, "docs: dependency audit notes", GhostAction, neuronai-studio]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Aikido (via BleepingComputer 12 Nov 2026 and HackRead 13 Nov): from about 12:45 UTC on 10 November, credentials of 4,837 GitHub
+  accounts were used to probe 61,764 repositories for write access with pull requests titled "docs: dependency audit notes" from
+  "wfx-docs" branches. Payloads were delivered by editing an existing GitHub Actions workflow, adding a workflow on a short-lived
+  branch, planting an npm install hook or (StepSecurity) inserting the payload into existing shell scripts. A ~1,500-line shell
+  script stole GitHub, AWS/Azure/GCP, developer and AI-service credentials, exchanged GitHub OIDC tokens for cloud sessions and
+  exfiltrated tarballs by HTTP POST (later samples from 12 Nov via Telegram only), then reverted changes and deleted workflow runs
+  and logs. Automated publishing produced malicious Packagist digitalelvis/neuronai-studio 3.14.3 and Go
+  github.com/onuragtas/docker-env v1.0.278 and v1.0.280. OX Security counted more than 66,200 probe PRs and malicious commits across
+  8,093 repositories. No actor named; overlaps with the 2025 GhostAction campaign, which Aikido assesses likely involves different actors.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/", reporter: BleepingComputer, date: 2026-11-12}
+  - {url: "https://hackread.com/hackers-stolen-github-accounts-target-repositories/", reporter: HackRead, date: 2026-11-13}
+  - {url: "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories", reporter: "Aikido (primary, not read)", date: 2026-11-12}
+  - {url: "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer", reporter: "StepSecurity (not read)", date: 2026-11}
+  - {url: "https://www.ox.security/blog/thousands-of-github-accounts-hijacked-with-wfx-loot-ci-secret-stealing-malware-via-github-actions-npm/", reporter: "OX Security (not read)", date: 2026-11}
+  - {url: "https://www.securityweek.com/attacker-targets-60000-github-repositories-in-credential-theft-campaign/", reporter: "SecurityWeek (not read - fetch refused)", date: 2026-11}
+ioc_feeds: []
+iocs: []
+notes: >
+  Added in incident watch 12-29 06:40 as a gap (major Nov 2026 supply-chain campaign not yet tracked; pyxcp-supply-chain-2026 mentions
+  "the November wfx campaign"). Exfiltration IPs/endpoints and hashes are in the Aikido, StepSecurity and OX Security reports, which were
+  not read; none keyed. Indicators named in articles (wfx-docs branch, PR title, package versions) are in summary/keywords, not iocs:.
+  Watch set false: activity ended mid-November and nothing new found; set true if new reporting or IOC files appear.
