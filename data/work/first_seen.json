@@ -1628,6 +1628,12 @@
 "hash": "b1c1c7a8eff5caa5",
 "updated": "2026-12-10"
 },
+"citrix-cem-cloud-2026": {
+"changed": "2026-12-29",
+"first": "2026-12-29",
+"hash": "4f006dd714cdf84c",
+"updated": "2026-12-29"
+},
 "cleverbridge-2026": {
 "changed": "2026-11-23",
 "first": "2026-11-22",
@@ -2547,10 +2553,10 @@
 "updated": "2026-12-18"
 },
 "quickfetch-skimmer-supply-chain-2026": {
-"changed": "2026-12-24",
+"changed": "2026-12-29",
 "first": "2026-12-24",
-"hash": "5b24d5aae39e610d",
-"updated": "2026-12-23"
+"hash": "3616d73afca14dd4",
+"updated": "2026-12-26"
 },
 "rackspace-spot-2026": {
 "changed": "2026-11-24",
@@ -2883,10 +2889,10 @@
 "updated": "2026-12-28"
 },
 "w3c-2026": {
-"changed": "2026-12-23",
+"changed": "2026-12-29",
 "first": "2026-12-23",
-"hash": "316a4059781cd551",
-"updated": "2026-12-23"
+"hash": "1ecdfbe281681a9f",
+"updated": "2026-12-29"
 },
 "weavelotus-redops-2026": {
 "changed": "2026-11-27",

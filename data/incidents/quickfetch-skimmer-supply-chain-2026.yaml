@@ -4,15 +4,16 @@ category: supply-chain
 status: ongoing
 activity: 2026-06 to 2026-12
 disclosed: 2026-12-23
-updated: 2026-12-23   # GBHackers 12-23 (relaying Sansec) read 2026-12-24; Sansec report not read (fetch not permitted)
+updated: 2026-12-26   # THN 12-26 (Supré, relaying Ohey/Sansec/ABC) read 2026-12-29; GBHackers 12-23 (relaying Sansec) read 2026-12-24; Sansec report not read (fetch not permitted)
 victims: >
   DigiCert online storefront (via OneLink translation service run by TransPerfect; working skimmer detected 22 Dec); Barnes & Noble
   (SparkNotes, Paper Source), Music & Arts and Musician's Friend (via a Clarip-hosted script modified 21 Dec); venue sites via a
-  SeatEngine loader; earlier ~72 small PrestaShop/OpenCart stores. Number of affected shoppers not established.
+  SeatEngine loader; earlier ~72 small PrestaShop/OpenCart stores; Supré (Australian fashion retailer, skimmer on checkout
+  10 Nov to 24 Dec 2026, 32,000+ customers' card data may have been stolen). Number of affected shoppers not established.
 sectors: [Retail, Technology, E-commerce]
-countries: [United States, United Kingdom]
+countries: [United States, United Kingdom, Australia]
 watch: true
-keywords: [QuickFetch, Sansec, DigiCert, OneLink, TransPerfect, Clarip, SeatEngine, selusogrowh, Magecart, WebRTC skimmer]
+keywords: [QuickFetch, KghRtc, Supré, Supre, Ohey, Sansec, DigiCert, OneLink, TransPerfect, Clarip, SeatEngine, selusogrowh, Magecart, WebRTC skimmer]
 attribution: CRIMINAL
 actors:
   - name: QuickFetch
@@ -24,11 +25,18 @@ summary: >
   Noble (SparkNotes, Paper Source), Music & Arts and Musician's Friend sites (21 Dec, cleaned the same day). Exfiltration uses a WebRTC
   data channel. Sansec linked Barnes & Noble to QuickFetch via domains registered in the same batch; the findings "do not establish how
   many shoppers were affected or confirm card theft at Barnes & Noble." Separate from the Yotpo breach ([[yotpo-barnes-noble-2026]]).
+  The Hacker News (26 Dec 2026): Supré disclosed that more than 32,000 customers may have had card data stolen by a skimmer on its
+  checkout page from 10 Nov to 24 Dec (per ABC News); Ohey and Sansec attribute it to the actor tracked as "KghRtc (aka QuickFetch)",
+  whose loader negotiates a WebRTC session over HTTPS encrypted with AES-256-GCM. Distinct from the RTCGnaw skimmer at Electrolux
+  Australia ([[electrolux-australia-skimmer-2026]]).
 cves: []
 techniques: []
 sources:
   - {url: "https://gbhackers.com/quickfetch-supply-chain-attacks", reporter: "GBHackers (relaying Sansec)", date: 2026-12-23}
   - {url: "https://sansec.io/research/quickfetch-supply-chain-attacks", reporter: "Sansec (not read)", date: 2026-12-23}
+  - {url: "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html", reporter: "The Hacker News (Supré; relaying Ohey, Sansec, ABC News)", date: 2026-12-26}
+  - {url: "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746", reporter: "ABC News (not read)", date: 2026-12-24}
+  - {url: "https://ohey.ca/research/christmas-2026-checkout-skimmers/", reporter: "Ohey (not read)", date: 2026-12-26}
 ioc_feeds: []
 iocs: []
-notes: "Sansec's report has an IOC table (loader/control domains, S3 loader buckets, RSA key fingerprint, WebRTC paths). It could not be fetched this run, and GBHackers is a secondary copy, so no IOCs were keyed in; capture them verbatim from the Sansec page in the next run."
+notes: "Sansec's report has an IOC table (loader/control domains, S3 loader buckets, RSA key fingerprint, WebRTC paths). It could not be fetched this run, and GBHackers is a secondary copy, so no IOCs were keyed in; capture them verbatim from the Sansec page in the next run. THN Supré article lists no Supré/KghRtc IOCs (its domains/IPs relate to RTCGnaw victims and a disputed NuCitrus correction), so none added."

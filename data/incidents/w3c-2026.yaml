@@ -4,7 +4,7 @@ category: breach
 status: contained
 activity: 2026-12-19 to 2026-12-20
 disclosed: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-29   # CISA KEV 12-29 (CVE-2026-161211, Nu.Validator code generation)
 victims: >
   World Wide Web Consortium (W3C): W3C account password hashes, internal databases with member and participant records,
   staff and board email, internal documents and support tickets (including restricted member and board documents), source
@@ -12,7 +12,7 @@ victims: >
 sectors: [Technology, Non-profit]
 countries: []
 watch: true
-keywords: [W3C, Nu HTML Checker, vnu, validator.w3.org, Schematron, Saxon, GHSA-h42g-x9f9-rgvr]
+keywords: [W3C, CVE-2026-161211, Nu HTML Checker, vnu, validator.w3.org, Schematron, Saxon, GHSA-h42g-x9f9-rgvr]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -26,7 +26,9 @@ summary: >
   motive." All W3C account passwords were reset, SSH keys/tokens/sessions revoked and servers rebuilt. Nu HTML Checker before
   26.12.22 is affected (fix restricts to preloaded schemas and removes Schematron support); no CVE assigned. Operators of
   self-hosted Nu HTML Checker instances should upgrade and rotate credentials the checker could reach.
-cves: []
+  CISA added CVE-2026-161211 (Validator Nu.Validator, improper control of generation of code) to KEV on 29 Dec 2026 with a
+  1 Jan 2027 deadline; taken here as the CVE for this RCE (same product and flaw class; the CVE-to-GHSA link was not read).
+cves: [CVE-2026-161211]
 techniques: []
 sources:
   - {url: "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/", reporter: BleepingComputer, date: 2026-12-23}
@@ -34,4 +36,4 @@ sources:
   - {url: "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr", reporter: "Nu HTML Checker GitHub advisory (not read)", date: 2026-12-22}
 ioc_feeds: []
 iocs: []
-notes: "No IOCs published in the BleepingComputer article. W3C blog and GHSA advisory could not be fetched this run; W3C promised a fuller incident report - check it for IOCs."
+notes: "CVE-2026-161211 link to GHSA-h42g-x9f9-rgvr inferred from the KEV entry (cve.org record not read). No IOCs published in the BleepingComputer article. W3C blog and GHSA advisory could not be fetched this run; W3C promised a fuller incident report - check it for IOCs."

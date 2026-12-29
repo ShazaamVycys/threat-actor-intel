@@ -1,0 +1,42 @@
+id: citrix-cem-cloud-2026
+name: Citrix Endpoint Management cloud service breach via Apache Axis 1.4 flaw (CVE-2026-90436); customer credentials, keys and device data stolen
+category: breach
+status: contained
+activity: 2026-12-24
+disclosed: 2026-12-28
+updated: 2026-12-29
+victims: >
+  Citrix (Cloud Software Group) Endpoint Management (CEM) hosted service and "some" of its customers (number not disclosed).
+  Depending on the customer: user names, email addresses, mobile numbers, device details including location history, directory and
+  gateway settings, and credentials, tokens, certificates and keys configured in the service (AD/Entra ID and LDAP bind passwords,
+  Wi-Fi/VPN passwords pushed by policy, Apple APNs certificates and VPP/DEP tokens). Separately, exploitation observed against
+  unmitigated on-prem XenMobile Server instances.
+sectors: [Technology, Cloud]
+countries: []
+watch: true
+keywords: [Citrix, Citrix Endpoint Management, XenMobile, CTX697472, Apache Axis, CVE-2026-90436]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Hacker News (29 Dec 2026), describing Citrix's incident notice of Monday 28 Dec: an attacker took over a cloud server of the
+  Citrix Endpoint Management hosted service, which ran the end-of-life Apache Axis 1.4 SOAP engine vulnerable to CVE-2026-90436
+  (class loading before authentication, code execution; CISA KEV 18 Nov 2026), and reached service credentials, customer databases
+  and backup data, copying customer data on Thursday 24 Dec. Citrix treats every credential and key stored in the service for an
+  affected customer as exposed, encrypted values included. Citrix blocked the attacker's network addresses, rebuilt the service,
+  removed Apache Axis, rotated the secrets it manages and notified affected customers directly; it reports no evidence other Citrix
+  or Cloud Software Group products were accessed. Cloud customers are told to rotate API keys and tokens (Apple VPP/DEP), renew
+  certificates (APNs), reset AD/Entra ID and LDAP bind credentials, change policy-pushed Wi-Fi/VPN passwords, review activity since
+  24 Dec and warn users about phishing. Citrix bulletin CTX697472 (critical) covers exploitation of CVE-2026-90436 against unmitigated
+  on-prem XenMobile Server; fixes are the 10.15 Rolling Patch 15 Hotfix and 10.16 Rolling Patch 10 Hotfix (base rolling patches do not
+  include the fix). The same CVE was earlier exploited against Atlassian Confluence Data Center and N-able N-central (Rapid7).
+  Attacker not named.
+cves: [CVE-2026-90436]
+techniques: []
+sources:
+  - {url: "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html", reporter: The Hacker News, date: 2026-12-29}
+  - {url: "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/", reporter: "Citrix incident notice (not read: fetch not permitted)", date: 2026-12-28}
+  - {url: "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697472", reporter: "Citrix bulletin CTX697472 (not read)", date: 2026-12-28}
+  - {url: "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited/", reporter: "Rapid7 (not read)", date: 2026-11-13}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs in The Hacker News article (Citrix says it blocked the attacker's network addresses but none are published there). Citrix notice and CTX697472 could not be fetched this run - check them for IOCs. The Record and CSO Online coverage could not be fetched. Related: n-able-mail-assure-2026 (same CVE)."
