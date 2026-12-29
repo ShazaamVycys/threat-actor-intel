@@ -4,12 +4,12 @@ category: exploitation
 status: ongoing
 activity: 2026-12
 disclosed: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-29   # SecurityWeek 12-29 read 2026-12-29; PaperCut bulletin 29 Dec not read (fetch refused)
 victims: Organizations running internet-facing PaperCut NG/MF print-management servers (26.0.7, 25.0.14 and earlier); number of compromised servers not disclosed
 sectors: [Multiple, Education]
 countries: []
 watch: true
-keywords: [PaperCut, PaperCut NG, PaperCut MF, NG/MF, 26.0.8, 25.0.15]
+keywords: [PaperCut, PaperCut NG, PaperCut MF, NG/MF, 26.0.8, 25.0.15, CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -22,11 +22,22 @@ summary: >
   Deploy are not affected. PaperCut says the attacks were likely timed to year-end staffing. No attacker named; THN says it is unclear
   whether this is linked to the Aug-Sep 2026 PaperCut zero-day campaign (CVE-2026-81578 / CVE-2026-82078, on CISA KEV 31 Aug).
   Separate from the 10 Dec 2026 PaperCut bulletin (CVE-2026-94182 and others, not known exploited at the time).
-cves: []
+  Update (SecurityWeek, 29 Dec 2026, on PaperCut's 29 Dec security bulletin): PaperCut fixed 7 flaws in 26.0.8 / 25.0.15; chaining
+  "up to 4" gives RCE: CVE-2026-160619 (CVSS 9.2, deserialization of untrusted data, unauthenticated RCE), CVE-2026-160620 (9.2,
+  privilege escalation via improper Unicode username normalization), CVE-2026-160621 (7.5, installs upgraded from before 22.1.1, code
+  execution as the Application Server account), CVE-2026-160616 (7.1, missing permission checks), CVE-2026-160617 (7.1, incomplete
+  external API read-access deny list, MF), CVE-2026-150054 (6.3, Release Station token issue), CVE-2026-160618 (5.9, scan-to-folder
+  destination not validated, MF). PaperCut "has not specified which of these vulnerabilities have been exploited in the wild" and
+  reports "a limited number of reports of attacks from customers"; Anthropic's security researchers analyzed the in-the-wild exploits
+  and identified the attack chain (researcher credit, not attacker attribution). No attacker named. PaperCut's bulletin includes
+  additional IOCs (not read).
+cves: [CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
 sources:
   - {url: "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/", reporter: "PaperCut (advance notice, not read directly)", date: 2026-12-24}
   - {url: "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/", reporter: BleepingComputer, date: 2026-12-24}
   - {url: "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html", reporter: The Hacker News, date: 2026-12-24}
+  - {url: "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/", reporter: SecurityWeek, date: 2026-12-29}
+  - {url: "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/", reporter: "PaperCut security bulletin (not read - fetch refused)", date: 2026-12-29}
 ioc_feeds: []
 iocs: []
 notes: >

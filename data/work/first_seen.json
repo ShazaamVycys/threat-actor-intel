@@ -1982,6 +1982,12 @@
 "hash": "0616bc2e9a588cce",
 "updated": "2026-12-11"
 },
+"halopsa-halo2shell-2026": {
+"changed": "2026-12-29",
+"first": "2026-12-29",
+"hash": "96bd50f5e2c011d5",
+"updated": "2026-12-29"
+},
 "hargreaves-lansdown-2026": {
 "changed": "2026-12-09",
 "first": "2026-12-09",
@@ -2439,10 +2445,10 @@
 "updated": "2026-12-24"
 },
 "papercut-ngmf-zero-days-dec-2026": {
-"changed": "2026-12-27",
+"changed": "2026-12-29",
 "first": "2026-12-27",
-"hash": "d8ced8d73ac9a7e5",
-"updated": "2026-12-24"
+"hash": "be3c0807fcc8f21d",
+"updated": "2026-12-29"
 },
 "paribu-hot-wallet-2026": {
 "changed": "2026-12-26",
