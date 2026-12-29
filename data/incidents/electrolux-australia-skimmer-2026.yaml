@@ -1,0 +1,34 @@
+id: electrolux-australia-skimmer-2026
+name: Electrolux Australia card-skimming attack on five appliance-brand websites (Electrolux, Westinghouse, AEG, BeefEater, Unilux), online payments suspended
+category: data-theft
+status: contained
+activity: "2026-09-01 to 2026-12-25"
+disclosed: 2026-12-26
+updated: 2026-12-27   # AAP via The Nightly 12-26 (upd. 12-27) and The New Daily 12-27 read 2026-12-29; no Electrolux notice read
+victims: >
+  Electrolux (Australia): online payment portals on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites.
+  Customers who entered card details at checkout between 1 Sep and 25 Dec 2026 may be affected; number not stated.
+sectors: [Retail, Manufacturing]
+countries: [Australia]
+watch: true
+keywords: ["Electrolux", "Westinghouse", "BeefEater", "Unilux", "card skimmer"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  AAP (26-27 Dec 2026), citing an Electrolux spokesman: initial investigations indicate skimmer software was on the five brand
+  websites from 1 September to 25 December 2026; the breach was found on Christmas Day and the payment portals were taken down.
+  Researcher Scott Helme first detected live skimmer code on the checkout pages (active on 8 Sep per his estimate); per Helme the
+  skimmer showed a fake card form styled for each brand that took card number, expiry and CVV. Electrolux says there is "no
+  evidence that our core systems or databases were compromised"; all websites have been remediated and checkout restored.
+  Investigations ongoing; no actor named.
+cves: []
+techniques: []
+sources:
+  - {url: "https://thenightly.com.au/australia/electrolux-says-no-evidence-systems-compromised-in-card-skimming-hack-as-websites-return-online-for-customers-c-23342100", reporter: "AAP (via The Nightly)", date: 2026-12-26}
+  - {url: "https://www.thenewdaily.com.au/news/2026/12/27/electrolux-card-skimming", reporter: "The New Daily / AAP", date: 2026-12-27}
+  - {url: "https://twitter.com/Scott_Helme/status/2136168700222820435", reporter: "Scott Helme (not read)", date: 2026-12}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published in the articles; Helme's post (skimmer details, possibly exfiltration domain) not read. Earlier ChannelNews
+  reporting mentioned separate ransomware claims against Electrolux - not verified, not included. From queue.txt.

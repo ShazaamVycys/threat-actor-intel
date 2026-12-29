@@ -1,0 +1,33 @@
+id: university-of-arizona-2026
+name: University of Arizona cyberattack forces removal of NetID access to Microsoft 365 and most campus systems; winter session delayed
+category: other
+status: ongoing
+activity: 2026-12-24
+disclosed: 2026-12-26
+updated: 2026-12-28   # The Record 12-28 and AZFamily 12-26 read 2026-12-29; it.arizona.edu/incident not read
+victims: >
+  University of Arizona (Tucson; 54,000+ students): access removed to all systems requiring a NetID and password, including
+  Microsoft 365 (Outlook, Teams), UAccess, EDGE Learning, Brightspace and Box; campus WiFi down; winter session classes delayed.
+  No data theft reported.
+sectors: [Education]
+countries: [United States]
+watch: true
+keywords: ["University of Arizona", "UArizona"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The university announced on 26 Dec 2026 that a "cybersecurity incident" on Christmas Eve led it to remove, as a precaution,
+  access to systems requiring a NetID and password (Microsoft 365, UAccess, EDGE Learning, Brightspace, Box). The Record (28 Dec):
+  as of 27 Dec winter session classes were delayed and campus WiFi still down; professors had no email since 24 Dec; the
+  university is working "around the clock with third-party vendors and cyber experts" and gave no timeline. Cause, data access
+  and actor not disclosed; no source links it to the Carnegie Mellon / Duke incidents (cmu-duke-2026).
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/arizona-cyberattack-university-ai", reporter: The Record, date: 2026-12-28}
+  - {url: "https://www.azfamily.com/2026/12/26/university-arizona-restricts-system-access-after-cybersecurity-incident/", reporter: AZFamily, date: 2026-12-26}
+  - {url: "https://it.arizona.edu/incident", reporter: "University of Arizona (not read)", date: 2026-12-26}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. The Record headline mentions AI, but the article cites no source saying the Arizona attack was AI-enabled.

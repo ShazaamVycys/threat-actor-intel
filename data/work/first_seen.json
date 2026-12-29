@@ -1754,6 +1754,12 @@
 "hash": "ca1e0227f7b6527a",
 "updated": "2026-12-01"
 },
+"electrolux-australia-skimmer-2026": {
+"changed": "2026-12-29",
+"first": "2026-12-29",
+"hash": "61bb93cce3c9a033",
+"updated": "2026-12-27"
+},
 "entra-device-code-phishing-2026": {
 "changed": "2026-12-04",
 "first": "2026-12-04",
@@ -2779,6 +2785,12 @@
 "first": "2026-12-07",
 "hash": "fe106522ef3c4778",
 "updated": "2026-12-01"
+},
+"university-of-arizona-2026": {
+"changed": "2026-12-29",
+"first": "2026-12-29",
+"hash": "171754cb0efb322c",
+"updated": "2026-12-28"
 },
 "us-cyber-command-2026": {
 "changed": "2026-12-10",
