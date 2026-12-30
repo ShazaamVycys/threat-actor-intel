@@ -1,0 +1,39 @@
+id: samsung-chip-supplier-certificate-2026
+name: Samsung Electronics chip division breach via supplier's stolen certificate
+category: supply-chain
+status: ongoing
+activity: 2026-12-06 to 2026-12-08 (about 53 hours; detected 9 Dec, reported to authorities 11 Dec)
+disclosed: 2026-12-27
+updated: 2026-12-28
+victims: >
+  Samsung Electronics semiconductor (Device Solutions) division: 1,625 contact records of staff taken from a cloud
+  document-sharing platform (975 mobile numbers, 145 of them with names; 642 office numbers), partly from a Knox Meeting
+  error log. The supplier whose certificate was stolen is not named.
+sectors: [Technology, Semiconductors]
+countries: [South Korea]
+watch: true
+keywords: [Samsung, Samsung Electronics, Device Solutions, Knox Meeting, supplier certificate]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Korean media citing Samsung's report to the Personal Information Protection Commission (PIPC), via documents given to MP
+  Kim Hyung-yun (Hankyoreh, Seoul Economic Daily, Korea Economic Daily, ZDNet Korea, 27 Dec 2026; summarised by Cybernews and
+  TNW, 28 Dec): attackers broke into a supplier's source-code repository, took a digital certificate stored there, used it to
+  bypass account authentication and reach a document-sharing platform and cloud storage used by Samsung's chip division, and
+  downloaded files between 6 and 8 Dec. Samsung noticed on the evening of 9 Dec and reported on 11 Dec; PIPC (with KISA,
+  per Escudo Digital) opened an official investigation on 23 Dec. Samsung says it removed 15 related certificates, suspended
+  the application, blocked external-network logins and added monitoring. No attacker named; Escudo Digital: no evidence of
+  ransomware. An earlier IT Chosun report (11 Dec, via Android Headlines) described attackers using an outsourcing
+  partner's stolen access credentials to enter Samsung Electronics' cloud work system and take thousands of office
+  documents (over 10GB); it is not confirmed that this is the same incident.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.hani.co.kr/arti/economy/economy_general/1293821.html", reporter: The Hankyoreh, date: 2026-12-27}
+  - {url: "https://en.sedaily.com/politics/2026/12/27/samsung-chip-staff-data-leaked-after-supplier-hacking", reporter: Seoul Economic Daily, date: 2026-12-27}
+  - {url: "https://cybernews.com/security/samsung-supplier-breach-stolen-certificate-staff-data/", reporter: Cybernews, date: 2026-12-28}
+  - {url: "https://thenextweb.com/news/samsung-data-leak-chip-division-supplier-stolen-certificate", reporter: TNW, date: 2026-12-28}
+  - {url: "https://it.chosun.com/news/articleView.html?idxno=3000000003183", reporter: IT Chosun, date: 2026-12-11}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or attribution published. Korean primary articles and PIPC documents not read directly (figures via Cybernews, TNW, Escudo Digital). Supplier not named. Whether the 11 Dec IT Chosun report (10GB of documents) is the same incident is unconfirmed."

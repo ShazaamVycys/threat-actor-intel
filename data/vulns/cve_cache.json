@@ -2277,7 +2277,7 @@
 "assigner": "google_android",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "found": true,
 "product": "Android",
 "published": "2019-10-11",
@@ -19432,7 +19432,7 @@
 "assigner": "glibc",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-13",
+"fetched": "2026-12-30",
 "found": true,
 "product": "glibc",
 "published": "2026-12-08",
@@ -24059,6 +24059,16 @@
 "title": "netfilter: nf_conntrack_reasm: do not set transport header to fragment header",
 "vendor": "Linux"
 },
+"CVE-2026-157840": {
+"assigner": "Linux",
+"fetched": "2026-12-30",
+"found": true,
+"product": "Linux",
+"published": "2026-12-29",
+"state": "PUBLISHED",
+"title": "ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4",
+"vendor": "Linux"
+},
 "CVE-2026-157914": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -24071,6 +24081,21 @@
 "state": "PUBLISHED",
 "title": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 Unauthenticated RCE via Admin.cfc invoke()",
 "vendor": "lucee"
+},
+"CVE-2026-158040": {
+"assigner": "AMZN",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "djl",
+"published": "2026-12-22",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+"vendor": "Amazon"
 },
 "CVE-2026-1581": {
 "assigner": "Wordfence",
@@ -25161,6 +25186,23 @@
 "state": "PUBLISHED",
 "title": "Mercury B360G dms Service buffer overflow",
 "vendor": "Mercury"
+},
+"CVE-2026-161950": {
+"assigner": "VulnCheck",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "twenty",
+"published": "2026-12-29",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up",
+"vendor": "twentyhq"
+},
+"CVE-2026-162129": {
+"fetched": "2026-12-30",
+"found": false
 },
 "CVE-2026-16232": {
 "assigner": "checkpoint",
@@ -26328,7 +26370,7 @@
 "assigner": "qualcomm",
 "cvss": 7.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-29",
+"fetched": "2026-12-30",
 "found": true,
 "product": "Snapdragon",
 "published": "2026-10-06",
@@ -30909,7 +30951,7 @@
 "assigner": "Ping Identity",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "found": true,
 "product": "PingIDM",
 "published": "2026-12-02",

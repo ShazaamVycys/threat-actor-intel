@@ -1,23 +1,24 @@
 # What's new — last 7 days (2026-12-24 to 2026-12-30)
 
-Built 2026-12-30 00:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-30 06:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 2 / 1 |
-| Incidents — new / updated | 42 / 9 |
+| Incidents — new / updated | 43 / 9 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 16 |
 | CISA KEV additions | 7 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 3 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **24** |
-| Other critical CVEs with new PoCs/exploits | 66 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **25** |
+| Other critical CVEs with new PoCs/exploits | 68 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-30` **[CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325)** Ping Identity PingIDM — Incorrect Permission Assignment for Policy Objects · CVSS 9.3 · EPSS 0.0768 · _incident: pingam-cve-2026-133146_ — [GitHub](https://github.com/mayur-esh/PingIDM)
 - `2026-12-30` **[CVE-2026-114015](https://www.cve.org/CVERecord?id=CVE-2026-114015)** Apple HomePod — A certificate validation issue was addressed with improved certificate validation. This issue is fixed in … · CVSS 8.1 · EPSS 0.0153 · _incident: ios-mobilebackup-cve-2026-145459_ — [GitHub](https://github.com/xiki45/loon-cve114015-mitm) · [GitHub](https://github.com/nhutHao05/mdm-mitm-windows-assets) · [GitHub](https://github.com/asisamko/cve-2026-114015-bruce) +15
 - `2026-12-29` **[CVE-2026-60004](https://www.cve.org/CVERecord?id=CVE-2026-60004)** Gitea Gitea — Gitea before 1.27.1 allows remote code execution via the diffpatch API through Git hook installation. · CVSS 9.8 · EPSS 0.9905 · _CISA KEV 2026-08-25; CISA ADP: exploitation active_ — [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/forgejo_diffpatch_hook_rce.rb)
 - `2026-12-29` **[CVE-2026-142383](https://www.cve.org/CVERecord?id=CVE-2026-142383)** Fortinet FortiWeb — An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet … · CVSS 9.8 · EPSS 0.7819 · _incident: fortiweb-cve-2026-142383; CISA KEV 2026-12-16; CISA ADP: exploitation active_ — [GitHub](https://github.com/Christbowel/fortiweb2admin) · [Metasploit](https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb)
@@ -57,6 +58,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 **New**
 - `2026-12-30` **Ansible Galaxy (Red Hat) registry compromise via collection-import zero-day; admin credentials and API/GitHub tokens exposed** (`ansible-galaxy-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
 - `2026-12-30` **Phoenix Contact (German industrial automation maker) cyberattack with data theft forces IT systems offline** (`phoenix-contact-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)
+- `2026-12-30` **Samsung Electronics chip division breach via supplier's stolen certificate** (`samsung-chip-supplier-certificate-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-28 — [hani.co.kr](https://www.hani.co.kr/arti/economy/economy_general/1293821.html)
 - `2026-12-29` **Citrix Endpoint Management cloud service breach via Apache Axis 1.4 flaw (CVE-2026-90436); customer credentials, keys and device data stolen** (`citrix-cem-cloud-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [thehackernews.com](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
 - `2026-12-29` **HaloPSA "Halo2Shell" unauthenticated RCE zero-day (CVE-2026-160777) exploited one day after public PoC; Halo takes hosted PSA offline** (`halopsa-halo2shell-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
 - `2026-12-29` **Blackboard LMS breach via SSO configuration issue triggers global learning-platform shutdown (Dec 2026)** (`blackboard-lms-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-28 — [securityweek.com](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
@@ -137,6 +139,8 @@ _Nothing new._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-30` **[CVE-2026-161950](https://www.cve.org/CVERecord?id=CVE-2026-161950)** twentyhq twenty — Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-161950)
+- `2026-12-30` **[CVE-2026-158040](https://www.cve.org/CVERecord?id=CVE-2026-158040)** Amazon djl — Code execution via loading of bundled precompiled classes in Amazon Deep Java … · CVSS 9.8 · EPSS 0.0123 — [GitHub](https://github.com/xnamishx/djl-serving-customoplibrary-rce)
 - `2026-12-30` **[CVE-2026-154827](https://www.cve.org/CVERecord?id=CVE-2026-154827)** monoscope-tech monoscope — Monoscope before 0.6.32 SQL Injection via chart_data_shot query_sql Parameter · CVSS 9.8 · EPSS 0.0150 — [GitHub](https://github.com/CrashizVok/CVE-2026-154827) · [GitHub](https://github.com/Keller-EC/CVE-2026-154827)
 - `2026-12-29` **[CVE-2026-89026](https://www.cve.org/CVERecord?id=CVE-2026-89026)** Issabel Foundation Issabel Framework — Issabel Framework Hard-coded JWT Key RCE via pbxapi/manager/originate · CVSS 9.8 · EPSS 0.0410 — [GitHub](https://github.com/engr-shahriar/Issabel-CVE-2026-89026-Inspect-and-Protect)
 - `2026-12-29` **[CVE-2026-84255](https://www.cve.org/CVERecord?id=CVE-2026-84255)** Unknown PrivateContent Free — PrivateContent Free < 1.6.0 and PrivateContent 7.0 - 9.3.9 - Unauthenticated … · CVSS 9.8 · EPSS 0.0031 — [GitHub](https://github.com/Mushr00w/CVE-2026-84255) · [GitHub](https://github.com/dan-codeScript/CVE-2026-84255)
@@ -195,12 +199,10 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-25` **[CVE-2026-156569](https://www.cve.org/CVERecord?id=CVE-2026-156569)** webmin webmin — Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field … · CVSS 9.8 · EPSS 0.0424 — [GitHub](https://github.com/Nxploited/CVE-2026-156569)
 - `2026-12-25` **[CVE-2026-155101](https://www.cve.org/CVERecord?id=CVE-2026-155101)** MongoDB Ops Manager — A case-fold twin's reset token sets the Global Owner's password · CVSS 9.8 · EPSS 0.0883 — [GitHub](https://github.com/gagaltotal/CVE-2026-155101-poc) · [GitHub](https://github.com/Christbowel/CVE-2026-155101-POC) · [GitHub](https://github.com/Dannners/CVE-2026-155101_POC)
 - `2026-12-25` **[CVE-2026-14284](https://www.cve.org/CVERecord?id=CVE-2026-14284)** keras-team keras-team/keras — Arbitrary Code Execution in keras-team/keras · CVSS 9.8 · EPSS 0.0074 — [GitHub](https://github.com/Nxploited/CVE-2026-14284) · [GitHub](https://github.com/googlesky/CVE-2026-14284)
-- `2026-12-24` **[CVE-2026-98432](https://www.cve.org/CVERecord?id=CVE-2026-98432)** Linux Linux — ipv4: free inet_opt and ireq_opt after an RCU grace period · CVSS 9.8 · EPSS 0.8511 — [GitHub](https://github.com/Jamlee/oppo_r17pro_su)
-- `2026-12-24` **[CVE-2026-82104](https://www.cve.org/CVERecord?id=CVE-2026-82104)** Teltonika Networks RUT — API permission bypass via logic bug · CVSS 9.4 · EPSS 0.0049 — [GitHub](https://github.com/Christbowel/CVE-2026-82104-POC)
-- …and 6 more (see `vulnerabilities.xlsx`)
+- …and 8 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
 - **PromptLayer breach, customers' AI API keys stolen, company shut down** — [promptlayer.com](https://promptlayer.com) — lead from THN ThreatsDay 2026-12-24; daily refresh 12-25: PromptLayer's own notice could not be fetched; RuntimeWire (12-20) says dashboard and API taken offline during a security investigation and …
 - **Apache Software Foundation infrastructure compromise via public Apache Syncope demo instance (CVE-2026-149407)** — [infra.apache.org](https://infra.apache.org/blog/security-notice-2026.html) — lead from incident watch 12-28 18:40 via Check Point weekly report 12-28 (attackers used the Syncope demo instance to reach internal systems, backups and credentials); ASF notice could not be fetched …
-- **Google confirms hackers stole Gemini 4 AI model code** — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) — lead from incident watch 12-30 00:40 (BleepingComputer headline in search); article fetch failed (server error) and search found no other reporting - verify date, scope and Google's statement
+- **Google confirms hackers stole Gemini 4 AI model code** — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) — lead from incident watch 12-30 00:40 (BleepingComputer headline in search); article fetch failed (server error) and search found no other reporting - verify date, scope and Google's statement; …
