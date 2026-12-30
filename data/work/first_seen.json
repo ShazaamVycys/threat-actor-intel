@@ -1538,6 +1538,12 @@
 "hash": "00ffa369e0a33c80",
 "updated": "2026-12-03"
 },
+"bytedance-ui-tars-mcp-cve-2026-81735": {
+"changed": "2026-12-30",
+"first": "2026-12-30",
+"hash": "2b9919bc827f3811",
+"updated": "2026-12-30"
+},
 "caixa-geral-depositos-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
@@ -1849,6 +1855,12 @@
 "first": "2026-12-10",
 "hash": "0cdf5e9cf3496e58",
 "updated": "2026-12-10"
+},
+"eztaxreturn-2026": {
+"changed": "2026-12-30",
+"first": "2026-12-30",
+"hash": "0c4a39b30bf4ef7d",
+"updated": "2026-12-30"
 },
 "f5-bigip-apm-cve-2026-145717": {
 "changed": "2026-12-13",
@@ -2961,10 +2973,10 @@
 "updated": "2026-12-01"
 },
 "wyoming-state-2026": {
-"changed": "2026-12-22",
+"changed": "2026-12-30",
 "first": "2026-12-22",
-"hash": "c92a98d11d8d6980",
-"updated": "2026-12-22"
+"hash": "177137d32c259556",
+"updated": "2026-12-30"
 },
 "xen-orchestra-vsa-2026-062": {
 "changed": "2026-12-04",

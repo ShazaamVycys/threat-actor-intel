@@ -1,0 +1,27 @@
+id: eztaxreturn-2026
+name: "ezTaxReturn breach exposes SSNs and tax documents of ~2.6 million customers"
+category: breach
+status: ongoing
+activity: "2026-12-10 (breach date per Oregon and Wisconsin listings)"
+disclosed: 2026-12-21
+updated: 2026-12-30   # SecurityWeek 12-30 read 2026-12-30; Wisconsin DATCP listing not read (fetch refused)
+victims: "ezTaxReturn (US online tax preparation service); approximately 2.6 million customers per state listings"
+sectors: [Financial Services]
+countries: [United States]
+watch: true
+keywords: ["ezTaxReturn"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (30 Dec 2026): state breach listings in Oregon and Wisconsin show ezTaxReturn suffered a breach on 10 Dec 2026
+  affecting "approximately 2.6 million customers"; Wisconsin DATCP's public notice (21 Dec) lists names, Social Security numbers,
+  W-2 wage and income details and other tax documents. How the breach occurred and whether data was exfiltrated is unclear;
+  "No known cybercrime group appears to have taken credit." No company statement or notification letter located.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/", reporter: SecurityWeek, date: 2026-12-30}
+  - {url: "https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx", reporter: Wisconsin DATCP, date: 2026-12-21}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Wisconsin DATCP listing not read (fetch refused); facts via SecurityWeek."

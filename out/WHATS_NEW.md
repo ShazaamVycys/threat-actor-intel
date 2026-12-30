@@ -1,19 +1,19 @@
 # What's new — last 7 days (2026-12-24 to 2026-12-30)
 
-Built 2026-12-30 12:20 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-30 18:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 2 / 1 |
-| Incidents — new / updated | 45 / 9 |
+| Incidents — new / updated | 47 / 10 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 16 |
 | CISA KEV additions | 7 |
-| New vendor IOC reports (radar) | 6 |
+| New vendor IOC reports (radar) | 7 |
 | Leads waiting in the incident queue | 2 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **27** |
-| Other critical CVEs with new PoCs/exploits | 69 |
+| Other critical CVEs with new PoCs/exploits | 73 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -58,6 +58,8 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-30` **ByteDance UI-TARS MCP servers unauthenticated command execution (CVE-2026-81735, CVSS 10) exploited in the wild; fix never published to npm** (`bytedance-ui-tars-mcp-cve-2026-81735`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
+- `2026-12-30` **ezTaxReturn breach exposes SSNs and tax documents of ~2.6 million customers** (`eztaxreturn-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 - `2026-12-30` **Ansible Galaxy (Red Hat) registry compromise via collection-import zero-day; admin credentials and API/GitHub tokens exposed** (`ansible-galaxy-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
 - `2026-12-30` **Google Gemini testing-environment intrusion; copies of Gemini 4 Hydrogen and Gemini 4 Carbon models exfiltrated** (`google-gemini-testing-env-2026`) — UNATTRIBUTED; data-theft, contained; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [therecord.media](https://therecord.media/google-gemini-cyberattack-ai)
 - `2026-12-30` **Phoenix Contact (German industrial automation maker) cyberattack with data theft forces IT systems offline** (`phoenix-contact-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)
@@ -105,6 +107,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 - `2026-12-24` **Akamai Guardicore environment unauthorized access** (`akamai-guardicore-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-20, updated 2026-12-20 — [calcalistech.com](https://www.calcalistech.com/ctechnews/article/qf4am6zc5)
 
 **Updated**
+- `2026-12-30` **State of Wyoming cyberattack using AI-assisted exploitation of web applications and servers takes state websites offline** (`wyoming-state-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)
 - `2026-12-30` **SonicWall SMA 1000 management-console flaw CVE-2026-152654 exploited in attacks (CISA KEV, 28 Dec 2026)** (`sonicwall-sma1000-cve-2026-152654`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-17, updated 2026-12-29 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
 - `2026-12-29` **W3C systems breached via Nu HTML Checker RCE; member data, internal mail and password hashes stolen** (`w3c-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-23, updated 2026-12-29 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
 - `2026-12-28` **Orlando Health "cyber event" takes hospital electronic systems and phone lines offline** (`orlando-health-2026`) — UNATTRIBUTED; tool-abuse, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-24 — [wesh.com](https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425)
@@ -134,6 +137,7 @@ _Nothing new._
 - `2026-12-28` [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) — Six Apart Movable Type Code Injection Vulnerability
 
 ## New vendor IOC reports (radar)
+- `2026-12-30` Unit 42 — 2026-12-30-Malicious-desktop-store-apps.txt
 - `2026-12-30` Unit 42 — 2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt
 - `2026-12-30` Unit 42 — 2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt
 - `2026-12-29` Unit 42 — 2026-12-28-Trojanized-gaming-console-emulators.txt
@@ -143,7 +147,11 @@ _Nothing new._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2026-12-30` **[CVE-2026-20305](https://www.cve.org/CVERecord?id=CVE-2026-20305)** Cisco Cisco Identity Services Engine Software — Cisco Identity Services Engine Command Injection Vulnerability · CVSS 9.1 · EPSS 0.0141 — [GitHub](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
+- `2026-12-30` **[CVE-2026-162357](https://www.cve.org/CVERecord?id=CVE-2026-162357)** Ubiquiti Inc Cloud Keys — A malicious actor with access to the network could, under certain conditions, … · CVSS 9.0 · EPSS 0.0066 — [GitHub](https://github.com/ashrafzaryouh/CVE-2026-162357)
+- `2026-12-30` **[CVE-2026-162164](https://www.cve.org/CVERecord?id=CVE-2026-162164)** meteor meteor — Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser … · CVSS 9.3 · EPSS 0.0089 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-162164)
 - `2026-12-30` **[CVE-2026-161950](https://www.cve.org/CVERecord?id=CVE-2026-161950)** twentyhq twenty — Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-161950)
+- `2026-12-30` **[CVE-2026-159389](https://www.cve.org/CVERecord?id=CVE-2026-159389)** ShortPixel ShortPixel Image Optimizer — WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution … · CVSS 9.9 · EPSS 0.0085 — [GitHub](https://github.com/im0xfay/CVE-2026-159389)
 - `2026-12-30` **[CVE-2026-158040](https://www.cve.org/CVERecord?id=CVE-2026-158040)** Amazon djl — Code execution via loading of bundled precompiled classes in Amazon Deep Java … · CVSS 9.8 · EPSS 0.0123 — [GitHub](https://github.com/xnamishx/djl-serving-customoplibrary-rce)
 - `2026-12-30` **[CVE-2026-154827](https://www.cve.org/CVERecord?id=CVE-2026-154827)** monoscope-tech monoscope — Monoscope before 0.6.32 SQL Injection via chart_data_shot query_sql Parameter · CVSS 9.8 · EPSS 0.0150 — [GitHub](https://github.com/CrashizVok/CVE-2026-154827) · [GitHub](https://github.com/Keller-EC/CVE-2026-154827)
 - `2026-12-30` **[CVE-2026-149139](https://www.cve.org/CVERecord?id=CVE-2026-149139)** AlchemyCMS alchemy_cms — AlchemyCMS 8.4.0 before 8.4.8 Stored XSS via AttachmentSelect and PageSelect · CVSS 9.3 · EPSS 0.0069 — [GitHub](https://github.com/hosun-hwang/CVE-2026-149139)
@@ -199,11 +207,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-25` **[CVE-2026-34182](https://www.cve.org/CVERecord?id=CVE-2026-34182)** OpenSSL OpenSSL — CMS AuthEnvelopedData Processing May Accept Forged Messages · CVSS 9.1 · EPSS 0.0106 — [GitHub](https://github.com/kutumin/CVE-2026-34182-cms-authenvelopeddata-poc)
 - `2026-12-25` **[CVE-2026-33439](https://www.cve.org/CVERecord?id=CVE-2026-33439)** OpenIdentityPlatform OpenAM — Pre-Authentication Remote Code Execution via `jato.clientSession` … · CVSS 9.3 · EPSS 0.0990 — [GitHub](https://github.com/waelswaid/CVE-2026-33439)
 - `2026-12-25` **[CVE-2026-159640](https://www.cve.org/CVERecord?id=CVE-2026-159640)** Dokploy dokploy — Dokploy 0.28.0 before 0.31.0 OS Command Injection via Patch filePath · CVSS 9.9 · EPSS 0.0306 — [GitHub](https://github.com/superslop/CVE-2026-159640) · [GitHub](https://github.com/googlesky/CVE-2026-159640)
-- `2026-12-25` **[CVE-2026-159580](https://www.cve.org/CVERecord?id=CVE-2026-159580)** argoproj argo-cd — Argo CD 2.8.0 before 2.10.0 Secret Exfiltration via ApplicationSet Pull Request … · CVSS 9.0 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-159580)
-- `2026-12-25` **[CVE-2026-159278](https://www.cve.org/CVERecord?id=CVE-2026-159278)** Lookyloo PlaywrightCapture — Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope · CVSS 9.2 · EPSS 0.0064 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-159278)
-- `2026-12-25` **[CVE-2026-156569](https://www.cve.org/CVERecord?id=CVE-2026-156569)** webmin webmin — Webmin through 2.680 Authentication Bypass via PAM Conversation Login Field … · CVSS 9.8 · EPSS 0.0424 — [GitHub](https://github.com/Nxploited/CVE-2026-156569)
-- `2026-12-25` **[CVE-2026-155101](https://www.cve.org/CVERecord?id=CVE-2026-155101)** MongoDB Ops Manager — A case-fold twin's reset token sets the Global Owner's password · CVSS 9.8 · EPSS 0.0883 — [GitHub](https://github.com/gagaltotal/CVE-2026-155101-poc) · [GitHub](https://github.com/Christbowel/CVE-2026-155101-POC) · [GitHub](https://github.com/Dannners/CVE-2026-155101_POC)
-- …and 9 more (see `vulnerabilities.xlsx`)
+- …and 13 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._

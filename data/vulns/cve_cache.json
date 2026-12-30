@@ -20045,6 +20045,21 @@
 "title": "Openfind\uff5cMail2000 - OS Command Injection",
 "vendor": "Openfind"
 },
+"CVE-2026-137688": {
+"assigner": "redhat",
+"cvss": 8.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "Red Hat Enterprise Linux 10",
+"published": "2026-12-22",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
+"vendor": "Red Hat"
+},
 "CVE-2026-137819": {
 "assigner": "TR-CERT",
 "cvss": 7.5,
@@ -20207,6 +20222,21 @@
 "state": "PUBLISHED",
 "title": "GPAC before 26.07.0 Path Traversal via httpout Server Filter",
 "vendor": "gpac"
+},
+"CVE-2026-138348": {
+"assigner": "apache",
+"cvss": 8.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "Apache Pinot",
+"published": "2026-12-17",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Apache Pinot: Unsafe handling of time-series query plans in the server worker",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-138378": {
 "assigner": "VulnCheck",
@@ -24286,6 +24316,21 @@
 "title": "Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope",
 "vendor": "Lookyloo"
 },
+"CVE-2026-159389": {
+"assigner": "Patchstack",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "ShortPixel Image Optimizer",
+"published": "2026-12-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution (RCE) vulnerability",
+"vendor": "ShortPixel"
+},
 "CVE-2026-159417": {
 "assigner": "VulnCheck",
 "cvss": 9.3,
@@ -24501,6 +24546,21 @@
 "state": "PUBLISHED",
 "title": "OpenSign before 3.3.1 Account Takeover via Client-Writable defaultdata_Otp Codes",
 "vendor": "OpenSignLabs"
+},
+"CVE-2026-160199": {
+"assigner": "Anthropic",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "iTerm2",
+"published": "2026-12-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "iTerm2 command injection via forged SSH Integration arguments on Split Pane or Duplicate Session",
+"vendor": "iTerm2"
 },
 "CVE-2026-160212": {
 "assigner": "VulnCheck",
@@ -25229,6 +25289,21 @@
 "fetched": "2026-12-30",
 "found": false
 },
+"CVE-2026-162164": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "meteor",
+"published": "2026-12-29",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
+"vendor": "meteor"
+},
 "CVE-2026-16232": {
 "assigner": "checkpoint",
 "cvss": 9.3,
@@ -25243,6 +25318,36 @@
 "state": "PUBLISHED",
 "title": "Authentication Bypass in the SmartConsole Login Process Using an Application Token",
 "vendor": "checkpoint"
+},
+"CVE-2026-162357": {
+"assigner": "Ubiquiti",
+"cvss": 9.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "Cloud Keys",
+"published": "2026-12-30",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the \u2026",
+"vendor": "Ubiquiti Inc"
+},
+"CVE-2026-162442": {
+"assigner": "VulnCheck",
+"cvss": 6.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "SQLite",
+"published": "2026-12-30",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "SQLite 3.55.0 Stack Exhaustion via Nested Generated Column Expressions",
+"vendor": "SQLite"
 },
 "CVE-2026-16262": {
 "assigner": "WPScan",
@@ -25736,6 +25841,21 @@
 "state": "PUBLISHED",
 "title": "Unauthenticated Arbitrary File Creation and Truncation in a PostgreSQL Sidecar Service Endpoint in Splunk Enterprise",
 "vendor": "Splunk"
+},
+"CVE-2026-20305": {
+"assigner": "cisco",
+"cvss": 9.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-30",
+"found": true,
+"product": "Cisco Identity Services Engine Software",
+"published": "2026-09-16",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cisco Identity Services Engine Command Injection Vulnerability",
+"vendor": "Cisco"
 },
 "CVE-2026-20320": {
 "assigner": "cisco",
@@ -31096,6 +31216,21 @@
 "title": "PaperCut MF/NG: Authentication Bypass",
 "vendor": "PaperCut"
 },
+"CVE-2026-81735": {
+"assigner": "VulnCheck",
+"cvss": 10.0,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "UI-TARS-desktop",
+"published": "2026-08-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "UI-TARS-desktop @agent-infra MCP Servers Bind Every Interface Without Authentication, Exposing Arbitrary Command Execution",
+"vendor": "bytedance"
+},
 "CVE-2026-8181": {
 "assigner": "Wordfence",
 "cvss": 9.8,
@@ -32601,7 +32736,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "found": true,
 "product": "Linux",
 "published": "2026-11-02",

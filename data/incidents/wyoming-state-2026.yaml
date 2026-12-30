@@ -2,14 +2,14 @@ id: wyoming-state-2026
 name: "State of Wyoming cyberattack using AI-assisted exploitation of web applications and servers takes state websites offline"
 category: exploitation
 status: ongoing
-activity: "2026-12-20 (detected early Sunday) onward"
+activity: "2026-12-08 onward (CGI shutdown ~12-08, mass exploitation ~12-09, intrusions 12-20 and 12-25)"
 disclosed: 2026-12-21
-updated: 2026-12-22
-victims: "State of Wyoming (Wyoming Enterprise Technology Services); several state government websites and servers offline; whether personal data was accessed is under investigation"
+updated: 2026-12-30   # SecurityWeek 12-30 read 2026-12-30; Wyoming ETS update, Wyoming Public Media and executive order not read (fetch refused)
+victims: "State of Wyoming (Wyoming Enterprise Technology Services); several state government websites and servers offline; a data breach linked mainly to the 25 Dec intrusion (number of people and data types not disclosed)"
 sectors: [Government]
 countries: [United States]
 watch: true
-keywords: ["Wyoming", "Wyoming Enterprise Technology Services", "WETS"]
+keywords: ["Wyoming", "Wyoming Enterprise Technology Services", "WETS", "machine keys"]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -18,10 +18,19 @@ summary: >
   "automated, artificial intelligence-assisted tools used to identify and exploit weaknesses in web applications and servers";
   WETS: "Preliminary forensic findings indicate the attackers used AI to probe state systems." No vulnerability, actor or data theft
   named. Officials have not connected it to the attacks on state unemployment systems ([[us-state-unemployment-portals-2026]]).
+  SecurityWeek (30 Dec 2026): Governor Mark Gordon signed an executive order declaring a cyber emergency on 28 Dec, making Wyoming
+  the fourth state to do so in December (after Maryland, Missouri and Kansas). Per the state's 29 Dec ETS update: around 8 Dec the
+  state's financial-system vendor CGI shut down systems after suspicious activity ([[cgi-advantage-states-2026]]); around 9 Dec a
+  mass exploitation event hit Wyoming servers (CrowdStrike notified the state); on 20 and 25 Dec attackers exploited web server and
+  application vulnerabilities. CIO Jeff Clines said the speed and sophistication of the latest attacks point to AI use; attackers
+  sought cryptographic machine keys (success not confirmed). ETS calls it "part of a sustained nationwide campaign targeting state
+  web applications"; Clines said more than 25 states have seen similar attacks. A data breach is linked mainly to the Christmas Day
+  intrusion; CISA is assisting. No actor or CVE named.
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/", reporter: SecurityWeek, date: 2026-12-30}
   - {url: "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/", reporter: StateScoop, date: 2026-12-22}
 ioc_feeds: []
 iocs: []
-notes: "No IOCs or CVEs published. No Wyoming state release read; 'Sunday' taken as 20 Dec 2026."
+notes: "No IOCs or CVEs published. Wyoming ETS update (https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update) not read (fetch refused); details via SecurityWeek. 'Sunday' taken as 20 Dec 2026."
