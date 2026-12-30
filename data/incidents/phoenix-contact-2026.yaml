@@ -1,0 +1,31 @@
+id: phoenix-contact-2026
+name: Phoenix Contact (German industrial automation maker) cyberattack with data theft forces IT systems offline
+category: breach
+status: ongoing
+activity: 2026-12 (disclosed by the company on Monday 28 Dec 2026)
+disclosed: 2026-12-28
+updated: 2026-12-29   # SecurityWeek 12-29 read 2026-12-30; Phoenix Contact statement not read directly (fetch refused unattended)
+victims: >
+  Phoenix Contact (German industrial automation and electrical connection technology manufacturer): some IT systems taken offline
+  to contain the intrusion; data stolen, nature still being assessed, no evidence so far that critical business data was obtained.
+  Business disruptions expected through the end of the week. No confirmed file encryption and no confirmed impact on its
+  industrial products.
+sectors: [Manufacturing, Industrial automation]
+countries: [Germany]
+watch: true
+keywords: [Phoenix Contact]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  SecurityWeek (29 Dec 2026), citing a statement on Phoenix Contact's website on 28 Dec: a cyberattack led to data theft and
+  business disruption; the company took some IT systems offline and said "based on current findings, the attack pattern
+  indicates preparations for a ransomware attack." Outside cybersecurity experts are assisting with restoration. No group has
+  claimed the attack; initial access method not disclosed.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/", reporter: SecurityWeek, date: 2026-12-29}
+  - {url: "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact", reporter: "Phoenix Contact statement (not read)", date: 2026-12-28}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Primary statement could not be fetched unattended; recheck it for detection date and scope."
