@@ -1,0 +1,36 @@
+id: coruna-darksword-criminal-ios-2026
+name: Leaked Coruna and DarkSword iOS exploit kits used by cybercriminals for mass iPhone infections, crypto theft and Instagram/Telegram account hijacking
+category: malware-campaign
+status: ongoing
+activity: 2026-12 (discovered early December 2026)
+disclosed: 2026-12-21
+updated: 2026-12-21   # Kaspersky press release 2026-12-21 read 2026-12-30
+victims: iPhone users on unpatched iOS 13-18; crypto-wallet users (Coinbase, MetaMask, imToken, TokenPocket, TronLink, Trust Wallet); Instagram and Telegram accounts compromised
+sectors: [Consumers, Cryptocurrency]
+countries: [Global]
+watch: true
+keywords: [Coruna, DarkSword, Operation Triangulation, iOS exploit kit]
+attribution: CRIMINAL
+actors:
+  - name: unnamed cybercriminals
+    attribution: "Kaspersky: kits \"originally associated with targeted cyberespionage\" \"repurposed for financially motivated attacks\" by \"less skilled cybercriminals\"; no group named"
+summary: >
+  Kaspersky (press release, 21 Dec 2026): attacks "Discovered in early December" use the Coruna (iOS 13 through 17) and DarkSword
+  (iOS 18 chain) exploit kits, "originally associated with targeted cyberespionage", now "repurposed for financially motivated
+  attacks". "On vulnerable iPhones, malicious web content can trigger an infection as soon as it loads"; Kaspersky saw exploit-kit
+  execution from within the Instagram app, suggesting delivery via social media ads or shared links (route not confirmed). Implants
+  target Coinbase, MetaMask, imToken, TokenPocket, TronLink and Trust Wallet, compromised victims' Instagram and Telegram accounts, and
+  collect audio, screenshots, photos, clipboard, files, keychain records and device/app metadata. Apple has patched the exploited
+  vulnerabilities (Kaspersky lists no CVE IDs; Coruna chains 23 iOS vulnerabilities, DarkSword six). Coruna was shown in March 2026
+  to be an updated Operation Triangulation framework.
+cves: []
+techniques: [T1189]
+sources:
+  - {url: "https://kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts", reporter: Kaspersky, date: 2026-12-21}
+  - {url: "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/", reporter: Check Point Research weekly report, date: 2026-12-28}
+  - {url: "https://www.kaspersky.com/blog/ios-exploits-darksword-and-coruna-in-mass-attacks/55622/", reporter: "Kaspersky blog (background, April 2026)", date: 2026-04-17}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published in the press release (Kaspersky offers network IOCs only via its commercial portals). Follow-up blog
+  https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/ not read. Add CVE IDs if a primary report lists them.

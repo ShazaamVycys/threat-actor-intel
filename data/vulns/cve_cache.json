@@ -363,6 +363,16 @@
 "title": "Stack-based buffer overflow in the unique_service_name function in ssdp/ssdp_server.c in the SSDP parser in the portable SDK for UPnP Devices (aka libupnp, formerly the Intel SDK for UPnP devices) \u2026",
 "vendor": "n/a"
 },
+"CVE-2013-0156": {
+"assigner": "redhat",
+"fetched": "2026-12-30",
+"found": true,
+"product": "n/a",
+"published": "2013-01-13",
+"state": "PUBLISHED",
+"title": "active_support/core_ext/hash/conversions.rb in Ruby on Rails before 2.3.15, 3.0.x before 3.0.19, 3.1.x before 3.1.10, and 3.2.x before 3.2.11 does not properly restrict casts of string values, which \u2026",
+"vendor": "n/a"
+},
 "CVE-2013-1965": {
 "assigner": "redhat",
 "fetched": "2026-12-05",
@@ -10254,7 +10264,7 @@
 "assigner": "oracle",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-29",
+"fetched": "2026-12-30",
 "found": true,
 "product": "Oracle Java SE",
 "published": "2026-11-17",
@@ -21191,7 +21201,7 @@
 "assigner": "microsoft",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-30",
 "found": true,
 "product": "Microsoft .NET Framework 3.5",
 "published": "2026-12-08",
@@ -22556,6 +22566,21 @@
 "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager \u2026",
 "vendor": "Fortinet"
 },
+"CVE-2026-149139": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-30",
+"found": true,
+"product": "alchemy_cms",
+"published": "2026-12-09",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "AlchemyCMS 8.4.0 before 8.4.8 Stored XSS via AttachmentSelect and PageSelect",
+"vendor": "AlchemyCMS"
+},
 "CVE-2026-14914": {
 "assigner": "TR-CERT",
 "cvss": 10.0,
@@ -23314,13 +23339,13 @@
 "assigner": "sonicwall",
 "cvss": 9.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-30",
 "found": true,
 "product": "SMA1000",
 "published": "2026-12-17",
 "severity": "CRITICAL",
 "ssvc_automatable": "yes",
-"ssvc_exploitation": "none",
+"ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach \u2026",
 "vendor": "SonicWall"
@@ -23460,7 +23485,7 @@
 "assigner": "sonicwall",
 "cvss": 10.0,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-30",
 "found": true,
 "product": "SMA1000",
 "published": "2026-07-14",
@@ -24998,7 +25023,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-29",
+"fetched": "2026-12-30",
 "found": true,
 "product": "HaloPSA",
 "published": "2026-12-28",
@@ -27803,7 +27828,7 @@
 "assigner": "VulnCheck",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-30",
 "found": true,
 "product": "cPanel",
 "published": "2026-04-29",
@@ -30931,6 +30956,10 @@
 "state": "PUBLISHED",
 "title": "Code Injection Vulnerability in Code Validation Endpoint",
 "vendor": "IBM"
+},
+"CVE-2026-79381": {
+"fetched": "2026-12-30",
+"found": false
 },
 "CVE-2026-79724": {
 "assigner": "ibm",

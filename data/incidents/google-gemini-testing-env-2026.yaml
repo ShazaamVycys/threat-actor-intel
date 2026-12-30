@@ -1,0 +1,35 @@
+id: google-gemini-testing-env-2026
+name: Google Gemini testing-environment intrusion; copies of Gemini 4 Hydrogen and Gemini 4 Carbon models exfiltrated
+category: data-theft
+status: contained
+activity: 2026-12-24 to 2026-12-25
+disclosed: 2026-12-28
+updated: 2026-12-29   # The Record 2026-12-29 read 2026-12-30; Google blog, Alphabet 8-K, Washington Post and BleepingComputer not read (fetch refused)
+victims: Google (Alphabet) - an AI model testing environment; copies of two publicly released models taken
+sectors: [Technology]
+countries: [United States]
+watch: true
+keywords: [Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4, Google testing environment]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (29 Dec 2026), citing Google's statement: "On Christmas Eve and Christmas Day" an intruder exploited "a vulnerability
+  involving a Google employee credential" to reach a Google testing environment and stole copies of the "Gemini 4 Hydrogen and
+  Gemini 4 Carbon AI models" (both publicly available, rolled out in November). Google: "Our security teams blocked the attacker's
+  access to the testing environment"; "There are no signs of model tampering, insider involvement, or unauthorized access to
+  customer, user, or training data"; "We have seen no indication that the perpetrator accessed our other models", including
+  unreleased ones. Google did not say what the vulnerability was or who the attacker is, and is "working with law enforcement".
+  Alphabet also disclosed the incident in an SEC 8-K.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/google-gemini-cyberattack-ai", reporter: The Record, date: 2026-12-29}
+  - {url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", reporter: "Google (not read - fetch refused)", date: 2026-12-28}
+  - {url: "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm", reporter: "Alphabet SEC 8-K (not read)", date: 2026-12-28}
+  - {url: "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/", reporter: "BleepingComputer (not read - fetch refused)", date: 2026-12-29}
+  - {url: "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/", reporter: "Washington Post (not read - fetch refused)", date: 2026-12-29}
+ioc_feeds: []
+iocs: []
+notes: >
+  From queue (BleepingComputer headline "Google confirms hackers stole Gemini 4 AI model code"). The Record says copies of the
+  models were stolen; whether model code/weights or other artifacts were taken is not specified in what was read. No IOCs published.

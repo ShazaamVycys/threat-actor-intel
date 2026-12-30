@@ -1682,6 +1682,12 @@
 "hash": "8e59c55acb49ceb9",
 "updated": "2026-12-10"
 },
+"coruna-darksword-criminal-ios-2026": {
+"changed": "2026-12-30",
+"first": "2026-12-30",
+"hash": "d65531665e87da26",
+"updated": "2026-12-21"
+},
 "credit-mutuel-arkea-2026": {
 "changed": "2026-12-21",
 "first": "2026-12-21",
@@ -1963,6 +1969,12 @@
 "first": "2026-12-21",
 "hash": "0f4a8da2d16ef707",
 "updated": "2026-12-20"
+},
+"google-gemini-testing-env-2026": {
+"changed": "2026-12-30",
+"first": "2026-12-30",
+"hash": "c24ca1af050c83fe",
+"updated": "2026-12-29"
 },
 "greece-gsis-myaade-2026": {
 "changed": "2026-12-10",
