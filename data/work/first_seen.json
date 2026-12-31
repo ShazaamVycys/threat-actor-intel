@@ -2481,10 +2481,10 @@
 "updated": "2026-12-24"
 },
 "papercut-ngmf-zero-days-dec-2026": {
-"changed": "2026-12-29",
+"changed": "2026-12-31",
 "first": "2026-12-27",
-"hash": "be3c0807fcc8f21d",
-"updated": "2026-12-29"
+"hash": "47dc38522b7fca1c",
+"updated": "2026-12-30"
 },
 "paribu-hot-wallet-2026": {
 "changed": "2026-12-26",
@@ -2805,10 +2805,10 @@
 "updated": "2026-12-08"
 },
 "trellix-hx-zero-day-2026": {
-"changed": "2026-12-24",
+"changed": "2026-12-31",
 "first": "2026-12-18",
-"hash": "f743ea1bfbe5e088",
-"updated": "2026-12-23"
+"hash": "fee39e8658b400db",
+"updated": "2026-12-30"
 },
 "tsmc-employee-data-2026": {
 "changed": "2026-11-27",
@@ -2901,10 +2901,10 @@
 "updated": "2026-12-22"
 },
 "vcenter-armory-castle-cve-2026-123890": {
-"changed": "2026-12-18",
+"changed": "2026-12-31",
 "first": "2026-12-17",
-"hash": "1eb8ef4c00c977cc",
-"updated": "2026-12-16"
+"hash": "482e5e6570584c92",
+"updated": "2026-12-30"
 },
 "veeam-vspc-cve-2026-58072": {
 "changed": "2026-12-04",

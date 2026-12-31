@@ -4,12 +4,12 @@ category: exploitation
 status: ongoing
 activity: 2026-12
 disclosed: 2026-12-24
-updated: 2026-12-29   # SecurityWeek 12-29 read 2026-12-29; PaperCut bulletin 29 Dec not read (fetch refused)
+updated: 2026-12-30   # CISA KEV 2026.12.30 (catalog data) read 2026-12-31; SecurityWeek 12-29 read 2026-12-29; PaperCut bulletin 29 Dec not read (fetch refused)
 victims: Organizations running internet-facing PaperCut NG/MF print-management servers (26.0.7, 25.0.14 and earlier); number of compromised servers not disclosed
 sectors: [Multiple, Education]
 countries: []
 watch: true
-keywords: [PaperCut, PaperCut NG, PaperCut MF, NG/MF, 26.0.8, 25.0.15, CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
+keywords: [CVE-2026-94182, PaperCut, PaperCut NG, PaperCut MF, NG/MF, 26.0.8, 25.0.15, CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -31,13 +31,18 @@ summary: >
   reports "a limited number of reports of attacks from customers"; Anthropic's security researchers analyzed the in-the-wild exploits
   and identified the attack chain (researcher credit, not attacker attribution). No attacker named. PaperCut's bulletin includes
   additional IOCs (not read).
-cves: [CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
+  Update (CISA KEV, 30 Dec 2026): CISA added four PaperCut CVEs as known exploited: CVE-2026-160619 (deserialization),
+  CVE-2026-160616 (insufficient granularity of access control), CVE-2026-160618 (MF external control of file name or path), and
+  CVE-2026-94182 ("weak authentication", from the 10 Dec bulletin); ransomware use "Unknown".
+  Whether CVE-2026-94182 was part of the same attack chain is not stated.
+cves: [CVE-2026-94182, CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618]
 sources:
   - {url: "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/", reporter: "PaperCut (advance notice, not read directly)", date: 2026-12-24}
   - {url: "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/", reporter: BleepingComputer, date: 2026-12-24}
   - {url: "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html", reporter: The Hacker News, date: 2026-12-24}
   - {url: "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/", reporter: SecurityWeek, date: 2026-12-29}
   - {url: "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/", reporter: "PaperCut security bulletin (not read - fetch refused)", date: 2026-12-29}
+  - {url: "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog", reporter: "CISA (KEV catalog 2026.12.30; alert page not read)", date: 2026-12-30}
 ioc_feeds: []
 iocs: []
 notes: >
