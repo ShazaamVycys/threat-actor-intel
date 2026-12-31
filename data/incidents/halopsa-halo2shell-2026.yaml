@@ -4,7 +4,7 @@ category: exploitation
 status: ongoing
 activity: 2026-12-27 to 2026-12-28
 disclosed: 2026-12-27
-updated: 2026-12-29   # SecurityWeek 12-29 and The Hacker News 12-29 read 2026-12-29; Huntress blog, Halo IOC page, VulnCheck advisory not read (fetch refused)
+updated: 2026-12-31   # CISA KEV entry 2026-12-31 (radar); SecurityWeek 12-29 and The Hacker News 12-29 read 2026-12-29; Huntress blog, Halo IOC page, VulnCheck advisory not read (fetch refused)
 victims: HaloPSA (professional services automation platform used by MSPs and IT teams) customers; Halo's hosted instances taken offline; exploitation seen against unpatched self-hosted instances (Huntress observed one organization)
 sectors: [Technology, Managed Service Providers]
 countries: [Global]
@@ -21,7 +21,8 @@ summary: >
   some unpatched self-hosted instances", with activity "starting December 27, 2026". Huntress observed exploitation against one
   organization: 223 exploit requests from three IP addresses; requests for an administrator settings page were denied and Huntress
   found no programs launched, payloads staged or remote connections; THN says it was contained. VulnCheck assigned CVE-2026-160777
-  (per SecurityWeek; THN says "no CVE"). No attacker named.
+  (per SecurityWeek; THN says "no CVE"). No attacker named. CISA added CVE-2026-160777 to the KEV catalog on 31 Dec 2026
+  (ransomware use: Unknown).
 cves: [CVE-2026-160777]
 techniques: [T1190]
 sources:
@@ -30,6 +31,7 @@ sources:
   - {url: "https://www.huntress.com/blog/halo2shell-halopsa", reporter: "Huntress (not read - fetch refused)", date: 2026-12-28}
   - {url: "https://www.usehalo.com/checking-for-a-halo2shell-exploit", reporter: "Halo IOC page (not read - fetch refused)", date: 2026-12-28}
   - {url: "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets", reporter: "VulnCheck (not read)", date: 2026-12-28}
+  - {url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", reporter: CISA KEV, date: 2026-12-31}
 ioc_feeds: []
 iocs: []
 notes: >

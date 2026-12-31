@@ -1,10 +1,10 @@
 id: zerotier-2026
-name: ZeroTier internal systems breach; hosted network controller keys possibly exposed
+name: ZeroTier internal systems breach via suspected zero-day in Legacy Central; hosted network controller keys possibly exposed
 category: breach
 status: ongoing
 activity: 2026-12-18 to 2026-12-22
 disclosed: 2026-12-25
-updated: 2026-12-28   # SC Media brief 12-28 and CyberInsider 12-25 read 2026-12-28; ZeroTier status notice not read
+updated: 2026-12-31   # The Hacker News 12-31 read 2026-12-31; SC Media brief 12-28 and CyberInsider 12-25 read 2026-12-28; ZeroTier status notice not read
 victims: >
   ZeroTier (virtual networking / SD-WAN provider) and its hosted-controller customers: Legacy Central Dashboard, Controller Pool,
   Identity Management and New Central Dashboard affected; internal databases, some billing information and possibly source code
@@ -12,7 +12,7 @@ victims: >
 sectors: [Technology]
 countries: [United States]
 watch: true
-keywords: [ZeroTier, "ZeroTier Central"]
+keywords: [ZeroTier, "ZeroTier Central", "Legacy Central"]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -23,13 +23,17 @@ summary: >
   has not established whether keys were obtained and found no evidence of unauthorized network changes; traffic remains end-to-end
   encrypted. ZeroTier replaced credentials and keys, fixed vulnerabilities, deployed new servers and urges customers to create new
   networks and migrate devices, reset/enable MFA and check for unfamiliar devices, admins or settings. Access vector and attacker
-  not disclosed; forensics and law enforcement involved.
+  not disclosed; forensics and law enforcement involved. The Hacker News (31 Dec 2026): the access came through "a suspected
+  zero-day vulnerability in its Legacy Central platform"; ZeroTier "did not disclose the nature of the flaw" or how many users were
+  affected, and said in an update: "We cannot confirm whether these keys were accessed and we have no evidence of this occurring."
+  ZeroTier says hosted root servers, self-hosted controllers, ZeroTier One, ZeroTier Quantum and encrypted traffic were not affected.
 cves: []
 techniques: []
 sources:
   - {url: "https://status.zerotier.com/posts/details/PEAUZTB", reporter: "ZeroTier status notice (not read - cited by CyberInsider)", date: 2026-12}
   - {url: "https://cyberinsider.com/zerotier-data-breach-network-security/", reporter: CyberInsider, date: 2026-12-25}
   - {url: "https://www.scworld.com/brief/zerotier-discloses-security-breach-involving-potential-exposure-of-controller-keys", reporter: SC Media, date: 2026-12-28}
+  - {url: "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html", reporter: The Hacker News, date: 2026-12-31}
 ioc_feeds: []
 iocs: []
 notes: >

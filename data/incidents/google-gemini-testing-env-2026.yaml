@@ -4,12 +4,12 @@ category: data-theft
 status: contained
 activity: 2026-12-24 to 2026-12-25
 disclosed: 2026-12-28
-updated: 2026-12-29   # The Record 2026-12-29 read 2026-12-30; Google blog, Alphabet 8-K, Washington Post and BleepingComputer not read (fetch refused)
+updated: 2026-12-31   # BleepingComputer 2026-12-31 (Anthropic) read 2026-12-31; The Record 2026-12-29 read 2026-12-30; Google blog, Alphabet 8-K, Washington Post and BleepingComputer not read (fetch refused)
 victims: Google (Alphabet) - an AI model testing environment; copies of two publicly released models taken
 sectors: [Technology]
 countries: [United States]
 watch: true
-keywords: [Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4, Google testing environment]
+keywords: [Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4, Google testing environment, Anthropic]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -19,7 +19,11 @@ summary: >
   access to the testing environment"; "There are no signs of model tampering, insider involvement, or unauthorized access to
   customer, user, or training data"; "We have seen no indication that the perpetrator accessed our other models", including
   unreleased ones. Google did not say what the vulnerability was or who the attacker is, and is "working with law enforcement".
-  Alphabet also disclosed the incident in an SEC 8-K.
+  Alphabet also disclosed the incident in an SEC 8-K. Related: BleepingComputer (31 Dec 2026), citing Reuters (30 Dec), reports
+  Anthropic "was targeted in unsuccessful cyberattacks around the same time"; Reuters' source said there was no evidence of theft or
+  impact to Anthropic's source code, customer or employee data, models or weights, and CEO Dario Amodei confirmed on X: "We have
+  avoided being compromised by this week's attacks". BleepingComputer: "it remains unclear whether the same threat actor was behind
+  the attacks targeting Google and Anthropic."
 cves: []
 techniques: []
 sources:
@@ -28,6 +32,8 @@ sources:
   - {url: "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm", reporter: "Alphabet SEC 8-K (not read)", date: 2026-12-28}
   - {url: "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/", reporter: "BleepingComputer (not read - fetch refused)", date: 2026-12-29}
   - {url: "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/", reporter: "Washington Post (not read - fetch refused)", date: 2026-12-29}
+  - {url: "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/", reporter: BleepingComputer, date: 2026-12-31}
+  - {url: "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/", reporter: "Reuters (not read)", date: 2026-12-30}
 ioc_feeds: []
 iocs: []
 notes: >

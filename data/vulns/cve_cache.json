@@ -1456,6 +1456,16 @@
 "title": "An issue was discovered in the node-serialize package 0.0.4 for Node.js. Untrusted data passed into the unserialize() function can be exploited to achieve arbitrary code execution by passing a \u2026",
 "vendor": "n/a"
 },
+"CVE-2017-6548": {
+"assigner": "mitre",
+"fetched": "2026-12-31",
+"found": true,
+"product": "n/a",
+"published": "2017-03-09",
+"state": "PUBLISHED",
+"title": "Buffer overflows in networkmap on ASUS RT-N56U, RT-N66U, RT-AC66U, RT-N66R, RT-AC66R, RT-AC68U, RT-AC68R, RT-N66W, RT-AC66W, RT-AC87R, RT-AC87U, RT-AC51U, RT-AC68P, RT-N11P, RT-N12+, RT-N12E B1, \u2026",
+"vendor": "n/a"
+},
 "CVE-2017-7494": {
 "assigner": "redhat",
 "cvss": 9.8,
@@ -1759,6 +1769,16 @@
 "published": "2018-09-14",
 "state": "PUBLISHED",
 "title": "An issue was discovered in TCPDF before 6.2.22. Attackers can trigger deserialization of arbitrary data via the phar:// wrapper.",
+"vendor": "n/a"
+},
+"CVE-2018-18820": {
+"assigner": "mitre",
+"fetched": "2026-12-31",
+"found": true,
+"product": "n/a",
+"published": "2018-11-05",
+"state": "PUBLISHED",
+"title": "A buffer overflow was discovered in the URL-authentication backend of the Icecast before 2.4.4. If the backend is enabled, then any malicious HTTP client can send a request for that specific resource \u2026",
 "vendor": "n/a"
 },
 "CVE-2018-20841": {
@@ -3526,6 +3546,21 @@
 "title": "Page Views Count < 2.4.15 - Unauthenticated SQL Injection",
 "vendor": "Unknown"
 },
+"CVE-2022-0492": {
+"assigner": "redhat",
+"cvss": 7.8,
+"cvss_src": "ADP v3.1",
+"fetched": "2026-12-31",
+"found": true,
+"product": "kernel",
+"published": "2022-03-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "A vulnerability was found in the Linux kernel\u2019s cgroup_release_agent_write in the kernel/cgroup/cgroup-v1.c function. This flaw, under certain circumstances, allows the use of the cgroups v1 \u2026",
+"vendor": "n/a"
+},
 "CVE-2022-0594": {
 "assigner": "WPScan",
 "fetched": "2026-12-27",
@@ -4800,7 +4835,7 @@
 "assigner": "Arm",
 "cvss": 7.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-27",
+"fetched": "2026-12-31",
 "found": true,
 "product": "Midgard GPU Kernel Driver",
 "published": "2024-03-04",
@@ -20169,7 +20204,7 @@
 "assigner": "redhat",
 "cvss": 8.2,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "found": true,
 "product": "Red Hat Enterprise Linux 10",
 "published": "2026-12-22",
@@ -21422,7 +21457,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "found": true,
 "product": "Linux",
 "published": "2026-12-03",
@@ -24290,7 +24325,7 @@
 },
 "CVE-2026-157642": {
 "assigner": "Linux",
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "found": true,
 "product": "Linux",
 "published": "2026-12-22",
@@ -24655,6 +24690,21 @@
 "state": "PUBLISHED",
 "title": "CVE-2026-15976",
 "vendor": "SGLang"
+},
+"CVE-2026-159771": {
+"assigner": "Patchstack",
+"cvss": 4.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-31",
+"found": true,
+"product": "APIExperts Square for WooCommerce",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WordPress APIExperts Square for WooCommerce plugin < 4.8.0 - Broken Access Control vulnerability",
+"vendor": "WPExperts"
 },
 "CVE-2026-160082": {
 "assigner": "VulnCheck",
@@ -25459,6 +25509,19 @@
 "title": "Mercury B360G dms Service buffer overflow",
 "vendor": "Mercury"
 },
+"CVE-2026-161715": {
+"assigner": "Linux",
+"cvss": 7.0,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-31",
+"found": true,
+"product": "Linux",
+"published": "2026-12-29",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "netfilter: conntrack: prevent helper extension relocation",
+"vendor": "Linux"
+},
 "CVE-2026-161950": {
 "assigner": "VulnCheck",
 "cvss": 9.1,
@@ -25627,6 +25690,101 @@
 "state": "PUBLISHED",
 "title": "Estatik < 4.3.3 - Login CSRF",
 "vendor": "Unknown"
+},
+"CVE-2026-162808": {
+"assigner": "VulnCheck",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ARTEX",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "BaaRai ARTEX from 0.5.1 before 0.7.3 Login Rate Limit Bypass via IPv6 Rotation",
+"vendor": "BaaRai"
+},
+"CVE-2026-162809": {
+"assigner": "VulnCheck",
+"cvss": 9.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ARTEX",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "BaaRai ARTEX before 0.7.3 Improper Certificate Validation in HTTPS Global Egress Proxy",
+"vendor": "BaaRai"
+},
+"CVE-2026-162819": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ARTEX",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "BaaRai ARTEX 0.7.2 Sandbox Escape via Shared-Browser Playwright MCP Tools",
+"vendor": "BaaRai"
+},
+"CVE-2026-162896": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "oauth2-proxy",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OAuth2 Proxy 7.5.1 before 7.15.5 Authentication Bypass via Skip-Auth Path Matching",
+"vendor": "oauth2-proxy"
+},
+"CVE-2026-163456": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ionize",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Ionize CMS through 1.0.8.1 Missing Authentication via filemanager/upload",
+"vendor": "ionize"
+},
+"CVE-2026-163458": {
+"assigner": "VulnCheck",
+"cvss": 6.9,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ionize",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Ionize CMS through 1.0.8.1 Improper Authentication via admin/auth/login for Pending Accounts",
+"vendor": "ionize"
+},
+"CVE-2026-163459": {
+"assigner": "VulnCheck",
+"cvss": 8.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ionize",
+"published": "2026-12-31",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Ionize CMS through 1.0.8.1 Privilege Escalation via id_role in Profile Form",
+"vendor": "ionize"
 },
 "CVE-2026-16663": {
 "assigner": "zephyr",
@@ -31163,6 +31321,21 @@
 "title": "Ipa: freeipa: freeipa: unauthenticated ldap client can obtain administrator credentials via the self-managed-token aci",
 "vendor": "Red Hat"
 },
+"CVE-2026-76886": {
+"assigner": "GitLab",
+"cvss": 8.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2026-12-31",
+"found": true,
+"product": "Wireshark",
+"published": "2026-08-19",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Heap-based Buffer Overflow in Wireshark",
+"vendor": "Wireshark Foundation"
+},
 "CVE-2026-76904": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -31795,6 +31968,21 @@
 "title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. An app may be able to cause \u2026",
 "vendor": "Apple"
 },
+"CVE-2026-8452": {
+"assigner": "NetScaler",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2026-12-31",
+"found": true,
+"product": "ADC",
+"published": "2026-06-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Memory overflow vulnerability leading to unpredictable or erroneous behavior and Denial of Service",
+"vendor": "NetScaler"
+},
 "CVE-2026-84612": {
 "assigner": "apple",
 "cvss": 5.5,
@@ -32097,7 +32285,7 @@
 "assigner": "hackerone",
 "cvss": 8.1,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-08",
+"fetched": "2026-12-31",
 "found": true,
 "product": "WordPress",
 "published": "2026-09-22",
@@ -32956,7 +33144,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
