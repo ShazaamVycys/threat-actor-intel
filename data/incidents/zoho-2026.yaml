@@ -1,0 +1,30 @@
+id: zoho-2026
+name: Zoho customer-records breach after social engineering of two employee accounts (Dec 2026)
+category: breach
+status: ongoing
+activity: undisclosed (disclosed 2026-12-31)
+disclosed: 2026-12-31
+updated: 2026-12-31   # The Hacker News 12-31 read 2026-12-31; Zoho's own security notice could not be fetched unattended
+victims: >
+  Zoho Corporation (Indian SaaS / business-software provider) and an undisclosed number of its customers, whose
+  customer-relationship records were copied; affected customers are being contacted directly.
+sectors: [Technology, SaaS]
+countries: [India, Global]
+watch: true
+keywords: [Zoho, Zoho Corporation, Zoho security notice, social engineering, employee account takeover]
+attribution: UNATTRIBUTED
+summary: >
+  The Hacker News (31 Dec, citing Zoho's security notice): attackers "took over the work accounts of two Zoho employees
+  through social engineering" and used one account to "copy information from the system where we keep our customer records."
+  Possibly exposed: names, job titles, email addresses, phone numbers, company names and addresses, subscription, renewal,
+  invoice, payment and contract details, and records of customer interactions with sales and support. Zoho says login
+  credentials (passwords and tokens), payment card or bank account numbers and business data customers store in its
+  applications were not exposed. Zoho shut off the access, secured both accounts, is checking for other unusual activity and
+  is informing authorities where required. Not disclosed: when the attackers got in, which system holds the records, what the
+  second account was used for, or how many customers are affected. Customers are warned to ignore requests to change bank
+  accounts or payment methods (business email compromise risk).
+cves: []
+sources:
+  - {url: "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html", reporter: The Hacker News, date: 2026-12-31}
+  - {url: "https://www.zoho.com/blog/general/security-notice.html", reporter: "Zoho (security notice; not read - fetch not approved in unattended run)", date: 2026-12-31}
+notes: "No IOCs, CVEs or attribution published. Zoho's own notice not read; recheck it for dates, scope and customer count."

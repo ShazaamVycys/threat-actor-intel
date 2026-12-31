@@ -1,23 +1,24 @@
 # What's new — last 7 days (2026-12-25 to 2026-12-31)
 
-Built 2026-12-31 00:44 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2026-12-31 06:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 2 / 1 |
-| Incidents — new / updated | 42 / 11 |
+| Incidents — new / updated | 43 / 11 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 16 |
 | CISA KEV additions | 15 |
 | New vendor IOC reports (radar) | 6 |
 | Leads waiting in the incident queue | 2 |
-| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **23** |
-| Other critical CVEs with new PoCs/exploits | 69 |
+| **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **24** |
+| Other critical CVEs with new PoCs/exploits | 72 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
 _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+) and actively exploited (CISA KEV or CISA-reported). PoC repositories are unvetted and often fake or malicious: a signal only, never run them. Full list: `vulnerabilities.xlsx`._
+- `2026-12-31` **[CVE-2026-23760](https://www.cve.org/CVERecord?id=CVE-2026-23760)** SmarterTools SmarterMail — SmarterTools SmarterMail < Build 9511 Authentication Bypass via Password Reset API · CVSS 9.3 · EPSS 0.9741 · _CISA KEV 2026-01-26 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Osman-adam/CS50-Cybersecurity-Final-Project-CVE-2026-23760-SmarterMail-Ransomware-Operations)
 - `2026-12-31` **[CVE-2026-142748](https://www.cve.org/CVERecord?id=CVE-2026-142748)** Microsoft Microsoft .NET Framework 3.5 — .NET Framework Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.9984 · _incident: nemesiis-cve-2026-142748; CISA KEV 2026-12-09 (ransomware); CISA ADP: exploitation active_ — [GitHub](https://github.com/Globules/CVE-2026-142748-NemesIIS) · [GitHub](https://github.com/t3jo/nemesiis-threat-hunt) · [GitHub](https://github.com/zakyas1777/NemesIIS_CVE-2026-142748_Detection_Rules) +4
 - `2026-12-30` **[CVE-2026-80325](https://www.cve.org/CVERecord?id=CVE-2026-80325)** Ping Identity PingIDM — Incorrect Permission Assignment for Policy Objects · CVSS 9.3 · EPSS 0.0768 · _incident: pingam-cve-2026-133146_ — [GitHub](https://github.com/mayur-esh/PingIDM)
 - `2026-12-30` **[CVE-2026-160777](https://www.cve.org/CVERecord?id=CVE-2026-160777)** Halo Service Solutions HaloPSA — HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets · CVSS 9.8 · EPSS 0.0100 · _incident: halopsa-halo2shell-2026_ · _bulk-generated PoC only_ — [GitHub](https://github.com/foxcornlab/halopsa-scanner)
@@ -54,6 +55,7 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 
 ## Major incidents
 **New**
+- `2026-12-31` **Zoho customer-records breach after social engineering of two employee accounts (Dec 2026)** (`zoho-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-31, updated 2026-12-31 — [thehackernews.com](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 - `2026-12-30` **ByteDance UI-TARS MCP servers unauthenticated command execution (CVE-2026-81735, CVSS 10) exploited in the wild; fix never published to npm** (`bytedance-ui-tars-mcp-cve-2026-81735`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
 - `2026-12-30` **ezTaxReturn breach exposes SSNs and tax documents of ~2.6 million customers** (`eztaxreturn-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 - `2026-12-30` **Ansible Galaxy (Red Hat) registry compromise via collection-import zero-day; admin credentials and API/GitHub tokens exposed** (`ansible-galaxy-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
@@ -150,10 +152,13 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-31` **[CVE-2026-162579](https://www.cve.org/CVERecord?id=CVE-2026-162579)** dograh-hq dograh — Dograh before 1.56.0 Unauthenticated Object Write and Delete via MinIO Bucket … · CVSS 9.4 — [GitHub](https://github.com/superslop/CVE-2026-162579)
 - `2026-12-31` **[CVE-2026-162435](https://www.cve.org/CVERecord?id=CVE-2026-162435)** fosrl pangolin — Pangolin before 1.29.0 Authentication Bypass via ..; Path Segments in Rules · CVSS 9.2 — [GitHub](https://github.com/superslop/CVE-2026-162435)
 - `2026-12-31` **[CVE-2026-162357](https://www.cve.org/CVERecord?id=CVE-2026-162357)** Ubiquiti Inc Cloud Keys — A malicious actor with access to the network could, under certain conditions, … · CVSS 9.0 · EPSS 0.0066 — [GitHub](https://github.com/Quaerendir/cve-2026-162357-unifi-os-audit) · [GitHub](https://github.com/ashrafzaryouh/CVE-2026-162357)
+- `2026-12-31` **[CVE-2026-162003](https://www.cve.org/CVERecord?id=CVE-2026-162003)** twobirdsfly Hentai-Park — HentaiPark 0.14.5 before 0.17.3 Authentication Bypass via Percent-Encoded API … · CVSS 9.3 · EPSS 0.0064 — [GitHub](https://github.com/superslop/CVE-2026-162003)
+- `2026-12-31` **[CVE-2026-161950](https://www.cve.org/CVERecord?id=CVE-2026-161950)** twentyhq twenty — Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up · CVSS 9.1 · EPSS 0.0103 — [GitHub](https://github.com/superslop/CVE-2026-161950) · [GitHub](https://github.com/googlesky/CVE-2026-161950)
 - `2026-12-31` **[CVE-2026-157840](https://www.cve.org/CVERecord?id=CVE-2026-157840)** Linux Linux — ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 · CVSS 9.8 · EPSS 0.0088 — [GitHub](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840)
+- `2026-12-31` **[CVE-2026-154967](https://www.cve.org/CVERecord?id=CVE-2026-154967)** yootheme.com YOOtheme Pro extension for Joomla — Joomla Extension - yootheme.com - Unauthenticated remote code execution via … · CVSS 9.3 · EPSS 0.0208 — [GitHub](https://github.com/Nxploited/CVE-2026-154967)
+- `2026-12-31` **[CVE-2026-115422](https://www.cve.org/CVERecord?id=CVE-2026-115422)** Red Hat Red Hat Directory Server 11.5 E4S for RHEL 8 — 389-ds-base: 389-ds-base: vlv response metadata exposes protected ldap … · CVSS 9.8 · EPSS 0.0149 — [GitHub](https://github.com/piratemoo/389-Directory-Server-CVE-2026-115422-nday)
 - `2026-12-30` **[CVE-2026-20305](https://www.cve.org/CVERecord?id=CVE-2026-20305)** Cisco Cisco Identity Services Engine Software — Cisco Identity Services Engine Command Injection Vulnerability · CVSS 9.1 · EPSS 0.0141 — [GitHub](https://github.com/mister-utka/CVE-2026-20305-PoC-Reverse-Shell)
 - `2026-12-30` **[CVE-2026-162164](https://www.cve.org/CVERecord?id=CVE-2026-162164)** meteor meteor — Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser … · CVSS 9.3 · EPSS 0.0089 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-162164)
-- `2026-12-30` **[CVE-2026-161950](https://www.cve.org/CVERecord?id=CVE-2026-161950)** twentyhq twenty — Twenty before 2.36.0 Improper Authentication via Approved Access Domain Sign-Up · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-161950)
 - `2026-12-30` **[CVE-2026-159389](https://www.cve.org/CVERecord?id=CVE-2026-159389)** ShortPixel ShortPixel Image Optimizer — WordPress ShortPixel Image Optimizer plugin <= 6.6.3 - Remote Code Execution … · CVSS 9.9 · EPSS 0.0085 — [GitHub](https://github.com/im0xfay/CVE-2026-159389)
 - `2026-12-30` **[CVE-2026-158040](https://www.cve.org/CVERecord?id=CVE-2026-158040)** Amazon djl — Code execution via loading of bundled precompiled classes in Amazon Deep Java … · CVSS 9.8 · EPSS 0.0123 — [GitHub](https://github.com/xnamishx/djl-serving-customoplibrary-rce)
 - `2026-12-30` **[CVE-2026-154827](https://www.cve.org/CVERecord?id=CVE-2026-154827)** monoscope-tech monoscope — Monoscope before 0.6.32 SQL Injection via chart_data_shot query_sql Parameter · CVSS 9.8 · EPSS 0.0150 — [GitHub](https://github.com/CrashizVok/CVE-2026-154827) · [GitHub](https://github.com/Keller-EC/CVE-2026-154827)
@@ -203,10 +208,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-26` **[CVE-2026-157312](https://www.cve.org/CVERecord?id=CVE-2026-157312)** Proxmox Server Solutions GmbH spiceterm — Proxmox VE spiceterm before 3.4.3 Heap Overflow via VD_AGENT_MONITORS_CONFIG … · CVSS 9.9 · EPSS 0.0147 — [GitHub](https://github.com/momika233/CVE-2026-157312)
 - `2026-12-26` **[CVE-2026-147724](https://www.cve.org/CVERecord?id=CVE-2026-147724)** Bricksforge Bricksforge — Bricksforge <= 4.1.0 - Unauthenticated Arbitrary File Upload to Remote Code … · CVSS 9.8 · EPSS 0.0104 — [GitHub](https://github.com/im0xfay/CVE-2026-147724)
 - `2026-12-26` **[CVE-2026-127507](https://www.cve.org/CVERecord?id=CVE-2026-127507)** Oracle Corporation Oracle Database Server — Vulnerability in the XML Database component of Oracle Database Server. … · CVSS 9.8 · EPSS 0.5064 — [GitHub](https://github.com/Skidware-osint-dc/CVE-2026-127507)
-- `2026-12-26` **[CVE-2026-118028](https://www.cve.org/CVERecord?id=CVE-2026-118028)** Apache Software Foundation Apache Tomcat — Apache Tomcat: RewriteValve [F]/[G]/[R] rule matches do not stop processing · CVSS 9.1 · EPSS 0.0052 — [GitHub](https://github.com/Dannners/CVE-2026-118028_POC)
-- `2026-12-26` **[CVE-2026-107846](https://www.cve.org/CVERecord?id=CVE-2026-107846)** bitcoinjs bitcoinjs-lib — bitcoinjs-lib: Undetected merkle node duplication in block root computation … · CVSS 9.3 · EPSS 0.0026 — [GitHub](https://github.com/0xgn-stack/bitcoinjs-merkle-poc)
-- `2026-12-25` **[CVE-2026-95858](https://www.cve.org/CVERecord?id=CVE-2026-95858)** CircleCI-Public mcp-server-circleci — CircleCI MCP Server: Remote transport serves to unauthenticated non-browser … · CVSS 9.0 · EPSS 0.0078 — [Nuclei](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-95858.yaml)
-- …and 9 more (see `vulnerabilities.xlsx`)
+- …and 12 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._
