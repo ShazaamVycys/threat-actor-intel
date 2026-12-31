@@ -1394,6 +1394,12 @@
 "hash": "7065c1d1c6d9820f",
 "updated": "2026-12-29"
 },
+"apache-asf-syncope-demo-2026": {
+"changed": "2026-12-31",
+"first": "2026-12-31",
+"hash": "d3a028c36f88277b",
+"updated": "2026-12-30"
+},
 "apereo-cas-llm-campaign-2026": {
 "changed": "2026-12-08",
 "first": "2026-12-08",

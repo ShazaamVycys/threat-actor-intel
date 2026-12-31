@@ -1,0 +1,35 @@
+id: apache-asf-syncope-demo-2026
+name: Apache Software Foundation infrastructure breach via public Apache Syncope demo instance; backups and stored credentials accessed
+category: breach
+status: contained
+activity: 2026-12 (discovered by ASF about 2026-12-08 per Newzino; intrusion start not stated)
+disclosed: 2026-12-21
+updated: 2026-12-30   # BleepingComputer 2026-12-30 (headline confirmed by search; content read via daily.dev summary of it); ASF notice not read (fetch refused)
+victims: Apache Software Foundation - some internal systems, backups and stored credentials
+sectors: [Technology, Open source]
+countries: [United States]
+watch: true
+keywords: [Apache Software Foundation, Apache Syncope, Syncope demo, CVE-2026-149407, CMD connector]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  BleepingComputer (30 Dec 2026, "Apache Software Foundation discloses breach, resets credentials"; content read via a daily.dev
+  summary of it): attackers breached ASF internal systems through a "public Apache Syncope demo that gave administrator credentials
+  for testing", abusing CVE-2026-149407 (admins who can create or update connectors can run arbitrary commands), and accessed
+  "some systems, backups and stored credentials". ASF replaced potentially exposed credentials and "has found no evidence so far
+  that any project's source code or releases were exposed". Syncope users should upgrade to 4.1.5 or 4.2.0 and remove any CMD
+  connector bundle JAR and restart all Core instances. No attribution given. Check Point's weekly report (28 Dec) described the
+  same intrusion.
+cves: [CVE-2026-149407]
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/", reporter: "BleepingComputer (headline via search; fetch failed - read via daily.dev summary)", date: 2026-12-30}
+  - {url: "https://infra.apache.org/blog/security-notice-2026.html", reporter: "Apache Software Foundation (not read - fetch refused)", date: 2026-12-21}
+  - {url: "https://daily.dev/posts/apache-software-foundation-discloses-breach-resets-credentials-zs1alanlt", reporter: "daily.dev (summary of BleepingComputer)", date: 2026-12-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  From queue (lead from Check Point weekly 2026-12-28). Verified by BleepingComputer's 2026-12-30 report. Newzino (not a listed
+  source) adds: ASF found the access on December 8, took the demo offline; Syncope 4.1.5/4.2.0 released Dec 18 and ASF security
+  notice Dec 21; whether credentials from the backups were used elsewhere has not been said. No IOCs published. Recheck the ASF
+  notice for scope and dates.
