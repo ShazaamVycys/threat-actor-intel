@@ -1026,9 +1026,9 @@
 "hash": "7107d730f012e37a"
 },
 "TraderTraitor|https://therecord.media/crypto-thefts-hit-record-ten-billion|1": {
-"changed": "2026-12-22",
+"changed": "2027-01-01",
 "first": "2026-12-22",
-"hash": "5acf571142c9c891"
+"hash": "d1cb91bd2878b7ae"
 },
 "TraderTraitor|https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack|1": {
 "changed": "2026-11-20",
@@ -1520,6 +1520,12 @@
 "hash": "278e3e2d9a6fcd4c",
 "updated": "2026-12-16"
 },
+"bittensor-risc0-theft-2026": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "640890465ec3af87",
+"updated": "2027-01-01"
+},
 "blackboard-lms-2026": {
 "changed": "2026-12-29",
 "first": "2026-12-29",
@@ -1910,6 +1916,12 @@
 "hash": "0279a8b5b9e90b43",
 "updated": "2026-12-21"
 },
+"forgejo-codeberg-cve-2026-159194": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "f5ed57dd51d6b8d7",
+"updated": "2027-01-01"
+},
 "fork-pr-ci-secret-theft-2026": {
 "changed": "2026-12-23",
 "first": "2026-12-23",
@@ -1939,6 +1951,12 @@
 "first": "2026-12-03",
 "hash": "8dbac02a8e4a1948",
 "updated": "2026-12-02"
+},
+"foxit-admin-console-2026": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "04b88376175b1565",
+"updated": "2027-01-01"
 },
 "france-supermarket-refrigeration-2026": {
 "changed": "2026-12-15",
@@ -3019,6 +3037,12 @@
 "first": "2026-12-17",
 "hash": "97e6a2fbb2360a49",
 "updated": "2026-12-21"
+},
+"zapier-looker-2026": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "db70eefce46d32f4",
+"updated": "2027-01-01"
 },
 "zerotier-2026": {
 "changed": "2026-12-31",

@@ -1,0 +1,22 @@
+id: bittensor-risc0-theft-2026
+name: Bittensor ~$36M (about 229,000 TAO) theft via a RISC Zero library flaw (Dec 2026)
+category: crypto-theft
+status: ongoing
+activity: 2026-12 (late December)
+disclosed: 2027-01-01
+updated: 2027-01-01   # The Hacker News ThreatsDay 2027-01-01 read; OpenTensor's post and the RISC Zero advisory could not be fetched unattended
+victims: Bittensor network (OpenTensor Foundation) and TAO holders; about 229,000 TAO (~$36M) stolen, about 91,000 TAO recovered
+sectors: [Cryptocurrency]
+countries: [Global]
+watch: true
+keywords: [Bittensor, OpenTensor, TAO, RISC Zero, risc0, GHSA-2hwm-f3w3-mqh4]
+attribution: UNATTRIBUTED
+summary: >
+  The Hacker News ThreatsDay roundup (1 Jan 2027, citing OpenTensor on X and RISC Zero advisory GHSA-2hwm-f3w3-mqh4): unknown
+  actors stole about 229,000 TAO (roughly $36 million) from Bittensor by exploiting a flaw in a RISC Zero library; about 91,000 TAO
+  has been recovered. No actor named; no CVE given.
+cves: []
+sources:
+  - {url: "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html", reporter: The Hacker News, date: 2027-01-01}
+  - {url: "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4", reporter: "RISC Zero (GitHub advisory; not read - fetch not approved in unattended run)", date: 2026-12}
+notes: "Details from a news roundup only; OpenTensor's statement and the RISC Zero advisory not read. Recheck for exact date, amounts, and any attribution."

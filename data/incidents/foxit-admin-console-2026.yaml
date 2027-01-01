@@ -1,0 +1,32 @@
+id: foxit-admin-console-2026
+name: Foxit Admin Console cross-tenant breach; customer Entra SSO app secrets abused for mass sign-ins (Dec 2026)
+category: supply-chain
+status: ongoing
+activity: 2026-11-24 to 2026-12-31
+disclosed: 2026-12-31
+updated: 2027-01-01   # The Hacker News 2027-01-01 read; Foxit's own advisory could not be fetched unattended
+victims: >
+  Foxit Software (PDF software vendor) and enterprise customers that connected Foxit Admin Console / FoxIT PDF SSO to
+  Microsoft Entra ID; Huntress saw sign-ins to Foxit apps in about 100 of the tenants it monitors. Total victim count not disclosed.
+sectors: [Technology, SaaS, Multiple]
+countries: [Global]
+watch: true
+keywords: [Foxit, Foxit Admin Console, FoxIT PDF SSO, Foxit directory sync, cross-tenant authorization, Entra app registration]
+attribution: UNATTRIBUTED
+summary: >
+  The Hacker News (1 Jan 2027, citing Foxit's advisory): Foxit calls the incident a "coordinated cyber attack" exploiting a
+  "cross-tenant authorization vulnerability in Foxit Admin Console" that exposed customers' integration settings and credentials;
+  stolen Entra app-registration secrets were then used for mass malicious sign-ins through customers' FoxIT PDF SSO enterprise apps.
+  First activity 24 Nov 2026; Foxit noticed unusual activity 29 Dec and blocked access / notified customers 31 Dec. Huntress
+  (via Reddit, quoted by THN) counted about 400 attempts and 237 successful logins across its fleet, including a burst of 591
+  sign-ins in 16 minutes on 31 Dec (07:18-07:34 UTC), with token requests to Microsoft Graph, Azure Resource Manager, Key Vault,
+  Storage, Cognitive Services, Machine Learning and Exchange Online (user agent python-requests). Foxit's hotfix does not revoke
+  credentials already taken: customers must revoke the app-registration client secrets in Entra and review sign-in logs.
+  No actor named; no CVE assigned.
+cves: []
+sources:
+  - {url: "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html", reporter: The Hacker News, date: 2027-01-01}
+  - {url: "https://www.foxit.com/support/security-advisories/", reporter: "Foxit (security advisory; not read - fetch not approved in unattended run)", date: 2026-12-31}
+iocs:
+  - {type: ipv4, value: "149.88.98[.]71", context: "source of malicious sign-ins (IOC list in THN report citing Foxit/Huntress)", source: "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"}
+notes: "Only IOC listed in the THN article's IOC list keyed in; the generic python-requests user agent left out. Foxit advisory and Huntress posts not read - recheck for a fuller IOC list and customer count."

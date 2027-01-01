@@ -2628,6 +2628,21 @@
 "title": "Vulnerability in the Oracle Solaris product of Oracle Systems (component: Pluggable authentication module). Supported versions that are affected are 10 and 11. Easily exploitable vulnerability allows \u2026",
 "vendor": "Oracle Corporation"
 },
+"CVE-2020-15175": {
+"assigner": "GitHub_M",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "glpi",
+"published": "2020-10-07",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Unauthenticated File Deletion in GLPI",
+"vendor": "glpi-project"
+},
 "CVE-2020-17136": {
 "assigner": "microsoft",
 "cvss": 7.8,
@@ -21979,6 +21994,10 @@
 "title": "RNP: heap buffer overflow in ElGamal padding with the OpenSSL backend",
 "vendor": "Ribose"
 },
+"CVE-2026-145538": {
+"fetched": "2027-01-01",
+"found": false
+},
 "CVE-2026-145650": {
 "assigner": "VulnCheck",
 "cvss": 10.0,
@@ -25126,11 +25145,13 @@
 "assigner": "Vim",
 "cvss": 8.5,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-29",
+"fetched": "2027-01-01",
 "found": true,
 "product": "Vim",
 "published": "2026-12-27",
 "severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can \u2026",
 "vendor": "Vim"
@@ -25406,7 +25427,7 @@
 "assigner": "VulnCheck",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-29",
+"fetched": "2027-01-01",
 "found": true,
 "product": "FS PBX",
 "published": "2026-12-28",
@@ -25549,6 +25570,66 @@
 "state": "PUBLISHED",
 "title": "Gmail-MCP-Server 1.1.10 through 1.1.11 Path Traversal via download_attachment",
 "vendor": "GongRzhe"
+},
+"CVE-2026-161562": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ModelScope",
+"published": "2026-12-29",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ModelScope through 1.40.3 Unsafe Deserialization via MTCNN .npy Model Weights",
+"vendor": "ModelScope"
+},
+"CVE-2026-161563": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "MyBibliotheca",
+"published": "2026-12-29",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "MyBibliotheca through 3.0.4 SSRF via Redirect in replace_cover new_cover_url",
+"vendor": "pickles4evaaaa"
+},
+"CVE-2026-161564": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "speechbrain",
+"published": "2026-12-29",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "SpeechBrain through 1.1.2 Unsafe Deserialization via MiniBatchKMeansSklearn Checkpoint Loader",
+"vendor": "speechbrain"
+},
+"CVE-2026-161565": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ocelot",
+"published": "2026-12-29",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "OCELOT through 26.6.1 Unsafe Deserialization via read_field_file .npz Files",
+"vendor": "ocelot-collab"
 },
 "CVE-2026-161581": {
 "fetched": "2026-12-29",
@@ -25736,6 +25817,36 @@
 "title": "hostapd 2.7 through 2.12.2 Authentication Bypass via Spoofed SAE Commit and FT-SAE",
 "vendor": "w1.fi"
 },
+"CVE-2026-162534": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "piflow",
+"published": "2026-12-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "piflow 2.0.1 Path Traversal via skill.json name in /dag/skill/uploadPackage",
+"vendor": "cas-bigdatalab"
+},
+"CVE-2026-162535": {
+"assigner": "VulnCheck",
+"cvss": 8.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "piflow",
+"published": "2026-12-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "piflow 2.0.0 through 2.0.1 Missing Authentication via GET /workspace/download",
+"vendor": "cas-bigdatalab"
+},
 "CVE-2026-162538": {
 "assigner": "VulnCheck",
 "cvss": 8.8,
@@ -25848,6 +25959,19 @@
 "title": "OAuth2 Proxy 7.5.1 before 7.15.5 Authentication Bypass via Skip-Auth Path Matching",
 "vendor": "oauth2-proxy"
 },
+"CVE-2026-162918": {
+"assigner": "mitre",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "OpenSID",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or \u2026",
+"vendor": "OpenSID"
+},
 "CVE-2026-163456": {
 "assigner": "VulnCheck",
 "cvss": 6.9,
@@ -25888,6 +26012,88 @@
 "state": "PUBLISHED",
 "title": "Ionize CMS through 1.0.8.1 Privilege Escalation via id_role in Profile Form",
 "vendor": "ionize"
+},
+"CVE-2026-163523": {
+"assigner": "VulnCheck",
+"cvss": 4.2,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "WebThings Gateway",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "WebThings Gateway through 2.1.0 Incorrect Authorization via OAuth Scope Prefix Match",
+"vendor": "WebThingsIO"
+},
+"CVE-2026-163524": {
+"assigner": "VulnCheck",
+"cvss": 5.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "CloudPaste",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "CloudPaste through 1.9.1 Server-Side Request Forgery via proxyUrlContent",
+"vendor": "ling-drag0n"
+},
+"CVE-2026-163525": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "Anchr",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Anchr through 3.7.3 Server-Side Request Forgery via /api/remote/page",
+"vendor": "muety"
+},
+"CVE-2026-163526": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "WebThings Gateway",
+"published": "2026-12-31",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "WebThings Gateway through 2.1.0 Cross-Thing Action Disclosure via Global Action ID Lookup",
+"vendor": "WebThingsIO"
+},
+"CVE-2026-163738": {
+"assigner": "VulnCheck",
+"cvss": 8.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "smodels",
+"published": "2027-01-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA",
+"vendor": "SModelS"
+},
+"CVE-2026-163739": {
+"assigner": "VulnCheck",
+"cvss": 6.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "docTR",
+"published": "2027-01-01",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "Mindee docTR through 1.2.0 Path Traversal via _VisionDataset Archive Extraction",
+"vendor": "Mindee"
 },
 "CVE-2026-16663": {
 "assigner": "zephyr",
@@ -33445,5 +33651,18 @@
 "state": "PUBLISHED",
 "title": "mm/filemap: finish fault cleanup before dropping the fault lock",
 "vendor": "Linux"
+},
+"CVE-2027-26554": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "PyScada",
+"published": "2027-01-01",
+"severity": "MEDIUM",
+"state": "PUBLISHED",
+"title": "PyScada through 0.8.3 Missing Authorization via /form/read_all_task/",
+"vendor": "pyscada"
 }
 }

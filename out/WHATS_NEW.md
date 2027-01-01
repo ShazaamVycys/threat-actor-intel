@@ -1,19 +1,19 @@
 # What's new — last 7 days (2026-12-26 to 2027-01-01)
 
-Built 2027-01-01 06:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2027-01-01 12:23 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
-| Recent-activity entries (state-sponsored actors) — new / updated | 0 / 1 |
-| Incidents — new / updated | 41 / 10 |
+| Recent-activity entries (state-sponsored actors) — new / updated | 0 / 2 |
+| Incidents — new / updated | 45 / 10 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
-| Incident IOCs | 0 |
+| Incident IOCs | 1 |
 | CISA KEV additions | 16 |
 | New vendor IOC reports (radar) | 11 |
 | Leads waiting in the incident queue | 1 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **28** |
-| Other critical CVEs with new PoCs/exploits | 69 |
+| Other critical CVEs with new PoCs/exploits | 70 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -54,10 +54,15 @@ _CVEs tied to a tracked state-sponsored actor or incident, or critical (CVSS 9+)
 _Nothing new._
 
 **Updated entries**
+- `2027-01-01` **TraderTraitor** (North Korea) · _2026 (year-end roll-ups: TRM Labs report 2026-12-14, figures through 2026-12-07; Chainalysis reported 2026-12-18; South Korea NIS via Reuters 2026-12-29)_ — TRM Labs and Chainalysis year-end crypto-crime figures (primary reports not read directly; via The Record and Crypto Briefing): TRM puts DPRK-linked crypto theft in 2026 at a record $7.41B (more than 83% of all hack losses of nearly $9B, up from $1.82B in 2025) and "attributes the Binance breach to TraderTraitor with … [therecord.media](https://therecord.media/crypto-thefts-hit-record-ten-billion) · [cryptobriefing.com](https://cryptobriefing.com/north-korean-hackers-record-crypto-theft-2026/)
 - `2026-12-26` **Bluenoroff** (North Korea) · _2025-05 to 2026-12-12 (FBI 2026-11; WSJ 2026-12-26: servers active until 2026-12-12)_ — FBI (FaceStealer scheme, attributed to North Korean cyber actors; THN links it to BlueNoroff/UNC1069 and Kaspersky's GhostCall): over $400 million stolen in 18 months from crypto/Web3 founders, executives and open-source developers via hijacked Telegram/LinkedIn/Slack accounts, Calendly invites, typosquatted … [fbi.gov](https://www.fbi.gov/investigate/cyber/facestealer-cryptocurrency-theft-scheme) · [thehackernews.com](https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html)
 
 ## Major incidents
 **New**
+- `2027-01-01` **Bittensor ~$36M (about 229,000 TAO) theft via a RISC Zero library flaw (Dec 2026)** (`bittensor-risc0-theft-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+- `2027-01-01` **Forgejo CVE-2026-159194 (CVSS 9.9) exploited in the wild on Codeberg (Dec 2026)** (`forgejo-codeberg-cve-2026-159194`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
+- `2027-01-01` **Foxit Admin Console cross-tenant breach; customer Entra SSO app secrets abused for mass sign-ins (Dec 2026)** (`foxit-admin-console-2026`) — UNATTRIBUTED; supply-chain, ongoing; 1 IOCs (ipv4 1); reported 2026-12-31, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html)
+- `2027-01-01` **Zapier breach - employee account used to query customer records and Zap configuration data in internal Looker analytics (Mar-Jul 2026)** (`zapier-looker-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-31, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
 - `2027-01-01` **Mass exploitation of Citrix NetScaler ADC/Gateway authentication bypass CVE-2026-19490, including mass session-cookie theft** (`netscaler-cve-2026-19490`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-09-07, updated 2026-12-31 — [support.citrix.com](https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696939)
 - `2027-01-01` **Oscar Health member data breaches (three incidents, Nov-Dec 2026), ~8.1 million people** (`oscar-health-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-23, updated 2026-12-30 — [hioscar.com](https://www.hioscar.com/datasecuritynotice)
 - `2027-01-01` **Slovak Government Office cyberattack takes some services offline** (`slovakia-government-office-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-29, updated 2026-12-30 — [therecord.media](https://therecord.media/slovakia-cyberattack-government-office)
@@ -119,7 +124,7 @@ _Nothing new._
 - `2026-12-28` **Gorbag** — Prime ReverseShell (1) — [ESET](https://github.com/eset/malware-ioc/tree/master/gorbag)
 
 ## Incident IOCs
-_Nothing new._
+- `2027-01-01` **Foxit Admin Console cross-tenant breach; customer Entra SSO app secrets abused for mass sign-ins (Dec 2026)** (`foxit-admin-console-2026`) — ipv4 1
 
 ## CISA KEV additions
 - `2026-12-31` [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability
@@ -154,6 +159,7 @@ _Nothing new._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2027-01-01` **[CVE-2026-162918](https://www.cve.org/CVERecord?id=CVE-2026-162918)** OpenSID OpenSID — OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints … · CVSS 9.2 · EPSS 0.0093 — [GitHub](https://github.com/carlosbudiman/CVE-2026-162918)
 - `2027-01-01` **[CVE-2026-162826](https://www.cve.org/CVERecord?id=CVE-2026-162826)** BaaRai ARTEX — BaaRai ARTEX 0.7.2 Shared-Browser Filename Argument Guard Bypass Leading to RCE · CVSS 9.3 · EPSS 0.0106 — [GitHub](https://github.com/superslop/CVE-2026-162826)
 - `2027-01-01` **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** PHP Group PHP — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection · CVSS 9.3 · EPSS 0.0184 — [GitHub](https://github.com/voidfnc/cve-2026-151070-poc)
 - `2026-12-31` **[CVE-2026-61539](https://www.cve.org/CVERecord?id=CVE-2026-61539)** xorbitsai inference — Xinference: Remote code execution via unsafe `eval()` in Llama3 tool-call … · CVSS 10.0 · EPSS 0.0075 — [GitHub](https://github.com/Konata0223/yasa-nday-repro-2026)
@@ -213,8 +219,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-27` **[CVE-2026-132566](https://www.cve.org/CVERecord?id=CVE-2026-132566)** Microsoft Windows 10 Version 1607 — Windows Kerberos Remote Code Execution Vulnerability · CVSS 9.8 · EPSS 0.0296 — [GitHub](https://github.com/Dannners/CVE-2026-132566_POC)
 - `2026-12-27` **[CVE-2026-115547](https://www.cve.org/CVERecord?id=CVE-2026-115547)** Okta Okta Access Gateway — Command Execution via Admin Console Input in Okta Access Gateway · CVSS 9.1 · EPSS 0.0054 — [GitHub](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone)
 - `2026-12-27` **[CVE-2026-0124](https://www.cve.org/CVERecord?id=CVE-2026-0124)** Google Android — There is a possible out of bounds write due to a missing bounds check. This … · CVSS 10.0 · EPSS 0.0015 — [GitHub](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
-- `2026-12-27` **[CVE-2025-69212](https://www.cve.org/CVERecord?id=CVE-2025-69212)** devcode-it openstamanager — OpenSTAManager has an OS Command Injection in P7M File Processing · CVSS 9.4 · EPSS 0.0192 — [GitHub](https://github.com/Amoru-Bek/CVE-2025-69212-POC)
-- …and 9 more (see `vulnerabilities.xlsx`)
+- …and 10 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._

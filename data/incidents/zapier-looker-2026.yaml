@@ -1,0 +1,27 @@
+id: zapier-looker-2026
+name: Zapier breach - employee account used to query customer records and Zap configuration data in internal Looker analytics (Mar-Jul 2026)
+category: breach
+status: contained
+activity: 2026-03-30 to 2026-07-27
+disclosed: 2026-12-31
+updated: 2027-01-01   # The Hacker News 2027-01-01 read; Zapier's bulletin could not be fetched unattended
+victims: >
+  Zapier (workflow-automation SaaS) and an undisclosed number of its customers: names, email addresses, hashed passwords, a subset
+  of support-ticket content and Zap configuration data, possibly including credentials typed directly into Zap steps.
+sectors: [Technology, SaaS]
+countries: [United States, Global]
+watch: true
+keywords: [Zapier, Looker, Zap configuration, internal analytics tool]
+attribution: UNATTRIBUTED
+summary: >
+  The Hacker News (1 Jan 2027, citing Zapier's security bulletin of 31 Dec 2026): "an unauthorized third-party" used "a Zapier team
+  member's account" to access Zapier's internal Looker analytics tool and query customer records and Zap configuration data between
+  30 Mar and 27 Jul 2026. Exposed data include customer names, emails, hashed passwords and some support-ticket content; API keys and
+  bearer tokens entered in Zap steps may be exposed, and Zapier says "you should treat any credentials entered directly into Zap
+  steps as exposed" and offers a credential-cleanup tool. How the employee account was compromised and the number of affected
+  customers were not disclosed. No actor named.
+cves: []
+sources:
+  - {url: "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html", reporter: The Hacker News, date: 2027-01-01}
+  - {url: "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool", reporter: "Zapier (security bulletin; not read - fetch not approved in unattended run)", date: 2026-12-31}
+notes: "No IOCs, CVEs or attribution published. Zapier's bulletin not read; recheck it for scope and customer count."
