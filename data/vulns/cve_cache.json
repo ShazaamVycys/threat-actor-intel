@@ -9349,7 +9349,7 @@
 "assigner": "php",
 "cvss": 9.2,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-29",
+"fetched": "2027-01-01",
 "found": true,
 "product": "PHP",
 "published": "2026-10-21",
@@ -24356,7 +24356,7 @@
 "assigner": "Linux",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "found": true,
 "product": "Linux",
 "published": "2026-12-29",
@@ -24463,6 +24463,19 @@
 "state": "PUBLISHED",
 "title": "Twenty before 2.74.0 Invitation Takeover via Unverified Email Registration",
 "vendor": "twentyhq"
+},
+"CVE-2026-158615": {
+"assigner": "mitre",
+"cvss": 7.4,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "HAProxy",
+"published": "2027-01-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can \u2026",
+"vendor": "HAProxy"
 },
 "CVE-2026-158813": {
 "assigner": "VulnCheck",
@@ -24865,11 +24878,13 @@
 "assigner": "VulnCheck",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-28",
+"fetched": "2027-01-01",
 "found": true,
 "product": "OpenSign",
 "published": "2026-12-26",
 "severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
 "state": "PUBLISHED",
 "title": "OpenSign through 3.3.3 Account Takeover via Email Address Default Password",
 "vendor": "OpenSignLabs"
@@ -25394,6 +25409,16 @@
 "state": "PUBLISHED",
 "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Missing Authorization via Knowledge Base Article Vote in /api/kbarticle/vote",
 "vendor": "Halo Service Solutions"
+},
+"CVE-2026-160808": {
+"assigner": "CPANSec",
+"fetched": "2027-01-01",
+"found": true,
+"product": "",
+"published": "2026-12-31",
+"state": "PUBLISHED",
+"title": "Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies in starttls",
+"vendor": ""
 },
 "CVE-2026-160838": {
 "assigner": "VulnCheck",
@@ -26094,6 +26119,19 @@
 "state": "PUBLISHED",
 "title": "Mindee docTR through 1.2.0 Path Traversal via _VisionDataset Archive Extraction",
 "vendor": "Mindee"
+},
+"CVE-2026-163740": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "Dolibarr ERP CRM",
+"published": "2027-01-01",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
+"vendor": "Dolibarr"
 },
 "CVE-2026-16663": {
 "assigner": "zephyr",
@@ -32890,7 +32928,7 @@
 "assigner": "ibm",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-19",
+"fetched": "2027-01-01",
 "found": true,
 "product": "Langflow OSS",
 "published": "2026-07-17",
@@ -33085,7 +33123,7 @@
 "assigner": "ibm",
 "cvss": 9.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-16",
+"fetched": "2027-01-01",
 "found": true,
 "product": "Langflow OSS",
 "published": "2026-10-29",
