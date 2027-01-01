@@ -1,0 +1,31 @@
+id: slovakia-government-office-2026
+name: Slovak Government Office cyberattack takes some services offline
+category: other
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-29
+updated: 2026-12-30   # The Record 12-30 read 2027-01-01; Government Office Facebook statement not read
+victims: Government Office of the Slovak Republic (supports the prime minister and cabinet); some services taken offline, website in maintenance mode
+sectors: [Government]
+countries: [Slovakia]
+watch: true
+keywords: [Government Office of the Slovak Republic, Urad vlady SR, Slovakia, NBU]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  The Record (30 Dec 2026): Slovakia's Government Office confirmed a cyberattack late Tuesday and took "some services offline" as a
+  precaution; it did not identify the affected systems and its website showed a maintenance notice. The office said essential public
+  services were not affected, and that the techniques and tools were similar to those seen in known campaigns against government
+  agencies and critical infrastructure. No attribution; no mention of data theft or ransomware. The Record notes an earlier
+  "complex" incident detected on 1 Dec at the Office of the Deputy PM for the Recovery Plan and Knowledge Economy that may have
+  exposed administrative and personnel data (unattributed), and an NBU (National Security Authority) warning in December about high
+  attack volumes and AI-automated intrusions.
+cves: []
+techniques: []
+sources:
+  - {url: "https://therecord.media/slovakia-cyberattack-government-office", reporter: The Record, date: 2026-12-30}
+  - {url: "https://www.nbu.gov.sk/upozornenie-nbu-organizacie-by-mali-bezodkladne-preverit-a-obmedzit-svoje-systemy/", reporter: "NBU (not read)", date: 2026-12}
+  - {url: "https://www.vicepremier.gov.sk/urad-podpredsedu-vlady-sr-v-utorok-vecer-zaznamenal-kyberneticky-bezpecnostny-incident/", reporter: "Office of the Deputy PM (not read)", date: 2026-12}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs published. Government Office Facebook statement (UradVladySR) not read; disclosure date inferred from 'late Tuesday' (29 Dec)."

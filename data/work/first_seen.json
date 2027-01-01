@@ -2025,9 +2025,9 @@
 "updated": "2026-12-11"
 },
 "halopsa-halo2shell-2026": {
-"changed": "2026-12-31",
+"changed": "2027-01-01",
 "first": "2026-12-29",
-"hash": "0757e8cbc44290cc",
+"hash": "b48af8f7d12ad805",
 "updated": "2026-12-31"
 },
 "hargreaves-lansdown-2026": {
@@ -2725,6 +2725,12 @@
 "first": "2026-12-23",
 "hash": "7d270cd3b43408e0",
 "updated": "2026-12-22"
+},
+"slovakia-government-office-2026": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "4d40f870397dac9b",
+"updated": "2026-12-30"
 },
 "softwareok-qdir-desktopok-2026": {
 "changed": "2026-11-30",

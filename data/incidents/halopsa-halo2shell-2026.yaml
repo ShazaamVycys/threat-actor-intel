@@ -2,14 +2,14 @@ id: halopsa-halo2shell-2026
 name: HaloPSA "Halo2Shell" unauthenticated RCE zero-day (CVE-2026-160777) exploited one day after public PoC; Halo takes hosted PSA offline
 category: exploitation
 status: ongoing
-activity: 2026-12-27 to 2026-12-28
+activity: 2026-12-03 to 2026-12-28
 disclosed: 2026-12-27
-updated: 2026-12-31   # CISA KEV entry 2026-12-31 (radar); SecurityWeek 12-29 and The Hacker News 12-29 read 2026-12-29; Huntress blog, Halo IOC page, VulnCheck advisory not read (fetch refused)
+updated: 2026-12-31   # The Hacker News 12-31 (Lupovis research) read 2027-01-01, Lupovis blog not read (fetch refused); CISA KEV entry 2026-12-31 (radar); SecurityWeek 12-29 and The Hacker News 12-29 read 2026-12-29; Huntress blog, Halo IOC page, VulnCheck advisory not read (fetch refused)
 victims: HaloPSA (professional services automation platform used by MSPs and IT teams) customers; Halo's hosted instances taken offline; exploitation seen against unpatched self-hosted instances (Huntress observed one organization)
 sectors: [Technology, Managed Service Providers]
 countries: [Global]
 watch: true
-keywords: [HaloPSA, Halo2Shell, Halo Service Solutions, CVE-2026-160777, 2.250.115, 2.264.9]
+keywords: [HaloPSA, Halo2Shell, Halo Service Solutions, CVE-2026-160777, CVE-2026-160778, 2.250.115, 2.264.9, Numa, numa pentest probe, authorized assessment, tickets_vector.py]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -22,8 +22,15 @@ summary: >
   organization: 223 exploit requests from three IP addresses; requests for an administrator settings page were denied and Huntress
   found no programs launched, payloads staged or remote connections; THN says it was contained. VulnCheck assigned CVE-2026-160777
   (per SecurityWeek; THN says "no CVE"). No attacker named. CISA added CVE-2026-160777 to the KEV catalog on 31 Dec 2026
-  (ransomware use: Unknown).
-cves: [CVE-2026-160777]
+  (ransomware use: Unknown). The Hacker News (31 Dec 2026), citing Lupovis: on 3 Dec 2026, 24 days before disclosure, an
+  AI agent harness called "Numa", "assessed to be used by a Russian-speaking operator", abused HaloPSA's anonymous ticket API
+  (POST /api/Tickets with titles such as "numa pentest probe" and bodies claiming "authorized assessment"), replayed Halo's public
+  OpenAPI docs against one hosted tenant (1,506 requests via SOCKS proxies, 48 non-401 responses) and tried to mint a login token
+  and crack the HS256 secret (blocked); Lupovis: "We have no evidence it knew about the bug". Lupovis also describes a crew
+  self-identifying as "p2s"/"kdev" targeting exposed HaloPSA, Apache ActiveMQ and PaperCut NG/MF servers to deploy a Monero miner.
+  THN lists a second HaloPSA flaw, CVE-2026-160778 (missing authorization in anonymous /api/kbarticle/vote, CVSS v4 9.2). Advice:
+  search ticket summaries/details since 1 Dec 2026 for "numa" or "authorized assessment".
+cves: [CVE-2026-160777, CVE-2026-160778]
 techniques: [T1190]
 sources:
   - {url: "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/", reporter: SecurityWeek, date: 2026-12-29}
@@ -31,6 +38,8 @@ sources:
   - {url: "https://www.huntress.com/blog/halo2shell-halopsa", reporter: "Huntress (not read - fetch refused)", date: 2026-12-28}
   - {url: "https://www.usehalo.com/checking-for-a-halo2shell-exploit", reporter: "Halo IOC page (not read - fetch refused)", date: 2026-12-28}
   - {url: "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets", reporter: "VulnCheck (not read)", date: 2026-12-28}
+  - {url: "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html", reporter: The Hacker News, date: 2026-12-31}
+  - {url: "https://www.lupovis.io/blog/halo2shell-numa-anonymous-tickets-24-days-before", reporter: "Lupovis (not read - fetch refused)", date: 2026-12-31}
   - {url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", reporter: CISA KEV, date: 2026-12-31}
 ioc_feeds: []
 iocs: []
@@ -38,4 +47,5 @@ notes: >
   Huntress reported three source IPs and Halo's IOC page lists a fourth plus IIS-log, file and database indicators (user agent
   "Halo2Shell", requests to /api/EmailTemplate/preview and /api/EmailStore, *.rxt/*.js/*.exe/*.ps1 drops in SentItems, outbound
   TCP 4444). Values not keyed in: they were only seen as relayed by The Hacker News; add them from the Huntress or Halo page's own
-  table once readable. Related: Halo's hosted PSA outage (THN, Dec 2026). PoC repository is unvetted - never run it.
+  table once readable. Lupovis operator IPs (Numa working files, p2s/kdev miner crew, ActiveMQ shell) and file names were seen
+  only as relayed by The Hacker News and are not keyed in; add them from Lupovis's own post once readable. Related: Halo's hosted PSA outage (THN, Dec 2026). PoC repository is unvetted - never run it.

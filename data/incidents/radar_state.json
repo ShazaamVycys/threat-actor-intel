@@ -1887,7 +1887,7 @@
 "CVE-2026-96951": "2026-10-13",
 "CVE-2026-97229": "2026-10-29"
 },
-"last_run": "2026-12-31T18:49Z",
+"last_run": "2027-01-01T00:49Z",
 "vendor_reports": {
 "Cisco Talos|2022/04/hasker-zingostealer": "2026-11-20",
 "Cisco Talos|2022/04/haskers-gang-zingostealer": "2026-11-20",
@@ -2693,7 +2693,10 @@
 "Unit 42|2026-12-30-Malicious-desktop-store-apps.txt": "2026-12-30",
 "Unit 42|2026-12-30-PyPI-Packages-for-Telegram-Bots.txt": "2026-12-31",
 "Unit 42|2026-12-31-Encore-Windows-Malware-hijacks-AI-Coding-Assistant-Traffic.txt": "2026-12-31",
+"Unit 42|2026-12-31-HijackLoader-SnappyClient-activity.txt": "2027-01-01",
 "Unit 42|2026-12-31-Tracing-an-npm-stealer.txt": "2026-12-31",
+"Unit 42|2026-12-31-unsigned-SysCore-agent-activity.txt": "2027-01-01",
+"Unit 42|2027-01-01_Chis-A-Go-Based-C2-Framework.txt": "2027-01-01",
 "Volexity|2014/2014-10-09 - Democracy in Hong Kong Under Attack": "2026-11-20",
 "Volexity|2015/2015-04-09 - A New Shellshock Worm on the Loose": "2026-11-20",
 "Volexity|2015/2015-06-12 - Afghan Government Compromise Browser Beware": "2026-11-20",
