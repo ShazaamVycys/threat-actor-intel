@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-26 to 2027-01-01)
 
-Built 2027-01-01 00:49 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2027-01-01 06:51 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 0 / 1 |
-| Incidents — new / updated | 39 / 10 |
+| Incidents — new / updated | 41 / 10 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 0 |
@@ -13,7 +13,7 @@ Built 2027-01-01 00:49 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 11 |
 | Leads waiting in the incident queue | 1 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **28** |
-| Other critical CVEs with new PoCs/exploits | 67 |
+| Other critical CVEs with new PoCs/exploits | 69 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 1 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -58,16 +58,18 @@ _Nothing new._
 
 ## Major incidents
 **New**
+- `2027-01-01` **Mass exploitation of Citrix NetScaler ADC/Gateway authentication bypass CVE-2026-19490, including mass session-cookie theft** (`netscaler-cve-2026-19490`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-09-07, updated 2026-12-31 — [support.citrix.com](https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696939)
+- `2027-01-01` **Oscar Health member data breaches (three incidents, Nov-Dec 2026), ~8.1 million people** (`oscar-health-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-23, updated 2026-12-30 — [hioscar.com](https://www.hioscar.com/datasecuritynotice)
 - `2027-01-01` **Slovak Government Office cyberattack takes some services offline** (`slovakia-government-office-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-29, updated 2026-12-30 — [therecord.media](https://therecord.media/slovakia-cyberattack-government-office)
 - `2026-12-31` **Zoho customer-records breach after social engineering of two employee accounts (Dec 2026)** (`zoho-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-31, updated 2026-12-31 — [thehackernews.com](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 - `2026-12-31` **Apache Software Foundation infrastructure breach via public Apache Syncope demo instance; backups and stored credentials accessed** (`apache-asf-syncope-demo-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
 - `2026-12-30` **Google Gemini testing-environment intrusion; copies of Gemini 4 Hydrogen and Gemini 4 Carbon models exfiltrated** (`google-gemini-testing-env-2026`) — UNATTRIBUTED; data-theft, contained; no IOCs yet; reported 2026-12-28, updated 2026-12-31 — [therecord.media](https://therecord.media/google-gemini-cyberattack-ai)
 - `2026-12-30` **ByteDance UI-TARS MCP servers unauthenticated command execution (CVE-2026-81735, CVSS 10) exploited in the wild; fix never published to npm** (`bytedance-ui-tars-mcp-cve-2026-81735`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)
+- `2026-12-30` **Leaked Coruna and DarkSword iOS exploit kits used by cybercriminals for mass iPhone infections, crypto theft and Instagram/Telegram account hijacking** (`coruna-darksword-criminal-ios-2026`) — CRIMINAL, unnamed cybercriminals (Kaspersky: kits "originally associated with targeted cyberespionage" "repurposed for financially motivated attacks" by "less skilled cybercriminals"; no group named); malware-campaign, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [iverify.com](https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos)
 - `2026-12-30` **ezTaxReturn breach exposes SSNs and tax documents of ~2.6 million customers** (`eztaxreturn-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-30 — [securityweek.com](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 - `2026-12-30` **Ansible Galaxy (Red Hat) registry compromise via collection-import zero-day; admin credentials and API/GitHub tokens exposed** (`ansible-galaxy-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
 - `2026-12-30` **Phoenix Contact (German industrial automation maker) cyberattack with data theft forces IT systems offline** (`phoenix-contact-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [securityweek.com](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)
 - `2026-12-30` **Samsung Electronics chip division breach via supplier's stolen certificate** (`samsung-chip-supplier-certificate-2026`) — UNATTRIBUTED; supply-chain, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-28 — [hani.co.kr](https://www.hani.co.kr/arti/economy/economy_general/1293821.html)
-- `2026-12-30` **Leaked Coruna and DarkSword iOS exploit kits used by cybercriminals for mass iPhone infections, crypto theft and Instagram/Telegram account hijacking** (`coruna-darksword-criminal-ios-2026`) — CRIMINAL, unnamed cybercriminals (Kaspersky: kits "originally associated with targeted cyberespionage" "repurposed for financially motivated attacks" by "less skilled cybercriminals"; no group named); malware-campaign, ongoing; no IOCs yet; reported 2026-12-21, updated 2026-12-21 — [kaspersky.com](https://kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts)
 - `2026-12-29` **HaloPSA "Halo2Shell" unauthenticated RCE zero-day (CVE-2026-160777) exploited one day after public PoC; Halo takes hosted PSA offline** (`halopsa-halo2shell-2026`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2026-12-27, updated 2026-12-31 — [securityweek.com](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
 - `2026-12-29` **Citrix Endpoint Management cloud service breach via Apache Axis 1.4 flaw (CVE-2026-90436); customer credentials, keys and device data stolen** (`citrix-cem-cloud-2026`) — UNATTRIBUTED; breach, contained; no IOCs yet; reported 2026-12-28, updated 2026-12-29 — [thehackernews.com](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)
 - `2026-12-29` **Blackboard LMS breach via SSO configuration issue triggers global learning-platform shutdown (Dec 2026)** (`blackboard-lms-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-26, updated 2026-12-28 — [securityweek.com](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)
@@ -152,6 +154,8 @@ _Nothing new._
 
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
+- `2027-01-01` **[CVE-2026-162826](https://www.cve.org/CVERecord?id=CVE-2026-162826)** BaaRai ARTEX — BaaRai ARTEX 0.7.2 Shared-Browser Filename Argument Guard Bypass Leading to RCE · CVSS 9.3 · EPSS 0.0106 — [GitHub](https://github.com/superslop/CVE-2026-162826)
+- `2027-01-01` **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** PHP Group PHP — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection · CVSS 9.3 · EPSS 0.0184 — [GitHub](https://github.com/voidfnc/cve-2026-151070-poc)
 - `2026-12-31` **[CVE-2026-61539](https://www.cve.org/CVERecord?id=CVE-2026-61539)** xorbitsai inference — Xinference: Remote code execution via unsafe `eval()` in Llama3 tool-call … · CVSS 10.0 · EPSS 0.0075 — [GitHub](https://github.com/Konata0223/yasa-nday-repro-2026)
 - `2026-12-31` **[CVE-2026-18963](https://www.cve.org/CVERecord?id=CVE-2026-18963)** Red Hat Red Hat build of Keycloak 26.4 — Keycloak-services: keycloak-services: unauthenticated account takeover via … · CVSS 9.1 · EPSS 0.3420 — [GitHub](https://github.com/Boybelajar/CVE-2026-18963_-_consentchain)
 - `2026-12-31` **[CVE-2026-162896](https://www.cve.org/CVERecord?id=CVE-2026-162896)** oauth2-proxy oauth2-proxy — OAuth2 Proxy 7.5.1 before 7.15.5 Authentication Bypass via Skip-Auth Path … · CVSS 9.3 · EPSS 0.0067 — [GitHub](https://github.com/sbani/CVE-2026-162896-PoC)
@@ -210,9 +214,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-27` **[CVE-2026-115547](https://www.cve.org/CVERecord?id=CVE-2026-115547)** Okta Okta Access Gateway — Command Execution via Admin Console Input in Okta Access Gateway · CVSS 9.1 · EPSS 0.0054 — [GitHub](https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone)
 - `2026-12-27` **[CVE-2026-0124](https://www.cve.org/CVERecord?id=CVE-2026-0124)** Google Android — There is a possible out of bounds write due to a missing bounds check. This … · CVSS 10.0 · EPSS 0.0015 — [GitHub](https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide)
 - `2026-12-27` **[CVE-2025-69212](https://www.cve.org/CVERecord?id=CVE-2025-69212)** devcode-it openstamanager — OpenSTAManager has an OS Command Injection in P7M File Processing · CVSS 9.4 · EPSS 0.0192 — [GitHub](https://github.com/Amoru-Bek/CVE-2025-69212-POC)
-- `2026-12-26` **[CVE-2026-93603](https://www.cve.org/CVERecord?id=CVE-2026-93603)** patriksimek vm2 — vm2 before 3.12.1 Sandbox Escape RCE via Non-Strict Host Function · CVSS 10.0 · EPSS 0.0053 — [GitHub](https://github.com/olise-j/CVE-2026-93603)
-- `2026-12-26` **[CVE-2026-160093](https://www.cve.org/CVERecord?id=CVE-2026-160093)** OpenSignLabs OpenSign — OpenSign before 3.3.1 Account Takeover via Client-Writable defaultdata_Otp Codes · CVSS 9.3 · EPSS 0.0050 — [GitHub](https://github.com/superslop/CVE-2026-160093)
-- …and 7 more (see `vulnerabilities.xlsx`)
+- …and 9 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._

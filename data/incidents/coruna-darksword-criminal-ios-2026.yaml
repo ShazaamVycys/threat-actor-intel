@@ -4,12 +4,12 @@ category: malware-campaign
 status: ongoing
 activity: 2026-12 (discovered early December 2026)
 disclosed: 2026-12-21
-updated: 2026-12-21   # Kaspersky press release 2026-12-21 read 2026-12-30
+updated: 2026-12-30   # Kaspersky press release 2026-12-21 read 2026-12-30; THN and CyberInsider P7 articles 12-30 read 2027-01-01; iVerify blog not read
 victims: iPhone users on unpatched iOS 13-18; crypto-wallet users (Coinbase, MetaMask, imToken, TokenPocket, TronLink, Trust Wallet); Instagram and Telegram accounts compromised
 sectors: [Consumers, Cryptocurrency]
 countries: [Global]
 watch: true
-keywords: [Coruna, DarkSword, Operation Triangulation, iOS exploit kit]
+keywords: [Coruna, DarkSword, Operation Triangulation, iOS exploit kit, P7, P7 stealer, iVerify]
 attribution: CRIMINAL
 actors:
   - name: unnamed cybercriminals
@@ -23,9 +23,21 @@ summary: >
   collect audio, screenshots, photos, clipboard, files, keychain records and device/app metadata. Apple has patched the exploited
   vulnerabilities (Kaspersky lists no CVE IDs; Coruna chains 23 iOS vulnerabilities, DarkSword six). Coruna was shown in March 2026
   to be an updated Operation Triangulation framework.
+  iVerify (blog 29 Dec 2026, per The Hacker News and CyberInsider 30 Dec): the "P7" iPhone stealer infected thousands of iPhones in
+  more than 90 countries and territories in late December 2026 (named locations include Mexico, France, Germany, Ghana, Nigeria, Egypt,
+  Madagascar, Sri Lanka, Vietnam and the Philippines). Delivered through fake short-drama/video, book and financial-institution
+  sites loading a DarkSword-derived exploit kit ("at least 107 live sites" as of 22 Dec); a second stealer is linked "with high
+  confidence" to Coruna (iOS 13.7 to 17.2.1). P7 reads its C2 server list from Nike, Facebook and Telegram logo PNGs hosted in 25
+  AWS, Alibaba and Tencent storage buckets; AWS disabled its six buckets, the 19 on Alibaba/Tencent were still up at publication.
+  36 channels tied to 86 servers receive stolen data. Attribution (THN): "one operator, likely based in mainland China, is renting or
+  selling access to the kit to multiple threat actors"; "not been attributed to any specific named group". Fix: iOS 27.3.1 or
+  18.7.13 (older devices 16.7.16 / 15.8.8). Report URI first uncovered the image-based concealment.
 cves: []
 techniques: [T1189]
 sources:
+  - {url: "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos", reporter: "iVerify (not read - cited by THN and CyberInsider)", date: 2026-12-29}
+  - {url: "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html", reporter: The Hacker News, date: 2026-12-30}
+  - {url: "https://cyberinsider.com/iphone-infostealer-hides-servers-in-logos/", reporter: CyberInsider, date: 2026-12-30}
   - {url: "https://kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts", reporter: Kaspersky, date: 2026-12-21}
   - {url: "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2/", reporter: Check Point Research weekly report, date: 2026-12-28}
   - {url: "https://www.kaspersky.com/blog/ios-exploits-darksword-and-coruna-in-mass-attacks/55622/", reporter: "Kaspersky blog (background, April 2026)", date: 2026-04-17}
@@ -34,3 +46,4 @@ iocs: []
 notes: >
   No IOCs published in the press release (Kaspersky offers network IOCs only via its commercial portals). Follow-up blog
   https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/ not read. Add CVE IDs if a primary report lists them.
+  P7 (iVerify): the news articles print no IOC values (bucket URLs not listed); read the iVerify blog for its IOC list when fetchable.

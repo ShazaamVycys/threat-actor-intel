@@ -5666,7 +5666,7 @@
 "assigner": "redhat",
 "cvss": 8.1,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-06",
+"fetched": "2027-01-01",
 "found": true,
 "product": "",
 "published": "2024-07-01",
@@ -15461,7 +15461,7 @@
 "assigner": "apple",
 "cvss": 8.8,
 "cvss_src": "ADP v3.1",
-"fetched": "2026-12-28",
+"fetched": "2027-01-01",
 "found": true,
 "product": "Safari",
 "published": "2026-12-14",
@@ -23408,7 +23408,7 @@
 "assigner": "php",
 "cvss": 9.3,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-22",
+"fetched": "2027-01-01",
 "found": true,
 "product": "PHP",
 "published": "2026-12-17",
@@ -25631,6 +25631,21 @@
 "title": "Meteor before 3.4.4 and 3.5.5 NoSQL Injection via requestLoginTokenForUser selector.id",
 "vendor": "meteor"
 },
+"CVE-2026-162304": {
+"assigner": "VulnCheck",
+"cvss": 5.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "registry",
+"published": "2026-12-30",
+"severity": "MEDIUM",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "MCP Registry 0.0.1 before 1.8.57 Memory Exhaustion via Package Registry Responses",
+"vendor": "modelcontextprotocol"
+},
 "CVE-2026-16232": {
 "assigner": "checkpoint",
 "cvss": 9.3,
@@ -25705,6 +25720,21 @@
 "state": "PUBLISHED",
 "title": "SQLite 3.55.0 Stack Exhaustion via Nested Generated Column Expressions",
 "vendor": "SQLite"
+},
+"CVE-2026-162448": {
+"assigner": "VulnCheck",
+"cvss": 7.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "hostapd",
+"published": "2026-12-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "hostapd 2.7 through 2.12.2 Authentication Bypass via Spoofed SAE Commit and FT-SAE",
+"vendor": "w1.fi"
 },
 "CVE-2026-162538": {
 "assigner": "VulnCheck",
@@ -25790,6 +25820,19 @@
 "severity": "CRITICAL",
 "state": "PUBLISHED",
 "title": "BaaRai ARTEX 0.7.2 Sandbox Escape via Shared-Browser Playwright MCP Tools",
+"vendor": "BaaRai"
+},
+"CVE-2026-162826": {
+"assigner": "VulnCheck",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ARTEX",
+"published": "2026-12-31",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "BaaRai ARTEX 0.7.2 Shared-Browser Filename Argument Guard Bypass Leading to RCE",
 "vendor": "BaaRai"
 },
 "CVE-2026-162896": {
@@ -26203,6 +26246,36 @@
 "state": "PUBLISHED",
 "title": "Improper Control of Generation of Code ('Code Injection') in GitLab",
 "vendor": "GitLab"
+},
+"CVE-2026-19489": {
+"assigner": "NetScaler",
+"cvss": 8.8,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ADC",
+"published": "2026-08-19",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Vulnerability in NetScaler ADC and NetScaler Gateway. This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21.",
+"vendor": "NetScaler"
+},
+"CVE-2026-19490": {
+"assigner": "NetScaler",
+"cvss": 9.3,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ADC",
+"published": "2026-08-19",
+"severity": "CRITICAL",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "NetScaler ADC and NetScaler Gateway Security Bulletin for CVE-2026-19490",
+"vendor": "NetScaler"
 },
 "CVE-2026-19598": {
 "assigner": "Wordfence",
@@ -29270,6 +29343,21 @@
 "state": "PUBLISHED",
 "title": "9Router: Hardcoded Default fallback JWT Secret Allows Authentication Bypass",
 "vendor": "decolua"
+},
+"CVE-2026-49451": {
+"assigner": "GitHub_M",
+"cvss": 7.5,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-01",
+"found": true,
+"product": "OpenAPI.NET",
+"published": "2026-06-30",
+"severity": "HIGH",
+"ssvc_automatable": "yes",
+"ssvc_exploitation": "poc",
+"state": "PUBLISHED",
+"title": "Microsoft.OpenAPI: Circular schema references may terminate OpenAPI parsing",
+"vendor": "microsoft"
 },
 "CVE-2026-49777": {
 "assigner": "Patchstack",
@@ -32394,7 +32482,7 @@
 "assigner": "NetScaler",
 "cvss": 9.5,
 "cvss_src": "CNA v4.0",
-"fetched": "2026-12-08",
+"fetched": "2027-01-01",
 "found": true,
 "product": "ADC",
 "published": "2026-09-27",
@@ -32403,6 +32491,21 @@
 "ssvc_exploitation": "active",
 "state": "PUBLISHED",
 "title": "A remote code execution vulnerability exists due to improper input validation, which can allow an unauthenticated attacker to execute arbitrary commands",
+"vendor": "Citrix NetScaler"
+},
+"CVE-2026-88772": {
+"assigner": "NetScaler",
+"cvss": 9.5,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-01",
+"found": true,
+"product": "ADC",
+"published": "2026-09-27",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Memory overflow vulnerability leading to Remote Code Execution or Denial of Service",
 "vendor": "Citrix NetScaler"
 },
 "CVE-2026-88821": {

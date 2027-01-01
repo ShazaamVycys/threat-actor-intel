@@ -1695,10 +1695,10 @@
 "updated": "2026-12-10"
 },
 "coruna-darksword-criminal-ios-2026": {
-"changed": "2026-12-30",
+"changed": "2027-01-01",
 "first": "2026-12-30",
-"hash": "d65531665e87da26",
-"updated": "2026-12-21"
+"hash": "5cb8cd41dc83373a",
+"updated": "2026-12-30"
 },
 "credit-mutuel-arkea-2026": {
 "changed": "2026-12-21",
@@ -2354,6 +2354,12 @@
 "hash": "48205895ad1c82f3",
 "updated": "2026-12-10"
 },
+"netscaler-cve-2026-19490": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "2af0984e58f11d44",
+"updated": "2026-12-31"
+},
 "new-look-2026": {
 "changed": "2026-12-16",
 "first": "2026-12-16",
@@ -2479,6 +2485,12 @@
 "first": "2026-12-06",
 "hash": "6b33a1bde47e4f05",
 "updated": "2026-12-04"
+},
+"oscar-health-2026": {
+"changed": "2027-01-01",
+"first": "2027-01-01",
+"hash": "3424da07530c46a2",
+"updated": "2026-12-30"
 },
 "papercut-newspaper-skimmer-2026": {
 "changed": "2026-12-27",
