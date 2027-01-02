@@ -2672,6 +2672,12 @@
 "hash": "eb47a77780997e25",
 "updated": "2026-12-15"
 },
+"relay-protocol-exploit-2027": {
+"changed": "2027-01-02",
+"first": "2027-01-02",
+"hash": "d7dead3efbb8e147",
+"updated": "2027-01-02"
+},
 "renfe-2026": {
 "changed": "2026-12-18",
 "first": "2026-12-18",
@@ -2971,6 +2977,12 @@
 "first": "2026-12-21",
 "hash": "919f4254cc17370c",
 "updated": "2026-12-18"
+},
+"virginia-state-agencies-2026": {
+"changed": "2027-01-02",
+"first": "2027-01-02",
+"hash": "4db97a742b0daffd",
+"updated": "2026-12-31"
 },
 "vite-cve-2026-140097": {
 "changed": "2026-12-23",

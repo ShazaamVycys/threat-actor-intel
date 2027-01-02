@@ -6292,6 +6292,21 @@
 "title": "Windows OLE Remote Code Execution Vulnerability",
 "vendor": "Microsoft"
 },
+"CVE-2025-21479": {
+"assigner": "qualcomm",
+"cvss": 8.6,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "Snapdragon",
+"published": "2025-06-03",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "active",
+"state": "PUBLISHED",
+"title": "Incorrect Authorization in Graphics",
+"vendor": "Qualcomm, Inc."
+},
 "CVE-2025-22214": {
 "assigner": "mitre",
 "cvss": 4.3,
@@ -11983,6 +11998,21 @@
 "state": "PUBLISHED",
 "title": "Restrictions for BuddyPress <= 1.5.4 - Unauthenticated Remote Code Execution via Request URI String Interpolation in eval()",
 "vendor": "seventhqueen"
+},
+"CVE-2026-120674": {
+"assigner": "Joomla",
+"cvss": 8.6,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-02",
+"found": true,
+"product": "Joomla! CMS",
+"published": "2026-11-24",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Joomla! Core - [20261104] - Core - XSS in com_finder search view in Joomla 2.5.0-5.4.10, 6.0.0-6.2.0",
+"vendor": "Joomla! Project"
 },
 "CVE-2026-120676": {
 "assigner": "Wordfence",
@@ -22213,6 +22243,19 @@
 "title": "tls: set the copy cursor before cloning plaintext",
 "vendor": "Linux"
 },
+"CVE-2026-146217": {
+"assigner": "Linux",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "Linux",
+"published": "2026-12-16",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "rxrpc: Fix kvec overflow when padding a path-MTU probe ACK",
+"vendor": "Linux"
+},
 "CVE-2026-146294": {
 "assigner": "Linux",
 "fetched": "2026-12-26",
@@ -25598,6 +25641,21 @@
 "title": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
 "vendor": "arangodb"
 },
+"CVE-2026-161194": {
+"assigner": "GitHub_M",
+"cvss": 7.7,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "cube",
+"published": "2026-12-28",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Cube: SQL Injection in database drivers via a specially crafted request",
+"vendor": "cube-js"
+},
 "CVE-2026-161211": {
 "assigner": "GitHub_M",
 "cvss": 9.8,
@@ -26207,6 +26265,19 @@
 "state": "PUBLISHED",
 "title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
 "vendor": "Dolibarr"
+},
+"CVE-2026-163803": {
+"assigner": "VulDB",
+"cvss": 7.3,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "ReClip",
+"published": "2027-01-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "averygan ReClip Api Info/Api Playlist/Api Download app.py run_download argument injection",
+"vendor": "averygan"
 },
 "CVE-2026-163905": {
 "assigner": "VulnCheck",
@@ -29073,7 +29144,7 @@
 "assigner": "Linux",
 "cvss": 8.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Linux",
 "published": "2026-05-08",
@@ -33697,7 +33768,7 @@
 "assigner": "Linux",
 "cvss": 7.8,
 "cvss_src": "CNA v3.1",
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Linux",
 "published": "2026-10-06",
@@ -33805,7 +33876,7 @@
 },
 "CVE-2026-99490": {
 "assigner": "Linux",
-"fetched": "2026-12-29",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",
@@ -33815,7 +33886,7 @@
 },
 "CVE-2026-99491": {
 "assigner": "Linux",
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Linux",
 "published": "2026-11-19",

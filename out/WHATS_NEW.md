@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-27 to 2027-01-02)
 
-Built 2027-01-02 06:43 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2027-01-02 12:21 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 0 / 1 |
-| Incidents — new / updated | 43 / 9 |
+| Incidents — new / updated | 45 / 9 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 1 |
@@ -53,7 +53,9 @@ _Nothing new._
 
 ## Major incidents
 **New**
+- `2027-01-02` **Relay (relay.link) cross-chain protocol exploit drains about $12M from deposit contracts and solver wallet (1 Jan 2027)** (`relay-protocol-exploit-2027`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-02 — [crypto.news](https://crypto.news/warden-relay-hack-deposit-addresses-warning/)
 - `2027-01-02` **Vail Resorts network intrusion and data theft (Inception); HIBP verifies 8.9 million guest email addresses** (`vail-resorts-inception-2026`) — CRIMINAL, Inception extortion group (leak site) (BleepingComputer: "claimed by the data extortion group 'Inception'"); extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-31 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
+- `2027-01-02` **Virginia state-agency cyberattacks over Christmas (Social Services, Wildlife Resources vendor Brandt); governor declares state of emergency** (`virginia-state-agencies-2026`) — UNATTRIBUTED; other, ongoing; no IOCs yet; reported 2026-12-31, updated 2026-12-31 — [virginiamercury.com](https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/)
 - `2027-01-02` **Cyberattacks on several Cambodian banks; National Bank of Cambodia caps cross-bank KHQR transfers at $500** (`cambodia-banks-khqr-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-24, updated 2026-12-30 — [khaosodenglish.com](https://www.khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500/)
 - `2027-01-01` **Bittensor ~$36M (about 229,000 TAO) theft via a RISC Zero library flaw (Dec 2026)** (`bittensor-risc0-theft-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 - `2027-01-01` **Forgejo CVE-2026-159194 (CVSS 9.9) exploited in the wild on Codeberg (Dec 2026)** (`forgejo-codeberg-cve-2026-159194`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)

@@ -1,0 +1,32 @@
+id: virginia-state-agencies-2026
+name: "Virginia state-agency cyberattacks over Christmas (Social Services, Wildlife Resources vendor Brandt); governor declares state of emergency"
+category: other
+status: ongoing
+activity: "2026-12 (earlier incidents disclosed ~12-15; Dept. of Social Services and Brandt Information Services hit 12-24 and 12-25)"
+disclosed: 2026-12-31
+updated: 2026-12-31   # Virginia Mercury 12-31 read 2027-01-02; governor's release, EO 27 PDF and NBC News not read
+victims: "Commonwealth of Virginia: Department of Social Services (CommonHelp, Virginia Case Management System and other systems); Department of Wildlife Resources via Brandt Information Services, host of the Go Outdoors Virginia site; earlier, an attempt on the unemployment insurance system (no breach) and an incident affecting eight systems at four agencies and a vendor (not named); impact on Virginians still being assessed"
+sectors: [Government]
+countries: [United States]
+watch: true
+keywords: ["Virginia Department of Social Services", "CommonHelp", "Brandt Information Services", "Go Outdoors Virginia", "Executive Order 27"]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Virginia Mercury (31 Dec 2026): Gov. Abigail Spanberger declared a state of emergency (Executive Order 27, 45 days, up to $12 million
+  in emergency funding; Virginia National Guard members on state active duty for cybersecurity operations) after cyberattacks on
+  Christmas Eve and Christmas Day affected two agencies: several Department of Social Services systems including CommonHelp and the
+  Virginia Case Management System, and the Department of Wildlife Resources through an attack on its vendor Brandt Information
+  Services, which hosts the Go Outdoors Virginia website. Earlier incidents disclosed around 15 Dec targeted the unemployment insurance
+  system (no breach) and temporarily affected eight systems across four agencies and an outside vendor. Spanberger cited "bad actors
+  and AI agents working to disrupt essential services" but did not attribute these attacks; no actor, data types, CVEs or IOCs named.
+  Part of a December wave of state emergencies (Maryland, Missouri, Kansas, Wyoming; see [[wyoming-state-2026]],
+  [[us-state-unemployment-portals-2026]]).
+cves: []
+techniques: []
+sources:
+  - {url: "https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/", reporter: Virginia Mercury, date: 2026-12-31}
+  - {url: "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf", reporter: Office of the Governor of Virginia, date: 2026-12-31}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs or CVEs published. EO 27 PDF and NBC News (robots refusal) not read; facts via Virginia Mercury."
