@@ -1,0 +1,36 @@
+id: vail-resorts-inception-2026
+name: Vail Resorts network intrusion and data theft (Inception); HIBP verifies 8.9 million guest email addresses
+category: extortion
+status: ongoing
+activity: 2026-11 to 2026-12 (part of Inception's SSO-credential campaign from late November)
+disclosed: 2026-12-02
+updated: 2026-12-31   # BleepingComputer 12-31 read 2027-01-02; Vail Daily (CIO email) and HIBP entry not read directly
+victims: >
+  Vail Resorts (US ski resort operator, 42 mountain resorts): an unauthorized party accessed "a limited portion of its network"; HIBP
+  verified 8.9 million unique email addresses plus names, contact details, dates of birth, survey responses, Epic Pass purchases and
+  partial card details; employee records with job titles and pay rates.
+sectors: [Hospitality, Leisure]
+countries: [United States]
+watch: true
+keywords: [Vail Resorts, Epic Pass, Inception, CL-CRI-1331]
+attribution: CRIMINAL
+actors:
+  - name: Inception extortion group (leak site)
+    attribution: "BleepingComputer: \"claimed by the data extortion group 'Inception'\""
+summary: >
+  BleepingComputer (31 Dec 2026): per an internal CIO email reported by the Vail Daily, an unauthorized party accessed "a limited
+  portion of its network as part of a broader campaign targeting dozens of firms"; Vail contained the incident, notified federal law
+  enforcement and says critical systems and mountain/business operations were not affected. Inception listed Vail on its leak site on
+  2 Dec and leaked the data on 6 Dec, claiming 270GB incl. 120,000 employee records and 329,000 customer emails. Have I Been Pwned
+  analysed the leak and verified 8.9 million unique email addresses (about 22% new to HIBP) with names, contact details, dates of birth,
+  survey responses, Epic Pass purchases, partial card details and, for some guests, estimated income ranges. Inception's campaign since
+  late November targeted SSO credentials of multiple global brands; ReversingLabs linked the phishing infrastructure, which impersonated
+  McDonald's, Nintendo, Reddit and Anthropic. Vail had not published a notice as of 31 Dec. See also [[delta-inception-2026]],
+  [[roche-inception-2026]].
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/", reporter: BleepingComputer, date: 2026-12-31}
+ioc_feeds: []
+iocs: []
+notes: "No IOCs in the article. ReversingLabs' report on the Inception phishing infrastructure was not read; its IOCs were not captured."

@@ -1,11 +1,11 @@
 # What's new — last 7 days (2026-12-27 to 2027-01-02)
 
-Built 2027-01-02 00:45 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
+Built 2027-01-02 06:43 UTC. Newest first. "New" = first added to this dataset in the window (the date shown), not the article date. Every IOC is in `iocs.csv` (one deduplicated list); the current ones for Splunk are in `iocs.stix.json`.
 
 | Item | New in window |
 |---|---|
 | Recent-activity entries (state-sponsored actors) — new / updated | 0 / 1 |
-| Incidents — new / updated | 42 / 9 |
+| Incidents — new / updated | 43 / 9 |
 | Actor IOCs (vendor reports) | 0 |
 | Malware hashes (named custom malware) | 1 |
 | Incident IOCs | 1 |
@@ -13,7 +13,7 @@ Built 2027-01-02 00:45 UTC. Newest first. "New" = first added to this dataset in
 | New vendor IOC reports (radar) | 11 |
 | Leads waiting in the incident queue | 1 |
 | **Highlighted vulnerabilities** (new PoC/exploit; tracked actor/incident, or critical and actively exploited) | **26** |
-| Other critical CVEs with new PoCs/exploits | 65 |
+| Other critical CVEs with new PoCs/exploits | 69 |
 | Critical/tracked CVEs newly likely exploited (EPSS >= 0.5), not on KEV | 0 |
 
 ## Highlighted vulnerabilities — new public PoC or exploit
@@ -53,6 +53,7 @@ _Nothing new._
 
 ## Major incidents
 **New**
+- `2027-01-02` **Vail Resorts network intrusion and data theft (Inception); HIBP verifies 8.9 million guest email addresses** (`vail-resorts-inception-2026`) — CRIMINAL, Inception extortion group (leak site) (BleepingComputer: "claimed by the data extortion group 'Inception'"); extortion, ongoing; no IOCs yet; reported 2026-12-02, updated 2026-12-31 — [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
 - `2027-01-02` **Cyberattacks on several Cambodian banks; National Bank of Cambodia caps cross-bank KHQR transfers at $500** (`cambodia-banks-khqr-2026`) — UNATTRIBUTED; breach, ongoing; no IOCs yet; reported 2026-12-24, updated 2026-12-30 — [khaosodenglish.com](https://www.khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500/)
 - `2027-01-01` **Bittensor ~$36M (about 229,000 TAO) theft via a RISC Zero library flaw (Dec 2026)** (`bittensor-risc0-theft-2026`) — UNATTRIBUTED; crypto-theft, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 - `2027-01-01` **Forgejo CVE-2026-159194 (CVSS 9.9) exploited in the wild on Codeberg (Dec 2026)** (`forgejo-codeberg-cve-2026-159194`) — UNATTRIBUTED; exploitation, ongoing; no IOCs yet; reported 2027-01-01, updated 2027-01-01 — [thehackernews.com](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
@@ -150,6 +151,10 @@ _Nothing new._
 ## Other critical CVEs with new PoCs/exploits
 _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not known exploited._
 - `2027-01-02` **[CVE-2026-82401](https://www.cve.org/CVERecord?id=CVE-2026-82401)** gogs gogs — Gogs: Arbitrary file write via git diff --output argument injection in … · CVSS 9.6 · EPSS 0.0102 — [GitHub](https://github.com/wioui/gogs-CVE-2026-82401-exploit-provefinch)
+- `2027-01-02` **[CVE-2026-163905](https://www.cve.org/CVERecord?id=CVE-2026-163905)** NocoBase NocoBase — NocoBase before 2.2.59 Authorization Bypass via targetCollection in … · CVSS 9.8 — [GitHub](https://github.com/superslop/CVE-2026-163905)
+- `2027-01-02` **[CVE-2026-161273](https://www.cve.org/CVERecord?id=CVE-2026-161273)** arangodb arangodb — ArangoDB JavaScript security options have insecure defaults · CVSS 9.9 · EPSS 0.0063 — [GitHub](https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch)
+- `2027-01-02` **[CVE-2026-160013](https://www.cve.org/CVERecord?id=CVE-2026-160013)** Wasiliy Strecker Contest Gallery — WordPress Contest Gallery plugin < 35.0.3 - Remote Code Execution (RCE) … · CVSS 9.9 — [GitHub](https://github.com/1xPwn/CVE-2026-160013)
+- `2027-01-02` **[CVE-2026-156489](https://www.cve.org/CVERecord?id=CVE-2026-156489)** pydantic logfire — Message template injection in the MCP integration · CVSS 9.2 · EPSS 0.0135 — [GitHub](https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch)
 - `2027-01-02` **[CVE-2026-143152](https://www.cve.org/CVERecord?id=CVE-2026-143152)** Linux Linux — tcp: do not coalesce segments after FIN · CVSS 9.8 · EPSS 0.0146 — [GitHub](https://github.com/meeeeeeeeeeeeeeepo/cve-2026-143152-arm64-lab)
 - `2027-01-01` **[CVE-2026-93680](https://www.cve.org/CVERecord?id=CVE-2026-93680)** IBM Langflow OSS — Langflow OSS is affected by multiple vulnerabilities · CVSS 9.8 · EPSS 0.1143 — [GitHub](https://github.com/anthonyk2923/CVE-2026-93680)
 - `2027-01-01` **[CVE-2026-163740](https://www.cve.org/CVERecord?id=CVE-2026-163740)** Dolibarr Dolibarr ERP CRM — Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty … · CVSS 9.8 · EPSS 0.0082 — [GitHub](https://github.com/superslop/CVE-2026-163740)
@@ -205,11 +210,7 @@ _CVSS 9+ CVEs published in the last year, no tracked actor or incident, not know
 - `2026-12-28` **[CVE-2026-160567](https://www.cve.org/CVERecord?id=CVE-2026-160567)** Pajand opencoop — OpenCOOP opencode-plugin before 1.15.0 Missing Authentication via MCP Transport · CVSS 9.3 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160567)
 - `2026-12-28` **[CVE-2026-145683](https://www.cve.org/CVERecord?id=CVE-2026-145683)** PgBouncer — PgBouncer releases server connection mid-packet, allowing SQL execution as … · CVSS 9.9 · EPSS 0.0072 — [GitHub](https://github.com/Dannners/CVE-2026-145683_POC)
 - `2026-12-27` **[CVE-2026-160417](https://www.cve.org/CVERecord?id=CVE-2026-160417)** robrichards xmlseclibs — xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 Signature Forgery via Empty HMAC … · CVSS 9.1 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160417)
-- `2026-12-27` **[CVE-2026-160415](https://www.cve.org/CVERecord?id=CVE-2026-160415)** volumio Volumio — Volumio before 4.264 Unauthenticated OS Command Injection via Socket.IO … · CVSS 9.8 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160415)
-- `2026-12-27` **[CVE-2026-160212](https://www.cve.org/CVERecord?id=CVE-2026-160212)** mysql-net MySqlConnector — MySqlConnector 2.4.0 before 3.1.0 Authentication Relay via Deferred TLS … · CVSS 9.1 — [GitHub](https://github.com/superslop/CVE-2026-160212)
-- `2026-12-27` **[CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086)** goauthentik authentik — authentik before 2026.5.9 and 2026.8.7 Authentication Bypass via Nginx … · CVSS 9.3 · EPSS 0.0081 — [GitHub](https://github.com/Dannners/CVE-2026-160086_POC)
-- `2026-12-27` **[CVE-2026-160082](https://www.cve.org/CVERecord?id=CVE-2026-160082)** jackc pgx — jackc pgx 5.0.0 before 5.14.0 Improper Certificate Host Validation via … · CVSS 9.1 · EPSS 0.0039 · _bulk-generated PoC only_ — [GitHub](https://github.com/googlesky/CVE-2026-160082)
-- …and 5 more (see `vulnerabilities.xlsx`)
+- …and 9 more (see `vulnerabilities.xlsx`)
 
 ## Leads waiting in the incident queue
 _Unverified — keyed in or queued for the next run to research._

@@ -3987,7 +3987,7 @@
 },
 "CVE-2022-42889": {
 "assigner": "apache",
-"fetched": "2026-12-13",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Apache Commons Text",
 "published": "2022-10-13",
@@ -24156,6 +24156,21 @@
 "title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named \u2026",
 "vendor": "Quantum"
 },
+"CVE-2026-156489": {
+"assigner": "Pydantic",
+"cvss": 9.2,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-02",
+"found": true,
+"product": "logfire",
+"published": "2026-12-21",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Message template injection in the MCP integration",
+"vendor": "pydantic"
+},
 "CVE-2026-156554": {
 "assigner": "VulnCheck",
 "cvss": 9.8,
@@ -24755,6 +24770,19 @@
 "title": "WordPress APIExperts Square for WooCommerce plugin < 4.8.0 - Broken Access Control vulnerability",
 "vendor": "WPExperts"
 },
+"CVE-2026-160013": {
+"assigner": "Patchstack",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "Contest Gallery",
+"published": "2027-01-01",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "WordPress Contest Gallery plugin < 35.0.3 - Remote Code Execution (RCE) vulnerability",
+"vendor": "Wasiliy Strecker"
+},
 "CVE-2026-160082": {
 "assigner": "VulnCheck",
 "cvss": 9.1,
@@ -25177,7 +25205,7 @@
 "assigner": "Vim",
 "cvss": 8.5,
 "cvss_src": "CNA v4.0",
-"fetched": "2027-01-01",
+"fetched": "2027-01-02",
 "found": true,
 "product": "Vim",
 "published": "2026-12-27",
@@ -25585,6 +25613,21 @@
 "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
 "vendor": "validator"
 },
+"CVE-2026-161273": {
+"assigner": "GitHub_M",
+"cvss": 9.9,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "arangodb",
+"published": "2026-12-28",
+"severity": "CRITICAL",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ArangoDB JavaScript security options have insecure defaults",
+"vendor": "arangodb"
+},
 "CVE-2026-161355": {
 "assigner": "VulnCheck",
 "cvss": 9.2,
@@ -25934,6 +25977,21 @@
 "title": "Estatik < 4.3.3 - Login CSRF",
 "vendor": "Unknown"
 },
+"CVE-2026-162674": {
+"assigner": "VulnCheck",
+"cvss": 7.1,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "media-server",
+"published": "2026-12-30",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "ireader media-server through 1.0.0 Heap Buffer Overflow via libmov stsz/stsc",
+"vendor": "ireader"
+},
 "CVE-2026-162808": {
 "assigner": "VulnCheck",
 "cvss": 9.2,
@@ -26149,6 +26207,32 @@
 "state": "PUBLISHED",
 "title": "Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
 "vendor": "Dolibarr"
+},
+"CVE-2026-163905": {
+"assigner": "VulnCheck",
+"cvss": 9.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "NocoBase",
+"published": "2027-01-01",
+"severity": "CRITICAL",
+"state": "PUBLISHED",
+"title": "NocoBase before 2.2.59 Authorization Bypass via targetCollection in Repository.find()",
+"vendor": "NocoBase"
+},
+"CVE-2026-163990": {
+"assigner": "mitre",
+"cvss": 7.7,
+"cvss_src": "CNA v4.0",
+"fetched": "2027-01-02",
+"found": true,
+"product": "LiteSpeed Web Server",
+"published": "2027-01-01",
+"severity": "HIGH",
+"state": "PUBLISHED",
+"title": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write \u2026",
+"vendor": "LiteSpeedTech"
 },
 "CVE-2026-16663": {
 "assigner": "zephyr",
@@ -29604,6 +29688,21 @@
 "CVE-2026-490949": {
 "fetched": "2026-12-08",
 "found": false
+},
+"CVE-2026-49176": {
+"assigner": "microsoft",
+"cvss": 7.8,
+"cvss_src": "CNA v3.1",
+"fetched": "2027-01-02",
+"found": true,
+"product": "Windows 10 Version 1607",
+"published": "2026-07-14",
+"severity": "HIGH",
+"ssvc_automatable": "no",
+"ssvc_exploitation": "none",
+"state": "PUBLISHED",
+"title": "Windows WalletService Elevation of Privilege Vulnerability",
+"vendor": "Microsoft"
 },
 "CVE-2026-49352": {
 "assigner": "GitHub_M",
