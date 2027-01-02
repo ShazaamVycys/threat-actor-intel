@@ -1,0 +1,37 @@
+id: cambodia-banks-khqr-2026
+name: Cyberattacks on several Cambodian banks; National Bank of Cambodia caps cross-bank KHQR transfers at $500
+category: breach
+status: ongoing
+activity: 2026-12
+disclosed: 2026-12-24
+updated: 2026-12-30   # Khaosod English 12-25, The Star (Phnom Penh Post/ANN) 12-27, Cambodia Investment Review 12-30 read 2027-01-02 incident watch
+victims: Several unnamed Cambodian banks and their customers (unauthorized transfers out of customer accounts; amounts not disclosed); NBC investigating possible customer data leaks at two financial institutions
+sectors: [Financial Services]
+countries: [Cambodia]
+watch: true
+keywords: [Cambodia, National Bank of Cambodia, KHQR, Bakong]
+attribution: UNATTRIBUTED
+actors: []
+summary: >
+  Per Khaosod English (citing Cambodianess and Kiripost), National Bank of Cambodia (NBC) Governor Chea Serey said on
+  24 Dec 2026 that cybercriminals gained unauthorized access to the IT systems of several banks and moved money out of
+  customers' accounts to other banks or financial institutions before withdrawing it. An NBC notice dated 23 Dec capped
+  cross-institution KHQR transfers and payments at KHR 2 million (~US$500) per transaction from 25 Dec 2026 to 8 Jan 2027;
+  larger transfers must be made in person, some institutions suspended digital services or added verification, and NBC
+  said those measures "do not mean that the institutions concerned are experiencing cyberattacks". The Governor warned that
+  people who receive illegally transferred funds in their accounts will be held legally responsible. On 29 Dec the
+  Association of Banks in Cambodia said banks must compensate customers for losses attributable to their own faults; per
+  Kiripost (via Cambodia Investment Review) NBC is investigating possible customer data leaks at two financial institutions.
+  No banks, loss amounts, attack method or attribution have been reported.
+cves: []
+techniques: []
+sources:
+  - {url: "https://www.khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500/", reporter: "Khaosod English (citing Cambodianess, Kiripost)", date: 2026-12-25}
+  - {url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/national-bank-of-cambodia-caps-cross-bank-qr-transfers-at-us500-per-transaction", reporter: "The Star (Phnom Penh Post / ANN; NBC notice)", date: 2026-12-27}
+  - {url: "https://cambodiainvestmentreview.com/2026/12/30/banks-must-pay-for-cyberattack-losses-when-at-fault-cambodian-banking-association-reaffirms/", reporter: "Cambodia Investment Review (ABC advisory; Kiripost)", date: 2026-12-30}
+ioc_feeds: []
+iocs: []
+notes: >
+  No IOCs published. Cambodia Investment Review was read only partly (model summary of the page); its liability and
+  corporate-exemption details were not checked verbatim. Concurrent bank incidents in the region (Maybank Singapore, Indian
+  banks) are tracked separately; no source links them. Watch for named banks, losses, method and attribution.

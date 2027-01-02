@@ -1,15 +1,15 @@
 id: coinbase-deposit-bug-2026
-name: Coinbase Christmas Day deposit-bug exploit (~$80-86M drained)
+name: Coinbase Christmas Day Solana deposit-bug exploit ($87.5M corporate funds stolen)
 category: crypto-theft
 status: contained
 activity: 2026-12-25
 disclosed: 2026-12-25
-updated: 2026-12-26   # CoinGape 12-26 10:10 UTC and ETHNews 12-26 10:15 UTC (Salus / Darcy trace, Bybit freeze) read 2026-12-26 daily refresh; Bitcoin.com News 12-25 21:00 UTC, StockAnalysis 12-25 17:11 UTC (citing CoinDesk), GBHackers 12-26 06:07 UTC read 2026-12-26; Coinbase X posts quoted via these articles, not read directly
-victims: Coinbase (US cryptocurrency exchange); corporate cash only, ~$80-86M per on-chain trackers (Coinbase gave no figure, says "a small amount")
+updated: 2026-12-30   # BleepingComputer and Cointelegraph 12-30 (Coinbase post-mortem blog) read 2027-01-02 incident watch; CoinGape 12-26 10:10 UTC and ETHNews 12-26 10:15 UTC (Salus / Darcy trace, Bybit freeze) read 2026-12-26 daily refresh; Bitcoin.com News 12-25 21:00 UTC, StockAnalysis 12-25 17:11 UTC (citing CoinDesk), GBHackers 12-26 06:07 UTC read 2026-12-26; Coinbase X posts quoted via these articles, not read directly
+victims: Coinbase (US cryptocurrency exchange); an estimated $87.5M of corporate funds (Coinbase post-mortem 2026-12-30); no customer funds
 sectors: [Cryptocurrency]
 countries: [United States]
 watch: true
-keywords: [Coinbase, cbBTC, USDC]
+keywords: [Coinbase, cbBTC, USDC, Solana deposit]
 attribution: UNATTRIBUTED
 actors: []
 summary: >
@@ -25,10 +25,21 @@ summary: >
   Darcy (@DarcyAri, endorsed by @salus_sec) traced ~604,095 USDC from attacker-linked wallets to six Bybit deposit addresses
   (17 transactions on Ethereum, Base, Arbitrum and Optimism; 552,977 USDC to two of them), which Bybit reportedly froze
   (not confirmed by Bybit or Coinbase, per ETHNews); the trace suggests preparation of more than two months before the attack.
+  On 30 Dec 2026 Coinbase published a post-mortem ("Update on our December 25, 2026 incident"): "A bug in how we process
+  Solana deposits was exploited by threat actors"; loss estimated at $87.5M of corporate funds; "No customer funds were
+  impacted". Per BleepingComputer, Coinbase's software matched token balances by account address without verifying that
+  ownership had not changed by the end of the transaction: in a single Solana transaction the attacker closed an empty
+  Coinbase-owned token account, reopened the same address under its own wallet and sent tokens to it, producing fake
+  deposits (298 attempted across 54 accounts per Cointelegraph) that were credited and withdrawn as real assets. Coinbase
+  blocked $16.2M of fake deposits and reversed $11M before withdrawal; it is working with law enforcement. Coinbase found its
+  earliest tests involving Coinbase in June 2026 and the technique had been tested on Solana since at least May 2025.
   No attribution has been made.
 cves: []
 techniques: []
 sources:
+  - {url: "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident", reporter: "Coinbase post-mortem (via BleepingComputer and Cointelegraph; not read directly)", date: 2026-12-30}
+  - {url: "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/", reporter: BleepingComputer, date: 2026-12-30}
+  - {url: "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit", reporter: Cointelegraph, date: 2026-12-30}
   - {url: "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/", reporter: Bitcoin.com News (Coinbase X statements; MLM Onchain), date: 2026-12-25}
   - {url: "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/", reporter: StockAnalysis (CoinDesk; Coinbase X statements), date: 2026-12-25}
   - {url: "https://x.com/CoinbaseSupport/status/2136434487609184487", reporter: Coinbase Support on X (not read directly), date: 2026-12-25}
@@ -43,4 +54,4 @@ notes: >
   No attacker wallet addresses or transaction hashes were published in the articles read; CoinDesk and Lookonchain
   (https://lookonchain.com/feeds/87680) could not be fetched unattended, so no addresses are recorded; ETHNews 12-26 prints the six Bybit deposit addresses only truncated (Darcy's X post not read), so none are recorded. Amount estimates
   differ between trackers and should not be added together. Bitcoin.com quotes ZachXBT comparing the activity to a bank heist
-  in France in November; that is not an attribution. Watch for a Coinbase post-mortem, attribution and published addresses.
+  in France in November; that is not an attribution. Coinbase post-mortem (12-30) and articles about it print no attacker addresses or transaction hashes. Watch for attribution and published addresses.

@@ -1562,6 +1562,12 @@
 "hash": "df43db4cd8e628b9",
 "updated": "2026-12-21"
 },
+"cambodia-banks-khqr-2026": {
+"changed": "2027-01-02",
+"first": "2027-01-02",
+"hash": "85cd13a251dd9417",
+"updated": "2026-12-30"
+},
 "canada-government-ai-intrusion-2026": {
 "changed": "2026-12-06",
 "first": "2026-12-01",
@@ -1677,10 +1683,10 @@
 "updated": "2026-12-21"
 },
 "coinbase-deposit-bug-2026": {
-"changed": "2026-12-26",
+"changed": "2027-01-02",
 "first": "2026-12-26",
-"hash": "361fb835f1707ec6",
-"updated": "2026-12-26"
+"hash": "10a0479abf023230",
+"updated": "2026-12-30"
 },
 "coles-2026": {
 "changed": "2026-12-23",
